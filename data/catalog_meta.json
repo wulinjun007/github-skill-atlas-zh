@@ -1,6 +1,7 @@
 {
-  "lastAttemptAt": "2026-12-12T22:55:24Z",
+  "lastAttemptAt": "2026-12-12T23:23:39Z",
   "errors": {
-    "skillsmp": "更新失败：HTTP Error 403: Forbidden"
+    "skillsmp": "更新失败：HTTP Error 403: Forbidden",
+    "uied": "更新失败：Command '['curl', '--http1.1', '--silent', '--show-error', '--fail', '--location', '--compressed', '--max-time', '35', '--max-filesize', '9000000', '--user-agent', 'Mozilla/5.0 Git"
   }
 }

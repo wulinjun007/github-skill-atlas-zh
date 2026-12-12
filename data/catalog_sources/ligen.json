@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T22:55:17Z",
+  "fetchedAt": "2026-12-12T23:23:22Z",
   "sourceUrl": "https://skill.ligen.cn/",
   "coverage": "公开 skills.json 实有 7715 条，按领域各取原文件顺序前 40、总计 331 条；数据文件标注更新 2026-07-31，其 meta 总量和首页静态计数均与实际数组不一致；原站分类按钮没有独立链接。",
   "items": [
@@ -526,7 +526,7 @@
     {
       "title": "homerun",
       "descriptionOriginal": "Open-source prediction market trading platform for Polymarket & Kalshi. Write full Python strategies & data sources, backtest them, then paper or live trade. 25+ built-in strategies, copy trading, AI scoring, real-time dashboard. One-click setup.",
-      "descriptionZh": "开源预测市场交易平台，支持 Polymarket 和 Kalshi。编写完整的 Python 策略和数据源，回测后进行纸面或实盘交易。内置 25+ 策略，复制交易，AI 评分，实时仪表盘。一键设置。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/braedonsaunders/homerun",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -534,13 +534,12 @@
       "sourceCategoryZh": "data-analysis",
       "field": "数据分析",
       "subcategory": "data-analysis",
-      "sourceRank": 41,
-      "translationStatus": "本机翻译"
+      "sourceRank": 41
     },
     {
       "title": "PersonalAIEmployee",
       "descriptionOriginal": "Hybrid cloud-local AI Employee that runs 24/7 on a cloud VM, monitors Gmail/WhatsApp, drafts responses, and queues approvals via git-synced Obsidian vault. Human-in-the-loop safety gates for email, social media, and Odoo ERP. Platinum tier.",
-      "descriptionZh": "24/7 运行在云 VM 上的混合云本地 AI 员工，监控 Gmail/WhatsApp，撰写回复，并通过 git 同步的 Obsidian 保险库排队审批。电子邮件、社交媒体和 Odoo ERP 的人工干预安全网。铂金级。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/safdarayubpk/PersonalAIEmployee",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -548,8 +547,7 @@
       "sourceCategoryZh": "dev-tools",
       "field": "其他",
       "subcategory": "dev-tools",
-      "sourceRank": 42,
-      "translationStatus": "本机翻译"
+      "sourceRank": 42
     },
     {
       "title": "hex",
@@ -567,7 +565,7 @@
     {
       "title": "entext-research-tools",
       "descriptionOriginal": "Substack skill",
-      "descriptionZh": "Substack 技能",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/dv2811/entext-research-tools",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -575,13 +573,12 @@
       "sourceCategoryZh": "efficiency",
       "field": "教育科研",
       "subcategory": "efficiency",
-      "sourceRank": 44,
-      "translationStatus": "本机翻译"
+      "sourceRank": 44
     },
     {
       "title": "Deep-Learning",
       "descriptionOriginal": "🤖 Explore deep learning architectures like ANN, CNN, RNN, and LSTM to enhance your understanding of machine learning and neural networks.",
-      "descriptionZh": "🤖 探索深度学习架构，如ANN、CNN、RNN和LSTM，以增强你对机器学习和神经网络的理解。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/diyuyuyu/Deep-Learning",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -589,13 +586,12 @@
       "sourceCategoryZh": "social-media",
       "field": "其他",
       "subcategory": "social-media",
-      "sourceRank": 45,
-      "translationStatus": "本机翻译"
+      "sourceRank": 45
     },
     {
       "title": "2-social-buzz-ai-GBoost-and-LowDefault-Modeling",
       "descriptionOriginal": "🚀 Explore Gradient Boosting techniques and low-default modeling for financial data science, enhancing strategies for tackling extreme class imbalance.",
-      "descriptionZh": "🚀 探索梯度提升技术及低违约建模，增强金融数据分析策略，应对极端类别不平衡问题。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/brucetarlton/2-social-buzz-ai-GBoost-and-LowDefault-Modeling",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -603,8 +599,7 @@
       "sourceCategoryZh": "data-analysis",
       "field": "数据分析",
       "subcategory": "data-analysis",
-      "sourceRank": 46,
-      "translationStatus": "本机翻译"
+      "sourceRank": 46
     },
     {
       "title": "xarta-node",
@@ -635,7 +630,7 @@
     {
       "title": "PDF-QA-RAG-System",
       "descriptionOriginal": "📄 Transform your PDF documents into actionable insights with this RAG-based Question-Answering App for efficient and accurate responses.",
-      "descriptionZh": "将你的 PDF 文档转换为可操作的见解，使用基于 RAG 的问答应用，实现高效且准确的响应。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/rupamsamanta123/PDF-QA-RAG-System",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -643,13 +638,12 @@
       "sourceCategoryZh": "enterprise",
       "field": "其他",
       "subcategory": "enterprise",
-      "sourceRank": 49,
-      "translationStatus": "本机翻译"
+      "sourceRank": 49
     },
     {
       "title": "cloudops-ai-monitor",
       "descriptionOriginal": "🔍 Monitor cloud environments with AI-driven insights, anomaly detection, and automated incident responses for better operational efficiency.",
-      "descriptionZh": "使用人工智能驱动的洞察、异常检测和自动化事件响应来监控云环境，以提高运营效率。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/Yapakayala/cloudops-ai-monitor",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -657,13 +651,12 @@
       "sourceCategoryZh": "efficiency",
       "field": "其他",
       "subcategory": "efficiency",
-      "sourceRank": 50,
-      "translationStatus": "本机翻译"
+      "sourceRank": 50
     },
     {
       "title": "ai-python-course-fundacion-esplai",
       "descriptionOriginal": "🤖 Explore AI and Python concepts through practical exercises and resources from Fundación Esplai's course, enhancing your skills in programming and machine learning.",
-      "descriptionZh": "🤖 通过 Fundación Esplai 的课程中的实际练习和资源，探索 AI 和 Python 概念，提升编程和机器学习技能。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/Supremohacedor/ai-python-course-fundacion-esplai",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -671,13 +664,12 @@
       "sourceCategoryZh": "dev-tools",
       "field": "其他",
       "subcategory": "dev-tools",
-      "sourceRank": 51,
-      "translationStatus": "本机翻译"
+      "sourceRank": 51
     },
     {
       "title": "cubxxw",
       "descriptionOriginal": "🏄‍♂️ Personalized personal README README can be templated TO your own username. Automatic generation of personal information using multiple actions.",
-      "descriptionZh": "🏄‍♂️ 个性化个人 README README 可以根据你的用户名进行模板化。通过多个动作自动生成个人信息。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/cubxxw/cubxxw",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -685,13 +677,12 @@
       "sourceCategoryZh": "social-media",
       "field": "其他",
       "subcategory": "social-media",
-      "sourceRank": 52,
-      "translationStatus": "本机翻译"
+      "sourceRank": 52
     },
     {
       "title": "frootai",
       "descriptionOriginal": "FrootAI -- From the Roots to the Fruits. The open glue binding Infrastructure, Platform & Application teams with the GenAI ecosystem.",
-      "descriptionZh": "FrootAI -- 从根到果实。开放的胶水绑定基础设施、平台和应用团队与GenAI生态系统。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/gitpavleenbali/frootai",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -699,8 +690,7 @@
       "sourceCategoryZh": "enterprise",
       "field": "其他",
       "subcategory": "enterprise",
-      "sourceRank": 53,
-      "translationStatus": "本机翻译"
+      "sourceRank": 53
     },
     {
       "title": "eds-xwalk-ai",
@@ -718,7 +708,7 @@
     {
       "title": "x-bookmarks-template",
       "descriptionOriginal": "Skeleton template: X/Twitter bookmark digest via Telegram using OpenClaw + SQLite",
-      "descriptionZh": "通过 Telegram 使用 OpenClaw 和 SQLite 实现 Twitter 精简书签摘要",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/faniefikri/x-bookmarks-template",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -726,13 +716,12 @@
       "sourceCategoryZh": "data-analysis",
       "field": "数据分析",
       "subcategory": "data-analysis",
-      "sourceRank": 55,
-      "translationStatus": "本机翻译"
+      "sourceRank": 55
     },
     {
       "title": "vggt-mps",
       "descriptionOriginal": "🍎 Accelerate 3D reconstructions from images using VGGT, optimized for Apple Silicon with Metal Performance Shaders for fast and efficient processing.",
-      "descriptionZh": "使用 VGGT 加速 3D 重建，适用于 Apple Silicon 的 Metal Performance Shaders，提供快速且高效的处理。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/gus1210/vggt-mps",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -740,13 +729,12 @@
       "sourceCategoryZh": "content-creation",
       "field": "内容创作",
       "subcategory": "content-creation",
-      "sourceRank": 56,
-      "translationStatus": "本机翻译"
+      "sourceRank": 56
     },
     {
       "title": "vit",
       "descriptionOriginal": "open source is social",
-      "descriptionZh": "开源是社交的。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/solpbc/vit",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -754,13 +742,12 @@
       "sourceCategoryZh": "social-media",
       "field": "其他",
       "subcategory": "social-media",
-      "sourceRank": 57,
-      "translationStatus": "本机翻译"
+      "sourceRank": 57
     },
     {
       "title": "homelab",
       "descriptionOriginal": "Tools used for managing my homelab",
-      "descriptionZh": "用于管理我的家庭实验室的工具",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/tlesh989/homelab",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -768,8 +755,7 @@
       "sourceCategoryZh": "efficiency",
       "field": "其他",
       "subcategory": "efficiency",
-      "sourceRank": 58,
-      "translationStatus": "本机翻译"
+      "sourceRank": 58
     },
     {
       "title": "machine-unlearning-arxiv-daily",
@@ -787,7 +773,7 @@
     {
       "title": "laravel-crud-app-sqlite",
       "descriptionOriginal": "A Laravel CRUD web application that demonstrates basic database operations (Create, Read, Update, Delete) using Laravel's MVC architecture and an SQLite database. This project is designed as a learning example for building dynamic web applications.",
-      "descriptionZh": "一个使用 Laravel 的 CRUD Web 应用程序，演示了基本的数据库操作（创建、读取、更新、删除），使用 Laravel 的 MVC 架构和 SQLite 数据库。该项目旨在作为构建动态 Web 应用程序的学习示例。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/Ayoub-glitsh/laravel-crud-app-sqlite",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -795,13 +781,12 @@
       "sourceCategoryZh": "data-analysis",
       "field": "数据分析",
       "subcategory": "data-analysis",
-      "sourceRank": 60,
-      "translationStatus": "本机翻译"
+      "sourceRank": 60
     },
     {
       "title": "seedlight",
       "descriptionOriginal": "Reimagining education from the ground up An open initiative to build AI-powered learning that grows around each child — not the other way around. Emergent curriculum, longitudinal AI companionship, and predictive equity at global scale.",
-      "descriptionZh": "从头重新想象教育 开源项目，旨在构建以AI为基础的学习，围绕每个孩子展开——而不是反过来。自适应课程、纵向AI陪伴和全球范围内的预测公平性。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/orobsonn/seedlight",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -809,13 +794,12 @@
       "sourceCategoryZh": "dev-tools",
       "field": "教育科研",
       "subcategory": "dev-tools",
-      "sourceRank": 61,
-      "translationStatus": "本机翻译"
+      "sourceRank": 61
     },
     {
       "title": "infrastructure",
       "descriptionOriginal": "🏠 Personal Homelab Infrastructure Production-ready Kubernetes homelab with Talos Linux and GitOps automation. Multi-node setup with automated deployments via Flux and comprehensive infrastructure management.",
-      "descriptionZh": "🏠 个人家庭实验室基础设施 生产就绪的 Kubernetes 家庭实验室，使用 Talos Linux 和 GitOps 自动化。多节点设置，通过 Flux 实现自动化部署，并提供全面的基础设施管理。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/meroxdotdev/infrastructure",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -823,13 +807,12 @@
       "sourceCategoryZh": "dev-tools",
       "field": "其他",
       "subcategory": "dev-tools",
-      "sourceRank": 62,
-      "translationStatus": "本机翻译"
+      "sourceRank": 62
     },
     {
       "title": "structured-prompt-builder",
       "descriptionOriginal": "🛠️ Build AI prompts easily with a clean tool featuring live previews, local libraries, and optional optimization for structured design.",
-      "descriptionZh": "🛠️ 使用一个简洁的工具轻松构建 AI 提示，该工具具有实时预览、本地库和可选的结构化设计优化功能。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/TannyBlaze/structured-prompt-builder",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -837,13 +820,12 @@
       "sourceCategoryZh": "efficiency",
       "field": "设计创意",
       "subcategory": "efficiency",
-      "sourceRank": 63,
-      "translationStatus": "本机翻译"
+      "sourceRank": 63
     },
     {
       "title": "free-ai-prompt-templates",
       "descriptionOriginal": "Provide structured, free AI prompt templates using the RCTFE framework for clear, expert-level outputs with no signup or paywall.",
-      "descriptionZh": "使用 RCTFE 框架提供结构化、免费的 AI 提示模板，以获得清晰、专家级别的输出，无需注册或付费墙。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/stretchable-borsh402/free-ai-prompt-templates",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -851,13 +833,12 @@
       "sourceCategoryZh": "social-media",
       "field": "其他",
       "subcategory": "social-media",
-      "sourceRank": 64,
-      "translationStatus": "本机翻译"
+      "sourceRank": 64
     },
     {
       "title": "openclaw-mem0-anthropic-hardening",
       "descriptionOriginal": "Three silent failures when running mem0's OpenClaw plugin with Anthropic models. Custom extraction prompt, JSON parse resilience, max_tokens fix. Eight audit rounds. Now folded into mem0-vigil-recall.",
-      "descriptionZh": "在运行 mem0 的 OpenClaw 插件与 Anthropic 模型时出现三次静默失败。自定义提取提示、JSON 解析韧性、max_tokens 修复。经过八轮审计。现已合并到 mem0-vigil-recall。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/jamebobob/openclaw-mem0-anthropic-hardening",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -865,13 +846,12 @@
       "sourceCategoryZh": "security",
       "field": "安全运维",
       "subcategory": "security",
-      "sourceRank": 65,
-      "translationStatus": "本机翻译"
+      "sourceRank": 65
     },
     {
       "title": "fast-tavern",
       "descriptionOriginal": "⚙️ Assemble and debug prompt logic for SillyTavern frameworks with fast-tavern, offering flexible output and clear multi-stage results.",
-      "descriptionZh": "⚙️ 使用 fast-tavern 快速组装和调试 SillyTavern 框架的提示逻辑，提供灵活的输出和清晰的多阶段结果。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/echo744/fast-tavern",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -879,13 +859,12 @@
       "sourceCategoryZh": "social-media",
       "field": "其他",
       "subcategory": "social-media",
-      "sourceRank": 66,
-      "translationStatus": "本机翻译"
+      "sourceRank": 66
     },
     {
       "title": "nano-banana-pro-prompts-recommend-skill",
       "descriptionOriginal": "🖼️ Generate stunning images easily with intelligent prompts from a database of 6000+ curated options, tailored to your specific needs.",
-      "descriptionZh": "🖼️ 通过一个包含6000多个精选选项的数据库，轻松生成符合您特定需求的精美图像。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/PedroCouto839/nano-banana-pro-prompts-recommend-skill",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -893,13 +872,12 @@
       "sourceCategoryZh": "data-analysis",
       "field": "数据分析",
       "subcategory": "data-analysis",
-      "sourceRank": 67,
-      "translationStatus": "本机翻译"
+      "sourceRank": 67
     },
     {
       "title": "ourin",
       "descriptionOriginal": "🤖 Combine AI tools effortlessly with ourin, featuring multi-provider support, customizable themes, and a system prompt library for enhanced productivity.",
-      "descriptionZh": "🤖 将AI工具无缝结合，我们的in支持多提供商支持、可自定义主题和系统提示库，以提高生产力。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/300SkinFn1/ourin",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -907,13 +885,12 @@
       "sourceCategoryZh": "efficiency",
       "field": "办公效率",
       "subcategory": "efficiency",
-      "sourceRank": 68,
-      "translationStatus": "本机翻译"
+      "sourceRank": 68
     },
     {
       "title": "ai-prompt-workflow-engine",
       "descriptionOriginal": "🤖 Streamline AI prompt management with this Python library for chaining prompts, ensuring validation, error handling, and automatic retries.",
-      "descriptionZh": "🤖 使用这个 Python 库简化 AI 提示管理，通过链式提示、验证、错误处理和自动重试来优化流程。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/Vt2103/ai-prompt-workflow-engine",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -921,13 +898,12 @@
       "sourceCategoryZh": "efficiency",
       "field": "其他",
       "subcategory": "efficiency",
-      "sourceRank": 69,
-      "translationStatus": "本机翻译"
+      "sourceRank": 69
     },
     {
       "title": "DQIII8",
       "descriptionOriginal": "Works for you. Go outside and live. — AI orchestrator that auto-routes tasks to the cheapest model that solves them. 70% run free on local models. Self-auditing, self-improving, zero prompting skill needed. Built with vibe coding by a finance student. Your models, your data.",
-      "descriptionZh": "为你工作。去外面生活吧。——AI 调度器，自动将任务路由到最便宜的模型来解决它们。70% 的任务在本地模型上免费运行。自审核、自改进，无需任何提示技能。由一名金融学生用 vibe 编码构建。你的模型，你的数据。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/senda-labs/DQIII8",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -935,13 +911,12 @@
       "sourceCategoryZh": "data-analysis",
       "field": "数据分析",
       "subcategory": "data-analysis",
-      "sourceRank": 70,
-      "translationStatus": "本机翻译"
+      "sourceRank": 70
     },
     {
       "title": "awesome-nano-banana-pro",
       "descriptionOriginal": "🖼️ Master advanced techniques for Google's Nano Banana Pro to create stunning, professional-quality images up to 4K resolution.",
-      "descriptionZh": "🖼️ 掌握 Google Nano Banana Pro 的高级技巧，创作出高达 4K 分辨率的精美专业图像。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/yug69/awesome-nano-banana-pro",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -949,13 +924,12 @@
       "sourceCategoryZh": "content-creation",
       "field": "内容创作",
       "subcategory": "content-creation",
-      "sourceRank": 71,
-      "translationStatus": "本机翻译"
+      "sourceRank": 71
     },
     {
       "title": "prompt-entropy-experiment",
       "descriptionOriginal": "📊 Explore how Shannon entropy and mutual information can quantify prompt quality in generative AI systems across various temperature settings.",
-      "descriptionZh": "📊 探索如何在各种温度设置下，使用香农熵和互信息量度生成式人工智能系统的提示质量。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/kadirovjr/prompt-entropy-experiment",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -963,13 +937,12 @@
       "sourceCategoryZh": "social-media",
       "field": "其他",
       "subcategory": "social-media",
-      "sourceRank": 72,
-      "translationStatus": "本机翻译"
+      "sourceRank": 72
     },
     {
       "title": "prompt-engineering-portfolio",
       "descriptionOriginal": "📋 Explore prompt templates with this curated portfolio of 100 production-ready prompts for effective and versatile prompt engineering techniques.",
-      "descriptionZh": "探索这些精心挑选的100个生产就绪提示模板，以有效且灵活的提示工程技巧。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/yokiyokeh/prompt-engineering-portfolio",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -977,13 +950,12 @@
       "sourceCategoryZh": "social-media",
       "field": "其他",
       "subcategory": "social-media",
-      "sourceRank": 73,
-      "translationStatus": "本机翻译"
+      "sourceRank": 73
     },
     {
       "title": "system_prompts_leaks",
       "descriptionOriginal": "🛠️ Discover and explore a collection of system prompts and messages, contributing to better understanding and development practices.",
-      "descriptionZh": "🛠️ 发现并探索一个系统提示和消息的集合，促进更好的理解和开发实践。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/reis428/system_prompts_leaks",
       "sourceUrl": "https://skill.ligen.cn/",
@@ -991,8 +963,7 @@
       "sourceCategoryZh": "social-media",
       "field": "其他",
       "subcategory": "social-media",
-      "sourceRank": 74,
-      "translationStatus": "本机翻译"
+      "sourceRank": 74
     },
     {
       "title": "dbms-coursework",
@@ -4220,7 +4191,7 @@
     },
     {
       "title": "favze",
-      "descriptionOriginal": "Favze is a local, full-service digital marketing agency serving Northern Indiana and Michiana businesses with accessible, personalized strategies designed to help businesses get found, attract qualified customers, convert leads, and increase customer retention. Through SEO, Local SEO, AI Optimization, AEO, GEO, website design, paid advertising, social media marketing, email marketing, SMS, CRM sys",
+      "descriptionOriginal": "Favze is a local, full-service digital marketing agency serving Northern Indiana and Michiana businesses with accessible, personalized strategies designed to help businesses get found, attract qualified customers, convert leads, and increase customer retention. Through SEO, Local SEO, AI Optimization, AEO, GEO, website design, paid advertising, social media marketing, email marketing, SMS, CRM systems, and marketing automation, Favze helps businesses build a stronger digital presence and create long-term growth.",
       "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/riley-catalano-favze/favze",

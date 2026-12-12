@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-12T23:05:11Z",
+  "generatedAt": "2026-12-12T23:23:39Z",
   "periods": {
     "daily": {
       "sourceUrl": "https://github.com/trending?since=daily",
-      "fetchedAt": "2026-12-12T22:58:44Z",
+      "fetchedAt": "2026-12-12T23:23:39Z",
       "items": [
         {
           "rank": 1,
@@ -11,8 +11,8 @@
           "url": "https://github.com/mksglu/context-mode",
           "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
           "language": "JavaScript",
-          "stars": 37858,
-          "forks": 2757,
+          "stars": 37875,
+          "forks": 2759,
           "periodStars": 1273,
           "descriptionZh": "免费的本地插件，用于将工具输出从编程智能体的上下文窗口中隔离。沙盒和SQLite FTS5搜索，上下文中的字节数减少99%。适用于Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI及其他4个智能体。无数据跟踪。"
         },
@@ -22,8 +22,8 @@
           "url": "https://github.com/zed-industries/gpui",
           "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
           "language": "Rust",
-          "stars": 5964,
-          "forks": 581,
+          "stars": 5978,
+          "forks": 586,
           "periodStars": 648,
           "descriptionZh": "一个基于Rust的开源UI框架，支持即时模式和保留模式，并通过GPU加速。🚀"
         },
@@ -33,8 +33,8 @@
           "url": "https://github.com/langbot-app/LangBot",
           "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
           "language": "Python",
-          "stars": 23875,
-          "forks": 2536,
+          "stars": 23881,
+          "forks": 2538,
           "periodStars": 926,
           "descriptionZh": "在你的对话中工作的AI智能体 - 让AI在对话中工作 / 工作流、智能体、知识库编排、插件系统 / Discord、Slack、LINE、Telegram、微信（企业微信，企微智能机器人，公众号）、飞书、钉钉、QQ、WhatsApp、Matrix等。例如：与ChatGPT（GPT）、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw等集成 / hermes智能体、Multica"
         },
@@ -44,8 +44,8 @@
           "url": "https://github.com/BaaRai/ARTEX",
           "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
           "language": "Go",
-          "stars": 39126,
-          "forks": 14328,
+          "stars": 39144,
+          "forks": 14337,
           "periodStars": 1068,
           "descriptionZh": "ARTEX：AI自主渗透测试系统。自托管，模型无关，基于证据的发现。Autumn-27/ARTEX和AGPL-3.0社区延续。"
         },
@@ -56,7 +56,7 @@
           "description": "",
           "language": "Lua",
           "stars": 2189,
-          "forks": 906,
+          "forks": 908,
           "periodStars": 108,
           "descriptionZh": ""
         },
@@ -66,8 +66,8 @@
           "url": "https://github.com/cloudflare/security-audit-skill",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
           "language": "JavaScript",
-          "stars": 86257,
-          "forks": 6251,
+          "stars": 86268,
+          "forks": 6257,
           "periodStars": 1418,
           "descriptionZh": "一种用于多阶段安全审计的编程智能体技能，输出经过独立验证、机器可读的发现。"
         },
@@ -77,8 +77,8 @@
           "url": "https://github.com/koala73/worldmonitor",
           "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
           "language": "TypeScript",
-          "stars": 93486,
-          "forks": 14887,
+          "stars": 93496,
+          "forks": 14890,
           "periodStars": 608,
           "descriptionZh": "开源实时全球情报仪表盘、REST API 和 MCP 服务器——实时地了解地缘政治、冲突、海上咽喉要道、市场和国家风险。"
         },
@@ -88,8 +88,8 @@
           "url": "https://github.com/CopilotKit/OpenBot",
           "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
           "language": "TypeScript",
-          "stars": 15512,
-          "forks": 2232,
+          "stars": 15515,
+          "forks": 2236,
           "periodStars": 223,
           "descriptionZh": "开源、可自托管的替代品，用于封闭的 AI 机器人。生产就绪，高度可定制，并且可以与任何堆栈集成：任何智能体、任何模型、任何工具。"
         },
@@ -99,8 +99,8 @@
           "url": "https://github.com/NousResearch/hermes-agent",
           "description": "The agent that grows with you",
           "language": "Python",
-          "stars": 271107,
-          "forks": 62191,
+          "stars": 271112,
+          "forks": 62194,
           "periodStars": 336,
           "descriptionZh": "与你一起成长的智能体"
         },
@@ -110,8 +110,8 @@
           "url": "https://github.com/DietrichGebert/ponytail",
           "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
           "language": "JavaScript",
-          "stars": 210537,
-          "forks": 12601,
+          "stars": 210558,
+          "forks": 12608,
           "periodStars": 1110,
           "descriptionZh": "让你的 AI 智能体像房间里的最懒的资深开发者一样思考。最好的代码是你从未写过的代码。"
         },
@@ -121,7 +121,7 @@
           "url": "https://github.com/weave-os/router",
           "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
           "language": "Go",
-          "stars": 6276,
+          "stars": 6281,
           "forks": 507,
           "periodStars": 293,
           "descriptionZh": "智能体系统的模型路由器。每条提示在50毫秒内路由到正确的模型。只需更改端点即可节省40-70%的成本。"
@@ -132,8 +132,8 @@
           "url": "https://github.com/twobirdsfly/Hentai-Park",
           "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
           "language": "TypeScript",
-          "stars": 9761,
-          "forks": 1239,
+          "stars": 9775,
+          "forks": 1243,
           "periodStars": 1638,
           "descriptionZh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
         }
@@ -143,7 +143,7 @@
     },
     "weekly": {
       "sourceUrl": "https://github.com/trending?since=weekly",
-      "fetchedAt": "2026-12-12T22:58:46Z",
+      "fetchedAt": "2026-12-12T23:23:41Z",
       "items": [
         {
           "rank": 1,
@@ -151,8 +151,8 @@
           "url": "https://github.com/magnitudedev/magnitude",
           "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
           "language": "Rust",
-          "stars": 18364,
-          "forks": 1560,
+          "stars": 18371,
+          "forks": 1563,
           "periodStars": 7587,
           "descriptionZh": "开源推理引擎，将模型分布在你的GPU、RAM和SSD上，使其在日常使用的Mac和PC上运行。适用于Apple Silicon、NVIDIA、AMD、Intel或仅CPU。"
         },
@@ -162,8 +162,8 @@
           "url": "https://github.com/jesdga95/basalt",
           "description": "Local inference engine optimized for NVIDIA Blackwell",
           "language": "C++",
-          "stars": 6432,
-          "forks": 1129,
+          "stars": 6440,
+          "forks": 1130,
           "periodStars": 3232,
           "descriptionZh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
         },
@@ -173,7 +173,7 @@
           "url": "https://github.com/BitterSecurity/Decepticon",
           "description": "Autonomous Hacking Agent for Red Team",
           "language": "Python",
-          "stars": 11270,
+          "stars": 11272,
           "forks": 2012,
           "periodStars": 3748,
           "descriptionZh": "红队自主黑客代理"
@@ -184,8 +184,8 @@
           "url": "https://github.com/langbot-app/LangBot",
           "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
           "language": "Python",
-          "stars": 23875,
-          "forks": 2536,
+          "stars": 23881,
+          "forks": 2538,
           "periodStars": 3346,
           "descriptionZh": "在你的对话中工作的AI智能体 - 让AI在对话中工作 / 工作流、智能体、知识库编排、插件系统 / Discord、Slack、LINE、Telegram、微信（企业微信，企微智能机器人，公众号）、飞书、钉钉、QQ、WhatsApp、Matrix等。例如：与ChatGPT（GPT）、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw等集成 / hermes智能体、Multica"
         },
@@ -195,7 +195,7 @@
           "url": "https://github.com/thesysdev/openui",
           "description": "The Open Standard for Generative UI",
           "language": "TypeScript",
-          "stars": 23101,
+          "stars": 23103,
           "forks": 1701,
           "periodStars": 5928,
           "descriptionZh": "生成式 UI 的开放标准"
@@ -206,8 +206,8 @@
           "url": "https://github.com/Niko1221/Strata",
           "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
           "language": "C++",
-          "stars": 61527,
-          "forks": 7021,
+          "stars": 61541,
+          "forks": 7023,
           "periodStars": 9831,
           "descriptionZh": "在任何消费级硬件上运行大AI模型：一键安装适用于Windows / Linux / Mac。Strata推理引擎支持所有Intel、AMD、Nvidia和Apple硬件。"
         },
@@ -217,7 +217,7 @@
           "url": "https://github.com/andrewyng/openworker",
           "description": "",
           "language": "Python",
-          "stars": 23334,
+          "stars": 23335,
           "forks": 3415,
           "periodStars": 2919,
           "descriptionZh": ""
@@ -228,7 +228,7 @@
           "url": "https://github.com/Infisical/infisical",
           "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
           "language": "TypeScript",
-          "stars": 33880,
+          "stars": 33884,
           "forks": 2874,
           "periodStars": 2684,
           "descriptionZh": "Infisical 是一个开源平台，用于保护秘密、证书、访问权限和 AI 代理。"
@@ -239,8 +239,8 @@
           "url": "https://github.com/stablyai/orca",
           "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
           "language": "TypeScript",
-          "stars": 177674,
-          "forks": 11463,
+          "stars": 177686,
+          "forks": 11464,
           "periodStars": 19578,
           "descriptionZh": "Orca 让你使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）运行一整套机器人。适用于桌面、移动设备和远程运行时。"
         },
@@ -250,8 +250,8 @@
           "url": "https://github.com/mksglu/context-mode",
           "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
           "language": "JavaScript",
-          "stars": 37858,
-          "forks": 2757,
+          "stars": 37875,
+          "forks": 2759,
           "periodStars": 1630,
           "descriptionZh": "免费的本地插件，用于将工具输出从编程智能体的上下文窗口中隔离。沙盒和SQLite FTS5搜索，上下文中的字节数减少99%。适用于Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI及其他4个智能体。无数据跟踪。"
         },
@@ -261,7 +261,7 @@
           "url": "https://github.com/jundot/omlx",
           "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
           "language": "Python",
-          "stars": 25579,
+          "stars": 25581,
           "forks": 2582,
           "periodStars": 1236,
           "descriptionZh": "适用于Apple Silicon的LLM推理服务器，具有连续批处理和SSD缓存——通过macOS菜单栏管理"
@@ -272,7 +272,7 @@
           "url": "https://github.com/VoltAgent/awesome-design-md",
           "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
           "language": "",
-          "stars": 139643,
+          "stars": 139655,
           "forks": 15184,
           "periodStars": 6685,
           "descriptionZh": "由流行品牌设计系统分析的DESIGN.md文件集合。将一个文件放入项目中，让编程智能体生成匹配的UI。"
@@ -283,7 +283,7 @@
           "url": "https://github.com/PurpleDoubleD/locally-uncensored",
           "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
           "language": "TypeScript",
-          "stars": 8186,
+          "stars": 8191,
           "forks": 1142,
           "periodStars": 3083,
           "descriptionZh": "适用于桌面的全功能本地AI工作室：聊天、图像和视频生成以及一个集成了编程智能体的免费开源应用程序。支持Windows和Linux。无需Docker、终端或云服务。"
@@ -294,8 +294,8 @@
           "url": "https://github.com/unslothai/unsloth",
           "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
           "language": "Python",
-          "stars": 83649,
-          "forks": 7990,
+          "stars": 83653,
+          "forks": 7991,
           "periodStars": 2539,
           "descriptionZh": "本地UI，用于运行和训练LLM和扩散模型。支持GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX等。"
         },
@@ -316,8 +316,8 @@
           "url": "https://github.com/koala73/worldmonitor",
           "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
           "language": "TypeScript",
-          "stars": 93486,
-          "forks": 14887,
+          "stars": 93496,
+          "forks": 14890,
           "periodStars": 1372,
           "descriptionZh": "开源实时全球情报仪表盘、REST API 和 MCP 服务器——实时地了解地缘政治、冲突、海上咽喉要道、市场和国家风险。"
         },
@@ -327,7 +327,7 @@
           "url": "https://github.com/ArnasDon/wacrm",
           "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
           "language": "TypeScript",
-          "stars": 4551,
+          "stars": 4561,
           "forks": 7916,
           "periodStars": 1497,
           "descriptionZh": "可自托管的WhatsApp CRM模板——共享收件箱、联系人、销售管道、广播和无代码自动化。可以fork、品牌化、托管。"
@@ -338,7 +338,7 @@
     },
     "monthly": {
       "sourceUrl": "https://github.com/trending?since=monthly",
-      "fetchedAt": "2026-12-12T22:58:49Z",
+      "fetchedAt": "2026-12-12T23:23:42Z",
       "items": [
         {
           "rank": 1,
@@ -346,8 +346,8 @@
           "url": "https://github.com/BaaRai/ARTEX",
           "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
           "language": "Go",
-          "stars": 39126,
-          "forks": 14328,
+          "stars": 39144,
+          "forks": 14337,
           "periodStars": 35721,
           "descriptionZh": "ARTEX：AI自主渗透测试系统。自托管，模型无关，基于证据的发现。Autumn-27/ARTEX和AGPL-3.0社区延续。"
         },
@@ -357,7 +357,7 @@
           "url": "https://github.com/elementalsouls/Claude-BugHunter",
           "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
           "language": "Python",
-          "stars": 37853,
+          "stars": 37861,
           "forks": 3538,
           "periodStars": 32361,
           "descriptionZh": "一个Claude代码技能包，用于漏洞狩猎和外部红队工作——85个技能、16个斜杠命令、681个经过24个核心漏洞类整理的披露报告模式，以及企业身份和基础设施攻击矩阵。"
@@ -368,7 +368,7 @@
           "url": "https://github.com/google-labs-code/stitch-skills",
           "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
           "language": "TypeScript",
-          "stars": 17911,
+          "stars": 17914,
           "forks": 1816,
           "periodStars": 9195,
           "descriptionZh": "一个与Stitch MCP服务器一起工作的智能体技能库。每个技能都遵循Agent Skills开放标准，以兼容像Antigravity、Gemini CLI、Claude Code、Cursor这样的编程智能体。"
@@ -379,8 +379,8 @@
           "url": "https://github.com/mvanhorn/last30days-skill",
           "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
           "language": "Python",
-          "stars": 83834,
-          "forks": 7589,
+          "stars": 83844,
+          "forks": 7590,
           "periodStars": 16529,
           "descriptionZh": "排名第一的智能体社交搜索引擎。AI智能体技能，可在Reddit、X、YouTube、TikTok、HN、Polymarket及15多个来源上研究任何主题。"
         },
@@ -390,7 +390,7 @@
           "url": "https://github.com/backnotprop/plannotator",
           "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
           "language": "TypeScript",
-          "stars": 17265,
+          "stars": 17266,
           "forks": 1403,
           "periodStars": 7258,
           "descriptionZh": "保持与智能体同步的办公空间——塑造、决定、规划、标注、审查代码、与团队共享，并通过点击一键将所有反馈发送给智能体。"
@@ -401,8 +401,8 @@
           "url": "https://github.com/p-e-w/heretic",
           "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
           "language": "Python",
-          "stars": 46910,
-          "forks": 9643,
+          "stars": 46911,
+          "forks": 9646,
           "periodStars": 6681,
           "descriptionZh": "无需培训的语言模型修改：去除审查、抑制啰嗦、减少拍马屁，等等"
         },
@@ -412,7 +412,7 @@
           "url": "https://github.com/HKUDS/CLI-Anything",
           "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
           "language": "Python",
-          "stars": 72956,
+          "stars": 72966,
           "forks": 6736,
           "periodStars": 14377,
           "descriptionZh": "CLI-Anything：让所有软件具备智能体原生能力。CLI-Hub：https://clianything.cc/"
@@ -423,7 +423,7 @@
           "url": "https://github.com/lemomo-ai/lemo-opuscar",
           "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
           "language": "JavaScript",
-          "stars": 28931,
+          "stars": 28936,
           "forks": 3847,
           "periodStars": 13685,
           "descriptionZh": ""
@@ -434,7 +434,7 @@
           "url": "https://github.com/kajisho5/ffmpeg-skill",
           "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
           "language": "Python",
-          "stars": 16215,
+          "stars": 16222,
           "forks": 1238,
           "periodStars": 10912,
           "descriptionZh": "本地视频编辑器：41 FFmpeg 工具，带有机器可读的合同和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重新构图、音量、平台导出。无需云端，无需 API 密钥。"
@@ -445,7 +445,7 @@
           "url": "https://github.com/anthropics/skills",
           "description": "Public repository for Agent Skills",
           "language": "Python",
-          "stars": 207410,
+          "stars": 207420,
           "forks": 24294,
           "periodStars": 14784,
           "descriptionZh": "智能体技能的公共仓库"
@@ -456,8 +456,8 @@
           "url": "https://github.com/pingdotgg/t3code",
           "description": "The best way to control Claude Code, Codex and more from any computer or phone",
           "language": "TypeScript",
-          "stars": 98123,
-          "forks": 16651,
+          "stars": 98140,
+          "forks": 16656,
           "periodStars": 40904,
           "descriptionZh": "从任何电脑或手机控制 Claude Code、Codex 等的最佳方式"
         },
@@ -467,7 +467,7 @@
           "url": "https://github.com/tradermonty/claude-trading-skills",
           "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
           "language": "Python",
-          "stars": 10749,
+          "stars": 10752,
           "forks": 1577,
           "periodStars": 6873,
           "descriptionZh": "Claude 编程技能，适用于股票投资者和交易者——市场分析、技术图表、经济日历、筛选器和交易策略开发。"
@@ -478,7 +478,7 @@
           "url": "https://github.com/jingyaogong/minimind",
           "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
           "language": "Python",
-          "stars": 76714,
+          "stars": 76715,
           "forks": 10019,
           "periodStars": 11710,
           "descriptionZh": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
@@ -489,7 +489,7 @@
           "url": "https://github.com/arjun988/blender-skills",
           "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
           "language": "TypeScript",
-          "stars": 7137,
+          "stars": 7148,
           "forks": 627,
           "periodStars": 4330,
           "descriptionZh": "94 位 Blender 专家技能，适用于 Cursor、Claude Code、Kiro & Codex -> 使用 MCP 动力的从建模到引擎导出的生产流程。"
@@ -500,7 +500,7 @@
           "url": "https://github.com/obsidianmd/obsidian-skills",
           "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
           "language": "Shell",
-          "stars": 58357,
+          "stars": 58361,
           "forks": 4066,
           "periodStars": 6611,
           "descriptionZh": "教你的智能体如何使用 Obsidian 和开放格式，包括 Markdown、Bases、JSON Canvas。"
@@ -511,7 +511,7 @@
           "url": "https://github.com/obra/superpowers",
           "description": "An agentic skills framework & software development methodology that works.",
           "language": "Shell",
-          "stars": 336861,
+          "stars": 336866,
           "forks": 30071,
           "periodStars": 24376,
           "descriptionZh": "一个智能体技能框架和软件开发方法，有效且实用。"
@@ -533,7 +533,7 @@
           "url": "https://github.com/LadybirdBrowser/ladybird",
           "description": "Truly independent web browser",
           "language": "Rust",
-          "stars": 71500,
+          "stars": 71501,
           "forks": 3465,
           "periodStars": 4614,
           "descriptionZh": "真正独立的网页浏览器"

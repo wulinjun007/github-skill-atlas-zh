@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T22:55:20Z",
+  "fetchedAt": "2026-12-12T23:23:30Z",
   "sourceUrl": "https://www.skill36kr.com/",
   "coverage": "公开任务分类 API：每类按源站默认顺序前 50，去重后 400 条；并非站内全部技能。",
   "items": [
@@ -695,7 +695,7 @@
     {
       "title": "hyperframes",
       "descriptionOriginal": "Write HTML. Render video. Built for agents.",
-      "descriptionZh": "编写 HTML，渲染视频；为智能体打造。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/heygen-com/hyperframes",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=hyperframes",
@@ -703,8 +703,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 54,
-      "translationStatus": "本机翻译"
+      "sourceRank": 54
     },
     {
       "title": "claude-howto",
@@ -2672,7 +2671,7 @@
     {
       "title": "paperclip",
       "descriptionOriginal": "The open-source app everyone uses to manage agents at work",
-      "descriptionZh": "用于在工作中管理智能体的开源应用。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/paperclipai/paperclip",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=paperclip",
@@ -2680,8 +2679,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 206,
-      "translationStatus": "本机翻译"
+      "sourceRank": 206
     },
     {
       "title": "claude-mem",
@@ -2816,7 +2814,7 @@
     {
       "title": "t3code",
       "descriptionOriginal": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "descriptionZh": "从任何电脑或手机控制 Claude Code、Codex 等的最佳方式",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/pingdotgg/t3code",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=t3code",
@@ -2824,8 +2822,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 217,
-      "translationStatus": "本机翻译"
+      "sourceRank": 217
     },
     {
       "title": "santifer/career-ops",
@@ -3259,7 +3256,7 @@
     {
       "title": "VoiceStudio",
       "descriptionOriginal": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "descriptionZh": "VoiceStudio 是开源、完全在本地运行的 ElevenLabs 替代品，支持以 646 种语言进行语音克隆、声音设计、视频配音、听写、转录和有声书制作。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/debpalash/VoiceStudio",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=voicestudio",
@@ -3267,8 +3264,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 251,
-      "translationStatus": "本机翻译"
+      "sourceRank": 251
     },
     {
       "title": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -3429,7 +3425,7 @@
     {
       "title": "stitch-skills",
       "descriptionOriginal": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "descriptionZh": "一个与Stitch MCP服务器一起工作的智能体技能库。每个技能都遵循Agent Skills开放标准，以兼容像Antigravity、Gemini CLI、Claude Code、Cursor这样的编程智能体。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=stitch-skills",
@@ -3437,8 +3433,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 264,
-      "translationStatus": "本机翻译"
+      "sourceRank": 264
     },
     {
       "title": "agency-agents-zh",
@@ -3976,7 +3971,7 @@
     {
       "title": "security-audit-skill",
       "descriptionOriginal": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "descriptionZh": "一种用于多阶段安全审计的编程智能体技能，输出经过独立验证、机器可读的发现。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/cloudflare/security-audit-skill",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=security-audit-skill",
@@ -3984,8 +3979,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 306,
-      "translationStatus": "本机翻译"
+      "sourceRank": 306
     },
     {
       "title": "ruflo",
@@ -4198,7 +4192,7 @@
     {
       "title": "SkillSpector",
       "descriptionOriginal": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-      "descriptionZh": "AI代理技能的安全扫描器。在安装Claude Code、Codex和MCP技能之前，检测漏洞、恶意模式、安全风险、提示注入、数据泄露和供应链风险。",
+      "descriptionZh": "",
       "type": "skill",
       "url": "https://github.com/NVIDIA/SkillSpector",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=skillspector",
@@ -4206,8 +4200,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 323,
-      "translationStatus": "本机翻译"
+      "sourceRank": 323
     },
     {
       "title": "browserless",

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T23:02:19Z",
+  "fetchedAt": "2026-12-12T23:23:37Z",
   "sourceUrl": "https://github.com/best-of-ai/best-of-ai",
   "coverage": {
     "scope": "上游 CC0 内容库 tools / models / skills 三类各均衡取最多 60 条；不是全库或质量排名",
@@ -11,7 +11,7 @@
       "skills": 60
     },
     "archiveBytes": 14010972,
-    "fetchedAt": "2026-12-12T23:02:19Z",
+    "fetchedAt": "2026-12-12T23:23:37Z",
     "license": "https://github.com/best-of-ai/best-of-ai/blob/main/LICENSE",
     "note": "仅复用源仓库标明为 CC0 的内容字段；价格、模型能力、许可证等随时可能变化，未在本站独立核验。英文简介保留原文，中文简介需翻译后才显示。"
   },
@@ -2006,7 +2006,7 @@
     },
     {
       "title": "cinematic-skill",
-      "descriptionOriginal": "Ask for a 90 second documentary and the agent writes the script, records a voice and finds public-domain photos with their licenses. It then builds one camera move over a single designed scene. Stamps, highlights and rolling numbers land on the exact word the narrator says. Every frame is drawn by code in Python with Skia, so the film renders the same each time, and a new voice re-times it automat",
+      "descriptionOriginal": "Ask for a 90 second documentary and the agent writes the script, records a voice and finds public-domain photos with their licenses. It then builds one camera move over a single designed scene. Stamps, highlights and rolling numbers land on the exact word the narrator says. Every frame is drawn by code in Python with Skia, so the film renders the same each time, and a new voice re-times it automatically.",
       "descriptionZh": "",
       "type": "技能",
       "url": "https://github.com/Moh4696/cinematic-skill",
