@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://github.com/trending?since=weekly",
-  "fetchedAt": "2026-12-12T23:32:32Z",
+  "fetchedAt": "2026-12-12T23:43:24Z",
   "items": [
     {
       "rank": 1,
@@ -8,7 +8,7 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 18374,
+      "stars": 18379,
       "forks": 1563,
       "periodStars": 7587
     },
@@ -18,8 +18,8 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 6442,
-      "forks": 1131,
+      "stars": 6444,
+      "forks": 1132,
       "periodStars": 3232
     },
     {
@@ -29,7 +29,7 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "stars": 11275,
-      "forks": 2012,
+      "forks": 2013,
       "periodStars": 3748
     },
     {
@@ -38,8 +38,8 @@
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 23885,
-      "forks": 2540,
+      "stars": 23887,
+      "forks": 2542,
       "periodStars": 3346
     },
     {
@@ -48,7 +48,7 @@
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 23110,
+      "stars": 23114,
       "forks": 1702,
       "periodStars": 5928
     },
@@ -58,7 +58,7 @@
       "url": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "stars": 61544,
+      "stars": 61547,
       "forks": 7023,
       "periodStars": 9831
     },
@@ -78,7 +78,7 @@
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "stars": 33884,
+      "stars": 33885,
       "forks": 2874,
       "periodStars": 2684
     },
@@ -88,7 +88,7 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 177699,
+      "stars": 177702,
       "forks": 11464,
       "periodStars": 19578
     },
@@ -98,7 +98,7 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 37876,
+      "stars": 37878,
       "forks": 2759,
       "periodStars": 1630
     },
@@ -118,7 +118,7 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
-      "stars": 139658,
+      "stars": 139665,
       "forks": 15184,
       "periodStars": 6685
     },
@@ -128,8 +128,8 @@
       "url": "https://github.com/PurpleDoubleD/locally-uncensored",
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
-      "stars": 8191,
-      "forks": 1142,
+      "stars": 8194,
+      "forks": 1143,
       "periodStars": 3083
     },
     {
@@ -138,7 +138,7 @@
       "url": "https://github.com/unslothai/unsloth",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 83653,
+      "stars": 83655,
       "forks": 7991,
       "periodStars": 2539
     },
@@ -148,7 +148,7 @@
       "url": "https://github.com/bitcoin/bitcoin",
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
-      "stars": 92388,
+      "stars": 92389,
       "forks": 39804,
       "periodStars": 1547
     },
@@ -158,8 +158,8 @@
       "url": "https://github.com/koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
-      "stars": 93502,
-      "forks": 14890,
+      "stars": 93508,
+      "forks": 14892,
       "periodStars": 1372
     },
     {
@@ -168,8 +168,8 @@
       "url": "https://github.com/ArnasDon/wacrm",
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
-      "stars": 4563,
-      "forks": 7917,
+      "stars": 4564,
+      "forks": 7918,
       "periodStars": 1497
     }
   ]

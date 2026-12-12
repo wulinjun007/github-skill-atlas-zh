@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T23:32:27Z",
+  "fetchedAt": "2026-12-12T23:43:21Z",
   "sourceUrl": "https://skillhub.cn/skills?sortBy=score",
   "coverage": "官方公开 API：综合评分前 100，加每个一级分类前 30；去重后 379 条。评分是源站排序，不代表独立质量验证。",
   "items": [
@@ -3215,12 +3215,12 @@
       "sourceRank": 247
     },
     {
-      "title": "企业基本信息查询",
-      "descriptionOriginal": "新用户注册免费调用300次！！！日更新30万+项目信息 本 Skill 由世舶招投标数据 API 提供数据能力，面向已知企业全称、要一次看其企业画像的用户：按企业名精确查询单条画像汇总，一条响应同时给出 baseInfo 企业基础信息（企业概况、注册信息、经营信息、联系信息）、projectInsights 项目统计（各行业招标/中标项目数 projectCount、占比 projectShare、预算金额 budgetAmountWan 单位万元）、relationshipSummary 联系人/客户/供应商项目数量，以及 dataStatus 五类数据命中状态（含企业基础信息状态）。是画像汇总查询，不做模糊匹配、不查项目清单、不核验投标资格。",
-      "descriptionZh": "新用户注册免费调用300次！！！日更新30万+项目信息 本 Skill 由世舶招投标数据 API 提供数据能力，面向已知企业全称、要一次看其企业画像的用户：按企业名精确查询单条画像汇总，一条响应同时给出 baseInfo 企业基础信息（企业概况、注册信息、经营信息、联系信息）、projectInsights 项目统计（各行业招标/中标项目数 projectCount、占比 projectShare、预算金额 budgetAmountWan 单位万元）、relationshipSummary 联系人/客户/供应商项目数量，以及 dataStatus 五类数据命中状态（含企业基础信息状态）。是画像汇总查询，不做模糊匹配、不查项目清单、不核验投标资格。",
+      "title": "企业供应商查询",
+      "descriptionOriginal": "新用户注册免费调用300次！！！日更新30万+项目信息 本 Skill 由世舶招投标数据 API 提供数据能力，面向已知企业全称、要查其供应商（合作方企业 + 关联项目）关系的用户：按企业名称分页查询该企业作为一方的供应商项目关系，输出每条的合作方企业名称、关联项目 ID、关联项目名称、项目发布时间与关系类型，以及分页信息（总条数、总页数、是否有下一页）。不含企业基础信息、不做模糊匹配、不查招中标项目、不核验投标资格，也不查联系人电话或合作客户关系。",
+      "descriptionZh": "新用户注册免费调用300次！！！日更新30万+项目信息 本 Skill 由世舶招投标数据 API 提供数据能力，面向已知企业全称、要查其供应商（合作方企业 + 关联项目）关系的用户：按企业名称分页查询该企业作为一方的供应商项目关系，输出每条的合作方企业名称、关联项目 ID、关联项目名称、项目发布时间与关系类型，以及分页信息（总条数、总页数、是否有下一页）。不含企业基础信息、不做模糊匹配、不查招中标项目、不核验投标资格，也不查联系人电话或合作客户关系。",
       "type": "skill",
-      "url": "https://skillhub.cn/skills/org-g53goyv4/company-profile-summary",
-      "sourceUrl": "https://skillhub.cn/skills/org-g53goyv4/company-profile-summary",
+      "url": "https://skillhub.cn/skills/org-g53goyv4/company-suppliers",
+      "sourceUrl": "https://skillhub.cn/skills/org-g53goyv4/company-suppliers",
       "sourceCategoryOriginal": "knowledge-management",
       "sourceCategoryZh": "知识管理",
       "field": "办公效率",
@@ -3228,12 +3228,12 @@
       "sourceRank": 248
     },
     {
-      "title": "企业供应商查询",
-      "descriptionOriginal": "新用户注册免费调用300次！！！日更新30万+项目信息 本 Skill 由世舶招投标数据 API 提供数据能力，面向已知企业全称、要查其供应商（合作方企业 + 关联项目）关系的用户：按企业名称分页查询该企业作为一方的供应商项目关系，输出每条的合作方企业名称、关联项目 ID、关联项目名称、项目发布时间与关系类型，以及分页信息（总条数、总页数、是否有下一页）。不含企业基础信息、不做模糊匹配、不查招中标项目、不核验投标资格，也不查联系人电话或合作客户关系。",
-      "descriptionZh": "新用户注册免费调用300次！！！日更新30万+项目信息 本 Skill 由世舶招投标数据 API 提供数据能力，面向已知企业全称、要查其供应商（合作方企业 + 关联项目）关系的用户：按企业名称分页查询该企业作为一方的供应商项目关系，输出每条的合作方企业名称、关联项目 ID、关联项目名称、项目发布时间与关系类型，以及分页信息（总条数、总页数、是否有下一页）。不含企业基础信息、不做模糊匹配、不查招中标项目、不核验投标资格，也不查联系人电话或合作客户关系。",
+      "title": "企业基本信息查询",
+      "descriptionOriginal": "新用户注册免费调用300次！！！日更新30万+项目信息 本 Skill 由世舶招投标数据 API 提供数据能力，面向已知企业全称、要一次看其企业画像的用户：按企业名精确查询单条画像汇总，一条响应同时给出 baseInfo 企业基础信息（企业概况、注册信息、经营信息、联系信息）、projectInsights 项目统计（各行业招标/中标项目数 projectCount、占比 projectShare、预算金额 budgetAmountWan 单位万元）、relationshipSummary 联系人/客户/供应商项目数量，以及 dataStatus 五类数据命中状态（含企业基础信息状态）。是画像汇总查询，不做模糊匹配、不查项目清单、不核验投标资格。",
+      "descriptionZh": "新用户注册免费调用300次！！！日更新30万+项目信息 本 Skill 由世舶招投标数据 API 提供数据能力，面向已知企业全称、要一次看其企业画像的用户：按企业名精确查询单条画像汇总，一条响应同时给出 baseInfo 企业基础信息（企业概况、注册信息、经营信息、联系信息）、projectInsights 项目统计（各行业招标/中标项目数 projectCount、占比 projectShare、预算金额 budgetAmountWan 单位万元）、relationshipSummary 联系人/客户/供应商项目数量，以及 dataStatus 五类数据命中状态（含企业基础信息状态）。是画像汇总查询，不做模糊匹配、不查项目清单、不核验投标资格。",
       "type": "skill",
-      "url": "https://skillhub.cn/skills/org-g53goyv4/company-suppliers",
-      "sourceUrl": "https://skillhub.cn/skills/org-g53goyv4/company-suppliers",
+      "url": "https://skillhub.cn/skills/org-g53goyv4/company-profile-summary",
+      "sourceUrl": "https://skillhub.cn/skills/org-g53goyv4/company-profile-summary",
       "sourceCategoryOriginal": "knowledge-management",
       "sourceCategoryZh": "知识管理",
       "field": "办公效率",
@@ -3371,12 +3371,12 @@
       "sourceRank": 259
     },
     {
-      "title": "AI标书系统SaaS私有部署版本",
-      "descriptionOriginal": "辅助查找候选、解读评分及否决项、起草技术和商务标、对照招标文件审核。世舶招投标数据 API 公告、中标、采购意向、企业监控数据实际覆盖及权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本及限制。Skill 不等于已部署 SaaS，内网、推送、知识库和安全隔离需另建验证，外部 API 不等于数据不出网。",
-      "descriptionZh": "辅助查找候选、解读评分及否决项、起草技术和商务标、对照招标文件审核。世舶招投标数据 API 公告、中标、采购意向、企业监控数据实际覆盖及权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本及限制。Skill 不等于已部署 SaaS，内网、推送、知识库和安全隔离需另建验证，外部 API 不等于数据不出网。",
+      "title": "AI标书系统企业定制版",
+      "descriptionOriginal": "按企业提供的业务资料和模板筛选候选、解读招标文件、辅助起草和审核标书，并列出需要确认的企业定制需求。世舶招投标数据 API 公告、中标、采购意向及企业监控数据的实际覆盖和权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本和限制。企业系统开发、集成、部署、自动推送及验收需另行确认，Skill 不等于已交付定制系统。",
+      "descriptionZh": "按企业提供的业务资料和模板筛选候选、解读招标文件、辅助起草和审核标书，并列出需要确认的企业定制需求。世舶招投标数据 API 公告、中标、采购意向及企业监控数据的实际覆盖和权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本和限制。企业系统开发、集成、部署、自动推送及验收需另行确认，Skill 不等于已交付定制系统。",
       "type": "skill",
-      "url": "https://skillhub.cn/skills/org-unhar74t/ai-bid-saas-private-deployment",
-      "sourceUrl": "https://skillhub.cn/skills/org-unhar74t/ai-bid-saas-private-deployment",
+      "url": "https://skillhub.cn/skills/org-unhar74t/ai-bid-enterprise-customization",
+      "sourceUrl": "https://skillhub.cn/skills/org-unhar74t/ai-bid-enterprise-customization",
       "sourceCategoryOriginal": "business-ops",
       "sourceCategoryZh": "商业运营",
       "field": "商业运营",
@@ -3384,12 +3384,12 @@
       "sourceRank": 260
     },
     {
-      "title": "AI标书系统企业定制版",
-      "descriptionOriginal": "按企业提供的业务资料和模板筛选候选、解读招标文件、辅助起草和审核标书，并列出需要确认的企业定制需求。世舶招投标数据 API 公告、中标、采购意向及企业监控数据的实际覆盖和权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本和限制。企业系统开发、集成、部署、自动推送及验收需另行确认，Skill 不等于已交付定制系统。",
-      "descriptionZh": "按企业提供的业务资料和模板筛选候选、解读招标文件、辅助起草和审核标书，并列出需要确认的企业定制需求。世舶招投标数据 API 公告、中标、采购意向及企业监控数据的实际覆盖和权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本和限制。企业系统开发、集成、部署、自动推送及验收需另行确认，Skill 不等于已交付定制系统。",
+      "title": "AI标书系统SaaS私有部署版本",
+      "descriptionOriginal": "辅助查找候选、解读评分及否决项、起草技术和商务标、对照招标文件审核。世舶招投标数据 API 公告、中标、采购意向、企业监控数据实际覆盖及权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本及限制。Skill 不等于已部署 SaaS，内网、推送、知识库和安全隔离需另建验证，外部 API 不等于数据不出网。",
+      "descriptionZh": "辅助查找候选、解读评分及否决项、起草技术和商务标、对照招标文件审核。世舶招投标数据 API 公告、中标、采购意向、企业监控数据实际覆盖及权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本及限制。Skill 不等于已部署 SaaS，内网、推送、知识库和安全隔离需另建验证，外部 API 不等于数据不出网。",
       "type": "skill",
-      "url": "https://skillhub.cn/skills/org-unhar74t/ai-bid-enterprise-customization",
-      "sourceUrl": "https://skillhub.cn/skills/org-unhar74t/ai-bid-enterprise-customization",
+      "url": "https://skillhub.cn/skills/org-unhar74t/ai-bid-saas-private-deployment",
+      "sourceUrl": "https://skillhub.cn/skills/org-unhar74t/ai-bid-saas-private-deployment",
       "sourceCategoryOriginal": "business-ops",
       "sourceCategoryZh": "商业运营",
       "field": "商业运营",
@@ -3644,19 +3644,6 @@
       "sourceRank": 280
     },
     {
-      "title": "私域标签体系搭建",
-      "descriptionOriginal": "【零一数科·出品】私域标签体系搭建（免费版）。从0搭建可落地、可治理、不腐烂的私域标签体系，产出标签分级架构、标签字典与元数据（18字段）、治理SOP、落地实施路线四件套。适用于私域标签体系搭建、标签字典设计、标签治理、标签架构规划、打标方式矩阵、标签资产盘点。免登录免 Key、本地方法论产出。",
-      "descriptionZh": "【零一数科·出品】私域标签体系搭建（免费版）。从0搭建可落地、可治理、不腐烂的私域标签体系，产出标签分级架构、标签字典与元数据（18字段）、治理SOP、落地实施路线四件套。适用于私域标签体系搭建、标签字典设计、标签治理、标签架构规划、打标方式矩阵、标签资产盘点。免登录免 Key、本地方法论产出。",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/org-28ib33ph/lingyi-private-domain-tag-system-build",
-      "sourceUrl": "https://skillhub.cn/skills/org-28ib33ph/lingyi-private-domain-tag-system-build",
-      "sourceCategoryOriginal": "business-ops",
-      "sourceCategoryZh": "商业运营",
-      "field": "商业运营",
-      "subcategory": "电商运营",
-      "sourceRank": 281
-    },
-    {
       "title": "商机拓客助手skill",
       "descriptionOriginal": "面向销售拓客与商机开发的线索发现助手。按行业、地区、规模、时间等多维条件筛选潜在客户企业名单；从招标采购、环评扩产、补贴公示、融资扩张、招聘岗位、展会招商六类公开信号中找“此刻正在发生采购/改造/扩张”的客户，用需求、时效、触达、支付、竞争五维打分定档，产出带来源凭证的线索文档、电话开场和加微信话术；支持离线分析上传文件。",
       "descriptionZh": "面向销售、渠道和管理人员，按行业、地区、企业规模、金额区间、时间范围多维筛选潜在客户名单；从招标采购、环评扩产、补贴公示、融资扩张、招聘岗位、展会招商六类公开信号中发现「此刻正在发生采购/改造/扩张」的客户，按需求、时效、触达、支付、竞争五维打分定档，产出带来源凭证的线索文档，并自动为每家企业附电话开场白和加微信话术（用户已提供的话术不改写）。新用户只需输入“行业/地区 + 时间或信号类型”，或回复参考语序号即可开始；也可上传 Excel/CSV 离线分析。实时查询需配置 BBIAO_API_KEY（访问 https://xzb.vin/wrKBE 获取，首次赠送300次免费额度）。仅做线索发现与触达物料，不自动联系客户。",
@@ -3667,6 +3654,19 @@
       "sourceCategoryZh": "商业运营",
       "field": "商业运营",
       "subcategory": "销售助手",
+      "sourceRank": 281
+    },
+    {
+      "title": "私域标签体系搭建",
+      "descriptionOriginal": "【零一数科·出品】私域标签体系搭建（免费版）。从0搭建可落地、可治理、不腐烂的私域标签体系，产出标签分级架构、标签字典与元数据（18字段）、治理SOP、落地实施路线四件套。适用于私域标签体系搭建、标签字典设计、标签治理、标签架构规划、打标方式矩阵、标签资产盘点。免登录免 Key、本地方法论产出。",
+      "descriptionZh": "【零一数科·出品】私域标签体系搭建（免费版）。从0搭建可落地、可治理、不腐烂的私域标签体系，产出标签分级架构、标签字典与元数据（18字段）、治理SOP、落地实施路线四件套。适用于私域标签体系搭建、标签字典设计、标签治理、标签架构规划、打标方式矩阵、标签资产盘点。免登录免 Key、本地方法论产出。",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/org-28ib33ph/lingyi-private-domain-tag-system-build",
+      "sourceUrl": "https://skillhub.cn/skills/org-28ib33ph/lingyi-private-domain-tag-system-build",
+      "sourceCategoryOriginal": "business-ops",
+      "sourceCategoryZh": "商业运营",
+      "field": "商业运营",
+      "subcategory": "电商运营",
       "sourceRank": 282
     },
     {

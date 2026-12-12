@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://github.com/trending?since=daily",
-  "fetchedAt": "2026-12-12T23:32:31Z",
+  "fetchedAt": "2026-12-12T23:43:23Z",
   "items": [
     {
       "rank": 1,
@@ -8,7 +8,7 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 37876,
+      "stars": 37878,
       "forks": 2759,
       "periodStars": 1273
     },
@@ -18,8 +18,8 @@
       "url": "https://github.com/zed-industries/gpui",
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
-      "stars": 5984,
-      "forks": 586,
+      "stars": 5990,
+      "forks": 587,
       "periodStars": 648
     },
     {
@@ -28,8 +28,8 @@
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 23885,
-      "forks": 2540,
+      "stars": 23887,
+      "forks": 2542,
       "periodStars": 926
     },
     {
@@ -38,8 +38,8 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 39156,
-      "forks": 14342,
+      "stars": 39163,
+      "forks": 14345,
       "periodStars": 1068
     },
     {
@@ -58,8 +58,8 @@
       "url": "https://github.com/cloudflare/security-audit-skill",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
-      "stars": 86273,
-      "forks": 6260,
+      "stars": 86280,
+      "forks": 6263,
       "periodStars": 1418
     },
     {
@@ -68,8 +68,8 @@
       "url": "https://github.com/koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
-      "stars": 93502,
-      "forks": 14890,
+      "stars": 93508,
+      "forks": 14892,
       "periodStars": 608
     },
     {
@@ -78,8 +78,8 @@
       "url": "https://github.com/CopilotKit/OpenBot",
       "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "language": "TypeScript",
-      "stars": 15515,
-      "forks": 2236,
+      "stars": 15518,
+      "forks": 2238,
       "periodStars": 223
     },
     {
@@ -88,8 +88,8 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 271113,
-      "forks": 62194,
+      "stars": 271116,
+      "forks": 62195,
       "periodStars": 336
     },
     {
@@ -98,8 +98,8 @@
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars": 210570,
-      "forks": 12611,
+      "stars": 210581,
+      "forks": 12612,
       "periodStars": 1110
     },
     {
@@ -108,7 +108,7 @@
       "url": "https://github.com/weave-os/router",
       "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
       "language": "Go",
-      "stars": 6284,
+      "stars": 6285,
       "forks": 507,
       "periodStars": 293
     },
@@ -118,8 +118,8 @@
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars": 9779,
-      "forks": 1243,
+      "stars": 9786,
+      "forks": 1247,
       "periodStars": 1638
     }
   ]
