@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:43:21Z",
+  "generatedAt": "2026-12-12T23:46:06Z",
   "lastAttemptAt": "2026-12-12T23:43:21Z",
   "refreshing": false,
   "sources": [
@@ -116272,7 +116272,7 @@
     {
       "title": "CALL-E",
       "descriptionOriginal": "CALL-E lets an AI assistant make phone calls for you. You approve the plan, it dials, gets through phone menus and hold, and returns a summary, a transcript and a confidence label.",
-      "descriptionZh": "",
+      "descriptionZh": "CALL-E 可让 AI 助手代你拨打电话。你批准通话计划后，它会拨号、操作电话语音菜单并在等待接通时保持在线，最后返回摘要、通话文字记录和置信度标记。",
       "type": "AI工具",
       "url": "https://heycall-e.com/",
       "taxonomyPaths": [
@@ -116293,7 +116293,7 @@
       "sourceRank": 1,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "9b528584855ff7520a1a",
       "fields": [
         "编程开发"
@@ -116305,7 +116305,7 @@
     {
       "title": "Find an AI Tools",
       "descriptionOriginal": "Find an AI Tools is a directory of AI tools that you can browse by category. Each listing links out to the tool's own site.",
-      "descriptionZh": "",
+      "descriptionZh": "Find an AI Tools 是可按类别浏览的 AI 工具目录，每个条目都链接到相应工具自己的网站。",
       "type": "AI工具",
       "url": "https://findanaitools.com/",
       "taxonomyPaths": [
@@ -116326,7 +116326,7 @@
       "sourceRank": 2,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "c18110cfdf72e6e70c49",
       "fields": [
         "其他"
@@ -116338,7 +116338,7 @@
     {
       "title": "Cleanfeed",
       "descriptionOriginal": "Cleanfeed is a browser-based platform for recording remote audio. Radio producers, podcasters, and audio engineers use it to capture high-quality audio from guests anywhere, with an audio processing chain and noise gate.",
-      "descriptionZh": "",
+      "descriptionZh": "Cleanfeed 是在浏览器中录制远程音频的平台。广播制作人、播客制作人和音频工程师可用它录下身处各地的嘉宾的高质量音频，并使用音频处理链和噪声门。",
       "type": "AI工具",
       "url": "https://cleanfeed.net/",
       "taxonomyPaths": [
@@ -116359,7 +116359,7 @@
       "sourceRank": 3,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "ad1d1dfbf494da1c5da1",
       "fields": [
         "内容创作"
@@ -116371,7 +116371,7 @@
     {
       "title": "ArborGold",
       "descriptionOriginal": "ArborGold is software built for tree care and landscaping businesses. It handles estimates, scheduling, routing, invoicing, and customer records.",
-      "descriptionZh": "",
+      "descriptionZh": "ArborGold 是面向树木养护和景观绿化企业的软件，可处理报价、排期、路线规划、开票和客户记录。",
       "type": "AI工具",
       "url": "https://www.arborgold.com/",
       "taxonomyPaths": [
@@ -116392,7 +116392,7 @@
       "sourceRank": 4,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "472e0f25a0182f10606f",
       "fields": [
         "商业运营"
@@ -116404,7 +116404,7 @@
     {
       "title": "AICode",
       "descriptionOriginal": "AICode is a coding assistant aimed at large, complex legacy codebases instead of fresh projects. It focuses on understanding dependencies across many files so developers can navigate, refactor, and document old code.",
-      "descriptionZh": "",
+      "descriptionZh": "AICode 是面向大型复杂旧代码库的编程助手。它侧重理解跨文件依赖，帮助开发者浏览、重构旧代码并编写文档。",
       "type": "AI工具",
       "url": "https://ai-code.ai/",
       "taxonomyPaths": [
@@ -116425,7 +116425,7 @@
       "sourceRank": 5,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "102e68c07e4021b4f8c2",
       "fields": [
         "编程开发"
@@ -116437,7 +116437,7 @@
     {
       "title": "Anomaly AI",
       "descriptionOriginal": "Anomaly AI is a data analysis workspace for large spreadsheets and business datasets. Non-technical users ask questions in plain English and get charts, trend analysis, and anomaly detection, backed by SQL or Python.",
-      "descriptionZh": "",
+      "descriptionZh": "Anomaly AI 是面向大型电子表格和商业数据集的数据分析工作台。非技术用户可用日常英语提问，获得由 SQL 或 Python 支撑的图表、趋势分析和异常检测结果。",
       "type": "AI工具",
       "url": "https://www.findanomaly.ai/",
       "taxonomyPaths": [
@@ -116458,7 +116458,7 @@
       "sourceRank": 6,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "91ed72a3ba486e7de18a",
       "fields": [
         "数据分析"
@@ -116470,7 +116470,7 @@
     {
       "title": "beacon.sh",
       "descriptionOriginal": "beacon.sh is an open-source memory layer for AI coding agents. It records what an agent learns while working in a codebase and feeds it back into later sessions, so the agent repeats fewer mistakes.",
-      "descriptionZh": "",
+      "descriptionZh": "beacon.sh 是面向 AI 编程智能体的开源记忆层。它记录智能体在代码库中工作时学到的内容，并在后续会话中提供这些信息，帮助智能体减少重复犯错。",
       "type": "AI工具",
       "url": "https://github.com/asymptote-labs/agent-beacon",
       "taxonomyPaths": [
@@ -116491,7 +116491,7 @@
       "sourceRank": 7,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "11f77207da9137a38e1c",
       "fields": [
         "编程开发"
@@ -116503,7 +116503,7 @@
     {
       "title": "Saparo",
       "descriptionOriginal": "Saparo turns a shopping task into a checkout plan. It compares stores and checks coupons, cashback portals, card rewards and gift card discounts, then shows the final price with shipping and tax before you pay.",
-      "descriptionZh": "",
+      "descriptionZh": "Saparo 将购物任务转化为结账计划。它比较商店、检查优惠券、返现门户、信用卡奖励和礼品卡折扣，然后在支付前显示包括运费和税在内的最终价格。",
       "type": "AI工具",
       "url": "https://saparo.ai/",
       "taxonomyPaths": [
@@ -116524,7 +116524,7 @@
       "sourceRank": 8,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "80341ecda60b68bc26bd",
       "fields": [
         "电商跨境"
@@ -116536,7 +116536,7 @@
     {
       "title": "Calligraphr",
       "descriptionOriginal": "Calligraphr is a web tool that turns handwritten letters into a working font. Calligraphers and lettering artists use it to digitize their style.",
-      "descriptionZh": "",
+      "descriptionZh": "Calligraphr 是将手写字母转换成可使用字体的网页工具。书法家和文字设计师可用它将自己的字体风格数字化。",
       "type": "AI工具",
       "url": "https://www.calligraphr.com/",
       "taxonomyPaths": [
@@ -116557,7 +116557,7 @@
       "sourceRank": 9,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "4f22072ff73edc376981",
       "fields": [
         "设计创意"
@@ -116569,7 +116569,7 @@
     {
       "title": "BestPhotoAI",
       "descriptionOriginal": "BestPhotoAI is an AI photo enhancement tool that upscales images, improves lighting, removes blemishes, and applies automatic retouching. Photographers, online sellers, and social media creators use it to polish photos quickly.",
-      "descriptionZh": "",
+      "descriptionZh": "BestPhotoAI 是一款 AI 照片增强工具，可提高图像分辨率、改善光线、去除瑕疵并自动修图。摄影师、网店卖家和社交媒体创作者可用它快速润饰照片。",
       "type": "AI工具",
       "url": "https://bestphotoai.com/",
       "taxonomyPaths": [
@@ -116590,7 +116590,7 @@
       "sourceRank": 10,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "085e6b83cd9a8bac56ac",
       "fields": [
         "设计创意"
@@ -116602,7 +116602,7 @@
     {
       "title": "YouArt",
       "descriptionOriginal": "YouArt brings many image and video models into one web and desktop app. A creative agent acts as designer, editor and director, and a canvas workflow builder chains models together.",
-      "descriptionZh": "",
+      "descriptionZh": "YouArt 将许多图像和视频模型整合到一个网页和桌面应用程序中。一个创意智能体作为设计师、编辑和导演，而画布工作流构建器将模型串联起来。",
       "type": "AI工具",
       "url": "https://youart.ai/",
       "taxonomyPaths": [
@@ -116623,7 +116623,7 @@
       "sourceRank": 11,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "5dba19def7605fecee78",
       "fields": [
         "设计创意"
@@ -116635,7 +116635,7 @@
     {
       "title": "360Learning",
       "descriptionOriginal": "360Learning is a learning management system built around letting subject matter experts create and share courses with colleagues. It includes an AI assistant that drafts course content and supports collaborative authoring.",
-      "descriptionZh": "",
+      "descriptionZh": "360Learning 是一套学习管理系统，让领域专家为同事创建和分享课程。它还提供 AI 助手来起草课程内容，并支持协作编写。",
       "type": "AI工具",
       "url": "https://360learning.com/",
       "taxonomyPaths": [
@@ -116656,7 +116656,7 @@
       "sourceRank": 12,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "1fd6625a49e425da9d2e",
       "fields": [
         "教育科研"
@@ -116668,7 +116668,7 @@
     {
       "title": "Letter",
       "descriptionOriginal": "Letter is a coding agent for websites. You edit your live site visually and it ships the change as a pull request, and its agent finds problems and drafts SEO, GEO and landing pages with live previews.",
-      "descriptionZh": "",
+      "descriptionZh": "Letter 是面向网站的编程智能体。你可以可视化地编辑线上网站，它会以 PR 提交改动；其智能体还能查找问题，并起草 SEO、GEO 相关内容和落地页，提供实时预览。",
       "type": "AI工具",
       "url": "https://letter.dev/",
       "taxonomyPaths": [
@@ -116689,7 +116689,7 @@
       "sourceRank": 13,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "09ffcd337592f3ac9f21",
       "fields": [
         "营销增长"
@@ -116701,7 +116701,7 @@
     {
       "title": "Cedric",
       "descriptionOriginal": "Cedric is an AI meeting agent that joins calls on your behalf, presents your slides, and answers questions from the material you provide. It targets startups and teams that want to be in more places.",
-      "descriptionZh": "",
+      "descriptionZh": "Cedric 是 AI 会议智能体，可代你加入会议、展示幻灯片，并根据你提供的材料回答问题，面向希望同时参与更多场合的初创企业和团队。",
       "type": "AI工具",
       "url": "https://meet-cedric.com/",
       "taxonomyPaths": [
@@ -116722,7 +116722,7 @@
       "sourceRank": 14,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "2391f7c7ba294d613948",
       "fields": [
         "办公效率"
@@ -116734,7 +116734,7 @@
     {
       "title": "Jammable",
       "descriptionOriginal": "Jammable is an AI platform for creating cover songs in cloned voices of artists and characters. Users pick a voice, upload an audio track, and receive a generated cover.",
-      "descriptionZh": "",
+      "descriptionZh": "Jammable 是一个 AI 翻唱平台，可用艺人或角色的克隆声音制作翻唱。用户选择音色、上传音轨后获得生成的翻唱歌曲。",
       "type": "AI工具",
       "url": "https://jammable.com/",
       "taxonomyPaths": [
@@ -116755,7 +116755,7 @@
       "sourceRank": 15,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "14ffd29460271b889c9c",
       "fields": [
         "内容创作"
@@ -116767,7 +116767,7 @@
     {
       "title": "ClawsGO Science",
       "descriptionOriginal": "ClawsGO Science is an AI research agent with its own cloud lab, so it can run analyses and experiments instead of only summarizing papers. It is aimed at researchers who want hands-on computation.",
-      "descriptionZh": "",
+      "descriptionZh": "ClawsGO Science 是一个拥有自己云端实验室的 AI 研究智能体，可以运行分析和实验，而不仅仅是总结论文。它旨在满足希望亲自动手进行计算的科研人员的需求。",
       "type": "AI工具",
       "url": "https://clawsgo.ai/",
       "taxonomyPaths": [
@@ -116788,7 +116788,7 @@
       "sourceRank": 16,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "f84d60498a9261dc9e6a",
       "fields": [
         "教育科研"
@@ -116800,7 +116800,7 @@
     {
       "title": "Circle",
       "descriptionOriginal": "Circle is a community platform where creators and brands run discussions, events, courses, and messaging in one place. Built-in AI helps draft posts, summarize long threads, and answer member questions.",
-      "descriptionZh": "",
+      "descriptionZh": "Circle 是一个社区平台，创作者和品牌可以在一个地方进行讨论、活动、课程和消息交流。内置的 AI 可以帮助撰写帖子、总结长篇讨论和回答成员问题。",
       "type": "AI工具",
       "url": "https://circle.so/",
       "taxonomyPaths": [
@@ -116821,7 +116821,7 @@
       "sourceRank": 17,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "bb3347b2ed783583f209",
       "fields": [
         "营销增长"
@@ -116833,7 +116833,7 @@
     {
       "title": "Shot.video",
       "descriptionOriginal": "Shot.video syncs a laptop and phones into one multi-camera recording and makes a first edit with AI camera cuts, screen zooms and B-roll suggestions. Phones join by QR code in the browser, with no app.",
-      "descriptionZh": "",
+      "descriptionZh": "Shot.video 将笔记本电脑和手机同步为多机位录制系统，并利用 AI 镜头切换、画面缩放和补充镜头建议生成初剪。手机通过浏览器扫描二维码加入，无需安装应用。",
       "type": "AI工具",
       "url": "https://shot.video/",
       "taxonomyPaths": [
@@ -116854,7 +116854,7 @@
       "sourceRank": 18,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "a5e69ad80bc4b8e9e384",
       "fields": [
         "内容创作"
@@ -116866,7 +116866,7 @@
     {
       "title": "Animoto",
       "descriptionOriginal": "Animoto is a cloud-based video maker that turns photos, clips, and music into marketing and social videos. It offers templates, drag and drop editing, and automation so businesses can make videos without editing skills.",
-      "descriptionZh": "",
+      "descriptionZh": "Animoto 是一个基于云的视频制作工具，可以将照片、剪辑和音乐转化为营销和社交视频。它提供模板、拖放编辑和自动化功能，使企业无需编辑技能即可制作视频。",
       "type": "AI工具",
       "url": "https://animoto.com/",
       "taxonomyPaths": [
@@ -116887,7 +116887,7 @@
       "sourceRank": 19,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "9ab80960e2fcd6a1fbf8",
       "fields": [
         "内容创作"
@@ -116899,7 +116899,7 @@
     {
       "title": "AI Checker Humanizer",
       "descriptionOriginal": "AI Checker Humanizer scans text for passages that read as AI-written and rewrites only those sentences, keeping the meaning. It has four tones and shows detection scores before and after the edit.",
-      "descriptionZh": "",
+      "descriptionZh": "AI Checker Humanizer 扫描文本中疑似 AI 写作的段落，仅改写相应句子并保留原意；提供四种语气，并显示修改前后的检测分数。",
       "type": "AI工具",
       "url": "https://aicheckerhumanizer.com/",
       "taxonomyPaths": [
@@ -116920,7 +116920,7 @@
       "sourceRank": 20,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "59104ec4da0924e9cc24",
       "fields": [
         "内容创作"
@@ -116932,7 +116932,7 @@
     {
       "title": "UnleashX",
       "descriptionOriginal": "UnleashX lets you set up AI workers for defined roles. You pick a role, connect your CRM and other tools, set rules, and hand over work, mostly sales and support conversations that need follow-up.",
-      "descriptionZh": "",
+      "descriptionZh": "UnleashX 让你按指定角色配置 AI 工作助手：选择角色、连接 CRM 等工具、设定规则，再交给它们处理工作，主要用于需要后续跟进的销售与客服对话。",
       "type": "AI工具",
       "url": "https://unleashx.ai/",
       "taxonomyPaths": [
@@ -116953,7 +116953,7 @@
       "sourceRank": 21,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "4ba8abacd17d53d74283",
       "fields": [
         "编程开发"
@@ -116965,7 +116965,7 @@
     {
       "title": "Dolby.io",
       "descriptionOriginal": "Dolby.io provides cloud APIs for audio and video enhancement and real-time streaming. Media APIs offer noise reduction, loudness correction, dialogue enhancement, and music mastering, and Millicast supports low-latency streaming.",
-      "descriptionZh": "",
+      "descriptionZh": "Dolby.io 提供音视频增强和实时流媒体云端 API。其媒体 API 支持降噪、响度校正、对白增强和音乐母带处理；Millicast 支持低延迟流媒体传输。",
       "type": "AI工具",
       "url": "https://dolby.io/",
       "taxonomyPaths": [
@@ -116986,7 +116986,7 @@
       "sourceRank": 23,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "68975d93b4ed125559be",
       "fields": [
         "内容创作"
@@ -116998,7 +116998,7 @@
     {
       "title": "Floranext",
       "descriptionOriginal": "Floranext is software for florists. It combines point of sale, online ordering, delivery routes, and inventory.",
-      "descriptionZh": "",
+      "descriptionZh": "Floranext 是面向花店的软件，整合收银（POS）、线上订购、配送路线规划和库存管理。",
       "type": "AI工具",
       "url": "https://floranext.com/",
       "taxonomyPaths": [
@@ -117019,7 +117019,7 @@
       "sourceRank": 24,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "434cd500691ebf30aff4",
       "fields": [
         "商业运营"
@@ -117031,7 +117031,7 @@
     {
       "title": "Aloud",
       "descriptionOriginal": "Aloud is a macOS app that records a developer's voice, screen, and live transcript while they talk through an app. It turns that rambling commentary into clear instructions for coding agents.",
-      "descriptionZh": "",
+      "descriptionZh": "Aloud 是一款 macOS 应用：开发者讲解应用时，它同时录制语音、屏幕和实时转录，再把零散的口述想法整理成供编程智能体使用的清晰指令。",
       "type": "AI工具",
       "url": "https://aloud.dev/",
       "taxonomyPaths": [
@@ -117052,7 +117052,7 @@
       "sourceRank": 25,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "0fed9be29f11bd56b435",
       "fields": [
         "编程开发"
@@ -117064,7 +117064,7 @@
     {
       "title": "Cleanlab",
       "descriptionOriginal": "Cleanlab is a data-centric AI platform that detects label errors, outliers, and data quality problems in training datasets. It helps teams curate better data, and offers tools to improve the reliability of language model responses.",
-      "descriptionZh": "",
+      "descriptionZh": "Cleanlab 是一个以数据为中心的 AI 平台，用于检测训练数据中的标签错误、异常值和数据质量问题。它帮助团队整理更好的数据，并提供工具来提高语言模型响应的可靠性。",
       "type": "AI工具",
       "url": "https://cleanlab.ai/",
       "taxonomyPaths": [
@@ -117085,7 +117085,7 @@
       "sourceRank": 26,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "532c7701c16b7f0b44df",
       "fields": [
         "数据分析"
@@ -118153,7 +118153,7 @@
     {
       "title": "MAI Realtime 1",
       "descriptionOriginal": "Microsoft AI's first speech-to-speech model for enterprise voice agents",
-      "descriptionZh": "",
+      "descriptionZh": "Microsoft AI 首款面向企业语音智能体的语音到语音模型。",
       "type": "模型",
       "url": "https://microsoft.ai/news/introducing-mai-realtime-1",
       "taxonomyPaths": [
@@ -118174,7 +118174,7 @@
       "sourceRank": 1,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "9d1dabbd0ad9fdc70543",
       "fields": [
         "模型平台"
@@ -118186,7 +118186,7 @@
     {
       "title": "CodeT5+",
       "descriptionOriginal": "Salesforce's open-weight encoder-decoder code model family",
-      "descriptionZh": "",
+      "descriptionZh": "Salesforce 的开放权重编码器-解码器代码模型家族",
       "type": "模型",
       "url": "https://github.com/salesforce/CodeT5",
       "taxonomyPaths": [
@@ -118207,7 +118207,7 @@
       "sourceRank": 3,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "2334ca0a544f02273603",
       "fields": [
         "模型平台"
@@ -118219,7 +118219,7 @@
     {
       "title": "Arctic Embed 2.0",
       "descriptionOriginal": "Snowflake's open-weight multilingual retrieval embedding model",
-      "descriptionZh": "",
+      "descriptionZh": "Snowflake 的开放权重多语言检索嵌入模型",
       "type": "模型",
       "url": "https://www.snowflake.com/en/blog/arctic-embed-2-multilingual-retrieval",
       "taxonomyPaths": [
@@ -118240,7 +118240,7 @@
       "sourceRank": 4,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "b1cd08561bb82b4755b6",
       "fields": [
         "模型平台"
@@ -118252,7 +118252,7 @@
     {
       "title": "Recraft V4",
       "descriptionOriginal": "Recrafts 2026 design-focused image model with raster and true vector output",
-      "descriptionZh": "",
+      "descriptionZh": "Recraft 的 2026 年设计导向图像模型，可输出栅格图像与真正的矢量图像。",
       "type": "模型",
       "url": "https://www.recraft.ai/",
       "taxonomyPaths": [
@@ -118273,7 +118273,7 @@
       "sourceRank": 5,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "1f5d0a73df8df7c2e6ac",
       "fields": [
         "模型平台"
@@ -118285,7 +118285,7 @@
     {
       "title": "Canva Craft",
       "descriptionOriginal": "Canva Craft is a design-focused image model that plans the composition and returns editable outputs up to 2K",
-      "descriptionZh": "",
+      "descriptionZh": "Canva Craft 是一个专注于设计的图像模型，用于规划构图并返回可编辑的输出，最高可达 2K。",
       "type": "模型",
       "url": "https://www.canva.com/newsroom/news/canva-craft",
       "taxonomyPaths": [
@@ -118306,7 +118306,7 @@
       "sourceRank": 6,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "2d4c73a65111a52dec0b",
       "fields": [
         "模型平台"
@@ -118318,7 +118318,7 @@
     {
       "title": "Baichuan 2",
       "descriptionOriginal": "Baichuan's open-weight bilingual foundation model",
-      "descriptionZh": "",
+      "descriptionZh": "Baichuan 的开放权重双语基础模型",
       "type": "模型",
       "url": "https://www.baichuan-ai.com/",
       "taxonomyPaths": [
@@ -118339,7 +118339,7 @@
       "sourceRank": 7,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "a852f7711f4dd736c156",
       "fields": [
         "模型平台"
@@ -118351,7 +118351,7 @@
     {
       "title": "Fuyu-8B",
       "descriptionOriginal": "Adept's open-weight multimodal model built for digital-agent perception",
-      "descriptionZh": "",
+      "descriptionZh": "Adept 面向数字智能体感知任务的开放权重多模态模型。",
       "type": "模型",
       "url": "https://www.adept.ai/blog/fuyu-8b",
       "taxonomyPaths": [
@@ -118372,7 +118372,7 @@
       "sourceRank": 8,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "ed599761bbe23dfce405",
       "fields": [
         "模型平台"
@@ -118384,7 +118384,7 @@
     {
       "title": "Spark 4.0 Ultra",
       "descriptionOriginal": "iFlytek's top-tier Spark model with enhanced mathematical reasoning",
-      "descriptionZh": "",
+      "descriptionZh": "iFlytek 的顶级 Spark 模型，增强数学推理能力",
       "type": "模型",
       "url": "https://xinghuo.xfyun.cn/",
       "taxonomyPaths": [
@@ -118405,7 +118405,7 @@
       "sourceRank": 9,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "cc48825949ad79181598",
       "fields": [
         "模型平台"
@@ -118417,7 +118417,7 @@
     {
       "title": "Emu Video",
       "descriptionOriginal": "Meta's text-to-video model built on the Emu image generator",
-      "descriptionZh": "",
+      "descriptionZh": "Meta基于Emu图像生成器构建的文本转视频模型",
       "type": "模型",
       "url": "https://ai.meta.com/blog/emu-text-to-video-generation-image-editing-research",
       "taxonomyPaths": [
@@ -118438,7 +118438,7 @@
       "sourceRank": 10,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "12a2bcbaad0bbf5d002b",
       "fields": [
         "模型平台"
@@ -118450,7 +118450,7 @@
     {
       "title": "Scribe v3",
       "descriptionOriginal": "ElevenLabs' speech-to-text model covering 102 languages",
-      "descriptionZh": "",
+      "descriptionZh": "ElevenLabs 的语音转文字模型，支持 102 种语言。",
       "type": "模型",
       "url": "https://elevenlabs.io/blog/scribe-v3",
       "taxonomyPaths": [
@@ -118471,7 +118471,7 @@
       "sourceRank": 11,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "029532486be3d7c3a122",
       "fields": [
         "模型平台"
@@ -118483,7 +118483,7 @@
     {
       "title": "AudioLM",
       "descriptionOriginal": "Google's framework for generating realistic speech and audio continuations",
-      "descriptionZh": "",
+      "descriptionZh": "谷歌用于生成逼真语音和音频延续的框架",
       "type": "模型",
       "url": "https://google-research.github.io/seanet/audiolm/examples",
       "taxonomyPaths": [
@@ -118504,7 +118504,7 @@
       "sourceRank": 12,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "43bcdefe359b77c25cd3",
       "fields": [
         "模型平台"
@@ -118516,7 +118516,7 @@
     {
       "title": "replit-code-v1.5",
       "descriptionOriginal": "Replit's open-weight code-completion model",
-      "descriptionZh": "",
+      "descriptionZh": "Replit 的开放权重代码补全模型",
       "type": "模型",
       "url": "https://blog.replit.com/replit-code-v1_5",
       "taxonomyPaths": [
@@ -118537,7 +118537,7 @@
       "sourceRank": 13,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "3c23c12d9878d2b663bd",
       "fields": [
         "模型平台"
@@ -118549,7 +118549,7 @@
     {
       "title": "nomic-embed-text-v2",
       "descriptionOriginal": "Nomic AI's fully open, reproducible text embedding model",
-      "descriptionZh": "",
+      "descriptionZh": "Nomic AI 完全开放、可复现的文本嵌入模型。",
       "type": "模型",
       "url": "https://www.nomic.ai/blog/posts/nomic-embed-text-v2",
       "taxonomyPaths": [
@@ -118570,7 +118570,7 @@
       "sourceRank": 14,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "7e20c27a7fffaf17e64f",
       "fields": [
         "模型平台"
@@ -118582,7 +118582,7 @@
     {
       "title": "CogView3",
       "descriptionOriginal": "Zhipu's relay-diffusion text-to-image model",
-      "descriptionZh": "",
+      "descriptionZh": "智谱采用接力扩散（Relay Diffusion）的文本生成图像模型。",
       "type": "模型",
       "url": "https://github.com/THUDM/CogView3",
       "taxonomyPaths": [
@@ -118603,7 +118603,7 @@
       "sourceRank": 16,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "5118e0849c436991e7a6",
       "fields": [
         "模型平台"
@@ -118615,7 +118615,7 @@
     {
       "title": "Reka Flash",
       "descriptionOriginal": "Reka's efficient mid-tier multimodal model",
-      "descriptionZh": "",
+      "descriptionZh": "Reka 高效的中档多模态模型。",
       "type": "模型",
       "url": "https://www.reka.ai/",
       "taxonomyPaths": [
@@ -118636,7 +118636,7 @@
       "sourceRank": 17,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "6813a1d93fabbca8cada",
       "fields": [
         "模型平台"
@@ -118648,7 +118648,7 @@
     {
       "title": "Pika H3 Flex",
       "descriptionOriginal": "Pika H3 Flex is a post-trained version of MiniMax H3 for iterative video work",
-      "descriptionZh": "",
+      "descriptionZh": "Pika H3 Flex 是 MiniMax H3 的后训练版本，适用于迭代视频工作。",
       "type": "模型",
       "url": "https://pika.art/blog/pika-h3-flex",
       "taxonomyPaths": [
@@ -118669,7 +118669,7 @@
       "sourceRank": 19,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "0a7ab440828d4f6c16e7",
       "fields": [
         "模型平台"
@@ -118681,7 +118681,7 @@
     {
       "title": "Canary",
       "descriptionOriginal": "NVIDIA's multilingual speech recognition and translation model",
-      "descriptionZh": "",
+      "descriptionZh": "NVIDIA 的多语言语音识别和翻译模型",
       "type": "模型",
       "url": "https://huggingface.co/nvidia/canary-1b",
       "taxonomyPaths": [
@@ -118702,7 +118702,7 @@
       "sourceRank": 21,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "74f218d2ce12e52c9c16",
       "fields": [
         "模型平台"
@@ -118714,7 +118714,7 @@
     {
       "title": "Granite Code",
       "descriptionOriginal": "IBM's open-weight code generation model family",
-      "descriptionZh": "",
+      "descriptionZh": "IBM 开放权重代码生成模型家族",
       "type": "模型",
       "url": "https://www.ibm.com/granite",
       "taxonomyPaths": [
@@ -118735,7 +118735,7 @@
       "sourceRank": 22,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "63b529e55f0c47ec5a43",
       "fields": [
         "模型平台"
@@ -118747,7 +118747,7 @@
     {
       "title": "Titan Text Embeddings V2",
       "descriptionOriginal": "Amazon's text embedding model for Bedrock retrieval workloads",
-      "descriptionZh": "",
+      "descriptionZh": "亚马逊的文本嵌入模型，适用于Bedrock检索工作负载",
       "type": "模型",
       "url": "https://aws.amazon.com/bedrock/titan",
       "taxonomyPaths": [
@@ -118768,7 +118768,7 @@
       "sourceRank": 23,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "331837494f10ef450f1f",
       "fields": [
         "模型平台"
@@ -118780,7 +118780,7 @@
     {
       "title": "DALL-E",
       "descriptionOriginal": "OpenAI's original 2021 text-to-image model",
-      "descriptionZh": "",
+      "descriptionZh": "OpenAI 原始的 2021 文本转图像模型",
       "type": "模型",
       "url": "https://openai.com/index/dall-e",
       "taxonomyPaths": [
@@ -118801,7 +118801,7 @@
       "sourceRank": 24,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "f14c51ae873c7721b098",
       "fields": [
         "模型平台"
@@ -118813,7 +118813,7 @@
     {
       "title": "Cerebras-GPT",
       "descriptionOriginal": "Cerebras' fully open family of models trained on its wafer-scale chips",
-      "descriptionZh": "",
+      "descriptionZh": "Cerebras 使用晶圆级芯片训练的完全开放模型家族。",
       "type": "模型",
       "url": "https://www.cerebras.ai/blog/cerebras-gpt-a-family-of-open-compute-efficient-large-language-models",
       "taxonomyPaths": [
@@ -118834,7 +118834,7 @@
       "sourceRank": 25,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "9e9cb158acb734353b90",
       "fields": [
         "模型平台"
@@ -118846,7 +118846,7 @@
     {
       "title": "Amazon Nova Lite",
       "descriptionOriginal": "Amazon's low-cost multimodal Bedrock model tier",
-      "descriptionZh": "",
+      "descriptionZh": "亚马逊的低成本多模态Bedrock模型层",
       "type": "模型",
       "url": "https://aws.amazon.com/ai/generative-ai/nova",
       "taxonomyPaths": [
@@ -118867,7 +118867,7 @@
       "sourceRank": 26,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "8bec4daf6e2df2047490",
       "fields": [
         "模型平台"
@@ -118879,7 +118879,7 @@
     {
       "title": "Grok-1.5",
       "descriptionOriginal": "xAI's transitional model that added long-context reasoning ahead of Grok 2",
-      "descriptionZh": "",
+      "descriptionZh": "xAI 在 Grok 2 之前推出的过渡模型，增加了长上下文推理能力。",
       "type": "模型",
       "url": "https://x.ai/grok",
       "taxonomyPaths": [
@@ -118900,7 +118900,7 @@
       "sourceRank": 27,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "5536a1c4dfc067d68848",
       "fields": [
         "模型平台"
@@ -118912,7 +118912,7 @@
     {
       "title": "Runway Gen-1",
       "descriptionOriginal": "Runway's first video-to-video generation model",
-      "descriptionZh": "",
+      "descriptionZh": "Runway 的首个视频到视频生成模型",
       "type": "模型",
       "url": "https://runwayml.com/research/gen-1",
       "taxonomyPaths": [
@@ -118933,7 +118933,7 @@
       "sourceRank": 28,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "56bbc6d8bc3efc4984bf",
       "fields": [
         "模型平台"
@@ -118945,7 +118945,7 @@
     {
       "title": "CosyVoice",
       "descriptionOriginal": "Alibaba's open-weight zero-shot voice-cloning and text-to-speech model",
-      "descriptionZh": "",
+      "descriptionZh": "阿里巴巴的开放权重零样本语音克隆和文本转语音模型",
       "type": "模型",
       "url": "https://github.com/FunAudioLLM/CosyVoice",
       "taxonomyPaths": [
@@ -118966,7 +118966,7 @@
       "sourceRank": 29,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "4dbf8b61c8b24b3bf369",
       "fields": [
         "模型平台"
@@ -118978,7 +118978,7 @@
     {
       "title": "SantaCoder",
       "descriptionOriginal": "BigCode's small multilingual code model preceding StarCoder",
-      "descriptionZh": "",
+      "descriptionZh": "BigCode 的小多语言代码模型，前于 StarCoder",
       "type": "模型",
       "url": "https://huggingface.co/bigcode/santacoder",
       "taxonomyPaths": [
@@ -118999,7 +118999,7 @@
       "sourceRank": 30,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "03a109648396bffa1be3",
       "fields": [
         "模型平台"
@@ -119011,7 +119011,7 @@
     {
       "title": "BGE-M3",
       "descriptionOriginal": "BAAI's open-weight multilingual, multi-granularity embedding model",
-      "descriptionZh": "",
+      "descriptionZh": "BAAI的开放权重多语言、多粒度嵌入模型",
       "type": "模型",
       "url": "https://huggingface.co/BAAI/bge-m3",
       "taxonomyPaths": [
@@ -119032,7 +119032,7 @@
       "sourceRank": 31,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "2eda4773a3cebbc6ba07",
       "fields": [
         "模型平台"
@@ -119044,7 +119044,7 @@
     {
       "title": "DeepFloyd IF",
       "descriptionOriginal": "A pixel-space (non-latent) text-to-image model developed by the Stability-backed DeepFloyd lab",
-      "descriptionZh": "",
+      "descriptionZh": "由 Stability AI 支持的 DeepFloyd 实验室开发的像素空间（非潜空间）文生图模型。",
       "type": "模型",
       "url": "https://stability.ai/news/deepfloyd-if-text-to-image-model",
       "taxonomyPaths": [
@@ -119065,7 +119065,7 @@
       "sourceRank": 32,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "83cef3227772dfb5abb2",
       "fields": [
         "模型平台"
@@ -119077,7 +119077,7 @@
     {
       "title": "Claude Instant",
       "descriptionOriginal": "Anthropic's original fast, low-cost model tier",
-      "descriptionZh": "",
+      "descriptionZh": "Anthropic 的原始快速、低成本模型层级",
       "type": "模型",
       "url": "https://www.anthropic.com/news/claude-2",
       "taxonomyPaths": [
@@ -119098,7 +119098,7 @@
       "sourceRank": 33,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "39071a9443e5c8dd9f08",
       "fields": [
         "模型平台"
@@ -119110,7 +119110,7 @@
     {
       "title": "Gemini 1.0 Pro",
       "descriptionOriginal": "The mid-tier of Google's first Gemini generation",
-      "descriptionZh": "",
+      "descriptionZh": "Google 第一代 Gemini 模型的中档版本。",
       "type": "模型",
       "url": "https://deepmind.google/technologies/gemini",
       "taxonomyPaths": [
@@ -119131,7 +119131,7 @@
       "sourceRank": 34,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "07d7c0b407f0dbb9b0ad",
       "fields": [
         "模型平台"
@@ -119143,7 +119143,7 @@
     {
       "title": "Hunyuan-A13B",
       "descriptionOriginal": "Tencent's open-weight mixture-of-experts reasoning model",
-      "descriptionZh": "",
+      "descriptionZh": "腾讯的开放权重专家混合推理模型",
       "type": "模型",
       "url": "https://llm.hunyuan.tencent.com/",
       "taxonomyPaths": [
@@ -119164,7 +119164,7 @@
       "sourceRank": 35,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "4dd6ef693f50cdb99d48",
       "fields": [
         "模型平台"
@@ -119176,7 +119176,7 @@
     {
       "title": "Act-One",
       "descriptionOriginal": "Runway's model that transfers an actor's facial performance onto a generated character",
-      "descriptionZh": "",
+      "descriptionZh": "Runway 的模型，将演员的面部表演转移到生成的角色上。",
       "type": "模型",
       "url": "https://runwayml.com/research/introducing-act-one",
       "taxonomyPaths": [
@@ -119197,7 +119197,7 @@
       "sourceRank": 36,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "2e8d0948f24e91a327aa",
       "fields": [
         "模型平台"
@@ -119209,7 +119209,7 @@
     {
       "title": "Kimi-Audio",
       "descriptionOriginal": "Moonshot AI's open-weight audio foundation model for understanding and generating speech",
-      "descriptionZh": "",
+      "descriptionZh": "Moonshot AI 的开放权重音频基础模型，用于理解与生成语音",
       "type": "模型",
       "url": "https://github.com/MoonshotAI/Kimi-Audio",
       "taxonomyPaths": [
@@ -119230,7 +119230,7 @@
       "sourceRank": 37,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "b7b367633acee0f5ea16",
       "fields": [
         "模型平台"
@@ -119242,7 +119242,7 @@
     {
       "title": "Yi-Coder",
       "descriptionOriginal": "01.AI's open-weight code-specialized model",
-      "descriptionZh": "",
+      "descriptionZh": "01.AI 的开放权重代码专用模型。",
       "type": "模型",
       "url": "https://www.01.ai/",
       "taxonomyPaths": [
@@ -119263,7 +119263,7 @@
       "sourceRank": 38,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "d34dfaf6d6e6f57a498a",
       "fields": [
         "模型平台"
@@ -119275,7 +119275,7 @@
     {
       "title": "CLIP (LAION variant)",
       "descriptionOriginal": "LAION's open-weight retrained CLIP vision-language embedding model",
-      "descriptionZh": "",
+      "descriptionZh": "LAION 的开放权重重新训练的 CLIP 视觉-语言嵌入模型",
       "type": "模型",
       "url": "https://laion.ai/",
       "taxonomyPaths": [
@@ -119296,7 +119296,7 @@
       "sourceRank": 39,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "8dadf2e1bd5a54966449",
       "fields": [
         "模型平台"
@@ -119308,7 +119308,7 @@
     {
       "title": "Firefly Vector",
       "descriptionOriginal": "Adobe's generative model for text-to-vector graphics inside Illustrator",
-      "descriptionZh": "",
+      "descriptionZh": "Adobe 的文本到向量图形生成模型，集成在 Illustrator 中。",
       "type": "模型",
       "url": "https://www.adobe.com/products/firefly.html",
       "taxonomyPaths": [
@@ -119329,7 +119329,7 @@
       "sourceRank": 40,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "1ec8d2f88c041a0f74e0",
       "fields": [
         "模型平台"
@@ -119341,7 +119341,7 @@
     {
       "title": "Command Light",
       "descriptionOriginal": "Cohere's smallest, fastest Command tier",
-      "descriptionZh": "",
+      "descriptionZh": "Cohere 最小、速度最快的 Command 系列模型。",
       "type": "模型",
       "url": "https://cohere.com/command",
       "taxonomyPaths": [
@@ -119362,7 +119362,7 @@
       "sourceRank": 41,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "8e3aac8ac98390bad5b3",
       "fields": [
         "模型平台"
@@ -119374,7 +119374,7 @@
     {
       "title": "HyperCLOVA X Vision",
       "descriptionOriginal": "Naver's multimodal extension of HyperCLOVA X for image understanding",
-      "descriptionZh": "",
+      "descriptionZh": "Naver 的 HyperCLOVA X 的多模态扩展，用于图像理解",
       "type": "模型",
       "url": "https://clova.ai/hyperclova",
       "taxonomyPaths": [
@@ -119395,7 +119395,7 @@
       "sourceRank": 42,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "52667cd87465a868b356",
       "fields": [
         "模型平台"
@@ -119407,7 +119407,7 @@
     {
       "title": "Llemma 7B",
       "descriptionOriginal": "EleutherAI's open model continually pretrained on math and science text",
-      "descriptionZh": "",
+      "descriptionZh": "EleutherAI 的开放模型，持续在数学和科学文本上进行预训练。",
       "type": "模型",
       "url": "https://huggingface.co/EleutherAI/llemma_7b",
       "taxonomyPaths": [
@@ -119428,7 +119428,7 @@
       "sourceRank": 43,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "e89476e84b244341bc36",
       "fields": [
         "模型平台"
@@ -119440,7 +119440,7 @@
     {
       "title": "CogVideoX",
       "descriptionOriginal": "Zhipu's open-weight text-to-video model family",
-      "descriptionZh": "",
+      "descriptionZh": "智谱的开放权重文本转视频模型家族",
       "type": "模型",
       "url": "https://github.com/THUDM/CogVideo",
       "taxonomyPaths": [
@@ -119461,7 +119461,7 @@
       "sourceRank": 44,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "7f76eb4ab98924852a30",
       "fields": [
         "模型平台"
@@ -119473,7 +119473,7 @@
     {
       "title": "MAI-Voice-2.1",
       "descriptionOriginal": "Microsoft released MAI-Voice-2.1 and a low-latency MAI-Voice-2.1-Flash on October 1, 2026, alongside MAI-Transcribe-2-Streaming, which transcribes live speech in 60 languages with partial results in just over 100 ms",
-      "descriptionZh": "",
+      "descriptionZh": "微软于 2026 年 10 月 1 日发布 MAI-Voice-2.1 和低延迟的 MAI-Voice-2.1-Flash，并同时推出 MAI-Transcribe-2-Streaming；后者可实时转录 60 种语言的语音，并在略超过 100 毫秒后给出部分结果。",
       "type": "模型",
       "url": "https://microsoft.ai/news/our-first-streaming-transcription-model",
       "taxonomyPaths": [
@@ -119494,7 +119494,7 @@
       "sourceRank": 45,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "e43b52d09fd51c7e3385",
       "fields": [
         "模型平台"
@@ -119506,7 +119506,7 @@
     {
       "title": "CodeGen2",
       "descriptionOriginal": "Salesforce's open-weight code model built for infilling and multi-turn program synthesis",
-      "descriptionZh": "",
+      "descriptionZh": "Salesforce 面向代码中间补全和多轮程序合成的开放权重代码模型。",
       "type": "模型",
       "url": "https://github.com/salesforce/CodeGen2",
       "taxonomyPaths": [
@@ -119527,7 +119527,7 @@
       "sourceRank": 46,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "4c520c4a0b4c9f3d80d3",
       "fields": [
         "模型平台"
@@ -119539,7 +119539,7 @@
     {
       "title": "Hunyuan DiT",
       "descriptionOriginal": "Tencent's open-weight diffusion transformer for Chinese and English text-to-image",
-      "descriptionZh": "",
+      "descriptionZh": "腾讯的开放权重中文和英文文本转图像扩散变换器",
       "type": "模型",
       "url": "https://github.com/Tencent/HunyuanDiT",
       "taxonomyPaths": [
@@ -119560,7 +119560,7 @@
       "sourceRank": 47,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "6b4c3fc486446350566a",
       "fields": [
         "模型平台"
@@ -119572,7 +119572,7 @@
     {
       "title": "Kimi-VL",
       "descriptionOriginal": "Moonshot's open-weight vision-language model",
-      "descriptionZh": "",
+      "descriptionZh": "Moonshot 的开放权重视觉语言模型",
       "type": "模型",
       "url": "https://www.moonshot.ai/",
       "taxonomyPaths": [
@@ -119593,7 +119593,7 @@
       "sourceRank": 48,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "9041d7a290660592084e",
       "fields": [
         "模型平台"
@@ -119605,7 +119605,7 @@
     {
       "title": "Doubao-Seedance-1.0-pro-fast",
       "descriptionOriginal": "Faster, cheaper Seedance 1.0 Pro with multi-shot generation",
-      "descriptionZh": "",
+      "descriptionZh": "更快、更便宜的 Seedance 1.0 Pro，支持多镜头生成。",
       "type": "模型",
       "url": "https://www.volcengine.com/product/ark",
       "taxonomyPaths": [
@@ -119626,7 +119626,7 @@
       "sourceRank": 50,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "6308ff7146f77e74da1c",
       "fields": [
         "模型平台"
@@ -119638,7 +119638,7 @@
     {
       "title": "MusicLM",
       "descriptionOriginal": "Google's early text-to-music generation model",
-      "descriptionZh": "",
+      "descriptionZh": "Google 的早期文本转音乐生成模型",
       "type": "模型",
       "url": "https://google-research.github.io/seanet/musiclm/examples",
       "taxonomyPaths": [
@@ -119659,7 +119659,7 @@
       "sourceRank": 51,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "ebeff447c0439fa1ab3b",
       "fields": [
         "模型平台"
@@ -119671,7 +119671,7 @@
     {
       "title": "Gemini 3.5 Flash Cyber",
       "descriptionOriginal": "Google's Gemini 3.5 model tuned for finding and fixing security vulnerabilities",
-      "descriptionZh": "",
+      "descriptionZh": "谷歌的 Gemini 3.5 模型，针对发现和修复安全漏洞进行了优化。",
       "type": "模型",
       "url": "https://blog.google/products-and-platforms/products/gemini/gemini-drop-july-2026",
       "taxonomyPaths": [
@@ -119692,7 +119692,7 @@
       "sourceRank": 52,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "31dd2404079177026c46",
       "fields": [
         "模型平台"
@@ -119704,7 +119704,7 @@
     {
       "title": "jina-embeddings-v3",
       "descriptionOriginal": "Jina AI's open-weight multilingual embedding model",
-      "descriptionZh": "",
+      "descriptionZh": "Jina AI 的开放权重多语言嵌入模型",
       "type": "模型",
       "url": "https://jina.ai/embeddings",
       "taxonomyPaths": [
@@ -119725,7 +119725,7 @@
       "sourceRank": 53,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "9883a9b1d272b8572689",
       "fields": [
         "模型平台"
@@ -119737,7 +119737,7 @@
     {
       "title": "Kolors",
       "descriptionOriginal": "Kuaishou's open-weight text-to-image model, strong on Chinese-language prompts",
-      "descriptionZh": "",
+      "descriptionZh": "快手的开放权重文本转图像模型，擅长中文提示",
       "type": "模型",
       "url": "https://github.com/Kwai-Kolors/Kolors",
       "taxonomyPaths": [
@@ -119758,7 +119758,7 @@
       "sourceRank": 54,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "5731bfd0cece08802b21",
       "fields": [
         "模型平台"
@@ -119770,7 +119770,7 @@
     {
       "title": "Falcon Mamba 7B",
       "descriptionOriginal": "TII's open-weight model built on the state-space Mamba architecture",
-      "descriptionZh": "",
+      "descriptionZh": "TII 的基于状态空间 Mamba 架构的开放权重模型",
       "type": "模型",
       "url": "https://falconllm.tii.ae/",
       "taxonomyPaths": [
@@ -119791,7 +119791,7 @@
       "sourceRank": 55,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "a508feec5fd872db0caf",
       "fields": [
         "模型平台"
@@ -119803,7 +119803,7 @@
     {
       "title": "Doubao-Seed 1.6",
       "descriptionOriginal": "ByteDance's reasoning-tuned tier of its Doubao foundation model",
-      "descriptionZh": "",
+      "descriptionZh": "字节跳动的 Doubao 基础模型的推理调优版本",
       "type": "模型",
       "url": "https://www.volcengine.com/product/doubao",
       "taxonomyPaths": [
@@ -119824,7 +119824,7 @@
       "sourceRank": 56,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "de9540d33055abe0de79",
       "fields": [
         "模型平台"
@@ -119836,7 +119836,7 @@
     {
       "title": "NaturalSpeech 3",
       "descriptionOriginal": "Microsoft's factorized diffusion TTS model for zero-shot voice and style transfer",
-      "descriptionZh": "",
+      "descriptionZh": "微软的因子分解扩散TTS模型，用于零样本语音和风格转换",
       "type": "模型",
       "url": "https://speechresearch.github.io/naturalspeech3",
       "taxonomyPaths": [
@@ -119857,7 +119857,7 @@
       "sourceRank": 57,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "088a84de1308e2ad0341",
       "fields": [
         "模型平台"
@@ -119869,7 +119869,7 @@
     {
       "title": "Gemini 3.8 Flash Cyber",
       "descriptionOriginal": "Google's Gemini 3.8 model tuned for finding and patching security vulnerabilities",
-      "descriptionZh": "",
+      "descriptionZh": "Google 的 Gemini 3.8 模型，针对发现和修补安全漏洞进行了优化。",
       "type": "模型",
       "url": "https://deepmind.google/models/gemini/cyber",
       "taxonomyPaths": [
@@ -119890,7 +119890,7 @@
       "sourceRank": 58,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "19c721817a4b41a7f331",
       "fields": [
         "模型平台"
@@ -119902,7 +119902,7 @@
     {
       "title": "Mistral Embed",
       "descriptionOriginal": "Mistral's text embedding model for retrieval and clustering",
-      "descriptionZh": "",
+      "descriptionZh": "Mistral 的文本嵌入模型，用于检索和聚类",
       "type": "模型",
       "url": "https://mistral.ai/news/embeddings",
       "taxonomyPaths": [
@@ -119923,7 +119923,7 @@
       "sourceRank": 59,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "0371debb59e2ff92bb5b",
       "fields": [
         "模型平台"
@@ -119935,7 +119935,7 @@
     {
       "title": "Leonardo Diffusion XL",
       "descriptionOriginal": "Leonardo's earlier fine-tuned Stable Diffusion XL base model",
-      "descriptionZh": "",
+      "descriptionZh": "Leonardo 早期对 Stable Diffusion XL 基础模型进行微调所得的模型。",
       "type": "模型",
       "url": "https://leonardo.ai/models",
       "taxonomyPaths": [
@@ -119956,7 +119956,7 @@
       "sourceRank": 60,
       "fetchedAt": "2026-12-12T23:43:14Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "292e94db7e84124c2f42",
       "fields": [
         "模型平台"
@@ -121783,7 +121783,7 @@
     {
       "title": "ShaikhWarsi/free-ai-tools",
       "descriptionOriginal": "Curated list of free and low cost AI tools, LLM APIs, IDEs, agents, and infrastructure for building real AI apps",
-      "descriptionZh": "",
+      "descriptionZh": "精选免费及低成本 AI 工具、LLM API、IDE、智能体和基础设施的清单，可用于构建实际 AI 应用。",
       "type": "GitHub项目",
       "url": "https://github.com/ShaikhWarsi/free-ai-tools",
       "taxonomyPaths": [
@@ -121804,7 +121804,7 @@
       "sourceRank": 1,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "9218db7c2301198f8cd5",
       "fields": [
         "编程开发"
@@ -121816,7 +121816,7 @@
     {
       "title": "best-of-ai/ai-directories",
       "descriptionOriginal": "An awesome list of best top AI directories to submit your ai tools",
-      "descriptionZh": "",
+      "descriptionZh": "收录适合提交 AI 工具的优质目录清单。",
       "type": "GitHub项目",
       "url": "https://github.com/best-of-ai/ai-directories",
       "taxonomyPaths": [
@@ -121837,7 +121837,7 @@
       "sourceRank": 2,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "c7c5aeffb14bfb2b48d0",
       "fields": [
         "编程开发"
@@ -121849,7 +121849,7 @@
     {
       "title": "best-of-ai/best-of-ai",
       "descriptionOriginal": "A curated list of best ai tools",
-      "descriptionZh": "",
+      "descriptionZh": "精选的AI工具列表",
       "type": "GitHub项目",
       "url": "https://github.com/best-of-ai/best-of-ai",
       "taxonomyPaths": [
@@ -121870,7 +121870,7 @@
       "sourceRank": 3,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "7dc1e292ac2882c0aa10",
       "fields": [
         "编程开发"
@@ -121882,7 +121882,7 @@
     {
       "title": "cporter202/ai-agent-tools",
       "descriptionOriginal": "A curated collection of AI tools, utilities, and resources for developers and creators",
-      "descriptionZh": "",
+      "descriptionZh": "精选的AI工具、实用程序和资源集合，供开发者和创作者使用。",
       "type": "GitHub项目",
       "url": "https://github.com/cporter202/ai-agent-tools",
       "taxonomyPaths": [
@@ -121903,7 +121903,7 @@
       "sourceRank": 4,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "593784e212131a136805",
       "fields": [
         "编程开发"
@@ -121915,7 +121915,7 @@
     {
       "title": "DiscovAI/DiscovAI-search",
       "descriptionOriginal": "🔍 DiscovAI-Search: An AI-powered search engine for AI tools and custom data. Built with Next.js, OpenAI, Supabase, and more. Features vector-based search, Redis caching, and LLM-powered responses.",
-      "descriptionZh": "",
+      "descriptionZh": "🔍 DiscovAI-Search：一个由 AI 驱动的搜索引擎，用于 AI 工具和自定义数据。基于 Next.js、OpenAI、Supabase 等构建。具有基于向量的搜索、Redis 缓存和 LLM 驱动的响应。",
       "type": "GitHub项目",
       "url": "https://github.com/DiscovAI/DiscovAI-search",
       "taxonomyPaths": [
@@ -121936,7 +121936,7 @@
       "sourceRank": 5,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "550eb8b353a887826fb0",
       "fields": [
         "编程开发"
@@ -121948,7 +121948,7 @@
     {
       "title": "balavenkatesh3322/awesome-AI-toolkit",
       "descriptionOriginal": "A curated, comprehensive collection of open-source AI tools, frameworks, datasets, courses, and seminal papers.",
-      "descriptionZh": "",
+      "descriptionZh": "一个精心整理的开源人工智能工具、框架、数据集、课程和经典论文的综合集合。",
       "type": "GitHub项目",
       "url": "https://github.com/balavenkatesh3322/awesome-AI-toolkit",
       "taxonomyPaths": [
@@ -121969,7 +121969,7 @@
       "sourceRank": 6,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "7bce89fffb2ce0119bf4",
       "fields": [
         "编程开发"
@@ -121981,7 +121981,7 @@
     {
       "title": "andresvourakis/ai-data-scientist-handbook",
       "descriptionOriginal": "This handbook curates a list of AI-native tools, workflows, and resources to help data scientists accelerate their careers in the age of AI.",
-      "descriptionZh": "",
+      "descriptionZh": "这本手册精选了人工智能原生工具、工作流和资源，帮助数据科学家在人工智能时代加速其职业生涯。",
       "type": "GitHub项目",
       "url": "https://github.com/andresvourakis/ai-data-scientist-handbook",
       "taxonomyPaths": [
@@ -122002,7 +122002,7 @@
       "sourceRank": 7,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "23714a283ac9dcebda2f",
       "fields": [
         "编程开发"
@@ -122014,7 +122014,7 @@
     {
       "title": "kittisora/top-ai-repos",
       "descriptionOriginal": "Discover, compare, and track open-source AI repositories ranked by activity, growth, quality, and production readiness. Updating daily.",
-      "descriptionZh": "",
+      "descriptionZh": "发现、比较和跟踪按活动、增长、质量和生产准备度排名的开源AI仓库。每日更新。",
       "type": "GitHub项目",
       "url": "https://github.com/kittisora/top-ai-repos",
       "taxonomyPaths": [
@@ -122035,7 +122035,7 @@
       "sourceRank": 8,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "1c64f5573ff39026bf3b",
       "fields": [
         "编程开发"
@@ -122047,7 +122047,7 @@
     {
       "title": "AI-Tools-Inc/awesome-ai-tools",
       "descriptionOriginal": "A curated list of awesome AI tools to automate your workflows and 10x your output.",
-      "descriptionZh": "",
+      "descriptionZh": "精选的 AI 工具清单，帮助自动化工作流程，并将产出提升至 10 倍。",
       "type": "GitHub项目",
       "url": "https://github.com/AI-Tools-Inc/awesome-ai-tools",
       "taxonomyPaths": [
@@ -122068,7 +122068,7 @@
       "sourceRank": 9,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "603f0190f5eb963c6f99",
       "fields": [
         "编程开发"
@@ -122080,7 +122080,7 @@
     {
       "title": "frangelbarrera/Artificial-Intelligence-Universe",
       "descriptionOriginal": "Curated directory of AI tools, agents, LLMs, MCP servers, and learning resources for developers, researchers, and builders.",
-      "descriptionZh": "",
+      "descriptionZh": "精选的 AI 工具、智能体、LLM、MCP 服务器和学习资源目录，面向开发者、研究人员和产品构建者。",
       "type": "GitHub项目",
       "url": "https://github.com/frangelbarrera/Artificial-Intelligence-Universe",
       "taxonomyPaths": [
@@ -122101,7 +122101,7 @@
       "sourceRank": 10,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "d50ff3a00069edf847c2",
       "fields": [
         "编程开发"
@@ -122113,7 +122113,7 @@
     {
       "title": "man0l/ai-directories",
       "descriptionOriginal": "Submit your AI tool or AI Agent in AI directories",
-      "descriptionZh": "",
+      "descriptionZh": "可将 AI 工具或 AI 智能体提交到 AI 目录。",
       "type": "GitHub项目",
       "url": "https://github.com/man0l/ai-directories",
       "taxonomyPaths": [
@@ -122134,7 +122134,7 @@
       "sourceRank": 11,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "e5742d300033baf83d3c",
       "fields": [
         "编程开发"
@@ -122146,7 +122146,7 @@
     {
       "title": "ArshdeepGrover/ai-tools-manager",
       "descriptionOriginal": "A curated collection of powerful AI tools, maintained by the community. This project welcomes contributions from developers worldwide to help build the most comprehensive AI tools directory.",
-      "descriptionZh": "",
+      "descriptionZh": "一个强大的AI工具集合，由社区维护。本项目欢迎全球开发者贡献，以帮助构建最全面的AI工具目录。",
       "type": "GitHub项目",
       "url": "https://github.com/ArshdeepGrover/ai-tools-manager",
       "taxonomyPaths": [
@@ -122167,7 +122167,7 @@
       "sourceRank": 12,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "f64813fff4d53e4b0e98",
       "fields": [
         "编程开发"
@@ -122179,7 +122179,7 @@
     {
       "title": "ToolkitlyAI/awesome-ai-tools",
       "descriptionOriginal": "A curated, ever-growing collection of AI tools for productivity, creativity, and innovation. Browse by category, discover what fits your workflow, and contribute your own finds via pull request. Explore more at Toolkitly.com.",
-      "descriptionZh": "",
+      "descriptionZh": "一个不断增长的人工智能工具集合，用于提高生产力、创造力和创新。按类别浏览，发现适合你工作流程的工具，并通过拉取请求贡献你自己的发现。更多内容请访问 Toolkitly.com。",
       "type": "GitHub项目",
       "url": "https://github.com/ToolkitlyAI/awesome-ai-tools",
       "taxonomyPaths": [
@@ -122200,7 +122200,7 @@
       "sourceRank": 13,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "3395f50ea8ce355422f2",
       "fields": [
         "编程开发"
@@ -122212,7 +122212,7 @@
     {
       "title": "mdruhulkuddus/awesome-free-ai-tools",
       "descriptionOriginal": "A curated list of genuinely free AI tools — real free tiers, open-source projects, and freemium plans that are actually usable. 290+ tools across 46+ categories.",
-      "descriptionZh": "",
+      "descriptionZh": "精选的真正免费AI工具列表——包括真正的免费套餐、开源项目和实际可用的 Freemium 计划。涵盖46+类别的290+工具。",
       "type": "GitHub项目",
       "url": "https://github.com/mdruhulkuddus/awesome-free-ai-tools",
       "taxonomyPaths": [
@@ -122233,7 +122233,7 @@
       "sourceRank": 14,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "4bba230837468af4d3e5",
       "fields": [
         "编程开发"
@@ -122245,7 +122245,7 @@
     {
       "title": "BARONFANTHE/seeaifirst",
       "descriptionOriginal": "The Opinionated AI Stack Guide — 66 tools, 13 categories, evidence-first",
-      "descriptionZh": "",
+      "descriptionZh": "《有明确取舍的 AI 技术栈指南》——66 个工具、13 个类别，以证据为先。",
       "type": "GitHub项目",
       "url": "https://github.com/BARONFANTHE/seeaifirst",
       "taxonomyPaths": [
@@ -122266,7 +122266,7 @@
       "sourceRank": 15,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "c422f451585c769f655b",
       "fields": [
         "编程开发"
@@ -122278,7 +122278,7 @@
     {
       "title": "aitoollist/awesome-ai-tool-list",
       "descriptionOriginal": "An awesome directory of AI tools. The list here is the data source for the searchable web directory @ https://www.aitoollist.org . Discover tools to supercharge your AI journey. Star this repo and join the AI revolution!",
-      "descriptionZh": "",
+      "descriptionZh": "一个超赞的AI工具目录。这里的数据是可搜索的Web目录@https://www.aitoollist.org的数据源。发现工具来加速你的AI之旅。给这个仓库点个星，加入AI革命！",
       "type": "GitHub项目",
       "url": "https://github.com/aitoollist/awesome-ai-tool-list",
       "taxonomyPaths": [
@@ -122299,7 +122299,7 @@
       "sourceRank": 16,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "076c355898893a68a78c",
       "fields": [
         "编程开发"
@@ -122311,7 +122311,7 @@
     {
       "title": "pranavp10/aidetective",
       "descriptionOriginal": "Search Top AI SaaS Products",
-      "descriptionZh": "",
+      "descriptionZh": "搜索顶级AI SaaS产品",
       "type": "GitHub项目",
       "url": "https://github.com/pranavp10/aidetective",
       "taxonomyPaths": [
@@ -122332,7 +122332,7 @@
       "sourceRank": 17,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "f877a5e394b3c0880b13",
       "fields": [
         "编程开发"
@@ -122344,7 +122344,7 @@
     {
       "title": "lumpinif/AI-App-Station",
       "descriptionOriginal": "Probably the last AI App Store you'll ever need (PAUSED ON ITERATING)",
-      "descriptionZh": "",
+      "descriptionZh": "可能是你永远需要的最后一个AI应用商店（迭代暂停）",
       "type": "GitHub项目",
       "url": "https://github.com/lumpinif/AI-App-Station",
       "taxonomyPaths": [
@@ -122365,7 +122365,7 @@
       "sourceRank": 18,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "ab5ec1861bec04c4554a",
       "fields": [
         "编程开发"
@@ -122377,7 +122377,7 @@
     {
       "title": "youraibot/AI-Toolkit",
       "descriptionOriginal": "Unlock the power of AIGC LLM large models and the latest AI tools. AI-Toolkit offers essential resources for AI applications, graphics, technology learning, and more. Elevate your AI projects with must-have libraries and frameworks. Stay ahead in AI development with this comprehensive toolkit.",
-      "descriptionZh": "",
+      "descriptionZh": "解锁AIGC大模型和最新AI工具的威力。AI-Toolkit提供AI应用、图形、技术学习等必需资源。用必备库和框架提升你的AI项目。用这个全面的工具包在AI开发中领先一步。",
       "type": "GitHub项目",
       "url": "https://github.com/youraibot/AI-Toolkit",
       "taxonomyPaths": [
@@ -122398,7 +122398,7 @@
       "sourceRank": 19,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "c8b70ce66cd2736afbd5",
       "fields": [
         "编程开发"
@@ -122410,7 +122410,7 @@
     {
       "title": "archestack/best-of-ai",
       "descriptionOriginal": "Open-source AI, ranked: apps, agents, models and the tools around them, each with strengths, weaknesses and a score from real GitHub signals. Re-checked twice a day.",
-      "descriptionZh": "",
+      "descriptionZh": "开源 AI 项目榜单，涵盖应用、智能体、模型及配套工具；列出各自优缺点，并依据真实 GitHub 信号评分。每天复查两次。",
       "type": "GitHub项目",
       "url": "https://github.com/archestack/best-of-ai",
       "taxonomyPaths": [
@@ -122431,7 +122431,7 @@
       "sourceRank": 20,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "195f3f9509b184c9d780",
       "fields": [
         "编程开发"
@@ -122443,7 +122443,7 @@
     {
       "title": "AI-Tool-List/AI-Photo-Editor",
       "descriptionOriginal": "AI Photo Editor Navigation - Top 50",
-      "descriptionZh": "",
+      "descriptionZh": "AI 照片编辑工具导航：前 50 款。",
       "type": "GitHub项目",
       "url": "https://github.com/AI-Tool-List/AI-Photo-Editor",
       "taxonomyPaths": [
@@ -122464,7 +122464,7 @@
       "sourceRank": 21,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "b2b41b038eede3728052",
       "fields": [
         "编程开发"
@@ -122476,7 +122476,7 @@
     {
       "title": "ExMapo/awesome-ai-mind-mapping-tools",
       "descriptionOriginal": "Curated list of the best AI mind mapping tools, AI note-taking apps, and knowledge visualization software for students, professionals, and creators.",
-      "descriptionZh": "",
+      "descriptionZh": "精选的AI思维导图工具、AI记笔记应用和知识可视化软件列表，适用于学生、专业人士和创作者。",
       "type": "GitHub项目",
       "url": "https://github.com/ExMapo/awesome-ai-mind-mapping-tools",
       "taxonomyPaths": [
@@ -122497,7 +122497,7 @@
       "sourceRank": 22,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "8d33092d0a8c18d7c733",
       "fields": [
         "编程开发"
@@ -122509,7 +122509,7 @@
     {
       "title": "tejasrsuthar/awesome-ai-tools",
       "descriptionOriginal": "AI Tools Knowledgebase",
-      "descriptionZh": "",
+      "descriptionZh": "AI 工具知识库",
       "type": "GitHub项目",
       "url": "https://github.com/tejasrsuthar/awesome-ai-tools",
       "taxonomyPaths": [
@@ -122530,7 +122530,7 @@
       "sourceRank": 23,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "e9caebab20fb14bd83c3",
       "fields": [
         "编程开发"
@@ -122542,7 +122542,7 @@
     {
       "title": "NileshArnaiya/Bibby-AI---Online-LateX-Writing-AI-Tool-",
       "descriptionOriginal": "Bibby is your LateX Research writing friend, Write research papers faster, do more research output.",
-      "descriptionZh": "",
+      "descriptionZh": "Bibby 是你的 LaTeX 研究写作伙伴，帮助你更快地撰写论文，产出更多研究成果。",
       "type": "GitHub项目",
       "url": "https://github.com/NileshArnaiya/Bibby-AI---Online-LateX-Writing-AI-Tool-",
       "taxonomyPaths": [
@@ -122563,7 +122563,7 @@
       "sourceRank": 24,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "8b22fdf672b1c698b5fd",
       "fields": [
         "编程开发"
@@ -122575,7 +122575,7 @@
     {
       "title": "tomrzv/AI-Directories",
       "descriptionOriginal": "A curated alphabetical list of AI tool directories, listing sites, and discovery platforms to help founders promote AI products and gain visibility.",
-      "descriptionZh": "",
+      "descriptionZh": "按字母顺序整理的 AI 工具目录、产品收录网站和发现平台清单，帮助创始人推广 AI 产品、提高曝光度。",
       "type": "GitHub项目",
       "url": "https://github.com/tomrzv/AI-Directories",
       "taxonomyPaths": [
@@ -122596,7 +122596,7 @@
       "sourceRank": 25,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "79b9c77162f17a21d2ab",
       "fields": [
         "编程开发"
@@ -122608,7 +122608,7 @@
     {
       "title": "coolchange-ai/toolso-ai-open",
       "descriptionOriginal": "🤖 Open-source AI Tools Directory - Discover the best AI tools | AI工具导航站开源版",
-      "descriptionZh": "",
+      "descriptionZh": "🤖 开源AI工具目录 - 发现最佳AI工具 | AI工具导航站开源版",
       "type": "GitHub项目",
       "url": "https://github.com/coolchange-ai/toolso-ai-open",
       "taxonomyPaths": [
@@ -122629,7 +122629,7 @@
       "sourceRank": 26,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "644ef0c666e843c5a627",
       "fields": [
         "编程开发"
@@ -122641,7 +122641,7 @@
     {
       "title": "habitoai/Awesome-MCP-Servers-directory",
       "descriptionOriginal": "A comprehensive collection of Model Context Protocol (MCP) servers categorized by functionality. This repository helps developers and AI enthusiasts discover and utilize the wide array of available MCP servers for various applications.",
-      "descriptionZh": "",
+      "descriptionZh": "一个按功能分类的 Model Context Protocol (MCP) 服务器综合集合。此仓库帮助开发者和 AI 热爱好者发现并利用各种 MCP 服务器，适用于各种应用。",
       "type": "GitHub项目",
       "url": "https://github.com/habitoai/Awesome-MCP-Servers-directory",
       "taxonomyPaths": [
@@ -122662,7 +122662,7 @@
       "sourceRank": 27,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "5fbc7a10501e86b03b58",
       "fields": [
         "编程开发"
@@ -122674,7 +122674,7 @@
     {
       "title": "stimQQ/awesome-ai-image-tools",
       "descriptionOriginal": "A curated list of 300+ AI-powered image tools for creators, designers, and developers.",
-      "descriptionZh": "",
+      "descriptionZh": "精选300+款AI驱动的图像工具，供创作者、设计师和开发者使用。",
       "type": "GitHub项目",
       "url": "https://github.com/stimQQ/awesome-ai-image-tools",
       "taxonomyPaths": [
@@ -122695,7 +122695,7 @@
       "sourceRank": 28,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "127b259a1995856a5d83",
       "fields": [
         "编程开发"
@@ -122707,7 +122707,7 @@
     {
       "title": "agenticstore/agentic-store-mcp",
       "descriptionOriginal": "AgenticStore: The secure toolkit for AI agents. Instantly equip Claude Desktop, Cursor, and Windsurf with 75+ MCP tools, persistent memory, and SearXNG search, all protected by a built-in PII prompt firewall to protect your data from being exposed to AI agents.",
-      "descriptionZh": "",
+      "descriptionZh": "AgenticStore：面向 AI 智能体的安全工具包。为 Claude Desktop、Cursor 和 Windsurf 提供 75+ 个 MCP 工具、持久记忆和 SearXNG 搜索；内置 PII 提示词防火墙，防止个人信息在提示词中泄露给 AI 智能体。",
       "type": "GitHub项目",
       "url": "https://github.com/agenticstore/agentic-store-mcp",
       "taxonomyPaths": [
@@ -122728,7 +122728,7 @@
       "sourceRank": 29,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "6d1214572aef67ad60c9",
       "fields": [
         "编程开发"
@@ -122740,7 +122740,7 @@
     {
       "title": "yusufszih/awesome-ai-tools",
       "descriptionOriginal": "🤖 Discover a curated collection of AI models, tools, and frameworks to enhance your projects and streamline development.",
-      "descriptionZh": "",
+      "descriptionZh": "🤖 发现一个精选的人工智能模型、工具和框架集合，以增强你的项目并加速开发。",
       "type": "GitHub项目",
       "url": "https://github.com/yusufszih/awesome-ai-tools",
       "taxonomyPaths": [
@@ -122761,7 +122761,7 @@
       "sourceRank": 30,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "12b00a41ffbeb880d7f5",
       "fields": [
         "编程开发"
@@ -122773,7 +122773,7 @@
     {
       "title": "thebesttoolsAI/awesome-ai-tools-curated",
       "descriptionOriginal": "A curated list of 70+ professional AI tools across 8 categories - Quality over Quantity",
-      "descriptionZh": "",
+      "descriptionZh": "精选70+专业AI工具，涵盖8大类别 - 以质量为先",
       "type": "GitHub项目",
       "url": "https://github.com/thebesttoolsAI/awesome-ai-tools-curated",
       "taxonomyPaths": [
@@ -122794,7 +122794,7 @@
       "sourceRank": 31,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "1510a808160181d69d8a",
       "fields": [
         "编程开发"
@@ -122806,7 +122806,7 @@
     {
       "title": "nishkohli96/awesome-apps-and-skills",
       "descriptionOriginal": "Curated apps, websites, web tools, libraries, Claude skills and MCP servers, grouped by what you want to do. Whether you are a developer, designer or in marketing, this repo will surely give you tools to enhance your knowledge & take your productivity to the next level. Most of the apps are completely free or are freemium.",
-      "descriptionZh": "",
+      "descriptionZh": "精选应用、网站、Web工具、库、Claude技能和MCP服务器，按您想做什么进行分类。无论您是开发者、设计师还是在营销，这个仓库都会为您提供工具，帮助您提升知识并提高生产力。大多数应用都是完全免费的，或者采用免费增值模式。",
       "type": "GitHub项目",
       "url": "https://github.com/nishkohli96/awesome-apps-and-skills",
       "taxonomyPaths": [
@@ -122827,7 +122827,7 @@
       "sourceRank": 32,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "13567e2ef133bc9f4b29",
       "fields": [
         "编程开发"
@@ -122839,7 +122839,7 @@
     {
       "title": "vinggle/ai-tools-directories-list",
       "descriptionOriginal": "Curated list of AI tools directories and platforms to discover and submit AI tools.",
-      "descriptionZh": "",
+      "descriptionZh": "精选的人工智能工具目录和平台列表，用于发现和提交人工智能工具。",
       "type": "GitHub项目",
       "url": "https://github.com/vinggle/ai-tools-directories-list",
       "taxonomyPaths": [
@@ -122860,7 +122860,7 @@
       "sourceRank": 33,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "860ddc7a2bc317f815f0",
       "fields": [
         "编程开发"
@@ -122872,7 +122872,7 @@
     {
       "title": "LichAmnesia/awesome-ai-tools-dataset",
       "descriptionOriginal": "This repository contains a collection of over 3,000 well-structured AI tools, which serves as the data source for the AI tools directory at https://aidevelopify.org/. Explore a comprehensive database of AI tools, categorized and curated for developers, researchers, and enthusiasts. Feel free to browse, utilize, and contribute!",
-      "descriptionZh": "",
+      "descriptionZh": "本仓库包含超过3,000个结构良好的AI工具，是AI工具目录https://aidevelopify.org/的数据来源。探索一个全面的AI工具数据库，按类别和精选供开发者、研究人员和爱好者使用。欢迎浏览、使用和贡献！",
       "type": "GitHub项目",
       "url": "https://github.com/LichAmnesia/awesome-ai-tools-dataset",
       "taxonomyPaths": [
@@ -122893,7 +122893,7 @@
       "sourceRank": 34,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "e04092dc371883223ece",
       "fields": [
         "编程开发"
@@ -122905,7 +122905,7 @@
     {
       "title": "Saeed-gondle/toolify-free-ai-tools-and-utilities",
       "descriptionOriginal": "312+ free online tools — AI writer, image editor, PDF converter, JSON formatter & more. No signup, no credit card. Visit toolify.studio",
-      "descriptionZh": "",
+      "descriptionZh": "312+ 免费在线工具 — AI 写作助手、图片编辑器、PDF 转换器、JSON 格式化器等。无需注册，无需信用卡。访问 toolify.studio",
       "type": "GitHub项目",
       "url": "https://github.com/Saeed-gondle/toolify-free-ai-tools-and-utilities",
       "taxonomyPaths": [
@@ -122926,7 +122926,7 @@
       "sourceRank": 35,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "55b6270b49f9dd482666",
       "fields": [
         "编程开发"
@@ -122938,7 +122938,7 @@
     {
       "title": "shoaibdigitallogix/awesome-saas-directories",
       "descriptionOriginal": "A curated list of directories worth submitting your SaaS or AI tool to, with domain rating, dofollow status, cost and review time. Verified monthly.",
-      "descriptionZh": "",
+      "descriptionZh": "值得提交 SaaS 或 AI 工具的目录清单，包含域名评级、dofollow 状态、费用和审核时间；每月核验。",
       "type": "GitHub项目",
       "url": "https://github.com/shoaibdigitallogix/awesome-saas-directories",
       "taxonomyPaths": [
@@ -122959,7 +122959,7 @@
       "sourceRank": 36,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "61551a1df12f1f896d59",
       "fields": [
         "编程开发"
@@ -122971,7 +122971,7 @@
     {
       "title": "videosdk-community/ai-app-directory",
       "descriptionOriginal": "A comprehensive AI Tool Directory for discovering the best, new, and free AI applications across various industries and tasks. Explore AI tools for writing, marketing, audio, video, and more.",
-      "descriptionZh": "",
+      "descriptionZh": "一个全面的人工智能工具目录，用于发现各个行业和任务中最佳、最新和免费的人工智能应用程序。探索用于写作、营销、音频、视频等的人工智能工具。",
       "type": "GitHub项目",
       "url": "https://github.com/videosdk-community/ai-app-directory",
       "taxonomyPaths": [
@@ -122992,7 +122992,7 @@
       "sourceRank": 37,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "9a5f3c5a2d724f54a774",
       "fields": [
         "编程开发"
@@ -123004,7 +123004,7 @@
     {
       "title": "firekinger/ai-nav-site",
       "descriptionOriginal": "AI Navigation Directory Explore The Best AI Websites & Tools",
-      "descriptionZh": "",
+      "descriptionZh": "AI 导航目录：探索最佳 AI 网站与工具",
       "type": "GitHub项目",
       "url": "https://github.com/firekinger/ai-nav-site",
       "taxonomyPaths": [
@@ -123025,7 +123025,7 @@
       "sourceRank": 38,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "0d2a37b048068c7e7256",
       "fields": [
         "编程开发"
@@ -123037,7 +123037,7 @@
     {
       "title": "shibley/aisotools-mcp-server",
       "descriptionOriginal": "MCP server for the AISOTools catalog — search, compare, and find alternatives across 3,000+ AI tools. Hosted Streamable HTTP, no install.",
-      "descriptionZh": "",
+      "descriptionZh": "AISOTools目录的MCP服务器——搜索、比较和查找3,000+ AI工具的替代品。托管的Streamable HTTP 接口，无需安装。",
       "type": "GitHub项目",
       "url": "https://github.com/shibley/aisotools-mcp-server",
       "taxonomyPaths": [
@@ -123058,7 +123058,7 @@
       "sourceRank": 39,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "2ae9e56b8cb55e9996e0",
       "fields": [
         "编程开发"
@@ -123070,7 +123070,7 @@
     {
       "title": "harisahmad59/best-saas-directories",
       "descriptionOriginal": "Discover the best SaaS directories, launch platforms, and Product Hunt alternatives for SaaS launches. Find top sites to submit, promote, and grow your SaaS product.",
-      "descriptionZh": "",
+      "descriptionZh": "发现最佳的 SaaS 目录、产品发布平台和 Product Hunt 替代品，寻找提交、推广和增长 SaaS 产品的顶级网站。",
       "type": "GitHub项目",
       "url": "https://github.com/harisahmad59/best-saas-directories",
       "taxonomyPaths": [
@@ -123091,7 +123091,7 @@
       "sourceRank": 40,
       "fetchedAt": "2026-12-12T23:43:13Z",
       "classificationBasis": "GitHub topic 标签",
-      "translationStatus": "待翻译",
+      "translationStatus": "人工校对",
       "id": "fab8b5c152e22bfffed3",
       "fields": [
         "编程开发"
@@ -123103,10 +123103,10 @@
   ],
   "totalItems": 3580,
   "translation": {
-    "done": 2885,
-    "chinese": 2797,
+    "done": 3005,
+    "chinese": 2917,
     "noDescription": 104,
-    "pending": 695,
+    "pending": 575,
     "total": 3580
   }
 }

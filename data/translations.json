@@ -786,5 +786,1085 @@
     "original": "🎥 Make videos programmatically with React",
     "reviewedAt": "2026-12-13",
     "reviewNote": "中英对照人工校对"
+  },
+  "a3c10ff3ddb562914cb03de81c813b49a53b3212112e0a1a0825e39cdb1cee5a": {
+    "original": "Curated list of free and low cost AI tools, LLM APIs, IDEs, agents, and infrastructure for building real AI apps",
+    "zh": "精选免费及低成本 AI 工具、LLM API、IDE、智能体和基础设施的清单，可用于构建实际 AI 应用。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:29:44.826768+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照；修正项已调整"
+  },
+  "e08f4c987287130377ec083937101d0f81ed7ff4305b05c3d626d305c49e11e8": {
+    "original": "An awesome list of best top AI directories to submit your ai tools",
+    "zh": "收录适合提交 AI 工具的优质目录清单。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:29:45.348676+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "二人中英对照复核"
+  },
+  "bed3ad8c5062ea84709dd5c813c04946688b32d8e76e4b702e149f5c42f754ad": {
+    "original": "A curated list of best ai tools",
+    "zh": "精选的AI工具列表",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:29:45.757882+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "5fcf281ae7d8e2a496d229aaf5ba72650cbb43bfb0c18b0e2f3c902c86ad5549": {
+    "original": "A curated collection of AI tools, utilities, and resources for developers and creators",
+    "zh": "精选的AI工具、实用程序和资源集合，供开发者和创作者使用。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:29:46.757635+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "277aa9081c84463163090fb3b03c98b3febbb669b66cb766486fee4932e95d28": {
+    "original": "🔍 DiscovAI-Search: An AI-powered search engine for AI tools and custom data. Built with Next.js, OpenAI, Supabase, and more. Features vector-based search, Redis caching, and LLM-powered responses.",
+    "zh": "🔍 DiscovAI-Search：一个由 AI 驱动的搜索引擎，用于 AI 工具和自定义数据。基于 Next.js、OpenAI、Supabase 等构建。具有基于向量的搜索、Redis 缓存和 LLM 驱动的响应。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:29:50.457641+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "3d97a0b319dd901c26e91a38b22b5e1f64b931181a50ca2da5e441cfff5582a7": {
+    "original": "A curated, comprehensive collection of open-source AI tools, frameworks, datasets, courses, and seminal papers.",
+    "zh": "一个精心整理的开源人工智能工具、框架、数据集、课程和经典论文的综合集合。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:29:51.743458+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "8f5c311876402b8ec8e59d21a1e1f78fc3ab8f3b98c91bf22c7caf673f50d953": {
+    "original": "This handbook curates a list of AI-native tools, workflows, and resources to help data scientists accelerate their careers in the age of AI.",
+    "zh": "这本手册精选了人工智能原生工具、工作流和资源，帮助数据科学家在人工智能时代加速其职业生涯。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:29:53.317440+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "71c158e863d5840ad17831127ab82c3b6400ae8d0be2c81f58459dc99c65186d": {
+    "original": "Discover, compare, and track open-source AI repositories ranked by activity, growth, quality, and production readiness. Updating daily.",
+    "zh": "发现、比较和跟踪按活动、增长、质量和生产准备度排名的开源AI仓库。每日更新。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:29:54.751044+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "3e011cd9924dac171751aed01ba981b3d8c15fcb08bee21692ec4993a2f1d463": {
+    "original": "A curated list of awesome AI tools to automate your workflows and 10x your output.",
+    "zh": "精选的 AI 工具清单，帮助自动化工作流程，并将产出提升至 10 倍。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:29:56.023093+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "二人中英对照复核"
+  },
+  "dccb5d268da6ee03b83a583f99bf59051fccab915a0f44e7285690a4b3b46a92": {
+    "original": "Curated directory of AI tools, agents, LLMs, MCP servers, and learning resources for developers, researchers, and builders.",
+    "zh": "精选的 AI 工具、智能体、LLM、MCP 服务器和学习资源目录，面向开发者、研究人员和产品构建者。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:29:57.634800+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照；修正项已调整"
+  },
+  "55ad02593778bc1d22ff5d75c4e43f5f7b173b9398f4487157a943cc0936d950": {
+    "original": "Submit your AI tool or AI Agent in AI directories",
+    "zh": "可将 AI 工具或 AI 智能体提交到 AI 目录。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:29:58.439555+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照；修正项已调整"
+  },
+  "401d3e57237bcfc45f7fe97ca4c9354aefc12f87ecf50348460bb79aeee69d4c": {
+    "original": "A curated collection of powerful AI tools, maintained by the community. This project welcomes contributions from developers worldwide to help build the most comprehensive AI tools directory.",
+    "zh": "一个强大的AI工具集合，由社区维护。本项目欢迎全球开发者贡献，以帮助构建最全面的AI工具目录。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:00.087379+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "819756fcb32c92a12e506435f00f0e584e011d677f16980398bf1f1e97b322a7": {
+    "original": "A curated, ever-growing collection of AI tools for productivity, creativity, and innovation. Browse by category, discover what fits your workflow, and contribute your own finds via pull request. Explore more at Toolkitly.com.",
+    "zh": "一个不断增长的人工智能工具集合，用于提高生产力、创造力和创新。按类别浏览，发现适合你工作流程的工具，并通过拉取请求贡献你自己的发现。更多内容请访问 Toolkitly.com。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:02.972147+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "6d707dcdc6277a4e93d744f2019c0b1e56d5348dfe3740da0e8843ea600065f9": {
+    "original": "A curated list of genuinely free AI tools — real free tiers, open-source projects, and freemium plans that are actually usable. 290+ tools across 46+ categories.",
+    "zh": "精选的真正免费AI工具列表——包括真正的免费套餐、开源项目和实际可用的 Freemium 计划。涵盖46+类别的290+工具。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:05.579530+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "0ee1109aaea67358a6e7d1081ed9e7f854bff006662447cdded102a4161a6da5": {
+    "original": "The Opinionated AI Stack Guide — 66 tools, 13 categories, evidence-first",
+    "zh": "《有明确取舍的 AI 技术栈指南》——66 个工具、13 个类别，以证据为先。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:07.217425+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "d03ce289d01cc3b11faafbfe3e634bac21fef0700e204f0e650889b52cf0e4fd": {
+    "original": "An awesome directory of AI tools. The list here is the data source for the searchable web directory @ https://www.aitoollist.org . Discover tools to supercharge your AI journey. Star this repo and join the AI revolution!",
+    "zh": "一个超赞的AI工具目录。这里的数据是可搜索的Web目录@https://www.aitoollist.org的数据源。发现工具来加速你的AI之旅。给这个仓库点个星，加入AI革命！",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:10.233207+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "f134a62afe7d4ed0d30ce5f72c2d107ac44e6d57ad88f310a82c625cd767571c": {
+    "original": "Search Top AI SaaS Products",
+    "zh": "搜索顶级AI SaaS产品",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:10.758073+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "d65edbd96ac62a0945eaf9d9f9c9b4065c133781ebd2ed982961d6ffdcc53e63": {
+    "original": "Probably the last AI App Store you'll ever need (PAUSED ON ITERATING)",
+    "zh": "可能是你永远需要的最后一个AI应用商店（迭代暂停）",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:11.697005+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "886379a6ea02d6d6b67bd138a9c61cf86e4023368daf0802e08763fe2350c017": {
+    "original": "Unlock the power of AIGC LLM large models and the latest AI tools. AI-Toolkit offers essential resources for AI applications, graphics, technology learning, and more. Elevate your AI projects with must-have libraries and frameworks. Stay ahead in AI development with this comprehensive toolkit.",
+    "zh": "解锁AIGC大模型和最新AI工具的威力。AI-Toolkit提供AI应用、图形、技术学习等必需资源。用必备库和框架提升你的AI项目。用这个全面的工具包在AI开发中领先一步。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:14.912932+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "cfe46a4403297dfd109a1402fdc0789a71082aa128d962752268eb50306755cd": {
+    "original": "Open-source AI, ranked: apps, agents, models and the tools around them, each with strengths, weaknesses and a score from real GitHub signals. Re-checked twice a day.",
+    "zh": "开源 AI 项目榜单，涵盖应用、智能体、模型及配套工具；列出各自优缺点，并依据真实 GitHub 信号评分。每天复查两次。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:17.043915+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照；修正项已调整"
+  },
+  "f4a641f69aa1212623b5a13a9b1af68cf1854eff131586194ebd14324d2f59f8": {
+    "original": "AI Photo Editor Navigation - Top 50",
+    "zh": "AI 照片编辑工具导航：前 50 款。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:17.796527+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照；修正项已调整"
+  },
+  "45ea609c3b0598845b85343e51b5cb6f9daa3198de72a43500f85084575d92d5": {
+    "original": "Curated list of the best AI mind mapping tools, AI note-taking apps, and knowledge visualization software for students, professionals, and creators.",
+    "zh": "精选的AI思维导图工具、AI记笔记应用和知识可视化软件列表，适用于学生、专业人士和创作者。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:19.506940+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "15031c256cecf1b41c4fcae58bc66d4c62b7bd6c0b767b3f8852d6ebbab5722e": {
+    "original": "AI Tools Knowledgebase",
+    "zh": "AI 工具知识库",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:19.993255+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "70bac9df4842041a40c68623d82bc03445530658f0b4dfc5aab22bb0a66d6288": {
+    "original": "Bibby is your LateX Research writing friend, Write research papers faster, do more research output.",
+    "zh": "Bibby 是你的 LaTeX 研究写作伙伴，帮助你更快地撰写论文，产出更多研究成果。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:21.538354+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "efeb3f59129ca8380664d82014ad787eced1b8bf22a33a81dfac052e88dcbd67": {
+    "original": "A curated alphabetical list of AI tool directories, listing sites, and discovery platforms to help founders promote AI products and gain visibility.",
+    "zh": "按字母顺序整理的 AI 工具目录、产品收录网站和发现平台清单，帮助创始人推广 AI 产品、提高曝光度。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:22.954255+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "二人中英对照复核"
+  },
+  "5f0a35545f97874446d268ef068fb552d0a72255ae2eb46f2a546f9b407ca4b0": {
+    "original": "🤖 Open-source AI Tools Directory - Discover the best AI tools | AI工具导航站开源版",
+    "zh": "🤖 开源AI工具目录 - 发现最佳AI工具 | AI工具导航站开源版",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:24.186173+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "3328b7e8f04f7f978e2f9f4d60e4ef79ba034c0df919d0ec2a96a017a44c163d": {
+    "original": "A comprehensive collection of Model Context Protocol (MCP) servers categorized by functionality. This repository helps developers and AI enthusiasts discover and utilize the wide array of available MCP servers for various applications.",
+    "zh": "一个按功能分类的 Model Context Protocol (MCP) 服务器综合集合。此仓库帮助开发者和 AI 热爱好者发现并利用各种 MCP 服务器，适用于各种应用。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:26.685139+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "e9d9b5e639c073701c870f747e2e15ab9901fbb88822bdd9825a20799cd98173": {
+    "original": "A curated list of 300+ AI-powered image tools for creators, designers, and developers.",
+    "zh": "精选300+款AI驱动的图像工具，供创作者、设计师和开发者使用。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:27.982666+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "c434945d64b085924fcc244a434e6a9963078a39b30dfbe2ccf0a0d1b3eac094": {
+    "original": "AgenticStore: The secure toolkit for AI agents. Instantly equip Claude Desktop, Cursor, and Windsurf with 75+ MCP tools, persistent memory, and SearXNG search, all protected by a built-in PII prompt firewall to protect your data from being exposed to AI agents.",
+    "zh": "AgenticStore：面向 AI 智能体的安全工具包。为 Claude Desktop、Cursor 和 Windsurf 提供 75+ 个 MCP 工具、持久记忆和 SearXNG 搜索；内置 PII 提示词防火墙，防止个人信息在提示词中泄露给 AI 智能体。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:31.762700+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "cf0c198dbd89eefda64467f5d6f9a86f0ad4ee4e9115e490aa126b7cb6ee8fe5": {
+    "original": "🤖 Discover a curated collection of AI models, tools, and frameworks to enhance your projects and streamline development.",
+    "zh": "🤖 发现一个精选的人工智能模型、工具和框架集合，以增强你的项目并加速开发。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:33.211082+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "fbbb3c6f5305cc14fb8c49bbc86efd03714161c61b30075a2ecf3ac73ca49e25": {
+    "original": "A curated list of 70+ professional AI tools across 8 categories - Quality over Quantity",
+    "zh": "精选70+专业AI工具，涵盖8大类别 - 以质量为先",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:34.387111+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "50974ff915fdc2511ed8e1971030efbb28cc7ba7cd9b73a7f099cabfcb1312a3": {
+    "original": "Curated apps, websites, web tools, libraries, Claude skills and MCP servers, grouped by what you want to do. Whether you are a developer, designer or in marketing, this repo will surely give you tools to enhance your knowledge & take your productivity to the next level. Most of the apps are completely free or are freemium.",
+    "zh": "精选应用、网站、Web工具、库、Claude技能和MCP服务器，按您想做什么进行分类。无论您是开发者、设计师还是在营销，这个仓库都会为您提供工具，帮助您提升知识并提高生产力。大多数应用都是完全免费的，或者采用免费增值模式。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:38.320559+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "7709f424cdc231475bea3f8f3988ec6f29787321e941301732f02d29e7c82296": {
+    "original": "Curated list of AI tools directories and platforms to discover and submit AI tools.",
+    "zh": "精选的人工智能工具目录和平台列表，用于发现和提交人工智能工具。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:39.430951+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "59083b5e80950656f20d57d32538d2867a82364a0e7df6b65a1fc7dd19308f18": {
+    "original": "312+ free online tools — AI writer, image editor, PDF converter, JSON formatter & more. No signup, no credit card. Visit toolify.studio",
+    "zh": "312+ 免费在线工具 — AI 写作助手、图片编辑器、PDF 转换器、JSON 格式化器等。无需注册，无需信用卡。访问 toolify.studio",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:48.870843+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "edb25d9952ff7c25ddf0a34cddba2ac0a26d04eb3e6376450a2689f1976112a0": {
+    "original": "A curated list of directories worth submitting your SaaS or AI tool to, with domain rating, dofollow status, cost and review time. Verified monthly.",
+    "zh": "值得提交 SaaS 或 AI 工具的目录清单，包含域名评级、dofollow 状态、费用和审核时间；每月核验。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:50.886215+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照；修正项已调整"
+  },
+  "f69465210a2f7e4907c46e550b5bd4b05f54e263e7595896a1801aea83a94e29": {
+    "original": "A comprehensive AI Tool Directory for discovering the best, new, and free AI applications across various industries and tasks. Explore AI tools for writing, marketing, audio, video, and more.",
+    "zh": "一个全面的人工智能工具目录，用于发现各个行业和任务中最佳、最新和免费的人工智能应用程序。探索用于写作、营销、音频、视频等的人工智能工具。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:53.265957+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "0a5c944e5816605a40f273da3a793d6a74c1fe89be08985f3052262f5811c915": {
+    "original": "AI Navigation Directory Explore The Best AI Websites & Tools",
+    "zh": "AI 导航目录：探索最佳 AI 网站与工具",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:54.237744+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "62c4b15c0a84a8008f848c1f8ee06e23e33587868a3fb47bfaeb92a58096f34a": {
+    "original": "MCP server for the AISOTools catalog — search, compare, and find alternatives across 3,000+ AI tools. Hosted Streamable HTTP, no install.",
+    "zh": "AISOTools目录的MCP服务器——搜索、比较和查找3,000+ AI工具的替代品。托管的Streamable HTTP 接口，无需安装。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:56.453732+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "928376dd3af72d115f082ea5951b02cd7bf4d051d51025ac952d32b4624d6141": {
+    "original": "Discover the best SaaS directories, launch platforms, and Product Hunt alternatives for SaaS launches. Find top sites to submit, promote, and grow your SaaS product.",
+    "zh": "发现最佳的 SaaS 目录、产品发布平台和 Product Hunt 替代品，寻找提交、推广和增长 SaaS 产品的顶级网站。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:58.935883+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "8d4a12be02e91b69ce9782356c6a896c006feb55da143cf9048efebf41dd5bb9": {
+    "original": "Microsoft AI's first speech-to-speech model for enterprise voice agents",
+    "zh": "Microsoft AI 首款面向企业语音智能体的语音到语音模型。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:30:59.768400+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照；修正项已调整"
+  },
+  "927f1dee0190ec8ed1839690ef390790a8c6e996d0ef084b78b118b4ac6786a8": {
+    "original": "This repository contains a collection of over 3,000 well-structured AI tools, which serves as the data source for the AI tools directory at https://aidevelopify.org/. Explore a comprehensive database of AI tools, categorized and curated for developers, researchers, and enthusiasts. Feel free to browse, utilize, and contribute!",
+    "zh": "本仓库包含超过3,000个结构良好的AI工具，是AI工具目录https://aidevelopify.org/的数据来源。探索一个全面的AI工具数据库，按类别和精选供开发者、研究人员和爱好者使用。欢迎浏览、使用和贡献！",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:31:46.642406+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "70e0813299b340d25edb003ded9c70fb0596ccb657e0296f861d15d6fce2cadb": {
+    "original": "Salesforce's open-weight encoder-decoder code model family",
+    "zh": "Salesforce 的开放权重编码器-解码器代码模型家族",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:31:47.558444+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "2f31c67c2f8505dc3ae9421675414647a7089b138856ce7ba8079d19bcf4dec2": {
+    "original": "Snowflake's open-weight multilingual retrieval embedding model",
+    "zh": "Snowflake 的开放权重多语言检索嵌入模型",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:31:48.346419+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "2ae7530aa9b076941180be5bc5aba99efe1dba05b7d2b0b968cde9e1b2c8b54f": {
+    "original": "Recrafts 2026 design-focused image model with raster and true vector output",
+    "zh": "Recraft 的 2026 年设计导向图像模型，可输出栅格图像与真正的矢量图像。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:31:49.580616+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "b1f0c9cabd01c27209608a563622d0885be7986ff8de4f89fa3311d8aa4ce747": {
+    "original": "Canva Craft is a design-focused image model that plans the composition and returns editable outputs up to 2K",
+    "zh": "Canva Craft 是一个专注于设计的图像模型，用于规划构图并返回可编辑的输出，最高可达 2K。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:31:51.225840+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "0e796852be46dc6d530d9cf9794a5524f702063b2815c4a32d1a9f92b589c894": {
+    "original": "Baichuan's open-weight bilingual foundation model",
+    "zh": "Baichuan 的开放权重双语基础模型",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:31:51.923884+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "e29a3f88d8fc25c94b09f115af663f425faba901b59813279bc985cf7e9cd3b1": {
+    "original": "Adept's open-weight multimodal model built for digital-agent perception",
+    "zh": "Adept 面向数字智能体感知任务的开放权重多模态模型。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:31:52.893798+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照；修正项已调整"
+  },
+  "a538507983931ef97bc17587894914ed86f794299b3bf0216b1f60522e916344": {
+    "original": "iFlytek's top-tier Spark model with enhanced mathematical reasoning",
+    "zh": "iFlytek 的顶级 Spark 模型，增强数学推理能力",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:31:53.929107+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "9a626417ad8555f94783ebbf775db52060723b3cc4f162233cf260df4b7740c3": {
+    "original": "Meta's text-to-video model built on the Emu image generator",
+    "zh": "Meta基于Emu图像生成器构建的文本转视频模型",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:31:54.784170+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "7653b5b234c599962caae612adf852ec1c08129e773e7603a0c4888e83f0c5d5": {
+    "original": "ElevenLabs' speech-to-text model covering 102 languages",
+    "zh": "ElevenLabs 的语音转文字模型，支持 102 种语言。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:31:55.926156+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "d040da28a0db5708cfce6cbaf018f7804cbf47fd1d759eeb95cf5f72cd5f4108": {
+    "original": "Google's framework for generating realistic speech and audio continuations",
+    "zh": "谷歌用于生成逼真语音和音频延续的框架",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:31:56.667580+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "f16bd06860ff4781ced92ddbe69ba3f040d8eb77a88b0515ed15a21baba102ab": {
+    "original": "Replit's open-weight code-completion model",
+    "zh": "Replit 的开放权重代码补全模型",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:31:57.244285+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "8ed7cfae7f7f80beb1787263e32f9c579597cb2cb6e1a0b2b59f347319ee39af": {
+    "original": "Nomic AI's fully open, reproducible text embedding model",
+    "zh": "Nomic AI 完全开放、可复现的文本嵌入模型。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:31:58.192794+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照；修正项已调整"
+  },
+  "37d917afc12157adb4b10941ff66a64d55d493e5535e923ea6222d1ce90b978f": {
+    "original": "Zhipu's relay-diffusion text-to-image model",
+    "zh": "智谱采用接力扩散（Relay Diffusion）的文本生成图像模型。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:31:58.942987+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照；修正项已调整"
+  },
+  "3e84af569b04da39f33760c04bb872f020b6f83667ea2cc5190eae44be8173e5": {
+    "original": "Reka's efficient mid-tier multimodal model",
+    "zh": "Reka 高效的中档多模态模型。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:31:59.632437+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照；修正项已调整"
+  },
+  "6660d64697a08402259d357900d9726dbfba054ce35d83acd880ddc0718495e1": {
+    "original": "Pika H3 Flex is a post-trained version of MiniMax H3 for iterative video work",
+    "zh": "Pika H3 Flex 是 MiniMax H3 的后训练版本，适用于迭代视频工作。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:32:00.888996+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "46148dcd142e6bfc3f7f595d5159c57ef2b1b8a2480307c5178d2004daf932e7": {
+    "original": "NVIDIA's multilingual speech recognition and translation model",
+    "zh": "NVIDIA 的多语言语音识别和翻译模型",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:32:01.570005+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "72b709e43ffdf328977a69eeb0e34e79a177cfba82c3bb9566b5f8e26fdab5d1": {
+    "original": "IBM's open-weight code generation model family",
+    "zh": "IBM 开放权重代码生成模型家族",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:32:02.147305+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "3216bcc7fff83ef03df0194087104ee7513a7c8661a7d550293dcb9526754a57": {
+    "original": "Amazon's text embedding model for Bedrock retrieval workloads",
+    "zh": "亚马逊的文本嵌入模型，适用于Bedrock检索工作负载",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:32:02.993936+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "040b055f62fa2676bf96f5a94dae28d6f1f137f87cf0b60c3bf3183c43e9db38": {
+    "original": "OpenAI's original 2021 text-to-image model",
+    "zh": "OpenAI 原始的 2021 文本转图像模型",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:32:04.063688+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "afd6df21a3bb1bd283d5c871088ee18745e060fd0a2adb3337ba5b6b3c72f07b": {
+    "original": "Cerebras' fully open family of models trained on its wafer-scale chips",
+    "zh": "Cerebras 使用晶圆级芯片训练的完全开放模型家族。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:32:05.093739+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照；修正项已调整"
+  },
+  "bb5c10398d4a46413835e2d6f60e4af87677751eb4d7653f298f974bbef5a972": {
+    "original": "Amazon's low-cost multimodal Bedrock model tier",
+    "zh": "亚马逊的低成本多模态Bedrock模型层",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:32:05.798088+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "b74e78ef046c052d202aa26a95615d8415fcfdd4ad18eb1488ac1c6f4a841cc8": {
+    "original": "xAI's transitional model that added long-context reasoning ahead of Grok 2",
+    "zh": "xAI 在 Grok 2 之前推出的过渡模型，增加了长上下文推理能力。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:32:07.001454+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照；修正项已调整"
+  },
+  "48464f564e698685201e765ea1fd623dcf0ffe5888e86e620da90938954440c4": {
+    "original": "Runway's first video-to-video generation model",
+    "zh": "Runway 的首个视频到视频生成模型",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:32:07.633229+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "6edb7424c376f830e178df4e42d7d39c078e5e4d328b33876205f400dbdf00c8": {
+    "original": "Alibaba's open-weight zero-shot voice-cloning and text-to-speech model",
+    "zh": "阿里巴巴的开放权重零样本语音克隆和文本转语音模型",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:32:08.471758+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "48954317a0429905325b55dbc95e60410a5161ed77aae1a0382e0251364b2fa0": {
+    "original": "BigCode's small multilingual code model preceding StarCoder",
+    "zh": "BigCode 的小多语言代码模型，前于 StarCoder",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:32:09.310228+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "3b5c1fd70efbb3508d90802723f8c61f06b035fc73a5aff056dcbb8e3b5e7f16": {
+    "original": "BAAI's open-weight multilingual, multi-granularity embedding model",
+    "zh": "BAAI的开放权重多语言、多粒度嵌入模型",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:32:10.250810+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "b04c4955130c6d8c552657e5e3efce9c2d81beb379992d62a1cd8ed382329032": {
+    "original": "A pixel-space (non-latent) text-to-image model developed by the Stability-backed DeepFloyd lab",
+    "zh": "由 Stability AI 支持的 DeepFloyd 实验室开发的像素空间（非潜空间）文生图模型。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:32:11.712780+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "5456548295ee86a861c52c40756b93837a6e15f1853ea3410ec1de9b309b98e0": {
+    "original": "Anthropic's original fast, low-cost model tier",
+    "zh": "Anthropic 的原始快速、低成本模型层级",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:32:12.344720+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "dc72a7a714b1341c4b7d7fc36f9a06e48b14d8b0a6f95295de71951c753db280": {
+    "original": "The mid-tier of Google's first Gemini generation",
+    "zh": "Google 第一代 Gemini 模型的中档版本。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:32:12.873306+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "1c5b8ef689601868fe9c5c44d9e0879c212127aa448da8a11459c8863a38647d": {
+    "original": "Tencent's open-weight mixture-of-experts reasoning model",
+    "zh": "腾讯的开放权重专家混合推理模型",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:32:13.448825+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "4d660bc67be2fc1e941a0c554cb0e226e7c146786863a0ca8df7fb0e26a04d43": {
+    "original": "Runway's model that transfers an actor's facial performance onto a generated character",
+    "zh": "Runway 的模型，将演员的面部表演转移到生成的角色上。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:02.306768+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "d43a3ffebcdc034e8b6d66c1fab013577b6fcd22ac11090db20619438f9ba9c6": {
+    "original": "Moonshot AI's open-weight audio foundation model for understanding and generating speech",
+    "zh": "Moonshot AI 的开放权重音频基础模型，用于理解与生成语音",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:03.294060+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "7e64fb8f552b6472f99aea0688f209f5cba5848b205071b14878c68c319dcb45": {
+    "original": "01.AI's open-weight code-specialized model",
+    "zh": "01.AI 的开放权重代码专用模型。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:04.019971+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "1318790ef690621611d4bce8a4a066f68ccd9a2ce2f476860b28143e0df73344": {
+    "original": "LAION's open-weight retrained CLIP vision-language embedding model",
+    "zh": "LAION 的开放权重重新训练的 CLIP 视觉-语言嵌入模型",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:05.201944+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "272ed4134a43a26830f45806f9f42cc5701a30855cf1cbc7baf73cf45eb6ff97": {
+    "original": "Adobe's generative model for text-to-vector graphics inside Illustrator",
+    "zh": "Adobe 的文本到向量图形生成模型，集成在 Illustrator 中。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:06.322803+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "1fa05c7c4e6089ada9c455f97dd5e2f04c927bbdf285e401c708db2d1dc90be5": {
+    "original": "Cohere's smallest, fastest Command tier",
+    "zh": "Cohere 最小、速度最快的 Command 系列模型。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:07.115734+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "8feff93a6c6693330e3e891fc61d2d48457991cc49de715d6aa69d55ec020d17": {
+    "original": "Naver's multimodal extension of HyperCLOVA X for image understanding",
+    "zh": "Naver 的 HyperCLOVA X 的多模态扩展，用于图像理解",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:08.206816+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "3cbe80feab3a662129f7911cb2756b92f2a90410fc97ccba69eef3827a8708bd": {
+    "original": "EleutherAI's open model continually pretrained on math and science text",
+    "zh": "EleutherAI 的开放模型，持续在数学和科学文本上进行预训练。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:09.369286+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "fd7368e1b672dd439e3992c34846d71d2303d8cccda0164086bc7cd51619ec5f": {
+    "original": "Zhipu's open-weight text-to-video model family",
+    "zh": "智谱的开放权重文本转视频模型家族",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:10.101142+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "0b5b1bdf1ce3bcba0c3e9111805630906a5dd1fb69c3aa88dbb6f7b741d116b5": {
+    "original": "Microsoft released MAI-Voice-2.1 and a low-latency MAI-Voice-2.1-Flash on October 1, 2026, alongside MAI-Transcribe-2-Streaming, which transcribes live speech in 60 languages with partial results in just over 100 ms",
+    "zh": "微软于 2026 年 10 月 1 日发布 MAI-Voice-2.1 和低延迟的 MAI-Voice-2.1-Flash，并同时推出 MAI-Transcribe-2-Streaming；后者可实时转录 60 种语言的语音，并在略超过 100 毫秒后给出部分结果。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:14.698094+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照；修正项已调整"
+  },
+  "45ca23796325bcd0d208fa66f0b9e6275e0f1cbb9c7b6c3e3401175c9dd2ca51": {
+    "original": "Salesforce's open-weight code model built for infilling and multi-turn program synthesis",
+    "zh": "Salesforce 面向代码中间补全和多轮程序合成的开放权重代码模型。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:15.673442+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照；修正项已调整"
+  },
+  "79f032b7d59cdce9cf10b14c8cf42dfb87e49ad656960227deca3c989affbf0a": {
+    "original": "Tencent's open-weight diffusion transformer for Chinese and English text-to-image",
+    "zh": "腾讯的开放权重中文和英文文本转图像扩散变换器",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:16.730737+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "02a373e997d38e79239670b0082a665fe57b6bfd27061edc4e6347803834e4a9": {
+    "original": "Moonshot's open-weight vision-language model",
+    "zh": "Moonshot 的开放权重视觉语言模型",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:17.394963+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "508f072e915a85dec30e0d622f888ee94b8774780a253fa0687d3c34a6dac905": {
+    "original": "Faster, cheaper Seedance 1.0 Pro with multi-shot generation",
+    "zh": "更快、更便宜的 Seedance 1.0 Pro，支持多镜头生成。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:18.728806+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照；修正项已调整"
+  },
+  "9bb82396a7f73a3caabd402a098cff543315ea3c11c4a92d60f6d572255cb8d8": {
+    "original": "Google's early text-to-music generation model",
+    "zh": "Google 的早期文本转音乐生成模型",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:19.310431+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "5d1837f72213912daffd9932e8ce04277aadad999e6e439e2e6ecb32f1894bd6": {
+    "original": "Google's Gemini 3.5 model tuned for finding and fixing security vulnerabilities",
+    "zh": "谷歌的 Gemini 3.5 模型，针对发现和修复安全漏洞进行了优化。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:20.530016+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "90a70642660664b80e4bf2886b4bda2aa6b7fe4a1d7206dbe1814d396bd2766b": {
+    "original": "Jina AI's open-weight multilingual embedding model",
+    "zh": "Jina AI 的开放权重多语言嵌入模型",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:21.271855+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "aa213e153695e22cc8b10af31a0c0dccb258bfba6ce880101e2ef732e228275e": {
+    "original": "Kuaishou's open-weight text-to-image model, strong on Chinese-language prompts",
+    "zh": "快手的开放权重文本转图像模型，擅长中文提示",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:22.125280+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "cd052d9119a32d757bc2a30fb1faba2ce849db6d57a4984071e6daeabe7308ee": {
+    "original": "TII's open-weight model built on the state-space Mamba architecture",
+    "zh": "TII 的基于状态空间 Mamba 架构的开放权重模型",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:23.179840+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "115973f486adab52520df2c750bf9dd0261943556f6659bffcc7f3690ea1cb24": {
+    "original": "ByteDance's reasoning-tuned tier of its Doubao foundation model",
+    "zh": "字节跳动的 Doubao 基础模型的推理调优版本",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:24.301798+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "2eff854dd100d698de5628b20b6b3e898da01c69481d0af39d803144cc322d82": {
+    "original": "Microsoft's factorized diffusion TTS model for zero-shot voice and style transfer",
+    "zh": "微软的因子分解扩散TTS模型，用于零样本语音和风格转换",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:25.365090+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "513a4df6a958f3e18c40e001d6ea66a1fb11f75c5b5322841ff835dfe4f5db0d": {
+    "original": "Google's Gemini 3.8 model tuned for finding and patching security vulnerabilities",
+    "zh": "Google 的 Gemini 3.8 模型，针对发现和修补安全漏洞进行了优化。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:26.898803+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "3607cdf2146e317ea5516fd97c6faec73b0f75a3c638863384f90aa36ca1019e": {
+    "original": "Mistral's text embedding model for retrieval and clustering",
+    "zh": "Mistral 的文本嵌入模型，用于检索和聚类",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:27.853826+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "dac80f4e7c2d0dfc8408d263bae8317ae61f05ddb58a5837eef17a2da803c0f8": {
+    "original": "Leonardo's earlier fine-tuned Stable Diffusion XL base model",
+    "zh": "Leonardo 早期对 Stable Diffusion XL 基础模型进行微调所得的模型。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:28.807527+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照；修正项已调整"
+  },
+  "560909aa16d808e29f6b031eac469fc32edc8e16176e421a104c1b892ff8da36": {
+    "original": "CALL-E lets an AI assistant make phone calls for you. You approve the plan, it dials, gets through phone menus and hold, and returns a summary, a transcript and a confidence label.",
+    "zh": "CALL-E 可让 AI 助手代你拨打电话。你批准通话计划后，它会拨号、操作电话语音菜单并在等待接通时保持在线，最后返回摘要、通话文字记录和置信度标记。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:31.298735+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "中英逐条对照并经第二人独立审校；修正术语、专名或功能语义",
+    "reviewedAt": "2026-12-13"
+  },
+  "4cbea6f1528eb237a78dec8591286ae5a733ac7ab0aae7d855378cf937d75cb6": {
+    "original": "Find an AI Tools is a directory of AI tools that you can browse by category. Each listing links out to the tool's own site.",
+    "zh": "Find an AI Tools 是可按类别浏览的 AI 工具目录，每个条目都链接到相应工具自己的网站。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:33.005079+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "中英逐条对照并经第二人独立审校；修正术语、专名或功能语义",
+    "reviewedAt": "2026-12-13"
+  },
+  "deec4aeb5dcc7d8912b2c5fbe09e856ba7075e3e0d689ac5af78e5a3f9f746cf": {
+    "original": "Cleanfeed is a browser-based platform for recording remote audio. Radio producers, podcasters, and audio engineers use it to capture high-quality audio from guests anywhere, with an audio processing chain and noise gate.",
+    "zh": "Cleanfeed 是在浏览器中录制远程音频的平台。广播制作人、播客制作人和音频工程师可用它录下身处各地的嘉宾的高质量音频，并使用音频处理链和噪声门。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:35.622483+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "中英逐条对照并经第二人独立审校；修正术语、专名或功能语义",
+    "reviewedAt": "2026-12-13"
+  },
+  "d9cb72e1a1474d0bf5e6ab1bc6518f54b739bc3dbd1a6158d400284bfc6e93e6": {
+    "original": "ArborGold is software built for tree care and landscaping businesses. It handles estimates, scheduling, routing, invoicing, and customer records.",
+    "zh": "ArborGold 是面向树木养护和景观绿化企业的软件，可处理报价、排期、路线规划、开票和客户记录。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:37.489155+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "中英逐条对照并经第二人独立审校；修正术语、专名或功能语义",
+    "reviewedAt": "2026-12-13"
+  },
+  "93dedb753bd34bbea5c3a06ba787b8f9781667caec6da0d2ab175e724fa63ab2": {
+    "original": "AICode is a coding assistant aimed at large, complex legacy codebases instead of fresh projects. It focuses on understanding dependencies across many files so developers can navigate, refactor, and document old code.",
+    "zh": "AICode 是面向大型复杂旧代码库的编程助手。它侧重理解跨文件依赖，帮助开发者浏览、重构旧代码并编写文档。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:40.332387+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "逐条中英语义人工对照并修正功能术语",
+    "reviewedAt": "2026-12-13"
+  },
+  "9cbb42ee6b40c59bd598cb5be987956e9cdbf9c9a3c97d6a8b6089b99275c85c": {
+    "original": "Anomaly AI is a data analysis workspace for large spreadsheets and business datasets. Non-technical users ask questions in plain English and get charts, trend analysis, and anomaly detection, backed by SQL or Python.",
+    "zh": "Anomaly AI 是面向大型电子表格和商业数据集的数据分析工作台。非技术用户可用日常英语提问，获得由 SQL 或 Python 支撑的图表、趋势分析和异常检测结果。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:42.880927+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "中英逐条对照并经第二人独立审校；修正术语、专名或功能语义",
+    "reviewedAt": "2026-12-13"
+  },
+  "182561b3b350e5e9ff64ab6a70278273ede41bc77e7ad1ddf641436a242e450b": {
+    "original": "beacon.sh is an open-source memory layer for AI coding agents. It records what an agent learns while working in a codebase and feeds it back into later sessions, so the agent repeats fewer mistakes.",
+    "zh": "beacon.sh 是面向 AI 编程智能体的开源记忆层。它记录智能体在代码库中工作时学到的内容，并在后续会话中提供这些信息，帮助智能体减少重复犯错。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:45.727261+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "中英逐条对照并经第二人独立审校；修正术语、专名或功能语义",
+    "reviewedAt": "2026-12-13"
+  },
+  "2721c8b052e2f1ee029962a4fefbc1e4e445fe9363373d304daf2aa788bdf93a": {
+    "original": "Saparo turns a shopping task into a checkout plan. It compares stores and checks coupons, cashback portals, card rewards and gift card discounts, then shows the final price with shipping and tax before you pay.",
+    "zh": "Saparo 将购物任务转化为结账计划。它比较商店、检查优惠券、返现门户、信用卡奖励和礼品卡折扣，然后在支付前显示包括运费和税在内的最终价格。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:48.488285+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "逐条中英语义与专名人工对照",
+    "reviewedAt": "2026-12-13"
+  },
+  "c47fb2b0ab11a5f5b7aeee01a29491b5b13e33e7586c7d0573b04494b7118336": {
+    "original": "Calligraphr is a web tool that turns handwritten letters into a working font. Calligraphers and lettering artists use it to digitize their style.",
+    "zh": "Calligraphr 是将手写字母转换成可使用字体的网页工具。书法家和文字设计师可用它将自己的字体风格数字化。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:50.475053+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "中英逐条对照并经第二人独立审校；修正术语、专名或功能语义",
+    "reviewedAt": "2026-12-13"
+  },
+  "55d3a125ccf0e43e7f3abdeccb009c4e3bfdf5c4c8477c1729765ccbf09c1a5b": {
+    "original": "BestPhotoAI is an AI photo enhancement tool that upscales images, improves lighting, removes blemishes, and applies automatic retouching. Photographers, online sellers, and social media creators use it to polish photos quickly.",
+    "zh": "BestPhotoAI 是一款 AI 照片增强工具，可提高图像分辨率、改善光线、去除瑕疵并自动修图。摄影师、网店卖家和社交媒体创作者可用它快速润饰照片。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:52.912796+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "中英逐条对照并经第二人独立审校；修正术语、专名或功能语义",
+    "reviewedAt": "2026-12-13"
+  },
+  "d09352f7fe1cf73d3c512a53e37636d463c4945cca22ead6ccd575d670f6cf2b": {
+    "original": "YouArt brings many image and video models into one web and desktop app. A creative agent acts as designer, editor and director, and a canvas workflow builder chains models together.",
+    "zh": "YouArt 将许多图像和视频模型整合到一个网页和桌面应用程序中。一个创意智能体作为设计师、编辑和导演，而画布工作流构建器将模型串联起来。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:55.506489+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "逐条中英语义与专名人工对照",
+    "reviewedAt": "2026-12-13"
+  },
+  "05be3be4e22caf303ed91f78c116f7113766f044efdf3319bd2e5d998f1d4987": {
+    "original": "360Learning is a learning management system built around letting subject matter experts create and share courses with colleagues. It includes an AI assistant that drafts course content and supports collaborative authoring.",
+    "zh": "360Learning 是一套学习管理系统，让领域专家为同事创建和分享课程。它还提供 AI 助手来起草课程内容，并支持协作编写。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:33:57.888516+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "逐条中英语义人工对照并修正功能术语",
+    "reviewedAt": "2026-12-13"
+  },
+  "9cb334e142fdb8dce6e9b5c40e9da158f90184e97a9115c84840525e76ea0512": {
+    "original": "Letter is a coding agent for websites. You edit your live site visually and it ships the change as a pull request, and its agent finds problems and drafts SEO, GEO and landing pages with live previews.",
+    "zh": "Letter 是面向网站的编程智能体。你可以可视化地编辑线上网站，它会以 PR 提交改动；其智能体还能查找问题，并起草 SEO、GEO 相关内容和落地页，提供实时预览。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:34:01.088794+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "中英逐条对照并经第二人独立审校；修正术语、专名或功能语义",
+    "reviewedAt": "2026-12-13"
+  },
+  "3d79f7647094f330211fe4020fdc86d3c2311d81d0764b8f6b24d9101db2d3e6": {
+    "original": "Cedric is an AI meeting agent that joins calls on your behalf, presents your slides, and answers questions from the material you provide. It targets startups and teams that want to be in more places.",
+    "zh": "Cedric 是 AI 会议智能体，可代你加入会议、展示幻灯片，并根据你提供的材料回答问题，面向希望同时参与更多场合的初创企业和团队。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:34:03.738334+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "中英逐条对照并经第二人独立审校；修正术语、专名或功能语义",
+    "reviewedAt": "2026-12-13"
+  },
+  "09e04fb9089cf684b805f548eca9245b4127d2a0134c0f0b4521b29aab2cab40": {
+    "original": "Jammable is an AI platform for creating cover songs in cloned voices of artists and characters. Users pick a voice, upload an audio track, and receive a generated cover.",
+    "zh": "Jammable 是一个 AI 翻唱平台，可用艺人或角色的克隆声音制作翻唱。用户选择音色、上传音轨后获得生成的翻唱歌曲。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:34:37.835358+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "逐条中英语义人工对照并修正功能术语",
+    "reviewedAt": "2026-12-13"
+  },
+  "8f72a8d847429b6a0b8c66f5013af326328c91cd80bfcda661b7bdb499e9ec30": {
+    "original": "ClawsGO Science is an AI research agent with its own cloud lab, so it can run analyses and experiments instead of only summarizing papers. It is aimed at researchers who want hands-on computation.",
+    "zh": "ClawsGO Science 是一个拥有自己云端实验室的 AI 研究智能体，可以运行分析和实验，而不仅仅是总结论文。它旨在满足希望亲自动手进行计算的科研人员的需求。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:34:40.937200+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "逐条中英语义与专名人工对照",
+    "reviewedAt": "2026-12-13"
+  },
+  "6fba10eab68d4073113e88304cda371afeaeb1eca77ce70ebaf9237d4c019d4a": {
+    "original": "Circle is a community platform where creators and brands run discussions, events, courses, and messaging in one place. Built-in AI helps draft posts, summarize long threads, and answer member questions.",
+    "zh": "Circle 是一个社区平台，创作者和品牌可以在一个地方进行讨论、活动、课程和消息交流。内置的 AI 可以帮助撰写帖子、总结长篇讨论和回答成员问题。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:34:43.805314+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "逐条中英语义与专名人工对照",
+    "reviewedAt": "2026-12-13"
+  },
+  "1950c05238341256098e3d77980b1503fa107bc4460c3d7577eb6be3efd9fb09": {
+    "original": "Shot.video syncs a laptop and phones into one multi-camera recording and makes a first edit with AI camera cuts, screen zooms and B-roll suggestions. Phones join by QR code in the browser, with no app.",
+    "zh": "Shot.video 将笔记本电脑和手机同步为多机位录制系统，并利用 AI 镜头切换、画面缩放和补充镜头建议生成初剪。手机通过浏览器扫描二维码加入，无需安装应用。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:34:47.514056+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "91b1f7035cdd0174634811a5868a4cb24d320ea8ddf0eba43232e6bcfe459742": {
+    "original": "Animoto is a cloud-based video maker that turns photos, clips, and music into marketing and social videos. It offers templates, drag and drop editing, and automation so businesses can make videos without editing skills.",
+    "zh": "Animoto 是一个基于云的视频制作工具，可以将照片、剪辑和音乐转化为营销和社交视频。它提供模板、拖放编辑和自动化功能，使企业无需编辑技能即可制作视频。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:34:50.611628+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "逐条中英语义与专名人工对照",
+    "reviewedAt": "2026-12-13"
+  },
+  "b26e97f3165294ab6bdd16a61d04d40679d8108bdf86b16b4e667bc1625e26b7": {
+    "original": "AI Checker Humanizer scans text for passages that read as AI-written and rewrites only those sentences, keeping the meaning. It has four tones and shows detection scores before and after the edit.",
+    "zh": "AI Checker Humanizer 扫描文本中疑似 AI 写作的段落，仅改写相应句子并保留原意；提供四种语气，并显示修改前后的检测分数。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:34:53.749109+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "920b9fba15c06d3ce6c6b7e577e6334175212a47be3f2c1996326c2f2d3cb043": {
+    "original": "UnleashX lets you set up AI workers for defined roles. You pick a role, connect your CRM and other tools, set rules, and hand over work, mostly sales and support conversations that need follow-up.",
+    "zh": "UnleashX 让你按指定角色配置 AI 工作助手：选择角色、连接 CRM 等工具、设定规则，再交给它们处理工作，主要用于需要后续跟进的销售与客服对话。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:34:57.494068+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "逐条中英语义人工对照并修正功能术语",
+    "reviewedAt": "2026-12-13"
+  },
+  "df41f18a0e053da274e43caa98a225ba10c3d2164743399959ede90d7959fc25": {
+    "original": "Dolby.io provides cloud APIs for audio and video enhancement and real-time streaming. Media APIs offer noise reduction, loudness correction, dialogue enhancement, and music mastering, and Millicast supports low-latency streaming.",
+    "zh": "Dolby.io 提供音视频增强和实时流媒体云端 API。其媒体 API 支持降噪、响度校正、对白增强和音乐母带处理；Millicast 支持低延迟流媒体传输。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:35:01.151594+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义人工对照并修正功能术语"
+  },
+  "2bffb24f4e10856d75dd59bcb798d86bf27a800240b2f6069a2559bf1acb91c7": {
+    "original": "Floranext is software for florists. It combines point of sale, online ordering, delivery routes, and inventory.",
+    "zh": "Floranext 是面向花店的软件，整合收银（POS）、线上订购、配送路线规划和库存管理。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:35:03.457133+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "中英逐条对照并经第二人独立审校；修正术语、专名或功能语义",
+    "reviewedAt": "2026-12-13"
+  },
+  "935f61558f9f65e4004b1a7ec18745985f342977320dff9db9ea52c40adf153f": {
+    "original": "Aloud is a macOS app that records a developer's voice, screen, and live transcript while they talk through an app. It turns that rambling commentary into clear instructions for coding agents.",
+    "zh": "Aloud 是一款 macOS 应用：开发者讲解应用时，它同时录制语音、屏幕和实时转录，再把零散的口述想法整理成供编程智能体使用的清晰指令。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:35:06.790018+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "逐条中英语义与专名人工对照"
+  },
+  "9941c5b9ad91a8395f8946048774e6866df61922e4f4a71fcf3acd5647700625": {
+    "original": "Cleanlab is a data-centric AI platform that detects label errors, outliers, and data quality problems in training datasets. It helps teams curate better data, and offers tools to improve the reliability of language model responses.",
+    "zh": "Cleanlab 是一个以数据为中心的 AI 平台，用于检测训练数据中的标签错误、异常值和数据质量问题。它帮助团队整理更好的数据，并提供工具来提高语言模型响应的可靠性。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:37:50.644034+00:00",
+    "validation": "Chinese, numbers and URLs checked; human review pending",
+    "reviewNote": "逐条中英语义与专名人工对照",
+    "reviewedAt": "2026-12-13"
   }
 }
