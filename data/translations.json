@@ -1,0 +1,530 @@
+{
+  "123e541a1b6d4c06144e9e03384162a2c0cff80eb2877982c3131f4a59d5b58b": {
+    "zh": "Cursor 插件规范与官方插件。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-10-18T15:56:22Z",
+    "original": "Cursor plugin specification and official plugins",
+    "reviewedAt": "2026-10-19",
+    "reviewNote": "术语与语义人工校对"
+  },
+  "16bea497cd1c27512f1b9d4e0d2fb3eb17c66c9d7e58d7d538219e7bdcc55b2c": {
+    "zh": "CLI-Anything：让所有软件具备智能体原生能力。CLI-Hub：https://clianything.cc/",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-10-18T15:56:31Z",
+    "original": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+    "reviewedAt": "2026-10-19",
+    "reviewNote": "术语与语义人工校对"
+  },
+  "f5cb1ec90245f9d7d088726c0d4ffb162bb496f01e9736324d21fe83f8ab779b": {
+    "zh": "VoiceStudio 是开源、完全在本地运行的 ElevenLabs 替代品，支持以 646 种语言进行语音克隆、声音设计、视频配音、听写、转录和有声书制作。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-10-18T15:56:34Z",
+    "original": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+    "reviewedAt": "2026-10-19",
+    "reviewNote": "术语与语义人工校对"
+  },
+  "c2acab8414e0cd4d310185bc491d2d9a4728df72d9fba80bff586d4de508f97c": {
+    "zh": "编写 HTML，渲染视频；为智能体打造。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-10-18T15:58:45Z",
+    "original": "Write HTML. Render video. Built for agents.",
+    "reviewedAt": "2026-10-19",
+    "reviewNote": "术语与语义人工校对"
+  },
+  "e091e6c4017040c77f0750a8fc438dc17cea943150406b70c5e89376b17edfb3": {
+    "zh": "用于在工作中管理智能体的开源应用。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-10-18T15:58:46Z",
+    "original": "The open-source app everyone uses to manage agents at work",
+    "reviewedAt": "2026-10-19",
+    "reviewNote": "术语与语义人工校对"
+  },
+  "4bce776d471955537bce57ff8de60926fbbdbce4e2779d04a107a654b463a137": {
+    "zh": "一种用于多阶段安全审计的编程智能体技能，输出经过独立验证、机器可读的发现。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-10-18T15:58:48Z",
+    "original": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "reviewedAt": "2026-10-19",
+    "reviewNote": "术语与语义人工校对"
+  },
+  "83ca942fbb9f66012cdc8bc10f27ec18ca230e7cba058fafce2722bc66e9725a": {
+    "zh": "AI代理技能的安全扫描器。在安装Claude Code、Codex和MCP技能之前，检测漏洞、恶意模式、安全风险、提示注入、数据泄露和供应链风险。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-10-18T16:06:54Z",
+    "original": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them."
+  },
+  "28d3b5398b2eb11267a57fa50f2122ca330c5844a79471b0ba2d928f77ad2a67": {
+    "zh": "智能图表生成和数据分析技能。读取用户提供的数据文件（CSV/Excel/JSON），利用大语言模型辅助分析数据特征，自动推荐并生成交互式ECharts可视化图表。适用于用户要求分析数据、生成图表、创建可视化或处理表格数据文件时。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T22:59:36Z",
+    "original": "Intelligent chart generation and data analysis skill. Reads user-supplied data files (CSV/Excel/JSON), analyzes data characteristics with LLM assistance, auto-recommends and generates interactive ECharts visualizations. Use when the user asks to analyze data, generate charts, create visualizations, or work with tabular data files."
+  },
+  "f882874fd7acd444f22e0b63583f85dc905d7ca478955bb03783c22a5c48142a": {
+    "zh": "自我反思 + 自我批评 + 自我学习 + 自组织记忆。代理评估自己的工作，发现错误并永久改进。在以下情况下使用：（1）命令、工具、API 或操作失败；（2）用户纠正你或拒绝你的工作；（3）你意识到自己的知识过时或不正确；（4）你发现更好的方法；（5）用户明确安装或引用当前任务的技能。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T22:59:44Z",
+    "original": "Self-reflection + Self-criticism + Self-learning + Self-organizing memory. Agent evaluates its own work, catches mistakes, and improves permanently. Use when (1) a command, tool, API, or operation fails; (2) the user corrects you or rejects your work; (3) you realize your knowledge is outdated or incorrect; (4) you discover a better approach; (5) the user explicitly installs or references the skill for the current task."
+  },
+  "fc57e3d5c3f1d1bd3414d56077e7e6dc1d316d0c2d634dca53f0d0a02c284608": {
+    "zh": "AI代理的浏览器自动化命令行工具。当用户需要与网站交互时使用，包括导航页面、填写表单、点击按钮、截图、提取数据、测试Web应用或自动化任何浏览器任务。触发器包括“打开网站”、“填写表单”、“点击按钮”、“截图”、“从页面抓取数据”、“测试此Web应用”、“登录网站”、“自动化浏览器操作”或任何需要程序化Web交互的任务。也适用于探索性测试、内测、QA、漏洞猎捕或审查应用质量。还适用于自动化Electron桌面应用（如VS Code、Slack、Discord、Figma、Notion、Spotify）、检查Slack未读消息、发送Slack消息、搜索Slack对话、在Vercel Sandbox微虚拟机中运行浏览器自动化或使用AWS Bedrock AgentCore云浏览器。优先使用",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:00:03Z",
+    "original": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, testing web apps, or automating any browser task. Triggers include requests to \"open a website\", \"fill out a form\", \"click a button\", \"take a screenshot\", \"scrape data from a page\", \"test this web app\", \"login to a site\", \"automate browser actions\", or any task requiring programmatic web interaction. Also use for exploratory testing, dogfooding, QA, bug hunts, or reviewing app quality. Also use for automating Electron desktop apps (VS Code, Slack, Discord, Figma, Notion, Spotify), checking Slack unreads, sending Slack messages, searching Slack conversations, running browser automation in Vercel Sandbox microVMs, or using AWS Bedrock AgentCore cloud browsers. Prefer agent-browser over any built-in browser automation or web tools."
+  },
+  "fc56e2a9e4a3afb82fd9d2008738b504308039964df20dbf7fb39e4f05dc8001": {
+    "zh": "开源推理引擎，将模型分布在你的GPU、RAM和SSD上，使其在日常使用的Mac和PC上运行。适用于Apple Silicon、NVIDIA、AMD、Intel或仅CPU。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:00:08Z",
+    "original": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+  },
+  "bd1e5a88ba40323c79ccd91d438c7e7b8104b96380dd918afe15c960646796e0": {
+    "zh": "AI代理的浏览器自动化命令行工具。当用户需要与网站交互时使用，包括导航页面、填写表单、点击按钮、截图、提取数据、测试Web应用或自动化任何浏览器任务。触发器包括“打开一个网站”、“填写表单”、“点击按钮”、“截图”、“从页面抓取数据”、“测试此Web应用”、“登录到网站”、“自动化浏览器操作”或任何需要程序化Web交互的任务。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:00:19Z",
+    "original": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, testing web apps, or automating any browser task. Triggers include requests to \"open a website\", \"fill out a form\", \"click a button\", \"take a screenshot\", \"scrape data from a page\", \"test this web app\", \"login to a site\", \"automate browser actions\", or any task requiring programmatic web interaction."
+  },
+  "0be1c1f36e2db5d8b0624c0c8ba30d713ea56b306d800c47bcfba1650f085e5a": {
+    "zh": "针对 NVIDIA Blackwell 优化的本地推理引擎",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:00:20Z",
+    "original": "Local inference engine optimized for NVIDIA Blackwell"
+  },
+  "5cd3adf2d1f1fac04fc41672721ed5a6fe172721f2857e796e60c5c8b1e31dde": {
+    "zh": "学术写作工具包，双语CN/EN：带有AI风格自检和风格自然化的论文重写（扫描报告仅用于检测），确定性清理（模型残余、标点、填充短语），完整性护栏（数字、DOI、PMID、术语必须保持不变），以及由代理指导的修订，以使学术语言更加清晰和自然。适用于正式写作显得僵硬、模板化或机器风格的学者——尤其是非母语（ESL）作者。跳过：纯语法润色、全文翻译或与学术写作无关的重写——使用专用工具。包含AIGC披露合规检查（中国2025-09标签规则）和学术诚信护栏：此工具可提高自我审查的写作质量；它不会帮助伪造作者身份、隐瞒必要的AI披露或逃避诚信审查。100%本地，",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:00:41Z",
+    "original": "Academic writing style toolkit, bilingual CN/EN: paper rewriting with AI-flavor self-check and style naturalization (scan reports are detection only), deterministic cleanup (model artifacts, punctuation, filler phrases), integrity guardrails (numbers, DOIs, PMIDs, terminology must survive untouched), and agent-guided revision for clearer, more natural academic prose. Built for scholars whose formal writing reads stiff, templated or machine-flavored — especially non-native (ESL) authors. Skip when: pure grammar polish, full-text translation, or rewriting unrelated to academic writing — use a dedicated tool. Includes AIGC-disclosure compliance checks (China 2025-09 labeling rules) and academic-integrity guardrails: this tool improves writing quality for self-review; it does not help misrepresent authorship, conceal required AI disclosure, or defeat integrity review. 100% local, zero upload, Python stdlib only. Related: paper-polisher-pro (broad polishing), pubmed-verifier, cite-holmes, a"
+  },
+  "42fa9e6b1b5aec4fe2befca8616cfc24499f4f1ae1cab94cfbbda7d83a8bb1fc": {
+    "zh": "红队自主黑客代理",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:00:43Z",
+    "original": "Autonomous Hacking Agent for Red Team"
+  },
+  "b8eb1d4ce6c415d49cd0ef79b267e83876bb57474ec5c5b63e502eac0c8815c3": {
+    "zh": "去除文本中的人工智能写作痕迹。在编辑或审阅文本时使用，使其听起来更自然、更有人性化。检测并修复以下模式：过度象征、促销语言、浅显分析、模糊归因、过度使用破折号、三段论、AI词汇、负向并列和过度连词短语。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:00:55Z",
+    "original": "Remove signs of AI-generated writing from text. Use when editing or reviewing text to make it sound more natural and human-written. Detects and fixes patterns including: inflated symbolism, promotional language, superficial analyses, vague attributions, em dash overuse, rule of three, AI vocabulary words, negative parallelisms, and excessive conjunctive phrases."
+  },
+  "fad7369e959508f9671ec261cf960a772854b45898fb45f7fc2e7622781bbea5": {
+    "zh": "生成式 UI 的开放标准",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:00:56Z",
+    "original": "The Open Standard for Generative UI"
+  },
+  "c8084e0ac98d9a4ab82f3e20dae5d97f0ac2d9da1f17659f1af9a2300938e527": {
+    "zh": "一个完整的软件开发方法论和技能组合系统，源自 obra/superpowers。提供结构化、可重复的工作流程：头脑风暴、设计、规划、TDD、子代理驱动开发、代码审查、完成分支。适用于编码、构建项目、重构、修复 bug 或任何编程任务。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:01:07Z",
+    "original": "A complete software development methodology and skill composition system, ported from obra/superpowers. Provides structured, repeatable workflow: brainstorming, design, planning, TDD, subagent-driven dev, code review, finishing branch. Use for coding, building projects, refactoring, bug fixing, or any programming tasks."
+  },
+  "2a4570fbcee7d1a72be566064d03a6c3a382be2f0f01e5dc9c55f5ed3d539faf": {
+    "zh": "在任何消费级硬件上运行大AI模型：一键安装适用于Windows / Linux / Mac。Strata推理引擎支持所有Intel、AMD、Nvidia和Apple硬件。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:01:13Z",
+    "original": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+  },
+  "7b101f0dafc1b945f0ec17c4d0afa09f9c1433ae1066d11b876cac9cabd03786": {
+    "zh": "使用此技能为用户提供高质量的生产级前端界面。当用户请求构建网页组件、页面、构件、海报或应用程序（例如网站、落地页、仪表板、React 组件、HTML/CSS 布局，或对任何 Web UI 进行样式化和美化）时，生成具有创意和 polished 的代码和 UI 设计，避免使用通用的 AI 风格。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:01:24Z",
+    "original": "Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, artifacts, posters, or applications (examples include websites, landing pages, dashboards, React components, HTML/CSS layouts, or when styling/beautifying any web UI). Generates creative, polished code and UI design that avoids generic AI aesthetics."
+  },
+  "5b3aac76dc07aa749fbeb1eb95c3496aa058d80311f90246acddc4dc77c2b023": {
+    "zh": "Infisical 是一个开源平台，用于保护秘密、证书、访问权限和 AI 代理。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:01:27Z",
+    "original": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+  },
+  "1c6a044d5361aed61c9f632b1495c4ecd71bad26fdbd68660230c1a603258220": {
+    "zh": "使用 `gh` CLI 与 GitHub 进行交互。使用 `gh issue`、`gh pr`、`gh run` 和 `gh api` 来处理问题、拉取请求、CI 运行和高级查询。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:01:32Z",
+    "original": "Interact with GitHub using the `gh` CLI. Use `gh issue`, `gh pr`, `gh run`, and `gh api` for issues, PRs, CI runs, and advanced queries."
+  },
+  "ccd9622403c8c2c731a672f44954bede991f6846ba5487c978ce82fed749482a": {
+    "zh": "Orca 让你使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）运行一整套机器人。适用于桌面、移动设备和远程运行时。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:01:37Z",
+    "original": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+  },
+  "a010abad8ee0e69eb6c12bcbac1e96a67a3d99249a41399777e08df6c5f9e676": {
+    "zh": "使用 gh CLI 与 GitHub 进行交互。使用 gh issue, gh pr,",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:01:38Z",
+    "original": "Interact with GitHub using the gh CLI. Use gh issue, gh pr,"
+  },
+  "5d44a9b4640823b5f5ff8beb72369d658325a0342f8fede6b2e8bc707f831443": {
+    "zh": "捕获学习、错误和更正以实现持续改进。使用场景：（1）命令或操作意外失败，（2）用户纠正 Claude（“不对，那错了...”、“实际上...”），（3）用户请求不存在的功能，（4）外部 API 或工具失败，（5）Claude 发现其知识过时或不正确，（6）发现重复任务的更好方法。在主要任务前也应审查学习内容。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:02:00Z",
+    "original": "Captures learnings, errors, and corrections to enable continuous improvement. Use when: (1) A command or operation fails unexpectedly, (2) User corrects Claude ('No, that's wrong...', 'Actually...'), (3) User requests a capability that doesn't exist, (4) An external API or tool fails, (5) Claude realizes its knowledge is outdated or incorrect, (6) A better approach is discovered for a recurring task. Also review learnings before major tasks."
+  },
+  "b52fae7006517bd75f768d3f56fcea7a22fb81a9316b672dff16a6899f0074ac": {
+    "zh": "API 密钥以获取更高的速率限制。匿名访问可用，但速率限制较低。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:02:05Z",
+    "original": "API key for higher rate limits. Anonymous access available with lower rate limits."
+  },
+  "423dd8c7b76191df20b1b2bcb8d2569d6ffc6661b418dd449bf5b29f77670cb5": {
+    "zh": "跨格式解析、搜索和分析应用程序日志。适用于从日志文件调试、设置结构化日志、分析错误模式、跨服务关联事件、解析堆栈跟踪或实时监控日志输出。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:02:12Z",
+    "original": "Parse, search, and analyze application logs across formats. Use when debugging from log files, setting up structured logging, analyzing error patterns, correlating events across services, parsing stack traces, or monitoring log output in real time."
+  },
+  "0afe485bf07c1ca787af5655bd9271a6e76b96d7bbc1ab7487a7f109a3127609": {
+    "zh": "AI代理的安全性优先技能审核。在从ClawdHub、GitHub或其他来源安装任何技能之前使用。检查红旗、权限范围和可疑模式。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:02:15Z",
+    "original": "Security-first skill vetting for AI agents. Use before installing any skill from ClawdHub, GitHub, or other sources. Checks for red flags, permission scope, and suspicious patterns."
+  },
+  "763788bb2d92f6b2e2c5ed0e3aa1e6627085b3b055331452d0a282f50dbacb31": {
+    "zh": "获取当前天气和预报（无需 API 密钥）。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:03:16Z",
+    "original": "Get current weather and forecasts (no API key required)."
+  },
+  "7e1ae4ce9f7e27c0cf14ccb67f9350966c426a0feaea3682721d54dd6f4f01f4": {
+    "zh": "开源预测市场交易平台，支持 Polymarket 和 Kalshi。编写完整的 Python 策略和数据源，回测后进行纸面或实盘交易。内置 25+ 策略，复制交易，AI 评分，实时仪表盘。一键设置。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:03:25Z",
+    "original": "Open-source prediction market trading platform for Polymarket & Kalshi. Write full Python strategies & data sources, backtest them, then paper or live trade. 25+ built-in strategies, copy trading, AI scoring, real-time dashboard. One-click setup."
+  },
+  "5536496fd9ce7ed2d5ce7b9d1a4e1acb6aeaaad94619f4835dc210657b7fd798": {
+    "zh": "24/7 运行在云 VM 上的混合云本地 AI 员工，监控 Gmail/WhatsApp，撰写回复，并通过 git 同步的 Obsidian 保险库排队审批。电子邮件、社交媒体和 Odoo ERP 的人工干预安全网。铂金级。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:03:38Z",
+    "original": "Hybrid cloud-local AI Employee that runs 24/7 on a cloud VM, monitors Gmail/WhatsApp, drafts responses, and queues approvals via git-synced Obsidian vault. Human-in-the-loop safety gates for email, social media, and Odoo ERP. Platinum tier."
+  },
+  "1c72512a9ca8c5f681609a0d81ad81c991ddff0460c9ebbbe739ae3fc397a651": {
+    "zh": "Substack 技能",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:03:49Z",
+    "original": "Substack skill"
+  },
+  "aaa6e53c1656ca2c9e04672c7d4612f5f49f5cbc23a36beeba97bf74bf4c4426": {
+    "zh": "🤖 探索深度学习架构，如ANN、CNN、RNN和LSTM，以增强你对机器学习和神经网络的理解。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:03:57Z",
+    "original": "🤖 Explore deep learning architectures like ANN, CNN, RNN, and LSTM to enhance your understanding of machine learning and neural networks."
+  },
+  "25c39c45ab04b74243a751a865331a4fd1481a72d24f916923a11aaec3cd7074": {
+    "zh": "🚀 探索梯度提升技术及低违约建模，增强金融数据分析策略，应对极端类别不平衡问题。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:04:03Z",
+    "original": "🚀 Explore Gradient Boosting techniques and low-default modeling for financial data science, enhancing strategies for tackling extreme class imbalance."
+  },
+  "6c434a85ce05c087be7a84b0f6b07ec93646b20c8bbb9aaf70c011c95ac6984f": {
+    "zh": "将你的 PDF 文档转换为可操作的见解，使用基于 RAG 的问答应用，实现高效且准确的响应。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:04:09Z",
+    "original": "📄 Transform your PDF documents into actionable insights with this RAG-based Question-Answering App for efficient and accurate responses."
+  },
+  "47b6e6163bba6b2c5a9e404745019a0e08506392ba73d63bf581ffd9a305eb0c": {
+    "zh": "使用人工智能驱动的洞察、异常检测和自动化事件响应来监控云环境，以提高运营效率。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:04:17Z",
+    "original": "🔍 Monitor cloud environments with AI-driven insights, anomaly detection, and automated incident responses for better operational efficiency."
+  },
+  "70116a57f6aca5587d08a5629609127edc948eef60b65dbb6e1be20fb7f238f9": {
+    "zh": "🤖 通过 Fundación Esplai 的课程中的实际练习和资源，探索 AI 和 Python 概念，提升编程和机器学习技能。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:04:20Z",
+    "original": "🤖 Explore AI and Python concepts through practical exercises and resources from Fundación Esplai's course, enhancing your skills in programming and machine learning."
+  },
+  "71d5c59546b3df1cd551184ca122409aa049215190cc4675628d3a9aab39f010": {
+    "zh": "🏄‍♂️ 个性化个人 README README 可以根据你的用户名进行模板化。通过多个动作自动生成个人信息。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:04:25Z",
+    "original": "🏄‍♂️ Personalized personal README README can be templated TO your own username. Automatic generation of personal information using multiple actions."
+  },
+  "bcae0919ab3a6bb7c2fb9611564d0e5b75c3b6390526443611f9ca53aebdb8f3": {
+    "zh": "FrootAI -- 从根到果实。开放的胶水绑定基础设施、平台和应用团队与GenAI生态系统。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:04:29Z",
+    "original": "FrootAI -- From the Roots to the Fruits. The open glue binding Infrastructure, Platform & Application teams with the GenAI ecosystem."
+  },
+  "38f834ae1816da7aea2359d668ec95db1e49f7a03b5947780c3768261b0cb8bf": {
+    "zh": "通过 Telegram 使用 OpenClaw 和 SQLite 实现 Twitter 精简书签摘要",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:04:49Z",
+    "original": "Skeleton template: X/Twitter bookmark digest via Telegram using OpenClaw + SQLite"
+  },
+  "30a5357e37372b8491c5422007666aa3aed6cbc2075786c49c82cfce4845e6f1": {
+    "zh": "使用 VGGT 加速 3D 重建，适用于 Apple Silicon 的 Metal Performance Shaders，提供快速且高效的处理。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:05:21Z",
+    "original": "🍎 Accelerate 3D reconstructions from images using VGGT, optimized for Apple Silicon with Metal Performance Shaders for fast and efficient processing."
+  },
+  "a4e7f9942dce35d5227be57fd63f7c99a33c3295bf76a8d9665a21b237b4fc79": {
+    "zh": "开源是社交的。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:05:39Z",
+    "original": "open source is social"
+  },
+  "332d6308ad184809aa975ff153aa076b31edc8b23b9c979a0b6997dbe86a6b6b": {
+    "zh": "用于管理我的家庭实验室的工具",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:05:56Z",
+    "original": "Tools used for managing my homelab"
+  },
+  "8ffde14e4f0a97d59aae69cf7b0f7f73afb3dabfba1ef907fcedee2f247e2e77": {
+    "zh": "一个使用 Laravel 的 CRUD Web 应用程序，演示了基本的数据库操作（创建、读取、更新、删除），使用 Laravel 的 MVC 架构和 SQLite 数据库。该项目旨在作为构建动态 Web 应用程序的学习示例。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:06:19Z",
+    "original": "A Laravel CRUD web application that demonstrates basic database operations (Create, Read, Update, Delete) using Laravel's MVC architecture and an SQLite database. This project is designed as a learning example for building dynamic web applications."
+  },
+  "6418c0eb953a36fc02a431be9b1300b37273ec21a6bc8d56b5813974f8f4acfe": {
+    "zh": "从头重新想象教育 开源项目，旨在构建以AI为基础的学习，围绕每个孩子展开——而不是反过来。自适应课程、纵向AI陪伴和全球范围内的预测公平性。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:06:43Z",
+    "original": "Reimagining education from the ground up An open initiative to build AI-powered learning that grows around each child — not the other way around. Emergent curriculum, longitudinal AI companionship, and predictive equity at global scale."
+  },
+  "7d2c2c7e7842c0a231b66b67a6a8d8264826ebb7f0d088079895dfed6f1019eb": {
+    "zh": "🏠 个人家庭实验室基础设施 生产就绪的 Kubernetes 家庭实验室，使用 Talos Linux 和 GitOps 自动化。多节点设置，通过 Flux 实现自动化部署，并提供全面的基础设施管理。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:07:02Z",
+    "original": "🏠 Personal Homelab Infrastructure Production-ready Kubernetes homelab with Talos Linux and GitOps automation. Multi-node setup with automated deployments via Flux and comprehensive infrastructure management."
+  },
+  "6760e417fd62cdef8855c0297322a2eab1e7ac4687aec97b865c90f8c24d43bb": {
+    "zh": "🛠️ 使用一个简洁的工具轻松构建 AI 提示，该工具具有实时预览、本地库和可选的结构化设计优化功能。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:07:14Z",
+    "original": "🛠️ Build AI prompts easily with a clean tool featuring live previews, local libraries, and optional optimization for structured design."
+  },
+  "be7b52fc9fcb12aedd691be3656acfc8117153b30cc0d951f14673c33913a9ad": {
+    "zh": "使用 RCTFE 框架提供结构化、免费的 AI 提示模板，以获得清晰、专家级别的输出，无需注册或付费墙。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:07:30Z",
+    "original": "Provide structured, free AI prompt templates using the RCTFE framework for clear, expert-level outputs with no signup or paywall."
+  },
+  "c4f576db0acf35fab8e1668f891b2552b1cf9bf2ace0a7f04fa73a833bfe5df3": {
+    "zh": "在运行 mem0 的 OpenClaw 插件与 Anthropic 模型时出现三次静默失败。自定义提取提示、JSON 解析韧性、max_tokens 修复。经过八轮审计。现已合并到 mem0-vigil-recall。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:07:42Z",
+    "original": "Three silent failures when running mem0's OpenClaw plugin with Anthropic models. Custom extraction prompt, JSON parse resilience, max_tokens fix. Eight audit rounds. Now folded into mem0-vigil-recall."
+  },
+  "8440bc6f089ed083bd0d8bc33e35479c57d5bef7e58d5772222b514865bb3d48": {
+    "zh": "⚙️ 使用 fast-tavern 快速组装和调试 SillyTavern 框架的提示逻辑，提供灵活的输出和清晰的多阶段结果。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:07:47Z",
+    "original": "⚙️ Assemble and debug prompt logic for SillyTavern frameworks with fast-tavern, offering flexible output and clear multi-stage results."
+  },
+  "8295654225e3fcc47c4d64b86f4befa7dee6254cd399d93d84e0ed0dbf39f8dd": {
+    "zh": "🖼️ 通过一个包含6000多个精选选项的数据库，轻松生成符合您特定需求的精美图像。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:07:50Z",
+    "original": "🖼️ Generate stunning images easily with intelligent prompts from a database of 6000+ curated options, tailored to your specific needs."
+  },
+  "ede58b9ea95b3b67c856a63b9efcd41f397abd865d8610669e3ad1925a3fb2a5": {
+    "zh": "🤖 将AI工具无缝结合，我们的in支持多提供商支持、可自定义主题和系统提示库，以提高生产力。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:07:52Z",
+    "original": "🤖 Combine AI tools effortlessly with ourin, featuring multi-provider support, customizable themes, and a system prompt library for enhanced productivity."
+  },
+  "2aee7a7dabaa1fa7ff04788d7fe5ccd8d1c373bf902ba511f5c8850f3b557cdc": {
+    "zh": "🤖 使用这个 Python 库简化 AI 提示管理，通过链式提示、验证、错误处理和自动重试来优化流程。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:07:56Z",
+    "original": "🤖 Streamline AI prompt management with this Python library for chaining prompts, ensuring validation, error handling, and automatic retries."
+  },
+  "27bc00c7170bdccf200a20b33ba09eab0a630d00030b99022dd7644df07942d9": {
+    "zh": "为你工作。去外面生活吧。——AI 调度器，自动将任务路由到最便宜的模型来解决它们。70% 的任务在本地模型上免费运行。自审核、自改进，无需任何提示技能。由一名金融学生用 vibe 编码构建。你的模型，你的数据。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:08:03Z",
+    "original": "Works for you. Go outside and live. — AI orchestrator that auto-routes tasks to the cheapest model that solves them. 70% run free on local models. Self-auditing, self-improving, zero prompting skill needed. Built with vibe coding by a finance student. Your models, your data."
+  },
+  "7aea6edf71e92532497956990231db275761cdcee32f3fe77f74b704612e4bbf": {
+    "zh": "🖼️ 掌握 Google Nano Banana Pro 的高级技巧，创作出高达 4K 分辨率的精美专业图像。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:08:05Z",
+    "original": "🖼️ Master advanced techniques for Google's Nano Banana Pro to create stunning, professional-quality images up to 4K resolution."
+  },
+  "48c6661a94ba0954ff73b3f20b834033b538f89cf6a71d55275cc677c64a3bcf": {
+    "zh": "📊 探索如何在各种温度设置下，使用香农熵和互信息量度生成式人工智能系统的提示质量。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:08:07Z",
+    "original": "📊 Explore how Shannon entropy and mutual information can quantify prompt quality in generative AI systems across various temperature settings."
+  },
+  "1a20a478752cce53b914b5d2e912c68959e77288943ffa5870897a0ad8e3dcf1": {
+    "zh": "探索这些精心挑选的100个生产就绪提示模板，以有效且灵活的提示工程技巧。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:08:09Z",
+    "original": "📋 Explore prompt templates with this curated portfolio of 100 production-ready prompts for effective and versatile prompt engineering techniques."
+  },
+  "fcca18349051d3697de64be96fad2d2c1eca840cb2f369e0c6d3b8bce6f9a42a": {
+    "zh": "🛠️ 发现并探索一个系统提示和消息的集合，促进更好的理解和开发实践。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:08:10Z",
+    "original": "🛠️ Discover and explore a collection of system prompts and messages, contributing to better understanding and development practices."
+  },
+  "751bffc9aa2bf467cd3e5ab708fbbf043fc0019f1ccbf0d6be81e18bcafd7daf": {
+    "zh": "免费的本地插件，用于将工具输出从编程智能体的上下文窗口中隔离。沙盒和SQLite FTS5搜索，上下文中的字节数减少99%。适用于Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI及其他4个智能体。无数据跟踪。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:04:42Z",
+    "original": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+  },
+  "06c4f95f6cdf39255ba806f85ed70b8544391066f7fafc5d5e5491f3cbfa5428": {
+    "zh": "一个基于Rust的开源UI框架，支持即时模式和保留模式，并通过GPU加速。🚀",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:04:42Z",
+    "original": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
+  },
+  "ba327c7a9dbb35ad3801d93cf1a8f964fdcc212f295130449003c5dd76ec42d1": {
+    "zh": "在你的对话中工作的AI智能体 - 让AI在对话中工作 / 工作流、智能体、知识库编排、插件系统 / Discord、Slack、LINE、Telegram、微信（企业微信，企微智能机器人，公众号）、飞书、钉钉、QQ、WhatsApp、Matrix等。例如：与ChatGPT（GPT）、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw等集成 / hermes智能体、Multica",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:05:15Z",
+    "original": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+  },
+  "4a7001ab27d423bb6a4198fd9b92d96e7b25c45e46e047215d032a78a4ea5fe5": {
+    "zh": "ARTEX：AI自主渗透测试系统。自托管，模型无关，基于证据的发现。Autumn-27/ARTEX和AGPL-3.0社区延续。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:05:15Z",
+    "original": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+  },
+  "614f36d47efa1e0a73ba1337ed7810930441bc02b1e4f99d7cc90fb561c0ae5c": {
+    "zh": "开源实时全球情报仪表盘、REST API 和 MCP 服务器——实时地了解地缘政治、冲突、海上咽喉要道、市场和国家风险。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:05:38Z",
+    "original": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+  },
+  "36a08523042358dee019496b57b4f676a24c0991c82a6784597e3f71b988442b": {
+    "zh": "开源、可自托管的替代品，用于封闭的 AI 机器人。生产就绪，高度可定制，并且可以与任何堆栈集成：任何智能体、任何模型、任何工具。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:05:38Z",
+    "original": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool."
+  },
+  "ad2e9ffbd873d0bec5a9d7ca5911a8c3620ec346c9d0a51a483e3ab23eb81f45": {
+    "zh": "与你一起成长的智能体",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:05:38Z",
+    "original": "The agent that grows with you"
+  },
+  "b4c66a09f2c118ca2fed4364f32b6ddb2e2328fc047dd08686cff77d62d9e1ef": {
+    "zh": "让你的 AI 智能体像房间里的最懒的资深开发者一样思考。最好的代码是你从未写过的代码。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:05:38Z",
+    "original": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+  },
+  "d2e0680060bf1be24826597789b55d6dd7668b3118c725fb9706ffd15a69d830": {
+    "zh": "智能体系统的模型路由器。每条提示在50毫秒内路由到正确的模型。只需更改端点即可节省40-70%的成本。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:05:54Z",
+    "original": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change."
+  },
+  "ad422ffe321c0718787f59a914a7b9b3d4f58e884ae75e4b0547f0915b2242f3": {
+    "zh": "适用于Apple Silicon的LLM推理服务器，具有连续批处理和SSD缓存——通过macOS菜单栏管理",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:05:54Z",
+    "original": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
+  },
+  "2ffa43fb16d297ab376a847b8d82359905fc0b7c61f0533f077a7d446ab038c4": {
+    "zh": "由流行品牌设计系统分析的DESIGN.md文件集合。将一个文件放入项目中，让编程智能体生成匹配的UI。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:05:54Z",
+    "original": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+  },
+  "18f2113f00c10671c3328ef2b40aa6500e4943cecc7fb760b16e7ea815a80a72": {
+    "zh": "适用于桌面的全功能本地AI工作室：聊天、图像和视频生成以及一个集成了编程智能体的免费开源应用程序。支持Windows和Linux。无需Docker、终端或云服务。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:05:54Z",
+    "original": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required."
+  },
+  "49b77b1e01d3d07ebe796b020bc09a7177ac63012ccb4860117dfd4ea73e33de": {
+    "zh": "本地UI，用于运行和训练LLM和扩散模型。支持GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX等。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:06:12Z",
+    "original": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+  },
+  "0fa414079d412798bf4ba3e46533c0c5dae8b8076ff14beb1afafb8b0440e69e": {
+    "zh": "比特币核心集成/测试树",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:06:12Z",
+    "original": "Bitcoin Core integration/staging tree"
+  },
+  "83b05de036a554ea9841be3da138d0a15ba90017e8ca523f7f1a13f27869e61c": {
+    "zh": "可自托管的WhatsApp CRM模板——共享收件箱、联系人、销售管道、广播和无代码自动化。可以fork、品牌化、托管。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:06:12Z",
+    "original": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+  },
+  "cb88b1471f148e7f6af337efeacfb937ead542cb3a93bda0ef1daf69bcac1fe9": {
+    "zh": "一个Claude代码技能包，用于漏洞狩猎和外部红队工作——85个技能、16个斜杠命令、681个经过24个核心漏洞类整理的披露报告模式，以及企业身份和基础设施攻击矩阵。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:06:12Z",
+    "original": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
+  },
+  "5d0d6f9824bcbef0efd50a19c39f2f6996220fcf20459fb011cd13e1b7264f37": {
+    "zh": "一个与Stitch MCP服务器一起工作的智能体技能库。每个技能都遵循Agent Skills开放标准，以兼容像Antigravity、Gemini CLI、Claude Code、Cursor这样的编程智能体。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:06:35Z",
+    "original": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
+  },
+  "2bc8c4b134da27f480405940752e28011f67794f658084a4259977d6e1ab0780": {
+    "zh": "排名第一的智能体社交搜索引擎。AI智能体技能，可在Reddit、X、YouTube、TikTok、HN、Polymarket及15多个来源上研究任何主题。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:06:35Z",
+    "original": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
+  },
+  "3745e782d6512a49e757cdfeafdbc1f67e41cd032438f682aa0e4a1d54112f8b": {
+    "zh": "保持与智能体同步的办公空间——塑造、决定、规划、标注、审查代码、与团队共享，并通过点击一键将所有反馈发送给智能体。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:06:35Z",
+    "original": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click."
+  },
+  "d1926a3706c5f5b1d6b3f851b43b801fe1d68092a68de23d5468fdca5fb2bea0": {
+    "zh": "无需培训的语言模型修改：去除审查、抑制啰嗦、减少拍马屁，等等",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:06:35Z",
+    "original": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
+  },
+  "de0bc19674316c091aea193fb3af2cd34be2f589b517a5856f13e9572426ef91": {
+    "zh": "本地视频编辑器：41 FFmpeg 工具，带有机器可读的合同和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重新构图、音量、平台导出。无需云端，无需 API 密钥。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:07:10Z",
+    "original": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys."
+  },
+  "7ae43e483891bab636c25a6784cd802ecb7a66fa06519e0a9179f3d11c21f487": {
+    "zh": "智能体技能的公共仓库",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:07:10Z",
+    "original": "Public repository for Agent Skills"
+  },
+  "caf29e670360d5e2ad59653a20d59ad2d01f06be127d78de940c9cad48d51cda": {
+    "zh": "从任何电脑或手机控制 Claude Code、Codex 等的最佳方式",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:07:10Z",
+    "original": "The best way to control Claude Code, Codex and more from any computer or phone"
+  },
+  "7827a95c18cae38d9a6187da3e1f2dd3cc004729866477175d4d453650bd02d7": {
+    "zh": "Claude 编程技能，适用于股票投资者和交易者——市场分析、技术图表、经济日历、筛选器和交易策略开发。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:07:24Z",
+    "original": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development."
+  },
+  "64a371f726e8f9c2b078bafba7d6e667b2291ddc05a98424a6c509664c4f677b": {
+    "zh": "94 位 Blender 专家技能，适用于 Cursor、Claude Code、Kiro & Codex -> 使用 MCP 动力的从建模到引擎导出的生产流程。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:07:24Z",
+    "original": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export."
+  },
+  "933af2d7d15b02197567b9d5ac469418339640fc68d65735984fc6fded783799": {
+    "zh": "教你的智能体如何使用 Obsidian 和开放格式，包括 Markdown、Bases、JSON Canvas。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:07:24Z",
+    "original": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
+  },
+  "92f209e7344165c360d1025c9525accffea5726558abcc94d051ad7e8e55ac49": {
+    "zh": "一个智能体技能框架和软件开发方法，有效且实用。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:07:24Z",
+    "original": "An agentic skills framework & software development methodology that works."
+  },
+  "e591aa2d58c500d6c4013b4d811f9efc74344093db06e3fae2da2273e88a3742": {
+    "zh": "真正独立的网页浏览器",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:07:31Z",
+    "original": "Truly independent web browser"
+  }
+}

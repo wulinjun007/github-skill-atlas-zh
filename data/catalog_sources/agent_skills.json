@@ -1,0 +1,369 @@
+{
+  "fetchedAt": "2026-12-12T22:55:15Z",
+  "sourceUrl": "https://agent-skills.cc/zh",
+  "coverage": "只索引中文首页直接展示的 24 条热门/最新技能及 12 个原站分类入口；目录搜索和 /api/* 受 robots 限制。",
+  "items": [
+    {
+      "title": "openclaw/openclaw",
+      "descriptionOriginal": "OpenClaw 是一个强大的多模态 AI 助手框架，支持文本、语音、图像等多种交互方式。提供 Canvas 可视化协作界面、MCP 服务器集成、多平台部署能力，让用户能够构建个性化的 AI 助手应用。",
+      "descriptionZh": "OpenClaw 是一个强大的多模态 AI 助手框架，支持文本、语音、图像等多种交互方式。提供 Canvas 可视化协作界面、MCP 服务器集成、多平台部署能力，让用户能够构建个性化的 AI 助手应用。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/openclaw-openclaw",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/openclaw-openclaw",
+      "sourceCategoryOriginal": "热门 Skills",
+      "sourceCategoryZh": "热门 Skills",
+      "field": "编程开发",
+      "subcategory": "精选技能",
+      "sourceRank": 1
+    },
+    {
+      "title": "f/awesome-chatgpt-prompts",
+      "descriptionOriginal": "这是一个超全的AI提示词库，汇集了各种场景下的ChatGPT、Claude等AI助手的优质提示词模板。无论你是新手还是专家，都能在这里找到灵感，让你的AI对话效率翻倍。",
+      "descriptionZh": "这是一个超全的AI提示词库，汇集了各种场景下的ChatGPT、Claude等AI助手的优质提示词模板。无论你是新手还是专家，都能在这里找到灵感，让你的AI对话效率翻倍。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/f-awesome-chatgpt-prompts",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/f-awesome-chatgpt-prompts",
+      "sourceCategoryOriginal": "热门 Skills",
+      "sourceCategoryZh": "热门 Skills",
+      "field": "办公效率",
+      "subcategory": "精选技能",
+      "sourceRank": 2
+    },
+    {
+      "title": "x1xhlol/system-prompts-and-models-of-ai-tools",
+      "descriptionOriginal": "这是一个AI开发者必备的宝库，收录了30+主流AI工具的系统提示词和内部模型文档。相当于给你一本AI工具的'后厨食谱'，让你看透各大平台的运作机制。",
+      "descriptionZh": "这是一个AI开发者必备的宝库，收录了30+主流AI工具的系统提示词和内部模型文档。相当于给你一本AI工具的'后厨食谱'，让你看透各大平台的运作机制。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/x1xhlol-system-prompts-and-models-of-ai-tools",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/x1xhlol-system-prompts-and-models-of-ai-tools",
+      "sourceCategoryOriginal": "热门 Skills",
+      "sourceCategoryZh": "热门 Skills",
+      "field": "模型平台",
+      "subcategory": "精选技能",
+      "sourceRank": 3
+    },
+    {
+      "title": "heygen-com/hyperframes",
+      "descriptionOriginal": "面向 AI 编程代理与视频开发者的开源视频框架，可将 HTML、CSS、媒体素材和可定位动画确定性渲染为 MP4，并支持把 Figma 资产、品牌令牌和组件转化为可编辑的视频构成。",
+      "descriptionZh": "面向 AI 编程代理与视频开发者的开源视频框架，可将 HTML、CSS、媒体素材和可定位动画确定性渲染为 MP4，并支持把 Figma 资产、品牌令牌和组件转化为可编辑的视频构成。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/heygen-com-hyperframes",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/heygen-com-hyperframes",
+      "sourceCategoryOriginal": "热门 Skills",
+      "sourceCategoryZh": "热门 Skills",
+      "field": "设计创意",
+      "subcategory": "精选技能",
+      "sourceRank": 4
+    },
+    {
+      "title": "anthropics/claude-code",
+      "descriptionOriginal": "Claude Code 是 Anthropic 官方的终端 CLI 工具，就像一个懂你代码的智能助手。它能帮你理解复杂代码、执行日常任务、处理 Git 工作流，一切只需用自然语言告诉它。",
+      "descriptionZh": "Claude Code 是 Anthropic 官方的终端 CLI 工具，就像一个懂你代码的智能助手。它能帮你理解复杂代码、执行日常任务、处理 Git 工作流，一切只需用自然语言告诉它。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/anthropics-claude-code",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/anthropics-claude-code",
+      "sourceCategoryOriginal": "热门 Skills",
+      "sourceCategoryZh": "热门 Skills",
+      "field": "编程开发",
+      "subcategory": "精选技能",
+      "sourceRank": 5
+    },
+    {
+      "title": "anthropics/skills",
+      "descriptionOriginal": "Claude技能库就像给AI装了个万能工具箱，无论是设计创意、文档处理还是技术开发，都能找到现成的解决方案。让你告别重复劳动，AI瞬间变身你的专属效率助手。",
+      "descriptionZh": "Claude技能库就像给AI装了个万能工具箱，无论是设计创意、文档处理还是技术开发，都能找到现成的解决方案。让你告别重复劳动，AI瞬间变身你的专属效率助手。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/anthropics-skills",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/anthropics-skills",
+      "sourceCategoryOriginal": "热门 Skills",
+      "sourceCategoryZh": "热门 Skills",
+      "field": "设计创意",
+      "subcategory": "精选技能",
+      "sourceRank": 6
+    },
+    {
+      "title": "obra/superpowers",
+      "descriptionOriginal": "Superpowers 是你代码开发的超级助手。它能像资深工程师一样思考，把你的模糊想法变成清晰计划，分解任务并监督执行。不再是机械写代码，而是帮你设计、规划和把关整个开发流程。",
+      "descriptionZh": "Superpowers 是你代码开发的超级助手。它能像资深工程师一样思考，把你的模糊想法变成清晰计划，分解任务并监督执行。不再是机械写代码，而是帮你设计、规划和把关整个开发流程。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/obra-superpowers",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/obra-superpowers",
+      "sourceCategoryOriginal": "热门 Skills",
+      "sourceCategoryZh": "热门 Skills",
+      "field": "设计创意",
+      "subcategory": "精选技能",
+      "sourceRank": 7
+    },
+    {
+      "title": "upstash/context7",
+      "descriptionOriginal": "Context7就像给你的AI编程助手装上了实时更新的百科全书。它会自动拉取最新版本的库文档和代码示例，再也不用担心AI给你过时的解决方案或者根本不存在的API了。",
+      "descriptionZh": "Context7就像给你的AI编程助手装上了实时更新的百科全书。它会自动拉取最新版本的库文档和代码示例，再也不用担心AI给你过时的解决方案或者根本不存在的API了。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/upstash-context7",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/upstash-context7",
+      "sourceCategoryOriginal": "热门 Skills",
+      "sourceCategoryZh": "热门 Skills",
+      "field": "办公效率",
+      "subcategory": "精选技能",
+      "sourceRank": 8
+    },
+    {
+      "title": "CherryHQ/cherry-studio",
+      "descriptionOriginal": "Cherry Studio 是你的 AI 超级工具箱，一个桌面端就能同时调用 OpenAI、Claude、Gemini 等主流大模型。300+预置助手任选，支持文档处理、代码高亮，还能多模型协同对话。",
+      "descriptionZh": "Cherry Studio 是你的 AI 超级工具箱，一个桌面端就能同时调用 OpenAI、Claude、Gemini 等主流大模型。300+预置助手任选，支持文档处理、代码高亮，还能多模型协同对话。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/CherryHQ-cherry-studio",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/CherryHQ-cherry-studio",
+      "sourceCategoryOriginal": "热门 Skills",
+      "sourceCategoryZh": "热门 Skills",
+      "field": "办公效率",
+      "subcategory": "精选技能",
+      "sourceRank": 9
+    },
+    {
+      "title": "affaan-m/everything-claude-code",
+      "descriptionOriginal": "这是一份Node.js后端开发的黄金指南，收录了RESTful API设计、数据库优化、缓存策略等实战模式。就像有个资深架构师手把手教你写出工业级代码，从此告别低效的后端开发。",
+      "descriptionZh": "这是一份Node.js后端开发的黄金指南，收录了RESTful API设计、数据库优化、缓存策略等实战模式。就像有个资深架构师手把手教你写出工业级代码，从此告别低效的后端开发。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/affaan-m-everything-claude-code",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/affaan-m-everything-claude-code",
+      "sourceCategoryOriginal": "热门 Skills",
+      "sourceCategoryZh": "热门 Skills",
+      "field": "编程开发",
+      "subcategory": "精选技能",
+      "sourceRank": 10
+    },
+    {
+      "title": "ComposioHQ/awesome-claude-skills",
+      "descriptionOriginal": "Awesome Claude Skills 是一个精心策划的 Claude Code Skills 资源集合，收录了各类优质的 AI 编程助手技能。涵盖开发工具、自动化脚本、代码生成等多个领域，是发现和学习 Claude Skills 的最佳入口。",
+      "descriptionZh": "Awesome Claude Skills 是一个精心策划的 Claude Code Skills 资源集合，收录了各类优质的 AI 编程助手技能。涵盖开发工具、自动化脚本、代码生成等多个领域，是发现和学习 Claude Skills 的最佳入口。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/composiohq-awesome-claude-skills",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/composiohq-awesome-claude-skills",
+      "sourceCategoryOriginal": "热门 Skills",
+      "sourceCategoryZh": "热门 Skills",
+      "field": "教育科研",
+      "subcategory": "精选技能",
+      "sourceRank": 11
+    },
+    {
+      "title": "ComposioHQ/awesome-claude-skills",
+      "descriptionOriginal": "Awesome Claude Skills 是一个精选的技能合集，让你的Claude从聊天机器人变成全能助手。它能处理文档、分析数据、自动编程，甚至连接500+应用发送邮件、创建任务，真正解放你的双手。",
+      "descriptionZh": "Awesome Claude Skills 是一个精选的技能合集，让你的Claude从聊天机器人变成全能助手。它能处理文档、分析数据、自动编程，甚至连接500+应用发送邮件、创建任务，真正解放你的双手。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/ComposioHQ-awesome-claude-skills",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/ComposioHQ-awesome-claude-skills",
+      "sourceCategoryOriginal": "热门 Skills",
+      "sourceCategoryZh": "热门 Skills",
+      "field": "办公效率",
+      "subcategory": "精选技能",
+      "sourceRank": 12
+    },
+    {
+      "title": "wssfk12138/trace-to-practice",
+      "descriptionOriginal": "面向 AI 编程助手用户和团队的任务历史复盘技能，先离线建立可定位的证据索引，再区分原需求、交付、反馈与新增要求，提炼反复出现的问题，并按授权把结论落实到规则、文档、技能或工作习惯。",
+      "descriptionZh": "面向 AI 编程助手用户和团队的任务历史复盘技能，先离线建立可定位的证据索引，再区分原需求、交付、反馈与新增要求，提炼反复出现的问题，并按授权把结论落实到规则、文档、技能或工作习惯。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/wssfk12138-trace-to-practice",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/wssfk12138-trace-to-practice",
+      "sourceCategoryOriginal": "最新 Skills",
+      "sourceCategoryZh": "最新 Skills",
+      "field": "办公效率",
+      "subcategory": "新收录技能",
+      "sourceRank": 13
+    },
+    {
+      "title": "zkl2333/skills",
+      "descriptionOriginal": "这个Skill套装让你告别混乱的git提交信息。它能帮你一键生成符合Conventional Commits规范的commit message，让你的版本历史像苹果产品一样优雅。",
+      "descriptionZh": "这个Skill套装让你告别混乱的git提交信息。它能帮你一键生成符合Conventional Commits规范的commit message，让你的版本历史像苹果产品一样优雅。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/zkl2333-skills",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/zkl2333-skills",
+      "sourceCategoryOriginal": "最新 Skills",
+      "sourceCategoryZh": "最新 Skills",
+      "field": "其他",
+      "subcategory": "新收录技能",
+      "sourceRank": 14
+    },
+    {
+      "title": "DataWithBaraa/claude-code-data-engineering-skills",
+      "descriptionOriginal": "面向数据工程师的技能套件，覆盖新数据源画像、数据契约、元数据、故障调查、质量核对、变更影响、测试数据、文档、迁移及平台成本与健康审查。多数流程生成便于阅读和分享的网页报告。",
+      "descriptionZh": "面向数据工程师的技能套件，覆盖新数据源画像、数据契约、元数据、故障调查、质量核对、变更影响、测试数据、文档、迁移及平台成本与健康审查。多数流程生成便于阅读和分享的网页报告。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/datawithbaraa-claude-code-data-engineering-skills",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/datawithbaraa-claude-code-data-engineering-skills",
+      "sourceCategoryOriginal": "最新 Skills",
+      "sourceCategoryZh": "最新 Skills",
+      "field": "数据分析",
+      "subcategory": "新收录技能",
+      "sourceRank": 15
+    },
+    {
+      "title": "ArsenOria/tau-job-research-skills",
+      "descriptionOriginal": "面向求职者的证据型职位研究技能集，可把简历和偏好整理成搜索简报，规划职位检索、核对岗位要求、研究雇主并生成有来源的候选清单，同时区分雇主、招聘方和信息发布者。",
+      "descriptionZh": "面向求职者的证据型职位研究技能集，可把简历和偏好整理成搜索简报，规划职位检索、核对岗位要求、研究雇主并生成有来源的候选清单，同时区分雇主、招聘方和信息发布者。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/arsenoria-tau-job-research-skills",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/arsenoria-tau-job-research-skills",
+      "sourceCategoryOriginal": "最新 Skills",
+      "sourceCategoryZh": "最新 Skills",
+      "field": "教育科研",
+      "subcategory": "新收录技能",
+      "sourceRank": 16
+    },
+    {
+      "title": "CJHarmath/claude-agents-skills",
+      "descriptionOriginal": "这是一套为Claude Code设计的全栈开发工具箱，包含Python/FastAPI后端、React Native/Expo移动端和React Web前端的最佳实践模板。就像有个全栈开发专家团队随时待命，帮你快速构建高质量应用。",
+      "descriptionZh": "这是一套为Claude Code设计的全栈开发工具箱，包含Python/FastAPI后端、React Native/Expo移动端和React Web前端的最佳实践模板。就像有个全栈开发专家团队随时待命，帮你快速构建高质量应用。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/cjharmath-claude-agents-skills",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/cjharmath-claude-agents-skills",
+      "sourceCategoryOriginal": "最新 Skills",
+      "sourceCategoryZh": "最新 Skills",
+      "field": "编程开发",
+      "subcategory": "新收录技能",
+      "sourceRank": 17
+    },
+    {
+      "title": "strickvl/skills",
+      "descriptionOriginal": "这是一个Claude Code的技能集合，让你能在tmux侧边栏快速启动独立探索空间。像给你的终端装上瑞士军刀，需要时随时调用。",
+      "descriptionZh": "这是一个Claude Code的技能集合，让你能在tmux侧边栏快速启动独立探索空间。像给你的终端装上瑞士军刀，需要时随时调用。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/strickvl-skills",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/strickvl-skills",
+      "sourceCategoryOriginal": "最新 Skills",
+      "sourceCategoryZh": "最新 Skills",
+      "field": "编程开发",
+      "subcategory": "新收录技能",
+      "sourceRank": 18
+    },
+    {
+      "title": "voygr-tech/placecall",
+      "descriptionOriginal": "让智能体代为致电美国商家的语音服务技能，可处理预约、询价、库存确认、订单跟进、取消或改期，并尝试通过自动语音菜单、等待和转接。任务完成后返回标记结果、通话记录及录音。",
+      "descriptionZh": "让智能体代为致电美国商家的语音服务技能，可处理预约、询价、库存确认、订单跟进、取消或改期，并尝试通过自动语音菜单、等待和转接。任务完成后返回标记结果、通话记录及录音。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/voygr-tech-placecall",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/voygr-tech-placecall",
+      "sourceCategoryOriginal": "最新 Skills",
+      "sourceCategoryZh": "最新 Skills",
+      "field": "编程开发",
+      "subcategory": "新收录技能",
+      "sourceRank": 19
+    },
+    {
+      "title": "alexyc9381/hiring-panel-skill",
+      "descriptionOriginal": "面向求职者的简历评审与重写技能，让自动筛选、招聘经理及多种招聘视角分别评估简历，再合并问题并依据原有事实重写。它适合结合目标岗位发现表述、关键词、影响力和可读性缺陷。",
+      "descriptionZh": "面向求职者的简历评审与重写技能，让自动筛选、招聘经理及多种招聘视角分别评估简历，再合并问题并依据原有事实重写。它适合结合目标岗位发现表述、关键词、影响力和可读性缺陷。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/alexyc9381-hiring-panel-skill",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/alexyc9381-hiring-panel-skill",
+      "sourceCategoryOriginal": "最新 Skills",
+      "sourceCategoryZh": "最新 Skills",
+      "field": "其他",
+      "subcategory": "新收录技能",
+      "sourceRank": 20
+    },
+    {
+      "title": "yokel1121/muyang-illustration-skills",
+      "descriptionOriginal": "面向使用 Codex 生成中文插画的用户，提供总入口、多个风格子技能和一组固定视觉配方。用户指定主体与具体风格后，技能严格套用对应配方生成图片，避免擅自扩写情节或混合不同风格。",
+      "descriptionZh": "面向使用 Codex 生成中文插画的用户，提供总入口、多个风格子技能和一组固定视觉配方。用户指定主体与具体风格后，技能严格套用对应配方生成图片，避免擅自扩写情节或混合不同风格。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/yokel1121-muyang-illustration-skills",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/yokel1121-muyang-illustration-skills",
+      "sourceCategoryOriginal": "最新 Skills",
+      "sourceCategoryZh": "最新 Skills",
+      "field": "设计创意",
+      "subcategory": "新收录技能",
+      "sourceRank": 21
+    },
+    {
+      "title": "JellyBrick/korean-prose-skill",
+      "descriptionOriginal": "面向韩国语文案、技术文档和软件界面的写作校对技能，会结合项目文体规范、代码调用位置、交互条件、占位符及相邻文案，改善直译腔、语体混用和不自然表达，并将模型结果视为待核验初稿。",
+      "descriptionZh": "面向韩国语文案、技术文档和软件界面的写作校对技能，会结合项目文体规范、代码调用位置、交互条件、占位符及相邻文案，改善直译腔、语体混用和不自然表达，并将模型结果视为待核验初稿。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/jellybrick-korean-prose-skill",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/jellybrick-korean-prose-skill",
+      "sourceCategoryOriginal": "最新 Skills",
+      "sourceCategoryZh": "最新 Skills",
+      "field": "内容创作",
+      "subcategory": "新收录技能",
+      "sourceRank": 22
+    },
+    {
+      "title": "jwoo0329/agents",
+      "descriptionOriginal": "agents 是一个让你轻松构建实时语音AI助手的框架。不管你想开发智能语音助手、视频互动应用还是其他AI驱动的交互体验，它都能帮你快速实现，无需复杂编程。",
+      "descriptionZh": "agents 是一个让你轻松构建实时语音AI助手的框架。不管你想开发智能语音助手、视频互动应用还是其他AI驱动的交互体验，它都能帮你快速实现，无需复杂编程。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/jwoo0329-agents",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/jwoo0329-agents",
+      "sourceCategoryOriginal": "最新 Skills",
+      "sourceCategoryZh": "最新 Skills",
+      "field": "编程开发",
+      "subcategory": "新收录技能",
+      "sourceRank": 23
+    },
+    {
+      "title": "benjaminjackson/ai-engineering-skills",
+      "descriptionOriginal": "这是个AI工程能力提升神器，教你专业级的提示词工程技巧、模板和工作流。就像有个AI专家随时在身边，帮你打造高效对话提示词，从零基础到高手。",
+      "descriptionZh": "这是个AI工程能力提升神器，教你专业级的提示词工程技巧、模板和工作流。就像有个AI专家随时在身边，帮你打造高效对话提示词，从零基础到高手。",
+      "type": "skill",
+      "url": "https://agent-skills.cc/zh/skills/benjaminjackson-ai-engineering-skills",
+      "sourceUrl": "https://agent-skills.cc/zh/skills/benjaminjackson-ai-engineering-skills",
+      "sourceCategoryOriginal": "最新 Skills",
+      "sourceCategoryZh": "最新 Skills",
+      "field": "其他",
+      "subcategory": "新收录技能",
+      "sourceRank": 24
+    }
+  ],
+  "categories": [
+    {
+      "nameZh": "工具 实用工具类 Claude Code Skills",
+      "url": "https://agent-skills.cc/zh/claude-skills/tools"
+    },
+    {
+      "nameZh": "开发 软件开发相关 Claude Code Skills",
+      "url": "https://agent-skills.cc/zh/claude-skills/development"
+    },
+    {
+      "nameZh": "数据AI 数据分析与人工智能 Claude Code Skills",
+      "url": "https://agent-skills.cc/zh/claude-skills/data-ai"
+    },
+    {
+      "nameZh": "商业 商业运营相关 Claude Code Skills",
+      "url": "https://agent-skills.cc/zh/claude-skills/business"
+    },
+    {
+      "nameZh": "DevOps CI/CD 和运维相关 Claude Code Skills",
+      "url": "https://agent-skills.cc/zh/claude-skills/devops"
+    },
+    {
+      "nameZh": "测试安全 测试与安全审计 Claude Code Skills",
+      "url": "https://agent-skills.cc/zh/claude-skills/testing-security"
+    },
+    {
+      "nameZh": "文档 文档编写相关 Claude Code Skills",
+      "url": "https://agent-skills.cc/zh/claude-skills/documentation"
+    },
+    {
+      "nameZh": "内容媒体 内容创作与媒体 Claude Code Skills",
+      "url": "https://agent-skills.cc/zh/claude-skills/content-media"
+    },
+    {
+      "nameZh": "研究 研究与分析 Claude Code Skills",
+      "url": "https://agent-skills.cc/zh/claude-skills/research"
+    },
+    {
+      "nameZh": "数据库 数据库相关 Claude Code Skills",
+      "url": "https://agent-skills.cc/zh/claude-skills/databases"
+    },
+    {
+      "nameZh": "生活方式 生活相关 Claude Code Skills",
+      "url": "https://agent-skills.cc/zh/claude-skills/lifestyle"
+    },
+    {
+      "nameZh": "区块链 区块链与Web3 Claude Code Skills",
+      "url": "https://agent-skills.cc/zh/claude-skills/blockchain"
+    }
+  ]
+}

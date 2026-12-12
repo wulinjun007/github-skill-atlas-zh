@@ -1,0 +1,681 @@
+{
+  "fetchedAt": "2026-12-12T22:55:18Z",
+  "sourceUrl": "https://ai-bot.cn/",
+  "coverage": "只取首页公开的前 40 个工具卡和 38 个分类锚点；按 robots 限制，不抓搜索页或全站详情。",
+  "items": [
+    {
+      "title": "办公小浣熊",
+      "descriptionOriginal": "专业 AI 办公智能体",
+      "descriptionZh": "专业 AI 办公智能体",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/8516.html",
+      "sourceUrl": "https://ai-bot.cn/sites/8516.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "办公效率",
+      "subcategory": "AI 工具",
+      "sourceRank": 1
+    },
+    {
+      "title": "即梦AI",
+      "descriptionOriginal": "一站式AI视频、图片、数字人创作工具",
+      "descriptionZh": "一站式AI视频、图片、数字人创作工具",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/17772.html",
+      "sourceUrl": "https://ai-bot.cn/sites/17772.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "设计创意",
+      "subcategory": "AI 工具",
+      "sourceRank": 2
+    },
+    {
+      "title": "Seko",
+      "descriptionOriginal": "首个创编一体的AI视频创作Agent",
+      "descriptionZh": "首个创编一体的AI视频创作Agent",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/58360.html",
+      "sourceUrl": "https://ai-bot.cn/sites/58360.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "设计创意",
+      "subcategory": "AI 工具",
+      "sourceRank": 3
+    },
+    {
+      "title": "蛙蛙写作",
+      "descriptionOriginal": "AI小说和内容创作工具",
+      "descriptionZh": "AI小说和内容创作工具",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/8204.html",
+      "sourceUrl": "https://ai-bot.cn/sites/8204.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 4
+    },
+    {
+      "title": "LibTV",
+      "descriptionOriginal": "专业AI视频创作平台，最便宜的 Seedance 2.5 ！",
+      "descriptionZh": "专业AI视频创作平台，最便宜的 Seedance 2.5 ！",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/73776.html",
+      "sourceUrl": "https://ai-bot.cn/sites/73776.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "设计创意",
+      "subcategory": "AI 工具",
+      "sourceRank": 5
+    },
+    {
+      "title": "updream",
+      "descriptionOriginal": "专业级一站式 AI 视频创作平台",
+      "descriptionZh": "专业级一站式 AI 视频创作平台",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/80357.html",
+      "sourceUrl": "https://ai-bot.cn/sites/80357.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "设计创意",
+      "subcategory": "AI 工具",
+      "sourceRank": 6
+    },
+    {
+      "title": "Pavo",
+      "descriptionOriginal": "Agnes AI 推出的AI短剧视频创作平台",
+      "descriptionZh": "Agnes AI 推出的AI短剧视频创作平台",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/80706.html",
+      "sourceUrl": "https://ai-bot.cn/sites/80706.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "设计创意",
+      "subcategory": "AI 工具",
+      "sourceRank": 7
+    },
+    {
+      "title": "Loomy",
+      "descriptionOriginal": "桌面端 AI 智能体，每天免费5000积分！",
+      "descriptionZh": "桌面端 AI 智能体，每天免费5000积分！",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/73695.html",
+      "sourceUrl": "https://ai-bot.cn/sites/73695.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "编程开发",
+      "subcategory": "AI 工具",
+      "sourceRank": 8
+    },
+    {
+      "title": "AniShort",
+      "descriptionOriginal": "AI影视剧协同创作平台，重构短剧生产流程",
+      "descriptionZh": "AI影视剧协同创作平台，重构短剧生产流程",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/73422.html",
+      "sourceUrl": "https://ai-bot.cn/sites/73422.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 9
+    },
+    {
+      "title": "Hiburst",
+      "descriptionOriginal": "全链路 AIGC 创作协作智能体",
+      "descriptionZh": "全链路 AIGC 创作协作智能体",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/91508.html",
+      "sourceUrl": "https://ai-bot.cn/sites/91508.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 10
+    },
+    {
+      "title": "Oil Studio",
+      "descriptionOriginal": "AI 自动运镜录屏工具",
+      "descriptionZh": "AI 自动运镜录屏工具",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/91631.html",
+      "sourceUrl": "https://ai-bot.cn/sites/91631.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "其他",
+      "subcategory": "AI 工具",
+      "sourceRank": 11
+    },
+    {
+      "title": "斑马文盾",
+      "descriptionOriginal": "离线 AI 文书脱敏安全工具",
+      "descriptionZh": "离线 AI 文书脱敏安全工具",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/91588.html",
+      "sourceUrl": "https://ai-bot.cn/sites/91588.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "安全运维",
+      "subcategory": "AI 工具",
+      "sourceRank": 12
+    },
+    {
+      "title": "Lap",
+      "descriptionOriginal": "腾讯光子工作室推出的游戏资产智能平台",
+      "descriptionZh": "腾讯光子工作室推出的游戏资产智能平台",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/91647.html",
+      "sourceUrl": "https://ai-bot.cn/sites/91647.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "其他",
+      "subcategory": "AI 工具",
+      "sourceRank": 13
+    },
+    {
+      "title": "意兔",
+      "descriptionOriginal": "AI 照片风格转换工具，一键将照片变成漫画、水彩与手绘插画",
+      "descriptionZh": "AI 照片风格转换工具，一键将照片变成漫画、水彩与手绘插画",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/91583.html",
+      "sourceUrl": "https://ai-bot.cn/sites/91583.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "其他",
+      "subcategory": "AI 工具",
+      "sourceRank": 14
+    },
+    {
+      "title": "Multica",
+      "descriptionOriginal": "编程 AI Agent 团队协作平台",
+      "descriptionZh": "编程 AI Agent 团队协作平台",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/91558.html",
+      "sourceUrl": "https://ai-bot.cn/sites/91558.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "编程开发",
+      "subcategory": "AI 工具",
+      "sourceRank": 15
+    },
+    {
+      "title": "Laper",
+      "descriptionOriginal": "AI 原生剧本创作工具",
+      "descriptionZh": "AI 原生剧本创作工具",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/81321.html",
+      "sourceUrl": "https://ai-bot.cn/sites/81321.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 16
+    },
+    {
+      "title": "讯飞绘文",
+      "descriptionOriginal": "AI批量原创，多平台矩阵号管理",
+      "descriptionZh": "AI批量原创，多平台矩阵号管理",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/6242.html",
+      "sourceUrl": "https://ai-bot.cn/sites/6242.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "其他",
+      "subcategory": "AI 工具",
+      "sourceRank": 17
+    },
+    {
+      "title": "笔灵AI小说",
+      "descriptionOriginal": "AI一键写全篇+爆文拆解，搞定大纲、素材，新手写作过稿神器！",
+      "descriptionZh": "AI一键写全篇+爆文拆解，搞定大纲、素材，新手写作过稿神器！",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/22626.html",
+      "sourceUrl": "https://ai-bot.cn/sites/22626.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 18
+    },
+    {
+      "title": "沁言学术",
+      "descriptionOriginal": "AI科研写作平台，一站式文献管理",
+      "descriptionZh": "AI科研写作平台，一站式文献管理",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/56573.html",
+      "sourceUrl": "https://ai-bot.cn/sites/56573.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "教育科研",
+      "subcategory": "AI 工具",
+      "sourceRank": 19
+    },
+    {
+      "title": "切问学术",
+      "descriptionOriginal": "AI 科研学术写作智能体",
+      "descriptionZh": "AI 科研学术写作智能体",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/72406.html",
+      "sourceUrl": "https://ai-bot.cn/sites/72406.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "教育科研",
+      "subcategory": "AI 工具",
+      "sourceRank": 20
+    },
+    {
+      "title": "稿易AI论文",
+      "descriptionOriginal": "AI论文写作助手，免费生成2000字大纲",
+      "descriptionZh": "AI论文写作助手，免费生成2000字大纲",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/36409.html",
+      "sourceUrl": "https://ai-bot.cn/sites/36409.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 21
+    },
+    {
+      "title": "千笔AI论文",
+      "descriptionOriginal": "全网首家论文无限改稿平台",
+      "descriptionZh": "全网首家论文无限改稿平台",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/7358.html",
+      "sourceUrl": "https://ai-bot.cn/sites/7358.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "其他",
+      "subcategory": "AI 工具",
+      "sourceRank": 22
+    },
+    {
+      "title": "66AI论文",
+      "descriptionOriginal": "高质量、低查重、低AIGC率的AI论文写作工具",
+      "descriptionZh": "高质量、低查重、低AIGC率的AI论文写作工具",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/14679.html",
+      "sourceUrl": "https://ai-bot.cn/sites/14679.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 23
+    },
+    {
+      "title": "剧云",
+      "descriptionOriginal": "免费全能AI剧本小说创作平台",
+      "descriptionZh": "免费全能AI剧本小说创作平台",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/79219.html",
+      "sourceUrl": "https://ai-bot.cn/sites/79219.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 24
+    },
+    {
+      "title": "维普科创助手",
+      "descriptionOriginal": "维普的一站式AI科研服务平台",
+      "descriptionZh": "维普的一站式AI科研服务平台",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/60799.html",
+      "sourceUrl": "https://ai-bot.cn/sites/60799.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "教育科研",
+      "subcategory": "AI 工具",
+      "sourceRank": 25
+    },
+    {
+      "title": "笔目鱼",
+      "descriptionOriginal": "专业英文论文写作器",
+      "descriptionZh": "专业英文论文写作器",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/53972.html",
+      "sourceUrl": "https://ai-bot.cn/sites/53972.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 26
+    },
+    {
+      "title": "光速写作",
+      "descriptionOriginal": "AI写作、PPT生成工具，单篇最长15000字",
+      "descriptionZh": "AI写作、PPT生成工具，单篇最长15000字",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/7244.html",
+      "sourceUrl": "https://ai-bot.cn/sites/7244.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 27
+    },
+    {
+      "title": "小鱼AI写作",
+      "descriptionOriginal": "一站式AI写作平台，一键生成高质量原创内容",
+      "descriptionZh": "一站式AI写作平台，一键生成高质量原创内容",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/18646.html",
+      "sourceUrl": "https://ai-bot.cn/sites/18646.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 28
+    },
+    {
+      "title": "墨问",
+      "descriptionOriginal": "专为创作者设计的AI笔记工具",
+      "descriptionZh": "专为创作者设计的AI笔记工具",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/62793.html",
+      "sourceUrl": "https://ai-bot.cn/sites/62793.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "设计创意",
+      "subcategory": "AI 工具",
+      "sourceRank": 29
+    },
+    {
+      "title": "万能小in",
+      "descriptionOriginal": "3分钟4万字150+应用，只需标题，快速生成毕业论文",
+      "descriptionZh": "3分钟4万字150+应用，只需标题，快速生成毕业论文",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/14504.html",
+      "sourceUrl": "https://ai-bot.cn/sites/14504.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "其他",
+      "subcategory": "AI 工具",
+      "sourceRank": 30
+    },
+    {
+      "title": "标达人",
+      "descriptionOriginal": "AI标书智写工具，快速生成投标方案",
+      "descriptionZh": "AI标书智写工具，快速生成投标方案",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/86433.html",
+      "sourceUrl": "https://ai-bot.cn/sites/86433.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "其他",
+      "subcategory": "AI 工具",
+      "sourceRank": 31
+    },
+    {
+      "title": "文优小助",
+      "descriptionOriginal": "AI 学术写作辅助工具",
+      "descriptionZh": "AI 学术写作辅助工具",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/85184.html",
+      "sourceUrl": "https://ai-bot.cn/sites/85184.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 32
+    },
+    {
+      "title": "排版小星",
+      "descriptionOriginal": "AI 智能排版工具，一键生成爆款图文",
+      "descriptionZh": "AI 智能排版工具，一键生成爆款图文",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/82376.html",
+      "sourceUrl": "https://ai-bot.cn/sites/82376.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "其他",
+      "subcategory": "AI 工具",
+      "sourceRank": 33
+    },
+    {
+      "title": "新华妙笔",
+      "descriptionOriginal": "新华社推出的AI公文写作平台",
+      "descriptionZh": "新华社推出的AI公文写作平台",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/6498.html",
+      "sourceUrl": "https://ai-bot.cn/sites/6498.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 34
+    },
+    {
+      "title": "丹青妙笔",
+      "descriptionOriginal": "专为体制内打造的AI公文写作工具",
+      "descriptionZh": "专为体制内打造的AI公文写作工具",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/75420.html",
+      "sourceUrl": "https://ai-bot.cn/sites/75420.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 35
+    },
+    {
+      "title": "FeelFish",
+      "descriptionOriginal": "专为小说创作者打造的 AI 写作 PC 客户端软件",
+      "descriptionZh": "专为小说创作者打造的 AI 写作 PC 客户端软件",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/66997.html",
+      "sourceUrl": "https://ai-bot.cn/sites/66997.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 36
+    },
+    {
+      "title": "Loomi",
+      "descriptionOriginal": "创作版Claude Code，AI原生写作工具",
+      "descriptionZh": "创作版Claude Code，AI原生写作工具",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/66375.html",
+      "sourceUrl": "https://ai-bot.cn/sites/66375.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 37
+    },
+    {
+      "title": "落笔AI写作",
+      "descriptionOriginal": "专注于小说网文创作的AI写作工具",
+      "descriptionZh": "专注于小说网文创作的AI写作工具",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/66726.html",
+      "sourceUrl": "https://ai-bot.cn/sites/66726.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 38
+    },
+    {
+      "title": "创飞写作",
+      "descriptionOriginal": "新一代智能AIGC写作调度平台",
+      "descriptionZh": "新一代智能AIGC写作调度平台",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/74592.html",
+      "sourceUrl": "https://ai-bot.cn/sites/74592.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 39
+    },
+    {
+      "title": "超级小说家",
+      "descriptionOriginal": "专为网文作家和短剧编剧打造的AI创作助手",
+      "descriptionZh": "专为网文作家和短剧编剧打造的AI创作助手",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/72610.html",
+      "sourceUrl": "https://ai-bot.cn/sites/72610.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 40
+    }
+  ],
+  "categories": [
+    {
+      "nameZh": "AI写作工具",
+      "url": "https://ai-bot.cn/#term-7"
+    },
+    {
+      "nameZh": "AI图像工具",
+      "url": "https://ai-bot.cn/#term-2"
+    },
+    {
+      "nameZh": "常用AI图像工具",
+      "url": "https://ai-bot.cn/#term-2-37"
+    },
+    {
+      "nameZh": "AI图片插画生成",
+      "url": "https://ai-bot.cn/#term-2-33"
+    },
+    {
+      "nameZh": "AI图片背景移除",
+      "url": "https://ai-bot.cn/#term-2-32"
+    },
+    {
+      "nameZh": "AI图片物体抹除",
+      "url": "https://ai-bot.cn/#term-2-35"
+    },
+    {
+      "nameZh": "AI图片无损放大",
+      "url": "https://ai-bot.cn/#term-2-34"
+    },
+    {
+      "nameZh": "AI图片优化修复",
+      "url": "https://ai-bot.cn/#term-2-36"
+    },
+    {
+      "nameZh": "AI商品图生成",
+      "url": "https://ai-bot.cn/#term-2-78"
+    },
+    {
+      "nameZh": "AI 3D模型生成",
+      "url": "https://ai-bot.cn/#term-2-83"
+    },
+    {
+      "nameZh": "AI视频工具",
+      "url": "https://ai-bot.cn/#term-4"
+    },
+    {
+      "nameZh": "AI办公工具",
+      "url": "https://ai-bot.cn/#term-38"
+    },
+    {
+      "nameZh": "AI幻灯片和演示",
+      "url": "https://ai-bot.cn/#term-38-45"
+    },
+    {
+      "nameZh": "AI表格数据处理",
+      "url": "https://ai-bot.cn/#term-38-46"
+    },
+    {
+      "nameZh": "AI思维导图",
+      "url": "https://ai-bot.cn/#term-38-48"
+    },
+    {
+      "nameZh": "AI文档工具",
+      "url": "https://ai-bot.cn/#term-38-47"
+    },
+    {
+      "nameZh": "AI会议工具",
+      "url": "https://ai-bot.cn/#term-38-49"
+    },
+    {
+      "nameZh": "AI招聘求职",
+      "url": "https://ai-bot.cn/#term-38-85"
+    },
+    {
+      "nameZh": "AI法律助手",
+      "url": "https://ai-bot.cn/#term-38-77"
+    },
+    {
+      "nameZh": "AI语言翻译",
+      "url": "https://ai-bot.cn/#term-38-52"
+    },
+    {
+      "nameZh": "AI效率提升",
+      "url": "https://ai-bot.cn/#term-38-51"
+    },
+    {
+      "nameZh": "AI聊天助手",
+      "url": "https://ai-bot.cn/#term-16"
+    },
+    {
+      "nameZh": "AI智能体",
+      "url": "https://ai-bot.cn/#term-97"
+    },
+    {
+      "nameZh": "AI智能体",
+      "url": "https://ai-bot.cn/#term-97-86"
+    },
+    {
+      "nameZh": "插件与Skills",
+      "url": "https://ai-bot.cn/#term-97-96"
+    },
+    {
+      "nameZh": "AI编程工具",
+      "url": "https://ai-bot.cn/#term-13"
+    },
+    {
+      "nameZh": "AI开发平台",
+      "url": "https://ai-bot.cn/#term-15"
+    },
+    {
+      "nameZh": "AI设计工具",
+      "url": "https://ai-bot.cn/#term-19"
+    },
+    {
+      "nameZh": "AI音频工具",
+      "url": "https://ai-bot.cn/#term-6"
+    },
+    {
+      "nameZh": "AI搜索引擎",
+      "url": "https://ai-bot.cn/#term-61"
+    },
+    {
+      "nameZh": "AI学习网站",
+      "url": "https://ai-bot.cn/#term-12"
+    },
+    {
+      "nameZh": "AI训练模型",
+      "url": "https://ai-bot.cn/#term-14"
+    },
+    {
+      "nameZh": "AI模型评测",
+      "url": "https://ai-bot.cn/#term-56"
+    },
+    {
+      "nameZh": "AI内容检测",
+      "url": "https://ai-bot.cn/#term-95"
+    },
+    {
+      "nameZh": "内容检测",
+      "url": "https://ai-bot.cn/#term-95-20"
+    },
+    {
+      "nameZh": "降AI/AIGC率",
+      "url": "https://ai-bot.cn/#term-95-94"
+    },
+    {
+      "nameZh": "AI提示指令",
+      "url": "https://ai-bot.cn/#term-42"
+    },
+    {
+      "nameZh": "AI副业工具",
+      "url": "https://ai-bot.cn/#term-98"
+    }
+  ]
+}

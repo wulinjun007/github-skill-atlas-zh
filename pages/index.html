@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f6f8fc">
+  <meta name="description" content="中文优先的 GitHub、AI 技能、工具与模型资源地图。按领域和子类检索，保留来源与原始链接。">
+  <title>趋势译站 · 全球 AI 资源中文工作台</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到内容</a>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="趋势译站首页">
+        <span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span><strong>趋势译站</strong><small>AI RESOURCE ATLAS</small></span>
+      </a>
+      <nav class="top-nav" aria-label="主要导航">
+        <button type="button" class="nav-item is-active" data-view="catalog" aria-current="page">资源目录</button>
+        <button type="button" class="nav-item" data-view="trending">GitHub 热榜</button>
+        <a class="nav-item nav-link" href="#sources">来源与边界</a>
+      </nav>
+      <button id="headerSearch" class="header-search" type="button" aria-label="跳到搜索框">⌕ <span>搜索</span></button>
+      <a class="header-github" href="https://github.com/trending" target="_blank" rel="noopener noreferrer">GitHub 原榜 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> OPEN SOURCE &amp; AI, IN CHINESE</span>
+        <h1 id="heroTitle">把全球 AI 资源，<br><span>读得更清楚。</span></h1>
+        <p>在一处查询 GitHub 项目、AI 技能、工具与模型。先用中文判断方向，再回到原站核对细节。</p>
+        <div class="hero-actions"><a class="button button-primary" href="#explore">开始探索 <span aria-hidden="true">↘</span></a><a class="button button-quiet" href="#sources">了解数据来源 <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-glow"></div>
+        <div class="art-orb"><div class="orb-inner"></div></div>
+        <div class="float-card float-card-top"><span class="float-symbol">✧</span><span>Skill / AI Tool<br><strong>多来源中文检索</strong></span></div>
+        <div class="float-card float-card-bottom"><span class="float-symbol float-symbol-github">⌘</span><span>GitHub Trending<br><strong>原榜顺序可核对</strong></span></div>
+      </div>
+    </section>
+
+    <section class="overview wrap" aria-label="索引概览">
+      <div class="overview-item"><span>已收录资源</span><strong id="statItems">—</strong><small>当前公开快照</small></div>
+      <div class="overview-item"><span>原始来源</span><strong id="statSources">—</strong><small>逐站标注覆盖范围</small></div>
+      <div class="overview-item"><span>中文领域</span><strong id="statFields">—</strong><small>可继续细分子类</small></div>
+      <div class="overview-stamp"><span class="status-dot"></span><div><strong id="snapshotStatus">正在读取快照</strong><small id="snapshotTime">请稍候…</small></div></div>
+    </section>
+
+    <section class="workspace wrap" id="explore" aria-labelledby="exploreTitle">
+      <div class="section-intro">
+        <div><p class="section-kicker">01 / EXPLORE</p><h2 id="exploreTitle">从你的问题开始搜索。</h2><p>名称、中文简介、原文与分类均可检索。筛选仅作用于本站已收录快照。</p></div>
+        <button id="reloadData" type="button" class="reload-button" title="重新读取已发布快照">检查最新快照 <span aria-hidden="true">↻</span></button>
+      </div>
+
+      <div class="search-panel">
+        <label class="search-box" for="searchInput"><span class="search-glyph" aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="例如：短视频、代码审查、设计、Claude…" autocomplete="off" spellcheck="false"><kbd>/</kbd></label>
+        <p class="search-scope" id="searchScope">搜索范围：本站已收录目录。GitHub 热榜与全站搜索在对应视图查看。</p>
+      </div>
+
+      <div class="view-switch" role="tablist" aria-label="资源视图">
+        <button id="catalogTab" type="button" role="tab" aria-selected="true" aria-controls="catalogView" class="view-tab is-active" data-view="catalog">资源目录 <span id="catalogTabCount">—</span></button>
+        <button id="trendingTab" type="button" role="tab" aria-selected="false" aria-controls="trendingView" class="view-tab" data-view="trending">GitHub 热榜 <span id="trendingTabCount">—</span></button>
+      </div>
+
+      <div id="catalogView" role="tabpanel" aria-labelledby="catalogTab" class="catalog-view">
+        <div class="filter-bar">
+          <div class="type-filters" id="typeFilters" role="group" aria-label="资源类型"></div>
+          <div class="filter-controls">
+            <label class="select-wrap"><span class="sr-only">按来源筛选</span><select id="sourceFilter"><option value="">全部来源</option></select><span aria-hidden="true">⌄</span></label>
+            <label class="saved-filter"><input id="savedOnly" type="checkbox"><span aria-hidden="true">☆</span> 只看收藏 <b id="savedCount">0</b></label>
+          </div>
+        </div>
+        <div class="content-grid">
+          <aside class="taxonomy" aria-label="中文领域与子类">
+            <div class="taxonomy-title"><span>浏览领域</span><small>按原站分类映射</small></div>
+            <div id="fieldFilters" class="field-filters" role="group" aria-label="领域"></div>
+            <div class="subcategories"><div class="taxonomy-title"><span id="subTitle">细分类别</span><small id="subHint">选择领域后查看</small></div><div id="subFilters" class="sub-filters" role="group" aria-label="子类"></div></div>
+          </aside>
+          <section class="results" aria-labelledby="catalogResultTitle">
+            <div class="results-head"><div><p class="section-kicker">INDEXED RESOURCES</p><h3 id="catalogResultTitle">已收录资源 <small id="catalogCount">—</small></h3></div><button id="clearFilters" type="button" class="text-button">清除筛选</button></div>
+            <div id="activeFilters" class="active-filters" aria-label="已选条件"></div>
+            <div id="catalogCards" class="cards" aria-live="polite"></div>
+            <div id="catalogEmpty" class="empty" hidden><span aria-hidden="true">⌕</span><h3>当前快照没有匹配</h3><p>可以换个关键词，或到 GitHub 全站继续搜索。</p><button type="button" id="emptyClear" class="button button-primary">清除筛选</button></div>
+            <button id="showMore" type="button" class="show-more" hidden>继续显示 <span id="moreCount">—</span> 条中的更多资源 <span aria-hidden="true">↓</span></button>
+          </section>
+        </div>
+      </div>
+
+      <div id="trendingView" role="tabpanel" aria-labelledby="trendingTab" class="trending-view" hidden>
+        <div class="trending-toolbar"><div><p class="section-kicker">GITHUB TRENDING</p><h3>原榜顺序，中文速读。</h3><p>热榜名次来自发布时抓取的 GitHub Trending；搜索不会重新排名。</p></div><div id="periodFilters" class="period-filters" role="group" aria-label="热榜周期"></div></div>
+        <div id="trendingStatus" class="snapshot-notice"></div>
+        <div id="trendingCards" class="trending-cards" aria-live="polite"></div>
+        <div id="trendingEmpty" class="empty" hidden><span aria-hidden="true">⌕</span><h3>当前热榜没有匹配</h3><p>这只说明本次榜单没有该词。可打开 GitHub 全站搜索。</p></div>
+      </div>
+      <div class="wide-search"><div><strong>想查 GitHub 全站？</strong><p>本站目录和热榜都有收录范围，完整仓库搜索请直接到 GitHub 核对。</p></div><a id="githubSearchLink" href="https://github.com/search?type=repositories" target="_blank" rel="noopener noreferrer">在 GitHub 搜索仓库 <span aria-hidden="true">↗</span></a></div>
+      <section id="globalSearchSection" class="global-search-section" aria-labelledby="globalSearchTitle" hidden>
+        <div class="global-search-header"><div><p class="section-kicker">GITHUB REPOSITORY SEARCH</p><h3 id="globalSearchTitle">GitHub 全站仓库 <small id="globalSearchCount">—</small></h3><p>直接查询 GitHub 公开仓库，按其搜索相关性排序；结果没有热榜名次，作者原文可能尚无中文译文。</p></div><a id="globalSourceLink" href="https://github.com/search?type=repositories" target="_blank" rel="noopener noreferrer">打开 GitHub 原搜索 ↗</a></div>
+        <div id="globalSearchStatus" class="global-search-status" aria-live="polite">输入关键词后查询…</div>
+        <div id="globalCards" class="global-cards" aria-live="polite"></div>
+      </section>
+    </section>
+
+    <section id="sources" class="sources-section wrap" aria-labelledby="sourcesTitle">
+      <div class="section-intro"><div><p class="section-kicker">02 / PROVENANCE</p><h2 id="sourcesTitle">知道每条信息从哪里来。</h2><p>每个来源都标出当前收录数、可读取范围和最近抓取时间。</p></div></div>
+      <div id="sourceCards" class="source-cards"></div>
+      <div class="global-portals">
+        <div><span class="section-kicker">OFFICIAL MODEL DIRECTORIES</span><h3>继续去模型原站探索。</h3><p>以下为官方浏览入口，仅提供外链，未计入本站收录数。</p></div>
+        <a href="https://huggingface.co/models" target="_blank" rel="noopener noreferrer">Hugging Face Models <span aria-hidden="true">↗</span></a>
+        <a href="https://openrouter.ai/models" target="_blank" rel="noopener noreferrer">OpenRouter Models <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="method-note"><span class="method-icon" aria-hidden="true">i</span><p>收录数量不等于原站全部内容。中文简介可能来自原站或本机翻译；尚未完成的翻译会明确标注。资源出现于目录不代表质量、安全或价格经过验证。GitHub 热榜与 GitHub 全站仓库搜索是不同排序。</p></div>
+    </section>
+  </main>
+  <footer class="footer wrap"><div><strong>趋势译站</strong><span>更轻松地探索开源与 AI。</span></div><p>公开来源 · 中文优先 · 原链接可核对</p><a href="#main">返回顶部 ↑</a></footer>
+</body>
+</html>

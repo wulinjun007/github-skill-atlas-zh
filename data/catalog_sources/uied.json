@@ -1,0 +1,402 @@
+{
+  "fetchedAt": "2026-12-12T22:55:20Z",
+  "sourceUrl": "https://hao.uied.cn/",
+  "coverage": {
+    "scope": "JavaScript 首页中的 SEO 预渲染链接，不含客户端动态加载列表",
+    "availableOnReadPages": 24,
+    "collected": 24,
+    "maxItems": 500,
+    "categoryCount": 24,
+    "fetchedAt": "2026-12-13T06:55:20+08:00",
+    "note": "预渲染链接只有标题和详情 URL；简介及所属分类未在首页提供，因此留空并标为“相关内容”。",
+    "failures": []
+  },
+  "items": [
+    {
+      "title": "千问办公官方下载｜Windows/MacOS/HarmonyOS/Linux客户端",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/2611",
+      "sourceUrl": "https://hao.uied.cn/website/2611",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "办公效率",
+      "subcategory": "相关内容",
+      "sourceRank": 1
+    },
+    {
+      "title": "TRAE-AI 开发工程师",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/1218",
+      "sourceUrl": "https://hao.uied.cn/website/1218",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "编程开发",
+      "subcategory": "相关内容",
+      "sourceRank": 2
+    },
+    {
+      "title": "TraeWork - AI 办公平台 | 自动生成PPT/数据分析/深度调研/文档撰写",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/2593",
+      "sourceUrl": "https://hao.uied.cn/website/2593",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "数据分析",
+      "subcategory": "相关内容",
+      "sourceRank": 3
+    },
+    {
+      "title": "帧象创意 - PixPix — AI Product Image & Video Generator for E-commerce",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/2610",
+      "sourceUrl": "https://hao.uied.cn/website/2610",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "电商跨境",
+      "subcategory": "相关内容",
+      "sourceRank": 4
+    },
+    {
+      "title": "腾讯设计 Ardot — AI 驱动的智能设计工具",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/2609",
+      "sourceUrl": "https://hao.uied.cn/website/2609",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "设计创意",
+      "subcategory": "相关内容",
+      "sourceRank": 5
+    },
+    {
+      "title": "研发编程助手",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/2608",
+      "sourceUrl": "https://hao.uied.cn/website/2608",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "编程开发",
+      "subcategory": "相关内容",
+      "sourceRank": 6
+    },
+    {
+      "title": "妙手 - 全场景 AI Agent 平台 | words create worlds",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/2607",
+      "sourceUrl": "https://hao.uied.cn/website/2607",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "模型平台",
+      "subcategory": "相关内容",
+      "sourceRank": 7
+    },
+    {
+      "title": "JoyCode | JoyCode",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/2606",
+      "sourceUrl": "https://hao.uied.cn/website/2606",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "其他",
+      "subcategory": "相关内容",
+      "sourceRank": 8
+    },
+    {
+      "title": "字节跳动Seed",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/2604",
+      "sourceUrl": "https://hao.uied.cn/website/2604",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "其他",
+      "subcategory": "相关内容",
+      "sourceRank": 9
+    },
+    {
+      "title": "腾讯混元生3D_大模型3D生成_大模型3D创作-腾讯云",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/2605",
+      "sourceUrl": "https://hao.uied.cn/website/2605",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "模型平台",
+      "subcategory": "相关内容",
+      "sourceRank": 10
+    },
+    {
+      "title": "Neural4D官网 - 极速AI 3D生成器 | 文字图片转3D神器",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/2603",
+      "sourceUrl": "https://hao.uied.cn/website/2603",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "设计创意",
+      "subcategory": "相关内容",
+      "sourceRank": 11
+    },
+    {
+      "title": "V2Fun - AI 3D 模型生成器 | 使用 V2Fun 创建 3D 模型",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/2602",
+      "sourceUrl": "https://hao.uied.cn/website/2602",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "模型平台",
+      "subcategory": "相关内容",
+      "sourceRank": 12
+    },
+    {
+      "title": "Hi3D - AI 3D 模型生成器",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/2601",
+      "sourceUrl": "https://hao.uied.cn/website/2601",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "模型平台",
+      "subcategory": "相关内容",
+      "sourceRank": 13
+    },
+    {
+      "title": "Hyper3D Rodin - 最佳 AI 3D 模型生成器",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/2600",
+      "sourceUrl": "https://hao.uied.cn/website/2600",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "模型平台",
+      "subcategory": "相关内容",
+      "sourceRank": 14
+    },
+    {
+      "title": "Tripo AI",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/2014",
+      "sourceUrl": "https://hao.uied.cn/website/2014",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "其他",
+      "subcategory": "相关内容",
+      "sourceRank": 15
+    },
+    {
+      "title": "腾讯混元3D",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/2598",
+      "sourceUrl": "https://hao.uied.cn/website/2598",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "设计创意",
+      "subcategory": "相关内容",
+      "sourceRank": 16
+    },
+    {
+      "title": "妙呀",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/2594",
+      "sourceUrl": "https://hao.uied.cn/website/2594",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "其他",
+      "subcategory": "相关内容",
+      "sourceRank": 17
+    },
+    {
+      "title": "Loomy-你的AI工作搭子",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/2597",
+      "sourceUrl": "https://hao.uied.cn/website/2597",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "其他",
+      "subcategory": "相关内容",
+      "sourceRank": 18
+    },
+    {
+      "title": "青虎AI",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/2596",
+      "sourceUrl": "https://hao.uied.cn/website/2596",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "其他",
+      "subcategory": "相关内容",
+      "sourceRank": 19
+    },
+    {
+      "title": "Trae-免费AI编程工具",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/1199",
+      "sourceUrl": "https://hao.uied.cn/website/1199",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "编程开发",
+      "subcategory": "相关内容",
+      "sourceRank": 20
+    },
+    {
+      "title": "讯飞星火",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/1315",
+      "sourceUrl": "https://hao.uied.cn/website/1315",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "其他",
+      "subcategory": "相关内容",
+      "sourceRank": 21
+    },
+    {
+      "title": "Lovart 中文版- 新一代设计 Agent",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/2595",
+      "sourceUrl": "https://hao.uied.cn/website/2595",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "模型平台",
+      "subcategory": "相关内容",
+      "sourceRank": 22
+    },
+    {
+      "title": "扣子 - AI办公助手一站式平台 - 扣子提供AI写作|PPT|表格|设计|播客|生图",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/796",
+      "sourceUrl": "https://hao.uied.cn/website/796",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "设计创意",
+      "subcategory": "相关内容",
+      "sourceRank": 23
+    },
+    {
+      "title": "即梦AI - 一站式AI创作平台",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://hao.uied.cn/website/854",
+      "sourceUrl": "https://hao.uied.cn/website/854",
+      "sourceCategoryOriginal": "相关内容",
+      "sourceCategoryZh": "相关内容",
+      "field": "内容创作",
+      "subcategory": "相关内容",
+      "sourceRank": 24
+    }
+  ],
+  "categories": [
+    {
+      "nameZh": "AI知识库 - 人工智能技术资源与学习指南大全",
+      "url": "https://hao.uied.cn/category/aizhishiku"
+    },
+    {
+      "nameZh": "AI工作流工具指南 - 智能自动化流程设计与实践",
+      "url": "https://hao.uied.cn/category/ai-video-workflow"
+    },
+    {
+      "nameZh": "OpenClaw",
+      "url": "https://hao.uied.cn/category/OpenClaw"
+    },
+    {
+      "nameZh": "设计灵感 | 优秀UI/UX设计案例与创意展示平台",
+      "url": "https://hao.uied.cn/category/uiux-design-inspiration"
+    },
+    {
+      "nameZh": "AI浏览器",
+      "url": "https://hao.uied.cn/category/liulanqi"
+    },
+    {
+      "nameZh": "AI模型",
+      "url": "https://hao.uied.cn/category/3d-ai-models"
+    },
+    {
+      "nameZh": "AI动画",
+      "url": "https://hao.uied.cn/category/3d-ai-models-animation"
+    },
+    {
+      "nameZh": "3D模型生成",
+      "url": "https://hao.uied.cn/category/3d-ai-models-generation"
+    },
+    {
+      "nameZh": "模型优化",
+      "url": "https://hao.uied.cn/category/3d-ai-models-optimization"
+    },
+    {
+      "nameZh": "AI贴图",
+      "url": "https://hao.uied.cn/category/3d-ai-models-texturing"
+    },
+    {
+      "nameZh": "建筑可视化",
+      "url": "https://hao.uied.cn/category/3d-arch-visualization"
+    },
+    {
+      "nameZh": "照明设计",
+      "url": "https://hao.uied.cn/category/3d-arch-visualization-lighting"
+    },
+    {
+      "nameZh": "实时可视化",
+      "url": "https://hao.uied.cn/category/3d-arch-visualization-realtime"
+    },
+    {
+      "nameZh": "建筑渲染",
+      "url": "https://hao.uied.cn/category/3d-arch-visualization-rendering"
+    },
+    {
+      "nameZh": "VR建筑体验",
+      "url": "https://hao.uied.cn/category/3d-arch-visualization-vr"
+    },
+    {
+      "nameZh": "云渲染",
+      "url": "https://hao.uied.cn/category/3d-cloud-rendering"
+    },
+    {
+      "nameZh": "AI云渲染",
+      "url": "https://hao.uied.cn/category/3d-cloud-rendering-ai"
+    },
+    {
+      "nameZh": "渲染农场",
+      "url": "https://hao.uied.cn/category/3d-cloud-rendering-farm"
+    },
+    {
+      "nameZh": "GPU云渲染",
+      "url": "https://hao.uied.cn/category/3d-cloud-rendering-gpu"
+    },
+    {
+      "nameZh": "云渲染服务",
+      "url": "https://hao.uied.cn/category/3d-cloud-rendering-service"
+    },
+    {
+      "nameZh": "数字雕刻",
+      "url": "https://hao.uied.cn/category/3d-digital-sculpting"
+    },
+    {
+      "nameZh": "角色雕刻",
+      "url": "https://hao.uied.cn/category/3d-digital-sculpting-character"
+    },
+    {
+      "nameZh": "环境雕刻",
+      "url": "https://hao.uied.cn/category/3d-digital-sculpting-environment"
+    },
+    {
+      "nameZh": "硬表面雕刻",
+      "url": "https://hao.uied.cn/category/3d-digital-sculpting-hard-surface"
+    }
+  ]
+}
