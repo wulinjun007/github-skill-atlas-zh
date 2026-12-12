@@ -44,6 +44,17 @@ def chinese_for(original: str, cache: dict) -> str:
     return str(entry.get("zh") or "") if isinstance(entry, dict) else ""
 
 
+def reviewed_chinese_for(original: str, cache: dict) -> str:
+    if not original:
+        return ""
+    key = hashlib.sha256(original.encode("utf-8")).hexdigest()
+    entry = cache.get(key)
+    if not isinstance(entry, dict) or not entry.get("reviewedAt"):
+        return ""
+    translated = str(entry.get("zh") or "")
+    return translated if looks_chinese(translated) else ""
+
+
 def github_number(article, suffix: str) -> int | None:
     link = article.select_one(f'a[href$="/{suffix}"]')
     if link is None:
@@ -118,7 +129,9 @@ def build_trending(refresh: bool, translations: dict) -> dict:
             item = dict(raw)
             original = str(item.get("description") or "")
             existing_zh = str(item.get("descriptionZh") or "")
-            item["descriptionZh"] = existing_zh if looks_chinese(existing_zh) else (chinese_for(original, translations) if original else "")
+            item["descriptionZh"] = reviewed_chinese_for(original, translations) or (
+                existing_zh if looks_chinese(existing_zh) else (chinese_for(original, translations) if original else "")
+            )
             enriched.append(item)
         result["periods"][period] = {
             "sourceUrl": snapshot.get("sourceUrl", GITHUB + "?since=" + period),
@@ -136,11 +149,20 @@ def build_catalog(refresh: bool, translations: dict) -> dict:
         manager._run_refresh()
     result = manager.response()
     for item in result["items"]:
-        if not item["descriptionZh"] and item["descriptionOriginal"]:
-            translated = chinese_for(item["descriptionOriginal"], translations)
+        original = item["descriptionOriginal"]
+        reviewed = reviewed_chinese_for(original, translations)
+        if reviewed or (not item["descriptionZh"] and original):
+            translated = reviewed or chinese_for(original, translations)
             if translated:
                 item["descriptionZh"] = translated
                 item["translationStatus"] = "本机翻译" if translated != item["descriptionOriginal"] else "原站中文"
+    result["translation"] = {
+        "done": sum(bool(item["descriptionZh"]) or not item["descriptionOriginal"] for item in result["items"]),
+        "chinese": sum(bool(item["descriptionZh"]) for item in result["items"]),
+        "noDescription": sum(not item["descriptionOriginal"] for item in result["items"]),
+        "pending": sum(bool(item["descriptionOriginal"]) and not item["descriptionZh"] for item in result["items"]),
+        "total": len(result["items"]),
+    }
     return result
 
 

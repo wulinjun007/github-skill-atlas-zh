@@ -378,10 +378,12 @@
     "original": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
   },
   "4a7001ab27d423bb6a4198fd9b92d96e7b25c45e46e047215d032a78a4ea5fe5": {
-    "zh": "ARTEX：AI自主渗透测试系统。自托管，模型无关，基于证据的发现。Autumn-27/ARTEX和AGPL-3.0社区延续。",
+    "zh": "ARTEX：自主 AI 渗透测试系统。可自托管，不依赖特定模型，提供有证据支持的发现。由社区延续 Autumn-27/ARTEX 项目，采用 AGPL-3.0 许可证。",
     "model": "qwen2.5-coder:7b",
     "translatedAt": "2026-12-12T23:05:15Z",
-    "original": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+    "original": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "术语及语义人工校对"
   },
   "614f36d47efa1e0a73ba1337ed7810930441bc02b1e4f99d7cc90fb561c0ae5c": {
     "zh": "开源实时全球情报仪表盘、REST API 和 MCP 服务器——实时地了解地缘政治、冲突、海上咽喉要道、市场和国家风险。",
@@ -390,10 +392,12 @@
     "original": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
   },
   "36a08523042358dee019496b57b4f676a24c0991c82a6784597e3f71b988442b": {
-    "zh": "开源、可自托管的替代品，用于封闭的 AI 机器人。生产就绪，高度可定制，并且可以与任何堆栈集成：任何智能体、任何模型、任何工具。",
+    "zh": "封闭式 AI 机器人的开源、可自托管替代方案。可用于生产环境，可充分定制，能接入各种技术栈：任意智能体、模型和工具。",
     "model": "qwen2.5-coder:7b",
     "translatedAt": "2026-12-12T23:05:38Z",
-    "original": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool."
+    "original": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "术语及语义人工校对"
   },
   "ad2e9ffbd873d0bec5a9d7ca5911a8c3620ec346c9d0a51a483e3ab23eb81f45": {
     "zh": "与你一起成长的智能体",
@@ -420,16 +424,20 @@
     "original": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
   },
   "2ffa43fb16d297ab376a847b8d82359905fc0b7c61f0533f077a7d446ab038c4": {
-    "zh": "由流行品牌设计系统分析的DESIGN.md文件集合。将一个文件放入项目中，让编程智能体生成匹配的UI。",
+    "zh": "一组通过分析热门品牌设计系统编写的 DESIGN.md 文件。将其中一个文件放入项目，即可让编程智能体生成风格匹配的 UI。",
     "model": "qwen2.5-coder:7b",
     "translatedAt": "2026-12-12T23:05:54Z",
-    "original": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+    "original": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "术语及语义人工校对"
   },
   "18f2113f00c10671c3328ef2b40aa6500e4943cecc7fb760b16e7ea815a80a72": {
-    "zh": "适用于桌面的全功能本地AI工作室：聊天、图像和视频生成以及一个集成了编程智能体的免费开源应用程序。支持Windows和Linux。无需Docker、终端或云服务。",
+    "zh": "一款免费的开源桌面本地 AI 工作室，集聊天、图像和视频生成、编程智能体于一体。支持 Windows 和 Linux；无需 Docker、终端或云服务。",
     "model": "qwen2.5-coder:7b",
     "translatedAt": "2026-12-12T23:05:54Z",
-    "original": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required."
+    "original": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "术语及语义人工校对"
   },
   "49b77b1e01d3d07ebe796b020bc09a7177ac63012ccb4860117dfd4ea73e33de": {
     "zh": "本地UI，用于运行和训练LLM和扩散模型。支持GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX等。",
@@ -438,10 +446,12 @@
     "original": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
   },
   "0fa414079d412798bf4ba3e46533c0c5dae8b8076ff14beb1afafb8b0440e69e": {
-    "zh": "比特币核心集成/测试树",
+    "zh": "Bitcoin Core 集成与预发布代码树。",
     "model": "qwen2.5-coder:7b",
     "translatedAt": "2026-12-12T23:06:12Z",
-    "original": "Bitcoin Core integration/staging tree"
+    "original": "Bitcoin Core integration/staging tree",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "术语及语义人工校对"
   },
   "83b05de036a554ea9841be3da138d0a15ba90017e8ca523f7f1a13f27869e61c": {
     "zh": "可自托管的WhatsApp CRM模板——共享收件箱、联系人、销售管道、广播和无代码自动化。可以fork、品牌化、托管。",
@@ -450,10 +460,12 @@
     "original": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
   },
   "cb88b1471f148e7f6af337efeacfb937ead542cb3a93bda0ef1daf69bcac1fe9": {
-    "zh": "一个Claude代码技能包，用于漏洞狩猎和外部红队工作——85个技能、16个斜杠命令、681个经过24个核心漏洞类整理的披露报告模式，以及企业身份和基础设施攻击矩阵。",
+    "zh": "面向漏洞搜寻和外部红队工作的 Claude Code 技能包：包含 85 项技能、16 个斜杠命令、从 24 类核心漏洞中整理的 681 种已披露报告模式，以及企业身份与基础设施攻击矩阵。",
     "model": "qwen2.5-coder:7b",
     "translatedAt": "2026-12-12T23:06:12Z",
-    "original": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
+    "original": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "术语及语义人工校对"
   },
   "5d0d6f9824bcbef0efd50a19c39f2f6996220fcf20459fb011cd13e1b7264f37": {
     "zh": "一个与Stitch MCP服务器一起工作的智能体技能库。每个技能都遵循Agent Skills开放标准，以兼容像Antigravity、Gemini CLI、Claude Code、Cursor这样的编程智能体。",
@@ -474,16 +486,20 @@
     "original": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click."
   },
   "d1926a3706c5f5b1d6b3f851b43b801fe1d68092a68de23d5468fdca5fb2bea0": {
-    "zh": "无需培训的语言模型修改：去除审查、抑制啰嗦、减少拍马屁，等等",
+    "zh": "无需训练即可修改语言模型：移除内容审查、抑制低质冗长输出、减少迎合用户等。",
     "model": "qwen2.5-coder:7b",
     "translatedAt": "2026-12-12T23:06:35Z",
-    "original": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
+    "original": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "术语及语义人工校对"
   },
   "de0bc19674316c091aea193fb3af2cd34be2f589b517a5856f13e9572426ef91": {
-    "zh": "本地视频编辑器：41 FFmpeg 工具，带有机器可读的合同和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重新构图、音量、平台导出。无需云端，无需 API 密钥。",
+    "zh": "面向编程智能体的本地视频编辑器：提供 41 个 FFmpeg 工具、机器可读的接口约定和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。支持剪辑、字幕、画幅重构、响度调整和平台格式导出；无需云服务或 API 密钥。",
     "model": "qwen2.5-coder:7b",
     "translatedAt": "2026-12-12T23:07:10Z",
-    "original": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys."
+    "original": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "术语及语义人工校对"
   },
   "7ae43e483891bab636c25a6784cd802ecb7a66fa06519e0a9179f3d11c21f487": {
     "zh": "智能体技能的公共仓库",
@@ -498,16 +514,20 @@
     "original": "The best way to control Claude Code, Codex and more from any computer or phone"
   },
   "7827a95c18cae38d9a6187da3e1f2dd3cc004729866477175d4d453650bd02d7": {
-    "zh": "Claude 编程技能，适用于股票投资者和交易者——市场分析、技术图表、经济日历、筛选器和交易策略开发。",
+    "zh": "面向股票投资者和交易者的 Claude Code 技能：市场分析、技术图表、经济日历、股票筛选和交易策略开发。",
     "model": "qwen2.5-coder:7b",
     "translatedAt": "2026-12-12T23:07:24Z",
-    "original": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development."
+    "original": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "术语及语义人工校对"
   },
   "64a371f726e8f9c2b078bafba7d6e667b2291ddc05a98424a6c509664c4f677b": {
-    "zh": "94 位 Blender 专家技能，适用于 Cursor、Claude Code、Kiro & Codex -> 使用 MCP 动力的从建模到引擎导出的生产流程。",
+    "zh": "面向 Cursor、Claude Code、Kiro 和 Codex 的 94 项 Blender 专业技能，借助 MCP 串起从粗模搭建到引擎导出的制作流程。",
     "model": "qwen2.5-coder:7b",
     "translatedAt": "2026-12-12T23:07:24Z",
-    "original": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export."
+    "original": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "术语及语义人工校对"
   },
   "933af2d7d15b02197567b9d5ac469418339640fc68d65735984fc6fded783799": {
     "zh": "教你的智能体如何使用 Obsidian 和开放格式，包括 Markdown、Bases、JSON Canvas。",
@@ -526,5 +546,13 @@
     "model": "qwen2.5-coder:7b",
     "translatedAt": "2026-12-12T23:07:31Z",
     "original": "Truly independent web browser"
+  },
+  "120701956c88c004839f1459228c98044e887b455f0661a471206b46f00ac29c": {
+    "zh": "一套面向 Claude Code、用代码制作影片风格的工具箱：提供 99 种现成风格，也可以自行创建。每种风格都包含风格提示词和一部由 Claude Opus 5.5 完全用代码制作的演示影片，不使用视频生成模型。由 Lemomo 制作。",
+    "model": "qwen2.5-coder:7b",
+    "translatedAt": "2026-12-12T23:24:17Z",
+    "original": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "数字及术语人工校对"
   }
 }

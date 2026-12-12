@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:23:39Z",
+  "generatedAt": "2026-12-12T23:29:10Z",
   "lastAttemptAt": "2026-12-12T23:23:39Z",
   "refreshing": false,
   "sources": [
@@ -123103,7 +123103,10 @@
   ],
   "totalItems": 3580,
   "translation": {
-    "done": 2798,
+    "done": 2851,
+    "chinese": 2763,
+    "noDescription": 104,
+    "pending": 729,
     "total": 3580
   }
 }
