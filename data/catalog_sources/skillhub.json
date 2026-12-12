@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T23:46:47Z",
+  "fetchedAt": "2026-12-12T23:59:45Z",
   "sourceUrl": "https://skillhub.cn/skills?sortBy=score",
   "coverage": "官方公开 API：综合评分前 100，加每个一级分类前 30；去重后 379 条。评分是源站排序，不代表独立质量验证。",
   "items": [
@@ -1252,19 +1252,6 @@
       "sourceRank": 96
     },
     {
-      "title": "AdMapix广告投放工具",
-      "descriptionOriginal": "AdMapix广告原始数据层,广告创意/应用/排名/下载收入",
-      "descriptionZh": "AdMapix广告原始数据层,广告创意/应用/排名/下载收入",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/zcwl/admapix",
-      "sourceUrl": "https://skillhub.cn/skills/zcwl/admapix",
-      "sourceCategoryOriginal": "business-ops",
-      "sourceCategoryZh": "商业运营",
-      "field": "商业运营",
-      "subcategory": "增长分析",
-      "sourceRank": 97
-    },
-    {
       "title": "self-improving-agent",
       "descriptionOriginal": "自我改进Agent快速参考,按情境对照行动",
       "descriptionZh": "自我改进Agent快速参考,按情境对照行动",
@@ -1275,6 +1262,19 @@
       "sourceCategoryZh": "AI Agent",
       "field": "编程开发",
       "subcategory": "工作流编排",
+      "sourceRank": 97
+    },
+    {
+      "title": "AdMapix广告投放工具",
+      "descriptionOriginal": "AdMapix广告原始数据层,广告创意/应用/排名/下载收入",
+      "descriptionZh": "AdMapix广告原始数据层,广告创意/应用/排名/下载收入",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/zcwl/admapix",
+      "sourceUrl": "https://skillhub.cn/skills/zcwl/admapix",
+      "sourceCategoryOriginal": "business-ops",
+      "sourceCategoryZh": "商业运营",
+      "field": "商业运营",
+      "subcategory": "增长分析",
       "sourceRank": 98
     },
     {
@@ -3215,12 +3215,12 @@
       "sourceRank": 247
     },
     {
-      "title": "企业供应商查询",
-      "descriptionOriginal": "新用户注册免费调用300次！！！日更新30万+项目信息 本 Skill 由世舶招投标数据 API 提供数据能力，面向已知企业全称、要查其供应商（合作方企业 + 关联项目）关系的用户：按企业名称分页查询该企业作为一方的供应商项目关系，输出每条的合作方企业名称、关联项目 ID、关联项目名称、项目发布时间与关系类型，以及分页信息（总条数、总页数、是否有下一页）。不含企业基础信息、不做模糊匹配、不查招中标项目、不核验投标资格，也不查联系人电话或合作客户关系。",
-      "descriptionZh": "新用户注册免费调用300次！！！日更新30万+项目信息 本 Skill 由世舶招投标数据 API 提供数据能力，面向已知企业全称、要查其供应商（合作方企业 + 关联项目）关系的用户：按企业名称分页查询该企业作为一方的供应商项目关系，输出每条的合作方企业名称、关联项目 ID、关联项目名称、项目发布时间与关系类型，以及分页信息（总条数、总页数、是否有下一页）。不含企业基础信息、不做模糊匹配、不查招中标项目、不核验投标资格，也不查联系人电话或合作客户关系。",
+      "title": "企业基本信息查询",
+      "descriptionOriginal": "新用户注册免费调用300次！！！日更新30万+项目信息 本 Skill 由世舶招投标数据 API 提供数据能力，面向已知企业全称、要一次看其企业画像的用户：按企业名精确查询单条画像汇总，一条响应同时给出 baseInfo 企业基础信息（企业概况、注册信息、经营信息、联系信息）、projectInsights 项目统计（各行业招标/中标项目数 projectCount、占比 projectShare、预算金额 budgetAmountWan 单位万元）、relationshipSummary 联系人/客户/供应商项目数量，以及 dataStatus 五类数据命中状态（含企业基础信息状态）。是画像汇总查询，不做模糊匹配、不查项目清单、不核验投标资格。",
+      "descriptionZh": "新用户注册免费调用300次！！！日更新30万+项目信息 本 Skill 由世舶招投标数据 API 提供数据能力，面向已知企业全称、要一次看其企业画像的用户：按企业名精确查询单条画像汇总，一条响应同时给出 baseInfo 企业基础信息（企业概况、注册信息、经营信息、联系信息）、projectInsights 项目统计（各行业招标/中标项目数 projectCount、占比 projectShare、预算金额 budgetAmountWan 单位万元）、relationshipSummary 联系人/客户/供应商项目数量，以及 dataStatus 五类数据命中状态（含企业基础信息状态）。是画像汇总查询，不做模糊匹配、不查项目清单、不核验投标资格。",
       "type": "skill",
-      "url": "https://skillhub.cn/skills/org-g53goyv4/company-suppliers",
-      "sourceUrl": "https://skillhub.cn/skills/org-g53goyv4/company-suppliers",
+      "url": "https://skillhub.cn/skills/org-g53goyv4/company-profile-summary",
+      "sourceUrl": "https://skillhub.cn/skills/org-g53goyv4/company-profile-summary",
       "sourceCategoryOriginal": "knowledge-management",
       "sourceCategoryZh": "知识管理",
       "field": "办公效率",
@@ -3228,12 +3228,12 @@
       "sourceRank": 248
     },
     {
-      "title": "企业基本信息查询",
-      "descriptionOriginal": "新用户注册免费调用300次！！！日更新30万+项目信息 本 Skill 由世舶招投标数据 API 提供数据能力，面向已知企业全称、要一次看其企业画像的用户：按企业名精确查询单条画像汇总，一条响应同时给出 baseInfo 企业基础信息（企业概况、注册信息、经营信息、联系信息）、projectInsights 项目统计（各行业招标/中标项目数 projectCount、占比 projectShare、预算金额 budgetAmountWan 单位万元）、relationshipSummary 联系人/客户/供应商项目数量，以及 dataStatus 五类数据命中状态（含企业基础信息状态）。是画像汇总查询，不做模糊匹配、不查项目清单、不核验投标资格。",
-      "descriptionZh": "新用户注册免费调用300次！！！日更新30万+项目信息 本 Skill 由世舶招投标数据 API 提供数据能力，面向已知企业全称、要一次看其企业画像的用户：按企业名精确查询单条画像汇总，一条响应同时给出 baseInfo 企业基础信息（企业概况、注册信息、经营信息、联系信息）、projectInsights 项目统计（各行业招标/中标项目数 projectCount、占比 projectShare、预算金额 budgetAmountWan 单位万元）、relationshipSummary 联系人/客户/供应商项目数量，以及 dataStatus 五类数据命中状态（含企业基础信息状态）。是画像汇总查询，不做模糊匹配、不查项目清单、不核验投标资格。",
+      "title": "企业供应商查询",
+      "descriptionOriginal": "新用户注册免费调用300次！！！日更新30万+项目信息 本 Skill 由世舶招投标数据 API 提供数据能力，面向已知企业全称、要查其供应商（合作方企业 + 关联项目）关系的用户：按企业名称分页查询该企业作为一方的供应商项目关系，输出每条的合作方企业名称、关联项目 ID、关联项目名称、项目发布时间与关系类型，以及分页信息（总条数、总页数、是否有下一页）。不含企业基础信息、不做模糊匹配、不查招中标项目、不核验投标资格，也不查联系人电话或合作客户关系。",
+      "descriptionZh": "新用户注册免费调用300次！！！日更新30万+项目信息 本 Skill 由世舶招投标数据 API 提供数据能力，面向已知企业全称、要查其供应商（合作方企业 + 关联项目）关系的用户：按企业名称分页查询该企业作为一方的供应商项目关系，输出每条的合作方企业名称、关联项目 ID、关联项目名称、项目发布时间与关系类型，以及分页信息（总条数、总页数、是否有下一页）。不含企业基础信息、不做模糊匹配、不查招中标项目、不核验投标资格，也不查联系人电话或合作客户关系。",
       "type": "skill",
-      "url": "https://skillhub.cn/skills/org-g53goyv4/company-profile-summary",
-      "sourceUrl": "https://skillhub.cn/skills/org-g53goyv4/company-profile-summary",
+      "url": "https://skillhub.cn/skills/org-g53goyv4/company-suppliers",
+      "sourceUrl": "https://skillhub.cn/skills/org-g53goyv4/company-suppliers",
       "sourceCategoryOriginal": "knowledge-management",
       "sourceCategoryZh": "知识管理",
       "field": "办公效率",
@@ -3371,12 +3371,12 @@
       "sourceRank": 259
     },
     {
-      "title": "AI标书系统SaaS私有部署版本",
-      "descriptionOriginal": "辅助查找候选、解读评分及否决项、起草技术和商务标、对照招标文件审核。世舶招投标数据 API 公告、中标、采购意向、企业监控数据实际覆盖及权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本及限制。Skill 不等于已部署 SaaS，内网、推送、知识库和安全隔离需另建验证，外部 API 不等于数据不出网。",
-      "descriptionZh": "辅助查找候选、解读评分及否决项、起草技术和商务标、对照招标文件审核。世舶招投标数据 API 公告、中标、采购意向、企业监控数据实际覆盖及权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本及限制。Skill 不等于已部署 SaaS，内网、推送、知识库和安全隔离需另建验证，外部 API 不等于数据不出网。",
+      "title": "AI标书系统企业定制版",
+      "descriptionOriginal": "按企业提供的业务资料和模板筛选候选、解读招标文件、辅助起草和审核标书，并列出需要确认的企业定制需求。世舶招投标数据 API 公告、中标、采购意向及企业监控数据的实际覆盖和权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本和限制。企业系统开发、集成、部署、自动推送及验收需另行确认，Skill 不等于已交付定制系统。",
+      "descriptionZh": "按企业提供的业务资料和模板筛选候选、解读招标文件、辅助起草和审核标书，并列出需要确认的企业定制需求。世舶招投标数据 API 公告、中标、采购意向及企业监控数据的实际覆盖和权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本和限制。企业系统开发、集成、部署、自动推送及验收需另行确认，Skill 不等于已交付定制系统。",
       "type": "skill",
-      "url": "https://skillhub.cn/skills/org-unhar74t/ai-bid-saas-private-deployment",
-      "sourceUrl": "https://skillhub.cn/skills/org-unhar74t/ai-bid-saas-private-deployment",
+      "url": "https://skillhub.cn/skills/org-unhar74t/ai-bid-enterprise-customization",
+      "sourceUrl": "https://skillhub.cn/skills/org-unhar74t/ai-bid-enterprise-customization",
       "sourceCategoryOriginal": "business-ops",
       "sourceCategoryZh": "商业运营",
       "field": "商业运营",
@@ -3384,12 +3384,12 @@
       "sourceRank": 260
     },
     {
-      "title": "AI标书系统企业定制版",
-      "descriptionOriginal": "按企业提供的业务资料和模板筛选候选、解读招标文件、辅助起草和审核标书，并列出需要确认的企业定制需求。世舶招投标数据 API 公告、中标、采购意向及企业监控数据的实际覆盖和权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本和限制。企业系统开发、集成、部署、自动推送及验收需另行确认，Skill 不等于已交付定制系统。",
-      "descriptionZh": "按企业提供的业务资料和模板筛选候选、解读招标文件、辅助起草和审核标书，并列出需要确认的企业定制需求。世舶招投标数据 API 公告、中标、采购意向及企业监控数据的实际覆盖和权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本和限制。企业系统开发、集成、部署、自动推送及验收需另行确认，Skill 不等于已交付定制系统。",
+      "title": "AI标书系统SaaS私有部署版本",
+      "descriptionOriginal": "辅助查找候选、解读评分及否决项、起草技术和商务标、对照招标文件审核。世舶招投标数据 API 公告、中标、采购意向、企业监控数据实际覆盖及权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本及限制。Skill 不等于已部署 SaaS，内网、推送、知识库和安全隔离需另建验证，外部 API 不等于数据不出网。",
+      "descriptionZh": "辅助查找候选、解读评分及否决项、起草技术和商务标、对照招标文件审核。世舶招投标数据 API 公告、中标、采购意向、企业监控数据实际覆盖及权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本及限制。Skill 不等于已部署 SaaS，内网、推送、知识库和安全隔离需另建验证，外部 API 不等于数据不出网。",
       "type": "skill",
-      "url": "https://skillhub.cn/skills/org-unhar74t/ai-bid-enterprise-customization",
-      "sourceUrl": "https://skillhub.cn/skills/org-unhar74t/ai-bid-enterprise-customization",
+      "url": "https://skillhub.cn/skills/org-unhar74t/ai-bid-saas-private-deployment",
+      "sourceUrl": "https://skillhub.cn/skills/org-unhar74t/ai-bid-saas-private-deployment",
       "sourceCategoryOriginal": "business-ops",
       "sourceCategoryZh": "商业运营",
       "field": "商业运营",
@@ -3527,12 +3527,12 @@
       "sourceRank": 271
     },
     {
-      "title": "供配电工程招投标商机雷达 【精选】",
-      "descriptionOriginal": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦工业厂区、商业建筑、公共机构、住宅园区、交通设施及数据中心等场景的用户侧供配电工程，覆盖供电方案和报装接入、外线线路、配电房及变电所、变压器、高低压柜、环网柜、母线和电缆、继电保护与计量监控、接地防雷、增容迁改，以及安装调试、交接试验、送电验收和移交，并按专业包分层展示。",
-      "descriptionZh": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦工业厂区、商业建筑、公共机构、住宅园区、交通设施及数据中心等场景的用户侧供配电工程，覆盖供电方案和报装接入、外线线路、配电房及变电所、变压器、高低压柜、环网柜、母线和电缆、继电保护与计量监控、接地防雷、增容迁改，以及安装调试、交接试验、送电验收和移交，并按专业包分层展示。",
+      "title": "光伏项目招投标商机雷达【精选】",
+      "descriptionOriginal": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦具有明确光伏项目和采购活动证据的集中式、分布式、工商业屋顶、农光互补、渔光互补及建筑光伏项目，覆盖勘察设计、组件逆变器、支架跟踪、汇流箱箱变、桩基土建、屋面加固防水、设备安装调试、集电线路、升压送出、并网、配套储能控制，以及巡检清洗、检修、技术改造和备件服务，并按专业包分层展示。",
+      "descriptionZh": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦具有明确光伏项目和采购活动证据的集中式、分布式、工商业屋顶、农光互补、渔光互补及建筑光伏项目，覆盖勘察设计、组件逆变器、支架跟踪、汇流箱箱变、桩基土建、屋面加固防水、设备安装调试、集电线路、升压送出、并网、配套储能控制，以及巡检清洗、检修、技术改造和备件服务，并按专业包分层展示。",
       "type": "skill",
-      "url": "https://skillhub.cn/skills/org-unhar74t/power-distribution-engineering-procurement-radar-curated",
-      "sourceUrl": "https://skillhub.cn/skills/org-unhar74t/power-distribution-engineering-procurement-radar-curated",
+      "url": "https://skillhub.cn/skills/org-unhar74t/photovoltaic-project-procurement-radar-curated",
+      "sourceUrl": "https://skillhub.cn/skills/org-unhar74t/photovoltaic-project-procurement-radar-curated",
       "sourceCategoryOriginal": "business-ops",
       "sourceCategoryZh": "商业运营",
       "field": "商业运营",
@@ -3553,12 +3553,12 @@
       "sourceRank": 273
     },
     {
-      "title": "光伏项目招投标商机雷达【精选】",
-      "descriptionOriginal": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦具有明确光伏项目和采购活动证据的集中式、分布式、工商业屋顶、农光互补、渔光互补及建筑光伏项目，覆盖勘察设计、组件逆变器、支架跟踪、汇流箱箱变、桩基土建、屋面加固防水、设备安装调试、集电线路、升压送出、并网、配套储能控制，以及巡检清洗、检修、技术改造和备件服务，并按专业包分层展示。",
-      "descriptionZh": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦具有明确光伏项目和采购活动证据的集中式、分布式、工商业屋顶、农光互补、渔光互补及建筑光伏项目，覆盖勘察设计、组件逆变器、支架跟踪、汇流箱箱变、桩基土建、屋面加固防水、设备安装调试、集电线路、升压送出、并网、配套储能控制，以及巡检清洗、检修、技术改造和备件服务，并按专业包分层展示。",
+      "title": "供配电工程招投标商机雷达 【精选】",
+      "descriptionOriginal": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦工业厂区、商业建筑、公共机构、住宅园区、交通设施及数据中心等场景的用户侧供配电工程，覆盖供电方案和报装接入、外线线路、配电房及变电所、变压器、高低压柜、环网柜、母线和电缆、继电保护与计量监控、接地防雷、增容迁改，以及安装调试、交接试验、送电验收和移交，并按专业包分层展示。",
+      "descriptionZh": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦工业厂区、商业建筑、公共机构、住宅园区、交通设施及数据中心等场景的用户侧供配电工程，覆盖供电方案和报装接入、外线线路、配电房及变电所、变压器、高低压柜、环网柜、母线和电缆、继电保护与计量监控、接地防雷、增容迁改，以及安装调试、交接试验、送电验收和移交，并按专业包分层展示。",
       "type": "skill",
-      "url": "https://skillhub.cn/skills/org-unhar74t/photovoltaic-project-procurement-radar-curated",
-      "sourceUrl": "https://skillhub.cn/skills/org-unhar74t/photovoltaic-project-procurement-radar-curated",
+      "url": "https://skillhub.cn/skills/org-unhar74t/power-distribution-engineering-procurement-radar-curated",
+      "sourceUrl": "https://skillhub.cn/skills/org-unhar74t/power-distribution-engineering-procurement-radar-curated",
       "sourceCategoryOriginal": "business-ops",
       "sourceCategoryZh": "商业运营",
       "field": "商业运营",
