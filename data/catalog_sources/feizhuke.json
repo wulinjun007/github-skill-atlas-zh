@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T23:23:34Z",
+  "fetchedAt": "2026-12-12T23:29:44Z",
   "sourceUrl": "https://feizhuke.com/",
   "coverage": {
     "scope": "首页已渲染的工具卡；原站标签页的未加载内容不计入",
@@ -7,7 +7,7 @@
     "collected": 500,
     "maxItems": 500,
     "categoryCount": 120,
-    "fetchedAt": "2026-12-13T07:23:34+08:00",
+    "fetchedAt": "2026-12-13T07:29:44+08:00",
     "note": "条目 URL 是原站详情页。未调用 robots.txt 禁止的 /go/、搜索或分页路径，因此未解析部分产品官网。",
     "failures": []
   },

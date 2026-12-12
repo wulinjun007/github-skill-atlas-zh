@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://github.com/trending?since=monthly",
-  "fetchedAt": "2026-12-12T23:23:42Z",
+  "fetchedAt": "2026-12-12T23:29:56Z",
   "items": [
     {
       "rank": 1,
@@ -8,8 +8,8 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 39144,
-      "forks": 14337,
+      "stars": 39151,
+      "forks": 14340,
       "periodStars": 35721
     },
     {
@@ -18,7 +18,7 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 37861,
+      "stars": 37863,
       "forks": 3538,
       "periodStars": 32361
     },
@@ -38,8 +38,8 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 83844,
-      "forks": 7590,
+      "stars": 83845,
+      "forks": 7589,
       "periodStars": 16529
     },
     {
@@ -48,7 +48,7 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars": 17266,
+      "stars": 17267,
       "forks": 1403,
       "periodStars": 7258
     },
@@ -78,7 +78,7 @@
       "url": "https://github.com/lemomo-ai/lemo-opuscar",
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
       "language": "JavaScript",
-      "stars": 28936,
+      "stars": 28942,
       "forks": 3847,
       "periodStars": 13685
     },
@@ -88,7 +88,7 @@
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 16222,
+      "stars": 16223,
       "forks": 1238,
       "periodStars": 10912
     },
@@ -108,8 +108,8 @@
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 98140,
-      "forks": 16656,
+      "stars": 98142,
+      "forks": 16657,
       "periodStars": 40904
     },
     {
@@ -118,7 +118,7 @@
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 10752,
+      "stars": 10755,
       "forks": 1577,
       "periodStars": 6873
     },
@@ -128,7 +128,7 @@
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 76715,
+      "stars": 76716,
       "forks": 10019,
       "periodStars": 11710
     },
@@ -138,7 +138,7 @@
       "url": "https://github.com/arjun988/blender-skills",
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
-      "stars": 7148,
+      "stars": 7150,
       "forks": 627,
       "periodStars": 4330
     },
@@ -148,7 +148,7 @@
       "url": "https://github.com/obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars": 58361,
+      "stars": 58365,
       "forks": 4066,
       "periodStars": 6611
     },
@@ -158,7 +158,7 @@
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 336866,
+      "stars": 336867,
       "forks": 30071,
       "periodStars": 24376
     },
@@ -168,7 +168,7 @@
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 23629,
+      "stars": 23631,
       "forks": 2782,
       "periodStars": 7384
     },
