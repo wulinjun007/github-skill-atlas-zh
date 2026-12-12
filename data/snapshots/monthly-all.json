@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://github.com/trending?since=monthly",
-  "fetchedAt": "2026-12-12T23:29:56Z",
+  "fetchedAt": "2026-12-12T23:32:33Z",
   "items": [
     {
       "rank": 1,
@@ -8,8 +8,8 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 39151,
-      "forks": 14340,
+      "stars": 39156,
+      "forks": 14342,
       "periodStars": 35721
     },
     {
@@ -38,7 +38,7 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 83845,
+      "stars": 83847,
       "forks": 7589,
       "periodStars": 16529
     },
@@ -68,7 +68,7 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 72966,
+      "stars": 72967,
       "forks": 6736,
       "periodStars": 14377
     },
@@ -98,7 +98,7 @@
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 207420,
+      "stars": 207421,
       "forks": 24294,
       "periodStars": 14784
     },
@@ -108,7 +108,7 @@
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 98142,
+      "stars": 98143,
       "forks": 16657,
       "periodStars": 40904
     },
@@ -178,7 +178,7 @@
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
-      "stars": 71501,
+      "stars": 71502,
       "forks": 3465,
       "periodStars": 4614
     }

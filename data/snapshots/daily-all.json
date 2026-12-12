@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://github.com/trending?since=daily",
-  "fetchedAt": "2026-12-12T23:29:54Z",
+  "fetchedAt": "2026-12-12T23:32:31Z",
   "items": [
     {
       "rank": 1,
@@ -18,7 +18,7 @@
       "url": "https://github.com/zed-industries/gpui",
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
-      "stars": 5980,
+      "stars": 5984,
       "forks": 586,
       "periodStars": 648
     },
@@ -28,8 +28,8 @@
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 23884,
-      "forks": 2539,
+      "stars": 23885,
+      "forks": 2540,
       "periodStars": 926
     },
     {
@@ -38,8 +38,8 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 39151,
-      "forks": 14340,
+      "stars": 39156,
+      "forks": 14342,
       "periodStars": 1068
     },
     {
@@ -58,8 +58,8 @@
       "url": "https://github.com/cloudflare/security-audit-skill",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
-      "stars": 86270,
-      "forks": 6259,
+      "stars": 86273,
+      "forks": 6260,
       "periodStars": 1418
     },
     {
@@ -68,7 +68,7 @@
       "url": "https://github.com/koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
-      "stars": 93501,
+      "stars": 93502,
       "forks": 14890,
       "periodStars": 608
     },
@@ -98,8 +98,8 @@
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars": 210566,
-      "forks": 12610,
+      "stars": 210570,
+      "forks": 12611,
       "periodStars": 1110
     },
     {
@@ -118,7 +118,7 @@
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars": 9778,
+      "stars": 9779,
       "forks": 1243,
       "periodStars": 1638
     }
