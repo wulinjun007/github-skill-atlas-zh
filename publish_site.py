@@ -61,7 +61,7 @@ def cached_translation_status(original: str, translated: str, cache: dict) -> st
     entry = cache.get(hashlib.sha256(original.encode("utf-8")).hexdigest())
     if not isinstance(entry, dict) or str(entry.get("zh") or "") != translated:
         return ""
-    return "人工校对" if entry.get("reviewedAt") else "机器翻译，需核对"
+    return "AI译文，已对照原文" if entry.get("reviewedAt") else "机器翻译，需核对"
 
 
 def github_number(article, suffix: str) -> int | None:
@@ -160,6 +160,10 @@ def build_catalog(refresh: bool, translations: dict) -> dict:
     result = manager.response()
     for item in result["items"]:
         original = item["descriptionOriginal"]
+        if original and not item["descriptionZh"] and not any(character.isalnum() for character in original):
+            item["descriptionZh"] = "原站未提供可读简介。"
+            item["translationStatus"] = "原站简介不可读"
+            continue
         reviewed = reviewed_chinese_for(original, translations)
         if reviewed or (not item["descriptionZh"] and original):
             translated = reviewed or chinese_for(original, translations)
@@ -175,6 +179,7 @@ def build_catalog(refresh: bool, translations: dict) -> dict:
         "chinese": sum(bool(item["descriptionZh"]) for item in result["items"]),
         "noDescription": sum(not item["descriptionOriginal"] for item in result["items"]),
         "pending": sum(bool(item["descriptionOriginal"]) and not item["descriptionZh"] for item in result["items"]),
+        "sourcePlaceholder": sum(item["translationStatus"] == "原站简介不可读" for item in result["items"]),
         "total": len(result["items"]),
     }
     return result

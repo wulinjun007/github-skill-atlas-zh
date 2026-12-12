@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:46:48Z",
+  "generatedAt": "2026-12-12T23:57:29Z",
   "periods": {
     "daily": {
       "sourceUrl": "https://github.com/trending?since=daily",
@@ -51,7 +51,7 @@
           "forks": 14348,
           "periodStars": 1068,
           "descriptionZh": "ARTEX：自主 AI 渗透测试系统。可自托管，不依赖特定模型，提供有证据支持的发现。由社区延续 Autumn-27/ARTEX 项目，采用 AGPL-3.0 许可证。",
-          "translationStatus": "人工校对"
+          "translationStatus": "AI译文，已对照原文"
         },
         {
           "rank": 5,
@@ -75,7 +75,7 @@
           "forks": 6263,
           "periodStars": 1418,
           "descriptionZh": "一种用于多阶段安全审计的编程智能体技能，输出经过独立验证、机器可读的发现。",
-          "translationStatus": "人工校对"
+          "translationStatus": "AI译文，已对照原文"
         },
         {
           "rank": 7,
@@ -99,7 +99,7 @@
           "forks": 2238,
           "periodStars": 223,
           "descriptionZh": "封闭式 AI 机器人的开源、可自托管替代方案。可用于生产环境，可充分定制，能接入各种技术栈：任意智能体、模型和工具。",
-          "translationStatus": "人工校对"
+          "translationStatus": "AI译文，已对照原文"
         },
         {
           "rank": 9,
@@ -299,7 +299,7 @@
           "forks": 15184,
           "periodStars": 6685,
           "descriptionZh": "一组通过分析热门品牌设计系统编写的 DESIGN.md 文件。将其中一个文件放入项目，即可让编程智能体生成风格匹配的 UI。",
-          "translationStatus": "人工校对"
+          "translationStatus": "AI译文，已对照原文"
         },
         {
           "rank": 13,
@@ -311,7 +311,7 @@
           "forks": 1143,
           "periodStars": 3083,
           "descriptionZh": "一款免费的开源桌面本地 AI 工作室，集聊天、图像和视频生成、编程智能体于一体。支持 Windows 和 Linux；无需 Docker、终端或云服务。",
-          "translationStatus": "人工校对"
+          "translationStatus": "AI译文，已对照原文"
         },
         {
           "rank": 14,
@@ -335,7 +335,7 @@
           "forks": 39804,
           "periodStars": 1547,
           "descriptionZh": "Bitcoin Core 集成与预发布代码树。",
-          "translationStatus": "人工校对"
+          "translationStatus": "AI译文，已对照原文"
         },
         {
           "rank": 16,
@@ -379,7 +379,7 @@
           "forks": 14348,
           "periodStars": 35721,
           "descriptionZh": "ARTEX：自主 AI 渗透测试系统。可自托管，不依赖特定模型，提供有证据支持的发现。由社区延续 Autumn-27/ARTEX 项目，采用 AGPL-3.0 许可证。",
-          "translationStatus": "人工校对"
+          "translationStatus": "AI译文，已对照原文"
         },
         {
           "rank": 2,
@@ -391,7 +391,7 @@
           "forks": 3539,
           "periodStars": 32361,
           "descriptionZh": "面向漏洞搜寻和外部红队工作的 Claude Code 技能包：包含 85 项技能、16 个斜杠命令、从 24 类核心漏洞中整理的 681 种已披露报告模式，以及企业身份与基础设施攻击矩阵。",
-          "translationStatus": "人工校对"
+          "translationStatus": "AI译文，已对照原文"
         },
         {
           "rank": 3,
@@ -439,7 +439,7 @@
           "forks": 9647,
           "periodStars": 6681,
           "descriptionZh": "无需训练即可修改语言模型：移除内容审查、抑制低质冗长输出、减少迎合用户等。",
-          "translationStatus": "人工校对"
+          "translationStatus": "AI译文，已对照原文"
         },
         {
           "rank": 7,
@@ -451,7 +451,7 @@
           "forks": 6737,
           "periodStars": 14377,
           "descriptionZh": "CLI-Anything：让所有软件具备智能体原生能力。CLI-Hub：https://clianything.cc/",
-          "translationStatus": "人工校对"
+          "translationStatus": "AI译文，已对照原文"
         },
         {
           "rank": 8,
@@ -463,7 +463,7 @@
           "forks": 3847,
           "periodStars": 13685,
           "descriptionZh": "一套面向 Claude Code、用代码制作影片风格的工具箱：提供 99 种现成风格，也可以自行创建。每种风格都包含风格提示词和一部由 Claude Opus 5.5 完全用代码制作的演示影片，不使用视频生成模型。由 Lemomo 制作。",
-          "translationStatus": "人工校对"
+          "translationStatus": "AI译文，已对照原文"
         },
         {
           "rank": 9,
@@ -475,7 +475,7 @@
           "forks": 1239,
           "periodStars": 10912,
           "descriptionZh": "面向编程智能体的本地视频编辑器：提供 41 个 FFmpeg 工具、机器可读的接口约定和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。支持剪辑、字幕、画幅重构、响度调整和平台格式导出；无需云服务或 API 密钥。",
-          "translationStatus": "人工校对"
+          "translationStatus": "AI译文，已对照原文"
         },
         {
           "rank": 10,
@@ -511,7 +511,7 @@
           "forks": 1577,
           "periodStars": 6873,
           "descriptionZh": "面向股票投资者和交易者的 Claude Code 技能：市场分析、技术图表、经济日历、股票筛选和交易策略开发。",
-          "translationStatus": "人工校对"
+          "translationStatus": "AI译文，已对照原文"
         },
         {
           "rank": 13,
@@ -535,7 +535,7 @@
           "forks": 627,
           "periodStars": 4330,
           "descriptionZh": "面向 Cursor、Claude Code、Kiro 和 Codex 的 94 项 Blender 专业技能，借助 MCP 串起从粗模搭建到引擎导出的制作流程。",
-          "translationStatus": "人工校对"
+          "translationStatus": "AI译文，已对照原文"
         },
         {
           "rank": 15,
@@ -571,7 +571,7 @@
           "forks": 2783,
           "periodStars": 7384,
           "descriptionZh": "Cursor 插件规范与官方插件。",
-          "translationStatus": "人工校对"
+          "translationStatus": "AI译文，已对照原文"
         },
         {
           "rank": 18,
