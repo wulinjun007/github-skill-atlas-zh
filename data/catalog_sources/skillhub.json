@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T23:43:21Z",
+  "fetchedAt": "2026-12-12T23:46:47Z",
   "sourceUrl": "https://skillhub.cn/skills?sortBy=score",
   "coverage": "官方公开 API：综合评分前 100，加每个一级分类前 30；去重后 379 条。评分是源站排序，不代表独立质量验证。",
   "items": [
@@ -3371,12 +3371,12 @@
       "sourceRank": 259
     },
     {
-      "title": "AI标书系统企业定制版",
-      "descriptionOriginal": "按企业提供的业务资料和模板筛选候选、解读招标文件、辅助起草和审核标书，并列出需要确认的企业定制需求。世舶招投标数据 API 公告、中标、采购意向及企业监控数据的实际覆盖和权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本和限制。企业系统开发、集成、部署、自动推送及验收需另行确认，Skill 不等于已交付定制系统。",
-      "descriptionZh": "按企业提供的业务资料和模板筛选候选、解读招标文件、辅助起草和审核标书，并列出需要确认的企业定制需求。世舶招投标数据 API 公告、中标、采购意向及企业监控数据的实际覆盖和权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本和限制。企业系统开发、集成、部署、自动推送及验收需另行确认，Skill 不等于已交付定制系统。",
+      "title": "AI标书系统SaaS私有部署版本",
+      "descriptionOriginal": "辅助查找候选、解读评分及否决项、起草技术和商务标、对照招标文件审核。世舶招投标数据 API 公告、中标、采购意向、企业监控数据实际覆盖及权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本及限制。Skill 不等于已部署 SaaS，内网、推送、知识库和安全隔离需另建验证，外部 API 不等于数据不出网。",
+      "descriptionZh": "辅助查找候选、解读评分及否决项、起草技术和商务标、对照招标文件审核。世舶招投标数据 API 公告、中标、采购意向、企业监控数据实际覆盖及权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本及限制。Skill 不等于已部署 SaaS，内网、推送、知识库和安全隔离需另建验证，外部 API 不等于数据不出网。",
       "type": "skill",
-      "url": "https://skillhub.cn/skills/org-unhar74t/ai-bid-enterprise-customization",
-      "sourceUrl": "https://skillhub.cn/skills/org-unhar74t/ai-bid-enterprise-customization",
+      "url": "https://skillhub.cn/skills/org-unhar74t/ai-bid-saas-private-deployment",
+      "sourceUrl": "https://skillhub.cn/skills/org-unhar74t/ai-bid-saas-private-deployment",
       "sourceCategoryOriginal": "business-ops",
       "sourceCategoryZh": "商业运营",
       "field": "商业运营",
@@ -3384,12 +3384,12 @@
       "sourceRank": 260
     },
     {
-      "title": "AI标书系统SaaS私有部署版本",
-      "descriptionOriginal": "辅助查找候选、解读评分及否决项、起草技术和商务标、对照招标文件审核。世舶招投标数据 API 公告、中标、采购意向、企业监控数据实际覆盖及权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本及限制。Skill 不等于已部署 SaaS，内网、推送、知识库和安全隔离需另建验证，外部 API 不等于数据不出网。",
-      "descriptionZh": "辅助查找候选、解读评分及否决项、起草技术和商务标、对照招标文件审核。世舶招投标数据 API 公告、中标、采购意向、企业监控数据实际覆盖及权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本及限制。Skill 不等于已部署 SaaS，内网、推送、知识库和安全隔离需另建验证，外部 API 不等于数据不出网。",
+      "title": "AI标书系统企业定制版",
+      "descriptionOriginal": "按企业提供的业务资料和模板筛选候选、解读招标文件、辅助起草和审核标书，并列出需要确认的企业定制需求。世舶招投标数据 API 公告、中标、采购意向及企业监控数据的实际覆盖和权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本和限制。企业系统开发、集成、部署、自动推送及验收需另行确认，Skill 不等于已交付定制系统。",
+      "descriptionZh": "按企业提供的业务资料和模板筛选候选、解读招标文件、辅助起草和审核标书，并列出需要确认的企业定制需求。世舶招投标数据 API 公告、中标、采购意向及企业监控数据的实际覆盖和权限以服务为准，未实现自动监控。查询默认全国近30自然日首页10条，分析默认近6个月并披露样本和限制。企业系统开发、集成、部署、自动推送及验收需另行确认，Skill 不等于已交付定制系统。",
       "type": "skill",
-      "url": "https://skillhub.cn/skills/org-unhar74t/ai-bid-saas-private-deployment",
-      "sourceUrl": "https://skillhub.cn/skills/org-unhar74t/ai-bid-saas-private-deployment",
+      "url": "https://skillhub.cn/skills/org-unhar74t/ai-bid-enterprise-customization",
+      "sourceUrl": "https://skillhub.cn/skills/org-unhar74t/ai-bid-enterprise-customization",
       "sourceCategoryOriginal": "business-ops",
       "sourceCategoryZh": "商业运营",
       "field": "商业运营",
@@ -3527,19 +3527,6 @@
       "sourceRank": 271
     },
     {
-      "title": "光伏项目招投标商机雷达【精选】",
-      "descriptionOriginal": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦具有明确光伏项目和采购活动证据的集中式、分布式、工商业屋顶、农光互补、渔光互补及建筑光伏项目，覆盖勘察设计、组件逆变器、支架跟踪、汇流箱箱变、桩基土建、屋面加固防水、设备安装调试、集电线路、升压送出、并网、配套储能控制，以及巡检清洗、检修、技术改造和备件服务，并按专业包分层展示。",
-      "descriptionZh": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦具有明确光伏项目和采购活动证据的集中式、分布式、工商业屋顶、农光互补、渔光互补及建筑光伏项目，覆盖勘察设计、组件逆变器、支架跟踪、汇流箱箱变、桩基土建、屋面加固防水、设备安装调试、集电线路、升压送出、并网、配套储能控制，以及巡检清洗、检修、技术改造和备件服务，并按专业包分层展示。",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/org-unhar74t/photovoltaic-project-procurement-radar-curated",
-      "sourceUrl": "https://skillhub.cn/skills/org-unhar74t/photovoltaic-project-procurement-radar-curated",
-      "sourceCategoryOriginal": "business-ops",
-      "sourceCategoryZh": "商业运营",
-      "field": "商业运营",
-      "subcategory": "销售助手",
-      "sourceRank": 272
-    },
-    {
       "title": "供配电工程招投标商机雷达 【精选】",
       "descriptionOriginal": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦工业厂区、商业建筑、公共机构、住宅园区、交通设施及数据中心等场景的用户侧供配电工程，覆盖供电方案和报装接入、外线线路、配电房及变电所、变压器、高低压柜、环网柜、母线和电缆、继电保护与计量监控、接地防雷、增容迁改，以及安装调试、交接试验、送电验收和移交，并按专业包分层展示。",
       "descriptionZh": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦工业厂区、商业建筑、公共机构、住宅园区、交通设施及数据中心等场景的用户侧供配电工程，覆盖供电方案和报装接入、外线线路、配电房及变电所、变压器、高低压柜、环网柜、母线和电缆、继电保护与计量监控、接地防雷、增容迁改，以及安装调试、交接试验、送电验收和移交，并按专业包分层展示。",
@@ -3550,7 +3537,7 @@
       "sourceCategoryZh": "商业运营",
       "field": "商业运营",
       "subcategory": "销售助手",
-      "sourceRank": 273
+      "sourceRank": 272
     },
     {
       "title": "风电项目招投标商机雷达【精选】",
@@ -3559,6 +3546,19 @@
       "type": "skill",
       "url": "https://skillhub.cn/skills/org-unhar74t/wind-power-project-procurement-radar-curated",
       "sourceUrl": "https://skillhub.cn/skills/org-unhar74t/wind-power-project-procurement-radar-curated",
+      "sourceCategoryOriginal": "business-ops",
+      "sourceCategoryZh": "商业运营",
+      "field": "商业运营",
+      "subcategory": "销售助手",
+      "sourceRank": 273
+    },
+    {
+      "title": "光伏项目招投标商机雷达【精选】",
+      "descriptionOriginal": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦具有明确光伏项目和采购活动证据的集中式、分布式、工商业屋顶、农光互补、渔光互补及建筑光伏项目，覆盖勘察设计、组件逆变器、支架跟踪、汇流箱箱变、桩基土建、屋面加固防水、设备安装调试、集电线路、升压送出、并网、配套储能控制，以及巡检清洗、检修、技术改造和备件服务，并按专业包分层展示。",
+      "descriptionZh": "新用户注册免费调用300次！！！日更新30万+项目信息 由世舶招投标数据 API 提供全国公告、中标、采购意向、企业监控数据等能力；具体能力以账户权限、接口实际支持及数据覆盖为准，本技能未实现全部数据类型或自动监控。技能聚焦具有明确光伏项目和采购活动证据的集中式、分布式、工商业屋顶、农光互补、渔光互补及建筑光伏项目，覆盖勘察设计、组件逆变器、支架跟踪、汇流箱箱变、桩基土建、屋面加固防水、设备安装调试、集电线路、升压送出、并网、配套储能控制，以及巡检清洗、检修、技术改造和备件服务，并按专业包分层展示。",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/org-unhar74t/photovoltaic-project-procurement-radar-curated",
+      "sourceUrl": "https://skillhub.cn/skills/org-unhar74t/photovoltaic-project-procurement-radar-curated",
       "sourceCategoryOriginal": "business-ops",
       "sourceCategoryZh": "商业运营",
       "field": "商业运营",

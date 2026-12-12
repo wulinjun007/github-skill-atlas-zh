@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T23:43:13Z",
+  "fetchedAt": "2026-12-12T23:46:42Z",
   "sourceUrl": "https://github.com/search?q=topic%3Aai-tools-directory&type=repositories&s=stars&o=desc",
   "coverage": {
     "scope": "GitHub repository search: topic:ai-tools-directory，按总 Star 数降序取前 40；不是 Trending 热榜或质量排名",
@@ -360,12 +360,12 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
-      "title": "coolchange-ai/toolso-ai-open",
-      "descriptionOriginal": "🤖 Open-source AI Tools Directory - Discover the best AI tools | AI工具导航站开源版",
+      "title": "habitoai/Awesome-MCP-Servers-directory",
+      "descriptionOriginal": "A comprehensive collection of Model Context Protocol (MCP) servers categorized by functionality. This repository helps developers and AI enthusiasts discover and utilize the wide array of available MCP servers for various applications.",
       "descriptionZh": "",
       "type": "GitHub项目",
-      "url": "https://github.com/coolchange-ai/toolso-ai-open",
-      "sourceUrl": "https://github.com/coolchange-ai/toolso-ai-open",
+      "url": "https://github.com/habitoai/Awesome-MCP-Servers-directory",
+      "sourceUrl": "https://github.com/habitoai/Awesome-MCP-Servers-directory",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
@@ -374,12 +374,12 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
-      "title": "habitoai/Awesome-MCP-Servers-directory",
-      "descriptionOriginal": "A comprehensive collection of Model Context Protocol (MCP) servers categorized by functionality. This repository helps developers and AI enthusiasts discover and utilize the wide array of available MCP servers for various applications.",
+      "title": "coolchange-ai/toolso-ai-open",
+      "descriptionOriginal": "🤖 Open-source AI Tools Directory - Discover the best AI tools | AI工具导航站开源版",
       "descriptionZh": "",
       "type": "GitHub项目",
-      "url": "https://github.com/habitoai/Awesome-MCP-Servers-directory",
-      "sourceUrl": "https://github.com/habitoai/Awesome-MCP-Servers-directory",
+      "url": "https://github.com/coolchange-ai/toolso-ai-open",
+      "sourceUrl": "https://github.com/coolchange-ai/toolso-ai-open",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
@@ -444,12 +444,12 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
-      "title": "nishkohli96/awesome-apps-and-skills",
-      "descriptionOriginal": "Curated apps, websites, web tools, libraries, Claude skills and MCP servers, grouped by what you want to do. Whether you are a developer, designer or in marketing, this repo will surely give you tools to enhance your knowledge & take your productivity to the next level. Most of the apps are completely free or are freemium.",
+      "title": "vinggle/ai-tools-directories-list",
+      "descriptionOriginal": "Curated list of AI tools directories and platforms to discover and submit AI tools.",
       "descriptionZh": "",
       "type": "GitHub项目",
-      "url": "https://github.com/nishkohli96/awesome-apps-and-skills",
-      "sourceUrl": "https://github.com/nishkohli96/awesome-apps-and-skills",
+      "url": "https://github.com/vinggle/ai-tools-directories-list",
+      "sourceUrl": "https://github.com/vinggle/ai-tools-directories-list",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
@@ -458,12 +458,12 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
-      "title": "vinggle/ai-tools-directories-list",
-      "descriptionOriginal": "Curated list of AI tools directories and platforms to discover and submit AI tools.",
+      "title": "nishkohli96/awesome-apps-and-skills",
+      "descriptionOriginal": "Curated apps, websites, web tools, libraries, Claude skills and MCP servers, grouped by what you want to do. Whether you are a developer, designer or in marketing, this repo will surely give you tools to enhance your knowledge & take your productivity to the next level. Most of the apps are completely free or are freemium.",
       "descriptionZh": "",
       "type": "GitHub项目",
-      "url": "https://github.com/vinggle/ai-tools-directories-list",
-      "sourceUrl": "https://github.com/vinggle/ai-tools-directories-list",
+      "url": "https://github.com/nishkohli96/awesome-apps-and-skills",
+      "sourceUrl": "https://github.com/nishkohli96/awesome-apps-and-skills",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
@@ -542,12 +542,12 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
-      "title": "shibley/aisotools-mcp-server",
-      "descriptionOriginal": "MCP server for the AISOTools catalog — search, compare, and find alternatives across 3,000+ AI tools. Hosted Streamable HTTP, no install.",
+      "title": "harisahmad59/best-saas-directories",
+      "descriptionOriginal": "Discover the best SaaS directories, launch platforms, and Product Hunt alternatives for SaaS launches. Find top sites to submit, promote, and grow your SaaS product.",
       "descriptionZh": "",
       "type": "GitHub项目",
-      "url": "https://github.com/shibley/aisotools-mcp-server",
-      "sourceUrl": "https://github.com/shibley/aisotools-mcp-server",
+      "url": "https://github.com/harisahmad59/best-saas-directories",
+      "sourceUrl": "https://github.com/harisahmad59/best-saas-directories",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
@@ -556,12 +556,12 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
-      "title": "harisahmad59/best-saas-directories",
-      "descriptionOriginal": "Discover the best SaaS directories, launch platforms, and Product Hunt alternatives for SaaS launches. Find top sites to submit, promote, and grow your SaaS product.",
+      "title": "shibley/aisotools-mcp-server",
+      "descriptionOriginal": "MCP server for the AISOTools catalog — search, compare, and find alternatives across 3,000+ AI tools. Hosted Streamable HTTP, no install.",
       "descriptionZh": "",
       "type": "GitHub项目",
-      "url": "https://github.com/harisahmad59/best-saas-directories",
-      "sourceUrl": "https://github.com/harisahmad59/best-saas-directories",
+      "url": "https://github.com/shibley/aisotools-mcp-server",
+      "sourceUrl": "https://github.com/shibley/aisotools-mcp-server",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",

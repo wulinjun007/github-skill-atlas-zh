@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://github.com/trending?since=monthly",
-  "fetchedAt": "2026-12-12T23:43:25Z",
+  "fetchedAt": "2026-12-12T23:46:51Z",
   "items": [
     {
       "rank": 1,
@@ -8,8 +8,8 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 39163,
-      "forks": 14345,
+      "stars": 39165,
+      "forks": 14348,
       "periodStars": 35721
     },
     {
@@ -18,8 +18,8 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 37867,
-      "forks": 3538,
+      "stars": 37868,
+      "forks": 3539,
       "periodStars": 32361
     },
     {
@@ -28,7 +28,7 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 17916,
+      "stars": 17917,
       "forks": 1816,
       "periodStars": 9195
     },
@@ -69,7 +69,7 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "stars": 72968,
-      "forks": 6736,
+      "forks": 6737,
       "periodStars": 14377
     },
     {
@@ -78,7 +78,7 @@
       "url": "https://github.com/lemomo-ai/lemo-opuscar",
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
       "language": "JavaScript",
-      "stars": 28947,
+      "stars": 28948,
       "forks": 3847,
       "periodStars": 13685
     },
@@ -89,7 +89,7 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "stars": 16226,
-      "forks": 1238,
+      "forks": 1239,
       "periodStars": 10912
     },
     {
@@ -98,7 +98,7 @@
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 207426,
+      "stars": 207427,
       "forks": 24294,
       "periodStars": 14784
     },
@@ -108,7 +108,7 @@
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 98151,
+      "stars": 98156,
       "forks": 16658,
       "periodStars": 40904
     },
@@ -138,7 +138,7 @@
       "url": "https://github.com/arjun988/blender-skills",
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
-      "stars": 7153,
+      "stars": 7154,
       "forks": 627,
       "periodStars": 4330
     },
@@ -149,7 +149,7 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "stars": 58369,
-      "forks": 4066,
+      "forks": 4067,
       "periodStars": 6611
     },
     {
@@ -158,7 +158,7 @@
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 336872,
+      "stars": 336874,
       "forks": 30071,
       "periodStars": 24376
     },
@@ -169,7 +169,7 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "stars": 23632,
-      "forks": 2782,
+      "forks": 2783,
       "periodStars": 7384
     },
     {
@@ -178,7 +178,7 @@
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
-      "stars": 71503,
+      "stars": 71504,
       "forks": 3465,
       "periodStars": 4614
     }
