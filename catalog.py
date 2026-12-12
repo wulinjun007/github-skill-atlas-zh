@@ -114,12 +114,17 @@ def fetch_html(url: str) -> str:
     except HTTPError:
         raise
     except (RemoteDisconnected, URLError, TimeoutError, ConnectionError, OSError):
-        result = subprocess.run(
-            ["curl", "--http1.1", "--silent", "--show-error", "--fail", "--location",
-             "--compressed", "--max-time", "35", "--max-filesize", str(MAX_BYTES),
-             "--user-agent", "Mozilla/5.0 GitHubTrendingZH/1.0", url],
-            capture_output=True, timeout=40, check=True,
-        )
+        try:
+            result = subprocess.run(
+                ["curl", "--http1.1", "--silent", "--show-error", "--fail", "--location",
+                 "--compressed", "--max-time", "35", "--max-filesize", str(MAX_BYTES),
+                 "--user-agent", "Mozilla/5.0 GitHubTrendingZH/1.0", url],
+                capture_output=True, timeout=40, check=True,
+            )
+        except subprocess.CalledProcessError as exc:
+            detail = exc.stderr.decode("utf-8", errors="replace").strip().splitlines()
+            message = detail[-1][:100] if detail else f"curl 退出码 {exc.returncode}"
+            raise OSError(f"备用网络请求失败：{message}") from exc
         payload = result.stdout
         charset = "utf-8"
     if len(payload) > MAX_BYTES:

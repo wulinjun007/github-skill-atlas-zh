@@ -289,6 +289,7 @@
     const original = plain(item.descriptionOriginal).trim();
     if (zh) card.append(node('p', 'card-zh', zh));
     else card.append(node('p', 'card-pending', original ? '中文简介待补全，请核对原文。' : '来源未提供简介。'));
+    if (item.translationStatus === '机器翻译，需核对') card.append(node('span', 'translation-note', '机器翻译 · 请核对原文'));
     if (original && original !== zh) card.append(node('p', 'card-original', '原文 · ' + original));
     const taxonomy = node('div', 'card-taxonomy');
     const seen = new Set();
@@ -329,6 +330,7 @@
     const zh = plain(item.descriptionZh).trim();
     const original = plain(item.description).trim();
     body.append(node('p', zh ? 'card-zh' : 'card-pending', zh || (original ? '中文简介待补全，请核对原文。' : '仓库未填写简介。')));
+    if (item.translationStatus === '机器翻译，需核对') body.append(node('span', 'translation-note', '机器翻译 · 请核对原文'));
     if (original && original !== zh) body.append(node('p', 'card-original', '原文 · ' + original));
     const meta = node('div', 'card-meta');
     if (item.language) meta.append(node('span', '', item.language));

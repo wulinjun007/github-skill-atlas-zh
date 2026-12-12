@@ -153,6 +153,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .save-button:hover, .save-button.is-saved { color: #e5a029; background: #fff7e8; }
 .card-zh { font-size: 13px; line-height: 1.72; color: #43546e; margin: 12px 0 6px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .card-pending { color: #8494a9; font-size: 12px; margin: 12px 0 6px; line-height: 1.65; }
+.translation-note { display: inline-block; margin: 0 0 6px; padding: 3px 7px; border-radius: 6px; background: #fff7e8; color: #98702b; font-size: 10px; font-weight: 650; }
 .card-original { margin: 0 0 12px; color: #8292a5; font-size: 11px; line-height: 1.6; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
 .card-taxonomy { display: flex; flex-wrap: wrap; gap: 5px; margin: 10px 0 12px; }
 .card-taxonomy span { font-size: 9px; color: #5a7eae; background: #f0f6fe; border-radius: 5px; padding: 4px 6px; }

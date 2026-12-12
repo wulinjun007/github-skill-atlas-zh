@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:32:30Z",
+  "generatedAt": "2026-12-12T23:41:58Z",
   "periods": {
     "daily": {
       "sourceUrl": "https://github.com/trending?since=daily",
@@ -14,7 +14,8 @@
           "stars": 37876,
           "forks": 2759,
           "periodStars": 1273,
-          "descriptionZh": "免费的本地插件，用于将工具输出从编程智能体的上下文窗口中隔离。沙盒和SQLite FTS5搜索，上下文中的字节数减少99%。适用于Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI及其他4个智能体。无数据跟踪。"
+          "descriptionZh": "免费的本地插件，用于将工具输出从编程智能体的上下文窗口中隔离。沙盒和SQLite FTS5搜索，上下文中的字节数减少99%。适用于Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI及其他4个智能体。无数据跟踪。",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 2,
@@ -25,7 +26,8 @@
           "stars": 5984,
           "forks": 586,
           "periodStars": 648,
-          "descriptionZh": "一个基于Rust的开源UI框架，支持即时模式和保留模式，并通过GPU加速。🚀"
+          "descriptionZh": "一个基于Rust的开源UI框架，支持即时模式和保留模式，并通过GPU加速。🚀",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 3,
@@ -36,7 +38,8 @@
           "stars": 23885,
           "forks": 2540,
           "periodStars": 926,
-          "descriptionZh": "在你的对话中工作的AI智能体 - 让AI在对话中工作 / 工作流、智能体、知识库编排、插件系统 / Discord、Slack、LINE、Telegram、微信（企业微信，企微智能机器人，公众号）、飞书、钉钉、QQ、WhatsApp、Matrix等。例如：与ChatGPT（GPT）、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw等集成 / hermes智能体、Multica"
+          "descriptionZh": "在你的对话中工作的AI智能体 - 让AI在对话中工作 / 工作流、智能体、知识库编排、插件系统 / Discord、Slack、LINE、Telegram、微信（企业微信，企微智能机器人，公众号）、飞书、钉钉、QQ、WhatsApp、Matrix等。例如：与ChatGPT（GPT）、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw等集成 / hermes智能体、Multica",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 4,
@@ -47,7 +50,8 @@
           "stars": 39156,
           "forks": 14342,
           "periodStars": 1068,
-          "descriptionZh": "ARTEX：自主 AI 渗透测试系统。可自托管，不依赖特定模型，提供有证据支持的发现。由社区延续 Autumn-27/ARTEX 项目，采用 AGPL-3.0 许可证。"
+          "descriptionZh": "ARTEX：自主 AI 渗透测试系统。可自托管，不依赖特定模型，提供有证据支持的发现。由社区延续 Autumn-27/ARTEX 项目，采用 AGPL-3.0 许可证。",
+          "translationStatus": "人工校对"
         },
         {
           "rank": 5,
@@ -58,7 +62,8 @@
           "stars": 2190,
           "forks": 909,
           "periodStars": 108,
-          "descriptionZh": ""
+          "descriptionZh": "",
+          "translationStatus": ""
         },
         {
           "rank": 6,
@@ -69,7 +74,8 @@
           "stars": 86273,
           "forks": 6260,
           "periodStars": 1418,
-          "descriptionZh": "一种用于多阶段安全审计的编程智能体技能，输出经过独立验证、机器可读的发现。"
+          "descriptionZh": "一种用于多阶段安全审计的编程智能体技能，输出经过独立验证、机器可读的发现。",
+          "translationStatus": "人工校对"
         },
         {
           "rank": 7,
@@ -80,7 +86,8 @@
           "stars": 93502,
           "forks": 14890,
           "periodStars": 608,
-          "descriptionZh": "开源实时全球情报仪表盘、REST API 和 MCP 服务器——实时地了解地缘政治、冲突、海上咽喉要道、市场和国家风险。"
+          "descriptionZh": "开源实时全球情报仪表盘、REST API 和 MCP 服务器——实时地了解地缘政治、冲突、海上咽喉要道、市场和国家风险。",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 8,
@@ -91,7 +98,8 @@
           "stars": 15515,
           "forks": 2236,
           "periodStars": 223,
-          "descriptionZh": "封闭式 AI 机器人的开源、可自托管替代方案。可用于生产环境，可充分定制，能接入各种技术栈：任意智能体、模型和工具。"
+          "descriptionZh": "封闭式 AI 机器人的开源、可自托管替代方案。可用于生产环境，可充分定制，能接入各种技术栈：任意智能体、模型和工具。",
+          "translationStatus": "人工校对"
         },
         {
           "rank": 9,
@@ -102,7 +110,8 @@
           "stars": 271113,
           "forks": 62194,
           "periodStars": 336,
-          "descriptionZh": "与你一起成长的智能体"
+          "descriptionZh": "与你一起成长的智能体",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 10,
@@ -113,7 +122,8 @@
           "stars": 210570,
           "forks": 12611,
           "periodStars": 1110,
-          "descriptionZh": "让你的 AI 智能体像房间里的最懒的资深开发者一样思考。最好的代码是你从未写过的代码。"
+          "descriptionZh": "让你的 AI 智能体像房间里的最懒的资深开发者一样思考。最好的代码是你从未写过的代码。",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 11,
@@ -124,7 +134,8 @@
           "stars": 6284,
           "forks": 507,
           "periodStars": 293,
-          "descriptionZh": "智能体系统的模型路由器。每条提示在50毫秒内路由到正确的模型。只需更改端点即可节省40-70%的成本。"
+          "descriptionZh": "智能体系统的模型路由器。每条提示在50毫秒内路由到正确的模型。只需更改端点即可节省40-70%的成本。",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 12,
@@ -135,7 +146,8 @@
           "stars": 9779,
           "forks": 1243,
           "periodStars": 1638,
-          "descriptionZh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+          "descriptionZh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "translationStatus": ""
         }
       ],
       "stale": false,
@@ -154,7 +166,8 @@
           "stars": 18374,
           "forks": 1563,
           "periodStars": 7587,
-          "descriptionZh": "开源推理引擎，将模型分布在你的GPU、RAM和SSD上，使其在日常使用的Mac和PC上运行。适用于Apple Silicon、NVIDIA、AMD、Intel或仅CPU。"
+          "descriptionZh": "开源推理引擎，将模型分布在你的GPU、RAM和SSD上，使其在日常使用的Mac和PC上运行。适用于Apple Silicon、NVIDIA、AMD、Intel或仅CPU。",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 2,
@@ -165,7 +178,8 @@
           "stars": 6442,
           "forks": 1131,
           "periodStars": 3232,
-          "descriptionZh": "针对 NVIDIA Blackwell 优化的本地推理引擎"
+          "descriptionZh": "针对 NVIDIA Blackwell 优化的本地推理引擎",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 3,
@@ -176,7 +190,8 @@
           "stars": 11275,
           "forks": 2012,
           "periodStars": 3748,
-          "descriptionZh": "红队自主黑客代理"
+          "descriptionZh": "红队自主黑客代理",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 4,
@@ -187,7 +202,8 @@
           "stars": 23885,
           "forks": 2540,
           "periodStars": 3346,
-          "descriptionZh": "在你的对话中工作的AI智能体 - 让AI在对话中工作 / 工作流、智能体、知识库编排、插件系统 / Discord、Slack、LINE、Telegram、微信（企业微信，企微智能机器人，公众号）、飞书、钉钉、QQ、WhatsApp、Matrix等。例如：与ChatGPT（GPT）、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw等集成 / hermes智能体、Multica"
+          "descriptionZh": "在你的对话中工作的AI智能体 - 让AI在对话中工作 / 工作流、智能体、知识库编排、插件系统 / Discord、Slack、LINE、Telegram、微信（企业微信，企微智能机器人，公众号）、飞书、钉钉、QQ、WhatsApp、Matrix等。例如：与ChatGPT（GPT）、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw等集成 / hermes智能体、Multica",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 5,
@@ -198,7 +214,8 @@
           "stars": 23110,
           "forks": 1702,
           "periodStars": 5928,
-          "descriptionZh": "生成式 UI 的开放标准"
+          "descriptionZh": "生成式 UI 的开放标准",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 6,
@@ -209,7 +226,8 @@
           "stars": 61544,
           "forks": 7023,
           "periodStars": 9831,
-          "descriptionZh": "在任何消费级硬件上运行大AI模型：一键安装适用于Windows / Linux / Mac。Strata推理引擎支持所有Intel、AMD、Nvidia和Apple硬件。"
+          "descriptionZh": "在任何消费级硬件上运行大AI模型：一键安装适用于Windows / Linux / Mac。Strata推理引擎支持所有Intel、AMD、Nvidia和Apple硬件。",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 7,
@@ -220,7 +238,8 @@
           "stars": 23336,
           "forks": 3415,
           "periodStars": 2919,
-          "descriptionZh": ""
+          "descriptionZh": "",
+          "translationStatus": ""
         },
         {
           "rank": 8,
@@ -231,7 +250,8 @@
           "stars": 33884,
           "forks": 2874,
           "periodStars": 2684,
-          "descriptionZh": "Infisical 是一个开源平台，用于保护秘密、证书、访问权限和 AI 代理。"
+          "descriptionZh": "Infisical 是一个开源平台，用于保护秘密、证书、访问权限和 AI 代理。",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 9,
@@ -242,7 +262,8 @@
           "stars": 177699,
           "forks": 11464,
           "periodStars": 19578,
-          "descriptionZh": "Orca 让你使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）运行一整套机器人。适用于桌面、移动设备和远程运行时。"
+          "descriptionZh": "Orca 让你使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）运行一整套机器人。适用于桌面、移动设备和远程运行时。",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 10,
@@ -253,7 +274,8 @@
           "stars": 37876,
           "forks": 2759,
           "periodStars": 1630,
-          "descriptionZh": "免费的本地插件，用于将工具输出从编程智能体的上下文窗口中隔离。沙盒和SQLite FTS5搜索，上下文中的字节数减少99%。适用于Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI及其他4个智能体。无数据跟踪。"
+          "descriptionZh": "免费的本地插件，用于将工具输出从编程智能体的上下文窗口中隔离。沙盒和SQLite FTS5搜索，上下文中的字节数减少99%。适用于Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI及其他4个智能体。无数据跟踪。",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 11,
@@ -264,7 +286,8 @@
           "stars": 25581,
           "forks": 2581,
           "periodStars": 1236,
-          "descriptionZh": "适用于Apple Silicon的LLM推理服务器，具有连续批处理和SSD缓存——通过macOS菜单栏管理"
+          "descriptionZh": "适用于Apple Silicon的LLM推理服务器，具有连续批处理和SSD缓存——通过macOS菜单栏管理",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 12,
@@ -275,7 +298,8 @@
           "stars": 139658,
           "forks": 15184,
           "periodStars": 6685,
-          "descriptionZh": "一组通过分析热门品牌设计系统编写的 DESIGN.md 文件。将其中一个文件放入项目，即可让编程智能体生成风格匹配的 UI。"
+          "descriptionZh": "一组通过分析热门品牌设计系统编写的 DESIGN.md 文件。将其中一个文件放入项目，即可让编程智能体生成风格匹配的 UI。",
+          "translationStatus": "人工校对"
         },
         {
           "rank": 13,
@@ -286,7 +310,8 @@
           "stars": 8191,
           "forks": 1142,
           "periodStars": 3083,
-          "descriptionZh": "一款免费的开源桌面本地 AI 工作室，集聊天、图像和视频生成、编程智能体于一体。支持 Windows 和 Linux；无需 Docker、终端或云服务。"
+          "descriptionZh": "一款免费的开源桌面本地 AI 工作室，集聊天、图像和视频生成、编程智能体于一体。支持 Windows 和 Linux；无需 Docker、终端或云服务。",
+          "translationStatus": "人工校对"
         },
         {
           "rank": 14,
@@ -297,7 +322,8 @@
           "stars": 83653,
           "forks": 7991,
           "periodStars": 2539,
-          "descriptionZh": "本地UI，用于运行和训练LLM和扩散模型。支持GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX等。"
+          "descriptionZh": "本地UI，用于运行和训练LLM和扩散模型。支持GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX等。",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 15,
@@ -308,7 +334,8 @@
           "stars": 92388,
           "forks": 39804,
           "periodStars": 1547,
-          "descriptionZh": "Bitcoin Core 集成与预发布代码树。"
+          "descriptionZh": "Bitcoin Core 集成与预发布代码树。",
+          "translationStatus": "人工校对"
         },
         {
           "rank": 16,
@@ -319,7 +346,8 @@
           "stars": 93502,
           "forks": 14890,
           "periodStars": 1372,
-          "descriptionZh": "开源实时全球情报仪表盘、REST API 和 MCP 服务器——实时地了解地缘政治、冲突、海上咽喉要道、市场和国家风险。"
+          "descriptionZh": "开源实时全球情报仪表盘、REST API 和 MCP 服务器——实时地了解地缘政治、冲突、海上咽喉要道、市场和国家风险。",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 17,
@@ -330,7 +358,8 @@
           "stars": 4563,
           "forks": 7917,
           "periodStars": 1497,
-          "descriptionZh": "可自托管的WhatsApp CRM模板——共享收件箱、联系人、销售管道、广播和无代码自动化。可以fork、品牌化、托管。"
+          "descriptionZh": "可自托管的WhatsApp CRM模板——共享收件箱、联系人、销售管道、广播和无代码自动化。可以fork、品牌化、托管。",
+          "translationStatus": "机器翻译，需核对"
         }
       ],
       "stale": false,
@@ -349,7 +378,8 @@
           "stars": 39156,
           "forks": 14342,
           "periodStars": 35721,
-          "descriptionZh": "ARTEX：自主 AI 渗透测试系统。可自托管，不依赖特定模型，提供有证据支持的发现。由社区延续 Autumn-27/ARTEX 项目，采用 AGPL-3.0 许可证。"
+          "descriptionZh": "ARTEX：自主 AI 渗透测试系统。可自托管，不依赖特定模型，提供有证据支持的发现。由社区延续 Autumn-27/ARTEX 项目，采用 AGPL-3.0 许可证。",
+          "translationStatus": "人工校对"
         },
         {
           "rank": 2,
@@ -360,7 +390,8 @@
           "stars": 37863,
           "forks": 3538,
           "periodStars": 32361,
-          "descriptionZh": "面向漏洞搜寻和外部红队工作的 Claude Code 技能包：包含 85 项技能、16 个斜杠命令、从 24 类核心漏洞中整理的 681 种已披露报告模式，以及企业身份与基础设施攻击矩阵。"
+          "descriptionZh": "面向漏洞搜寻和外部红队工作的 Claude Code 技能包：包含 85 项技能、16 个斜杠命令、从 24 类核心漏洞中整理的 681 种已披露报告模式，以及企业身份与基础设施攻击矩阵。",
+          "translationStatus": "人工校对"
         },
         {
           "rank": 3,
@@ -371,7 +402,8 @@
           "stars": 17914,
           "forks": 1816,
           "periodStars": 9195,
-          "descriptionZh": "一个与Stitch MCP服务器一起工作的智能体技能库。每个技能都遵循Agent Skills开放标准，以兼容像Antigravity、Gemini CLI、Claude Code、Cursor这样的编程智能体。"
+          "descriptionZh": "一个与Stitch MCP服务器一起工作的智能体技能库。每个技能都遵循Agent Skills开放标准，以兼容像Antigravity、Gemini CLI、Claude Code、Cursor这样的编程智能体。",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 4,
@@ -382,7 +414,8 @@
           "stars": 83847,
           "forks": 7589,
           "periodStars": 16529,
-          "descriptionZh": "排名第一的智能体社交搜索引擎。AI智能体技能，可在Reddit、X、YouTube、TikTok、HN、Polymarket及15多个来源上研究任何主题。"
+          "descriptionZh": "排名第一的智能体社交搜索引擎。AI智能体技能，可在Reddit、X、YouTube、TikTok、HN、Polymarket及15多个来源上研究任何主题。",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 5,
@@ -393,7 +426,8 @@
           "stars": 17267,
           "forks": 1403,
           "periodStars": 7258,
-          "descriptionZh": "保持与智能体同步的办公空间——塑造、决定、规划、标注、审查代码、与团队共享，并通过点击一键将所有反馈发送给智能体。"
+          "descriptionZh": "保持与智能体同步的办公空间——塑造、决定、规划、标注、审查代码、与团队共享，并通过点击一键将所有反馈发送给智能体。",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 6,
@@ -404,7 +438,8 @@
           "stars": 46911,
           "forks": 9646,
           "periodStars": 6681,
-          "descriptionZh": "无需训练即可修改语言模型：移除内容审查、抑制低质冗长输出、减少迎合用户等。"
+          "descriptionZh": "无需训练即可修改语言模型：移除内容审查、抑制低质冗长输出、减少迎合用户等。",
+          "translationStatus": "人工校对"
         },
         {
           "rank": 7,
@@ -415,7 +450,8 @@
           "stars": 72967,
           "forks": 6736,
           "periodStars": 14377,
-          "descriptionZh": "CLI-Anything：让所有软件具备智能体原生能力。CLI-Hub：https://clianything.cc/"
+          "descriptionZh": "CLI-Anything：让所有软件具备智能体原生能力。CLI-Hub：https://clianything.cc/",
+          "translationStatus": "人工校对"
         },
         {
           "rank": 8,
@@ -426,7 +462,8 @@
           "stars": 28942,
           "forks": 3847,
           "periodStars": 13685,
-          "descriptionZh": "一套面向 Claude Code、用代码制作影片风格的工具箱：提供 99 种现成风格，也可以自行创建。每种风格都包含风格提示词和一部由 Claude Opus 5.5 完全用代码制作的演示影片，不使用视频生成模型。由 Lemomo 制作。"
+          "descriptionZh": "一套面向 Claude Code、用代码制作影片风格的工具箱：提供 99 种现成风格，也可以自行创建。每种风格都包含风格提示词和一部由 Claude Opus 5.5 完全用代码制作的演示影片，不使用视频生成模型。由 Lemomo 制作。",
+          "translationStatus": "人工校对"
         },
         {
           "rank": 9,
@@ -437,7 +474,8 @@
           "stars": 16223,
           "forks": 1238,
           "periodStars": 10912,
-          "descriptionZh": "面向编程智能体的本地视频编辑器：提供 41 个 FFmpeg 工具、机器可读的接口约定和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。支持剪辑、字幕、画幅重构、响度调整和平台格式导出；无需云服务或 API 密钥。"
+          "descriptionZh": "面向编程智能体的本地视频编辑器：提供 41 个 FFmpeg 工具、机器可读的接口约定和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。支持剪辑、字幕、画幅重构、响度调整和平台格式导出；无需云服务或 API 密钥。",
+          "translationStatus": "人工校对"
         },
         {
           "rank": 10,
@@ -448,7 +486,8 @@
           "stars": 207421,
           "forks": 24294,
           "periodStars": 14784,
-          "descriptionZh": "智能体技能的公共仓库"
+          "descriptionZh": "智能体技能的公共仓库",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 11,
@@ -459,7 +498,8 @@
           "stars": 98143,
           "forks": 16657,
           "periodStars": 40904,
-          "descriptionZh": "从任何电脑或手机控制 Claude Code、Codex 等的最佳方式"
+          "descriptionZh": "从任何电脑或手机控制 Claude Code、Codex 等的最佳方式",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 12,
@@ -470,7 +510,8 @@
           "stars": 10755,
           "forks": 1577,
           "periodStars": 6873,
-          "descriptionZh": "面向股票投资者和交易者的 Claude Code 技能：市场分析、技术图表、经济日历、股票筛选和交易策略开发。"
+          "descriptionZh": "面向股票投资者和交易者的 Claude Code 技能：市场分析、技术图表、经济日历、股票筛选和交易策略开发。",
+          "translationStatus": "人工校对"
         },
         {
           "rank": 13,
@@ -481,7 +522,8 @@
           "stars": 76716,
           "forks": 10019,
           "periodStars": 11710,
-          "descriptionZh": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
+          "descriptionZh": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+          "translationStatus": ""
         },
         {
           "rank": 14,
@@ -492,7 +534,8 @@
           "stars": 7150,
           "forks": 627,
           "periodStars": 4330,
-          "descriptionZh": "面向 Cursor、Claude Code、Kiro 和 Codex 的 94 项 Blender 专业技能，借助 MCP 串起从粗模搭建到引擎导出的制作流程。"
+          "descriptionZh": "面向 Cursor、Claude Code、Kiro 和 Codex 的 94 项 Blender 专业技能，借助 MCP 串起从粗模搭建到引擎导出的制作流程。",
+          "translationStatus": "人工校对"
         },
         {
           "rank": 15,
@@ -503,7 +546,8 @@
           "stars": 58365,
           "forks": 4066,
           "periodStars": 6611,
-          "descriptionZh": "教你的智能体如何使用 Obsidian 和开放格式，包括 Markdown、Bases、JSON Canvas。"
+          "descriptionZh": "教你的智能体如何使用 Obsidian 和开放格式，包括 Markdown、Bases、JSON Canvas。",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 16,
@@ -514,7 +558,8 @@
           "stars": 336867,
           "forks": 30071,
           "periodStars": 24376,
-          "descriptionZh": "一个智能体技能框架和软件开发方法，有效且实用。"
+          "descriptionZh": "一个智能体技能框架和软件开发方法，有效且实用。",
+          "translationStatus": "机器翻译，需核对"
         },
         {
           "rank": 17,
@@ -525,7 +570,8 @@
           "stars": 23631,
           "forks": 2782,
           "periodStars": 7384,
-          "descriptionZh": "Cursor 插件规范与官方插件。"
+          "descriptionZh": "Cursor 插件规范与官方插件。",
+          "translationStatus": "人工校对"
         },
         {
           "rank": 18,
@@ -536,7 +582,8 @@
           "stars": 71502,
           "forks": 3465,
           "periodStars": 4614,
-          "descriptionZh": "真正独立的网页浏览器"
+          "descriptionZh": "真正独立的网页浏览器",
+          "translationStatus": "机器翻译，需核对"
         }
       ],
       "stale": false,

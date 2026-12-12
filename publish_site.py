@@ -55,6 +55,15 @@ def reviewed_chinese_for(original: str, cache: dict) -> str:
     return translated if looks_chinese(translated) else ""
 
 
+def cached_translation_status(original: str, translated: str, cache: dict) -> str:
+    if not original or not translated or looks_chinese(original):
+        return ""
+    entry = cache.get(hashlib.sha256(original.encode("utf-8")).hexdigest())
+    if not isinstance(entry, dict) or str(entry.get("zh") or "") != translated:
+        return ""
+    return "人工校对" if entry.get("reviewedAt") else "机器翻译，需核对"
+
+
 def github_number(article, suffix: str) -> int | None:
     link = article.select_one(f'a[href$="/{suffix}"]')
     if link is None:
@@ -132,6 +141,7 @@ def build_trending(refresh: bool, translations: dict) -> dict:
             item["descriptionZh"] = reviewed_chinese_for(original, translations) or (
                 existing_zh if looks_chinese(existing_zh) else (chinese_for(original, translations) if original else "")
             )
+            item["translationStatus"] = cached_translation_status(original, item["descriptionZh"], translations)
             enriched.append(item)
         result["periods"][period] = {
             "sourceUrl": snapshot.get("sourceUrl", GITHUB + "?since=" + period),
@@ -155,7 +165,11 @@ def build_catalog(refresh: bool, translations: dict) -> dict:
             translated = reviewed or chinese_for(original, translations)
             if translated:
                 item["descriptionZh"] = translated
-                item["translationStatus"] = "本机翻译" if translated != item["descriptionOriginal"] else "原站中文"
+                item["translationStatus"] = cached_translation_status(original, translated, translations) or "原站中文"
+        elif original and item["descriptionZh"]:
+            status = cached_translation_status(original, item["descriptionZh"], translations)
+            if status:
+                item["translationStatus"] = status
     result["translation"] = {
         "done": sum(bool(item["descriptionZh"]) or not item["descriptionOriginal"] for item in result["items"]),
         "chinese": sum(bool(item["descriptionZh"]) for item in result["items"]),

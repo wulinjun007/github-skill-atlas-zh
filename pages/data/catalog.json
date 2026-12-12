@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:32:30Z",
+  "generatedAt": "2026-12-12T23:41:58Z",
   "lastAttemptAt": "2026-12-12T23:32:29Z",
   "refreshing": false,
   "sources": [
@@ -3983,7 +3983,7 @@
       "sourceRank": 73,
       "fetchedAt": "2026-12-12T23:32:27Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "f5e63ea2822ad68ed91e",
       "fields": [
         "数据分析"
@@ -4082,7 +4082,7 @@
       "sourceRank": 76,
       "fetchedAt": "2026-12-12T23:32:27Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "d3a690e25465caf5429f",
       "fields": [
         "编程开发"
@@ -4313,7 +4313,7 @@
       "sourceRank": 83,
       "fetchedAt": "2026-12-12T23:32:27Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "fa06a0f84cc3baff7e3d",
       "fields": [
         "编程开发"
@@ -4841,7 +4841,7 @@
       "sourceRank": 99,
       "fetchedAt": "2026-12-12T23:32:27Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "40bb1a9690875cf9fafa",
       "fields": [
         "编程开发"
@@ -6260,7 +6260,7 @@
       "sourceRank": 142,
       "fetchedAt": "2026-12-12T23:32:27Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "c5152dbeb0380321965f",
       "fields": [
         "内容创作"
@@ -6656,7 +6656,7 @@
       "sourceRank": 154,
       "fetchedAt": "2026-12-12T23:32:27Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "3e453f60bd894780cf45",
       "fields": [
         "内容创作"
@@ -7118,7 +7118,7 @@
       "sourceRank": 168,
       "fetchedAt": "2026-12-12T23:32:27Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "9b198c6e91bb59f70762",
       "fields": [
         "编程开发"
@@ -7184,7 +7184,7 @@
       "sourceRank": 170,
       "fetchedAt": "2026-12-12T23:32:27Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "313212470bb8cc10e956",
       "fields": [
         "编程开发"
@@ -7283,7 +7283,7 @@
       "sourceRank": 173,
       "fetchedAt": "2026-12-12T23:32:27Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "765aafc56b185f51c58a",
       "fields": [
         "编程开发"
@@ -7316,7 +7316,7 @@
       "sourceRank": 174,
       "fetchedAt": "2026-12-12T23:32:27Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "0c17ca21b310a89fc988",
       "fields": [
         "编程开发"
@@ -8867,7 +8867,7 @@
       "sourceRank": 221,
       "fetchedAt": "2026-12-12T23:32:27Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "1995ee6f307398a2e36c",
       "fields": [
         "编程开发"
@@ -8966,7 +8966,7 @@
       "sourceRank": 224,
       "fetchedAt": "2026-12-12T23:32:27Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "f881dc08b9991dd0ee86",
       "fields": [
         "编程开发"
@@ -9989,7 +9989,7 @@
       "sourceRank": 255,
       "fetchedAt": "2026-12-12T23:32:27Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "e99b4fd3964ac5e9ac2a",
       "fields": [
         "办公效率"
@@ -12464,7 +12464,7 @@
       "sourceRank": 330,
       "fetchedAt": "2026-12-12T23:32:27Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "a108505f6db780f7a4c1",
       "fields": [
         "安全运维"
@@ -12563,7 +12563,7 @@
       "sourceRank": 333,
       "fetchedAt": "2026-12-12T23:32:27Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "1f65b7b609cbd8a5bfbf",
       "fields": [
         "安全运维"
@@ -13190,7 +13190,7 @@
       "sourceRank": 352,
       "fetchedAt": "2026-12-12T23:32:27Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "c366c12fc767318210e5",
       "fields": [
         "安全运维"
@@ -13817,7 +13817,7 @@
       "sourceRank": 371,
       "fetchedAt": "2026-12-12T23:32:27Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "4d613fd98d4583875b40",
       "fields": [
         "生活服务"
@@ -16316,7 +16316,7 @@
       "sourceRank": 41,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "8a7790d64d57ab3d92b4",
       "fields": [
         "数据分析"
@@ -16349,7 +16349,7 @@
       "sourceRank": 42,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "2855ffdc431cb3e4fb22",
       "fields": [
         "其他"
@@ -16415,7 +16415,7 @@
       "sourceRank": 44,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "e8e361d5af6f314d1180",
       "fields": [
         "教育科研"
@@ -16448,7 +16448,7 @@
       "sourceRank": 45,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "03da0bc9aa98617ba502",
       "fields": [
         "其他"
@@ -16481,7 +16481,7 @@
       "sourceRank": 46,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "38bd1aee7db6b05da3e7",
       "fields": [
         "数据分析"
@@ -16580,7 +16580,7 @@
       "sourceRank": 49,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "33793384407d8511ce77",
       "fields": [
         "其他"
@@ -16613,7 +16613,7 @@
       "sourceRank": 50,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "2b653f9f22eb7a2bae66",
       "fields": [
         "其他"
@@ -16646,7 +16646,7 @@
       "sourceRank": 51,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "6847363451c71686f62b",
       "fields": [
         "其他"
@@ -16679,7 +16679,7 @@
       "sourceRank": 52,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "f2d9eb6b753f116a5fdd",
       "fields": [
         "其他"
@@ -16712,7 +16712,7 @@
       "sourceRank": 53,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "62702ea24834ceef6372",
       "fields": [
         "其他"
@@ -16778,7 +16778,7 @@
       "sourceRank": 55,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "63fa65354349935fc986",
       "fields": [
         "数据分析"
@@ -16811,7 +16811,7 @@
       "sourceRank": 56,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "e89c60eceda05537193a",
       "fields": [
         "内容创作"
@@ -16844,7 +16844,7 @@
       "sourceRank": 57,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "89e09321f628d8dfb5c4",
       "fields": [
         "其他"
@@ -16877,7 +16877,7 @@
       "sourceRank": 58,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "9b26fd36daffbeaeea85",
       "fields": [
         "其他"
@@ -16943,7 +16943,7 @@
       "sourceRank": 60,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "33544cb1b13563223649",
       "fields": [
         "数据分析"
@@ -16976,7 +16976,7 @@
       "sourceRank": 61,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "9818af5aa679582df20a",
       "fields": [
         "教育科研"
@@ -17009,7 +17009,7 @@
       "sourceRank": 62,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "29fab9efea1f74e4fd2e",
       "fields": [
         "其他"
@@ -17042,7 +17042,7 @@
       "sourceRank": 63,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "ed71a0950f3016bec2a4",
       "fields": [
         "设计创意"
@@ -17075,7 +17075,7 @@
       "sourceRank": 64,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "fe963c9aa0d716850bc5",
       "fields": [
         "其他"
@@ -17108,7 +17108,7 @@
       "sourceRank": 65,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "87cb588c78f4aa6a04a9",
       "fields": [
         "安全运维"
@@ -17141,7 +17141,7 @@
       "sourceRank": 66,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "987b852e239beb81dd96",
       "fields": [
         "其他"
@@ -17174,7 +17174,7 @@
       "sourceRank": 67,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "287edc4e44e0d7bcd951",
       "fields": [
         "数据分析"
@@ -17207,7 +17207,7 @@
       "sourceRank": 68,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "5d81acdfdf7ad0972d05",
       "fields": [
         "办公效率"
@@ -17240,7 +17240,7 @@
       "sourceRank": 69,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "71f0d65cfd5d37917d48",
       "fields": [
         "其他"
@@ -17273,7 +17273,7 @@
       "sourceRank": 70,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "85d0efcc721abcf6763c",
       "fields": [
         "数据分析"
@@ -17306,7 +17306,7 @@
       "sourceRank": 71,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "ce88b7fa236dd2fe3ea1",
       "fields": [
         "内容创作"
@@ -17339,7 +17339,7 @@
       "sourceRank": 72,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "0debde1fdba7ecf5ffeb",
       "fields": [
         "其他"
@@ -17372,7 +17372,7 @@
       "sourceRank": 73,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "132e9c03a55ff1bf15d6",
       "fields": [
         "其他"
@@ -17405,7 +17405,7 @@
       "sourceRank": 74,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "0cb5eb816069cb3da336",
       "fields": [
         "其他"
@@ -17438,7 +17438,7 @@
       "sourceRank": 75,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "0631f4437e66bb6d418f",
       "fields": [
         "数据分析"
@@ -17471,7 +17471,7 @@
       "sourceRank": 76,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "e2ccbc60fe79b2152a66",
       "fields": [
         "数据分析"
@@ -17504,7 +17504,7 @@
       "sourceRank": 77,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "03a0e7ba8e42ace5951a",
       "fields": [
         "教育科研"
@@ -17603,7 +17603,7 @@
       "sourceRank": 80,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "06a3dea52fd68bc8882f",
       "fields": [
         "安全运维"
@@ -17636,7 +17636,7 @@
       "sourceRank": 81,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "ec465f365cdc1cd1fca1",
       "fields": [
         "设计创意"
@@ -17669,7 +17669,7 @@
       "sourceRank": 82,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "0266890ffd724ef72004",
       "fields": [
         "其他"
@@ -17702,7 +17702,7 @@
       "sourceRank": 83,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "56aab03ce4344db97633",
       "fields": [
         "内容创作"
@@ -17735,7 +17735,7 @@
       "sourceRank": 84,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "72498c719dedda348a1f",
       "fields": [
         "其他"
@@ -17768,7 +17768,7 @@
       "sourceRank": 85,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "aa180dfdce4fbf5dd478",
       "fields": [
         "数据分析"
@@ -17801,7 +17801,7 @@
       "sourceRank": 86,
       "fetchedAt": "2026-12-12T23:32:12Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "45607ae69c75102d1753",
       "fields": [
         "安全运维"
@@ -28123,7 +28123,7 @@
       "sourceRank": 11,
       "fetchedAt": "2026-12-12T23:32:21Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "f52aab8b3b8a1fb1f653",
       "fields": [
         "编程开发"
@@ -28321,7 +28321,7 @@
       "sourceRank": 17,
       "fetchedAt": "2026-12-12T23:32:21Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "ae77324292974d7f4775",
       "fields": [
         "编程开发"
@@ -28420,7 +28420,7 @@
       "sourceRank": 20,
       "fetchedAt": "2026-12-12T23:32:21Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "8555fb5080e2ffb0dc19",
       "fields": [
         "编程开发"
@@ -28519,7 +28519,7 @@
       "sourceRank": 23,
       "fetchedAt": "2026-12-12T23:32:21Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "7ecdc86417b0f1a2c867",
       "fields": [
         "编程开发"
@@ -28849,7 +28849,7 @@
       "sourceRank": 33,
       "fetchedAt": "2026-12-12T23:32:21Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "8631463ae6d86da64f47",
       "fields": [
         "编程开发"
@@ -28948,7 +28948,7 @@
       "sourceRank": 36,
       "fetchedAt": "2026-12-12T23:32:21Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "719aabdba2411b25ead8",
       "fields": [
         "编程开发"
@@ -29047,7 +29047,7 @@
       "sourceRank": 39,
       "fetchedAt": "2026-12-12T23:32:21Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "df526a4af8ccd139d43e",
       "fields": [
         "编程开发"
@@ -29344,7 +29344,7 @@
       "sourceRank": 48,
       "fetchedAt": "2026-12-12T23:32:21Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "d3bd2bab2711e72d93f2",
       "fields": [
         "编程开发"
@@ -29509,7 +29509,7 @@
       "sourceRank": 53,
       "fetchedAt": "2026-12-12T23:32:21Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "c8e0d0b7ca0f7e400713",
       "fields": [
         "设计创意"
@@ -29542,7 +29542,7 @@
       "sourceRank": 54,
       "fetchedAt": "2026-12-12T23:32:21Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "6e18aa23e1f0d14413d5",
       "fields": [
         "设计创意"
@@ -34460,7 +34460,7 @@
       "sourceRank": 206,
       "fetchedAt": "2026-12-12T23:32:21Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "a5e43b1572bfaf36e264",
       "fields": [
         "其他"
@@ -34823,7 +34823,7 @@
       "sourceRank": 217,
       "fetchedAt": "2026-12-12T23:32:21Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "553e1cc54ebc81826657",
       "fields": [
         "其他"
@@ -35912,7 +35912,7 @@
       "sourceRank": 251,
       "fetchedAt": "2026-12-12T23:32:21Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "8bee61d896b5e33a0c30",
       "fields": [
         "设计创意"
@@ -36242,7 +36242,7 @@
       "sourceRank": 264,
       "fetchedAt": "2026-12-12T23:32:21Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "c87cd13d69aef69146c0",
       "fields": [
         "设计创意"
@@ -37595,7 +37595,7 @@
       "sourceRank": 306,
       "fetchedAt": "2026-12-12T23:32:21Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "9c15e014464735eb3180",
       "fields": [
         "安全运维"
@@ -38156,7 +38156,7 @@
       "sourceRank": 323,
       "fetchedAt": "2026-12-12T23:32:21Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "机器翻译，需核对",
       "id": "3c5a84c629b82348fafb",
       "fields": [
         "安全运维"
@@ -41951,7 +41951,7 @@
       "sourceRank": 1,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "9b1df88b7bd1d17e9b29",
       "fields": [
         "设计创意"
@@ -42182,7 +42182,7 @@
       "sourceRank": 2,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "672460d72ea4430a79db",
       "fields": [
         "设计创意"
@@ -42215,7 +42215,7 @@
       "sourceRank": 2,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "1429a4395d9718f421c2",
       "fields": [
         "内容创作"
@@ -42248,7 +42248,7 @@
       "sourceRank": 2,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "164cd7972c2b611b2c5e",
       "fields": [
         "营销增长"
@@ -42413,7 +42413,7 @@
       "sourceRank": 3,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "2e43e7ff8d752c9f0d30",
       "fields": [
         "设计创意"
@@ -42446,7 +42446,7 @@
       "sourceRank": 3,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "531dc23e7a9139890107",
       "fields": [
         "内容创作"
@@ -42644,7 +42644,7 @@
       "sourceRank": 4,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "868df0f883097fa2d5c3",
       "fields": [
         "设计创意"
@@ -42677,7 +42677,7 @@
       "sourceRank": 4,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "1a4ad8803e7118903963",
       "fields": [
         "内容创作"
@@ -42914,7 +42914,7 @@
       "sourceRank": 5,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "bd748075bf27ed0351a9",
       "fields": [
         "内容创作"
@@ -43079,7 +43079,7 @@
       "sourceRank": 6,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "cbdae6fe754bd92a5c9f",
       "fields": [
         "设计创意"
@@ -43112,7 +43112,7 @@
       "sourceRank": 6,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "29253e35dfb45aa23285",
       "fields": [
         "内容创作"
@@ -43211,7 +43211,7 @@
       "sourceRank": 6,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "2f36c8c3259899fef89a",
       "fields": [
         "编程开发"
@@ -44036,7 +44036,7 @@
       "sourceRank": 10,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "5f87085adf0e33e64100",
       "fields": [
         "内容创作"
@@ -44267,7 +44267,7 @@
       "sourceRank": 11,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "be2a6da000cb832404cb",
       "fields": [
         "内容创作"
@@ -44498,7 +44498,7 @@
       "sourceRank": 12,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "本机翻译",
+      "translationStatus": "人工校对",
       "id": "f6d4952528a06af7635c",
       "fields": [
         "内容创作"
