@@ -554,5 +554,237 @@
     "original": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
     "reviewedAt": "2026-12-13",
     "reviewNote": "数字及术语人工校对"
+  },
+  "403c1f37d210cc35861740eaba5194061460801fcc7382fcd47ed464961428c1": {
+    "zh": "为概念、架构、流程和白板内容创建 SVG/HTML 或 Excalidraw 图表。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:20Z",
+    "original": "Create SVG/HTML or Excalidraw diagrams for concepts, architecture, flows, and whiteboards.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "0de359cf82fba659fdc2e3efa03971b615cb9752b65e7a70948cbc75a06b8d88": {
+    "zh": "根据提供的范例或品牌指南提炼独特文风，撰写文章、指南、博客、教程、电子通讯及其他长篇内容。适用于用户需要精心打磨、超过一段的文字，尤其重视文风一致性、结构和可信度时。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:20Z",
+    "original": "Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance. Use when the user wants polished written content longer than a paragraph, especially when voice consistency, structure, and credibility matter.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "031ec08d5214fa0a56c6a59140016cd20a0d79f8cafa8e732650c9225ab998d8": {
+    "zh": "在进行任何创意工作之前必须使用此技能，包括创建功能、构建组件、添加功能、修改行为，或规划软件内外的新事项（如演讲、商业项目、装修）。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:20Z",
+    "original": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "ac6701ba82e2fd5bb68e7d2d24f06b7c54a9c148150ca02c6ea036bf242e75a7": {
+    "zh": "将面向 Claude Code、Cursor、Copilot、OpenClaw ACP、OpenCode、Gemini CLI、Qwen、Kiro、Kimi、iFlow、Factory Droid、Kilocode 的自然语言请求，或明确要求 ACP 运行框架的工作，路由至 OpenClaw ACP 运行时会话，或由 acpx 直接驱动的会话（“传话游戏”流程）。对于编程智能体线程请求，应先阅读此技能，再仅使用 `sessions_spawn` 创建线程。Codex 聊天绑定默认使用原生 Codex app-server 插件，除非明确要求 ACP，或后台启动需要 ACP。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:20Z",
+    "original": "Route plain-language requests for Claude Code, Cursor, Copilot, OpenClaw ACP, OpenCode, Gemini CLI, Qwen, Kiro, Kimi, iFlow, Factory Droid, Kilocode, or explicit ACP harness work into either OpenClaw ACP runtime sessions or direct acpx-driven sessions (\"telephone game\" flow). For coding-agent thread requests, read this skill first, then use only `sessions_spawn` for thread creation. Codex chat binding defaults to the native Codex app-server plugin unless ACP is explicit or background spawn needs ACP.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "aabbcdb6d4f691db0c0c3924a6ff3350ee7a129923b17c7bf36cc79aa77a1f32": {
+    "zh": "搜索表情包模板，推荐合适的形式，并生成保存在本地或托管在网上的表情包图片。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:20Z",
+    "original": "Search meme templates, suggest formats, and generate local or hosted image memes.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "505e58592d71ba39182a4c0e4d8e64c6441550da4334c1e6c4e388fff67cbd75": {
+    "zh": "根据真实帖子、文章、发布说明、文档或网站文案，建立有来源依据的写作风格档案，并在内容创作、外联和社交平台工作流程中复用。适用于用户希望保持文风一致、避免泛泛的 AI 写作腔调时。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:20Z",
+    "original": "Build a source-derived writing style profile from real posts, essays, launch notes, docs, or site copy, then reuse that profile across content, outreach, and social workflows. Use when the user wants voice consistency without generic AI writing tropes.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "426e4e223762ea851817a2a3adc25ed7d02fd4d684d80406a0d29f93052c1d89": {
+    "zh": "从零制作富有动画效果的 HTML 演示文稿，或将 PowerPoint 文件转换为网页演示文稿。适用于用户要制作演示文稿、把 PPT/PPTX 转为网页，或为演讲和提案制作幻灯片时；帮助非设计师通过可视化探索找到适合的审美方向，而非只做抽象选择。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:20Z",
+    "original": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration rather than abstract choices.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "7efe56d12527d259730081194d828c86a321893611ec9f3c5cc276aa89ea0ea3": {
+    "zh": "为 X、LinkedIn、TikTok、YouTube 和电子通讯创建符合各平台特点的内容体系，也支持将同一素材改编为多平台内容活动。适用于社交帖文、长帖、脚本、内容日历，或将单份素材改编用于多个平台。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:20Z",
+    "original": "Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns. Use when the user wants social posts, threads, scripts, content calendars, or one source asset adapted cleanly across platforms.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "59d61c8ae94da01ff93e7e07004746504c878d2875e1bbfddc09d2b7ef56cfa3": {
+    "zh": "从现有代码库生成设计系统，或审查设计系统的视觉一致性：提取颜色、字体、间距和阴影等设计变量，写入 design-tokens.json 与 CSS 自定义属性，并配套说明设计依据的 DESIGN.md 和可交互 HTML 预览；按 10 个维度评估界面，标出粗糙的 AI 生成设计模式。适用于新建设计系统、改版前审查视觉一致性，或审查涉及样式的 PR。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:20Z",
+    "original": "Generate a design system from an existing codebase or audit one for visual consistency: extract tokens (colors, typography, spacing, shadows) into design-tokens.json and CSS custom properties with DESIGN.md rationale and an interactive HTML preview, score the UI across 10 dimensions, and flag AI-slop patterns. Use when starting a design system, auditing visual consistency before a redesign, or reviewing a PR that touches styling.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "9cc6e0c7a8a7d5a01e4b89306dd4287b84af1475abacdb3dded2716d804ece8f": {
+    "zh": "面向生产环境的 REST API 设计模式，涵盖资源命名、状态码、分页、筛选、错误响应、版本控制和限流。适用于设计或审查 REST 端点、资源名称、状态码、分页或版本控制。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:20Z",
+    "original": "REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs. Use when designing or reviewing REST endpoints, resource names, status codes, pagination, or versioning.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "ccd383bd8a788d8807c5c89018992ae46fefdb79080baf3605e26c4879453c83": {
+    "zh": "📘 通过动手练习 MySQL 掌握 SQL 技能；用教程、作业和真实案例学习数据库管理系统（DBMS）的核心概念。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:42Z",
+    "original": "📘 Master SQL skills with hands-on MySQL practice, covering key DBMS concepts through tutorials, assignments, and real-world examples.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "b8176d991f04327084a74581758e593f0093939da996f4f8f12baddd19457ed6": {
+    "zh": "通过交互式网页应用寻找免费的 AI 认证与课程，学习 AI、机器学习和数据科学。🌟👩💻",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:42Z",
+    "original": "Discover free AI certifications and courses with our interactive web app. Enhance your skills in AI, ML, and Data Science today! 🌟👩💻",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "cc04b0e9dddff1c99e2ab189de8890ba738c4af449f84a73fc19f463bace9e7a": {
+    "zh": "通过自动检查研究流程、验证假设，以及将实验结果制作成演示幻灯片，提升 AI/机器学习研究效率。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:42Z",
+    "original": "Enhance AI/ML research by automating workflow checks, validating hypotheses, and converting experiment results into presentation slides.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "0b65c596a1685e12922856b5bd4015f9e929de433990ed155f45a62dce10e68d": {
+    "zh": "以架构优先原则和高级评估工具，管理技能从设计、构建、测试、评估到打包的完整生命周期。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:42Z",
+    "original": "Manage the skill lifecycle by designing, building, testing, evaluating, and packaging with architecture-first principles and advanced evaluation tools.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "5f4fb3da2153a92674412efa6be2bbc810d7943d6a73a2497844bb13317b378e": {
+    "zh": "提供一套用于创建、管理和部署自定义 AI 能力的工具，帮助高效生成 AI 驱动的技能。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:42Z",
+    "original": "Generate AI-driven skills efficiently with a comprehensive toolkit designed for creating, managing, and deploying custom AI capabilities.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "b97c176b48b09ec79f0d6bf766bc4a2cc68c92ae3386a3401fe691a94e697b02": {
+    "zh": "提供可复用的 AI 工程实践手册与技能，简化并扩展可用于生产环境的 AI 辅助工作流程。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:42Z",
+    "original": "Provide reusable AI engineering playbooks and skills to streamline and scale production-ready AI-assisted workflows.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "ae56573ea03bfec4430beb654a5c1bdd63c82e79963d931eab64d459beb6a600": {
+    "zh": "使用任意大型语言模型生成、审查和验证跨平台营销素材，帮助内容保持品牌风格一致。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:42Z",
+    "original": "Ensure marketing content stays on-brand by using AI to generate, audit, and validate materials across platforms with any large language model.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "26c2f91ea3d27762df5a9a9a69c8fa9be3975eae58bf07a5d02946ce73516247": {
+    "zh": "使用简单、可定制且自动化的命令行工具，跟踪并可视化技术技能与项目经验。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:42Z",
+    "original": "Track and visualize technical skills and project experience with a simple, customizable, and automated CLI tool.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "42b0333047e7f0b7ae60ca6b91f2cee2ed95c74a9560a6c6e39bb41e4b936395": {
+    "zh": "📊 利用 AI 技能进行数据分析、建模并产出可用于发表的成果，自动化并改进经济学研究。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:42Z",
+    "original": "📊 Automate and enhance your economic research with AI skills for data analysis, modeling, and publication-ready outputs.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "ee6ab5c73c1409f8e55c776f2ce208638da67af9902d4ad9f421925f64e5bfd3": {
+    "zh": "📱 使用 MO Tool 简化 Android 上的短信测试；这是一款面向安全研究人员、教育工作者和道德黑客的安全可靠工具。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:30:42Z",
+    "original": "📱 Streamline SMS testing on Android with MO Tool, a secure and reliable utility for security researchers, educators, and ethical hackers.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "8add53c75c72ed1be75e49d25b7da243754ce2be8c141bc7eaa2ce486f4fa44d": {
+    "zh": "基于 Tauri 的多引擎 AI 编程桌面客户端，在同一图形界面中使用 Claude Code、Codex、Gemini、OpenCode、DeepSeek Harness 等工具。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:31:00Z",
+    "original": "Multi-engine AI coding desktop client (Tauri). Claude Code, Codex, Gemini, OpenCode, DeepSeek Harness and more in one GUI.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "b1a2593389d38b5666ad9f22507dd119c146920f2e4f0fea893acb1173c427a7": {
+    "zh": "一键安装并切换模型：支持 Claude Code、Codex CLI (OpenAI)、Grok Build (xAI)、Kimi Code (Moonshot)、Qwen Code、Aider、OpenCode、MiMo Code (Xiaomi)、ZCode (Z.AI)、OpenClaw、Pi、OpenScience、Vibe-Trading、Claude Desktop (3P profile)、ChatGPT desktop、OpenCode Desktop 和 WorkBuddy (Tencent CodeBuddy)。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:31:00Z",
+    "original": "One-click install + model switch:Claude Code,Codex CLI (OpenAI), Grok Build (xAI), Kimi Code (Moonshot) ,Qwen Code,Aider,OpenCode,MiMo Code (Xiaomi),ZCode (Z.AI),OpenClaw,Pi,OpenScience,Vibe-Trading,Claude Desktop (3P profile),ChatGPT desktop,OpenCode Desktop,WorkBuddy (Tencent CodeBuddy).",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "d57fa267fbbb994d5767778c88c1dec42ffdd91a42cc17d54c994e108a0756cc": {
+    "zh": "在 Mac 上运行 Qwen 3.8 Flash Next 和 Qwen 3.8 27B 的高速方案：在 M5 Max 上通过 OpenCode 可达 125 tok/s。支持 Apple Silicon 原生 MTP 推测解码，在任意温度设置下保持精确；提供兼容 OpenAI 和 Anthropic 接口的本地服务器。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:31:00Z",
+    "original": "The fastest way to run Qwen 3.8 Flash Next and Qwen 3.8 27B on a Mac: 125 tok/s in OpenCode on an M5 Max. Native MTP speculative decoding on Apple Silicon, exact at any temperature. OpenAI and Anthropic compatible local server.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "69b5496e4e5d1e8002c77f8a4f0290817c31ae8dab156a68779e6286a541a8ec": {
+    "zh": "适用于 Neovim、VS Code、Sublime Text 和终端的 One Dark 与 Light 主题。One Dark Classic 提供 6 种风格，每种都有浅色版本，支持 Ghostty、kitty、Alacritty、WezTerm、iTerm2 和 Windows Terminal。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:31:00Z",
+    "original": "One Dark & Light themes for Neovim, VS Code, Sublime Text and terminals. One Dark Classic: 6 styles, each with a light version (Ghostty, kitty, Alacritty, WezTerm, iTerm2, Windows Terminal).",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "337d56ac460cf4e88971c8d36f7e3a14b42fd10f14c4273ca1ac7b8b671e4070": {
+    "zh": "端到端测试运行框架。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:31:00Z",
+    "original": "End-to-End Testing Harness",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "997b6442f9669bca0f4314d5330a5839b6ce236364368e4e8a6d2a42159b9ecf": {
+    "zh": "面向编程命令行工具的自托管 AI 网关：通过一个兼容 OpenAI、Claude、Gemini 和 Codex 的端点，提供多租户网页控制台、请求日志和支出额度。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:31:00Z",
+    "original": "Self-hosted AI gateway for coding CLIs — one OpenAI/Claude/Gemini/Codex-compatible endpoint, with a multi-tenant web console, request logs, and spend quotas.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "8e5609f0a93395d493e84cb1dc2e77cac9bde9aabfaf8164e63a0905fbc4af41": {
+    "zh": "面向 Claude Code 的循证学习引擎：包括从第一性原理出发的课程、附证据的自由回忆验证、按 FSRS 安排的记忆复习，以及可探索的学习成果。学习任何内容，并把它留存下来。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:31:00Z",
+    "original": "Evidence-based learning engine for Claude Code — first-principles curricula, free-recall verification with receipts, FSRS-scheduled memory, and explorable artifacts. Learn anything; keep it.",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "4ffccb044d217582c16c87b88f776f4407066dd1f3c1e2122603ad6223f52160": {
+    "zh": "适用于 Claude、Codex、Cursor 和其他 AI 辅助 IDE 的 Flutter AI 技能与规则。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:31:00Z",
+    "original": "Flutter AI Skills and Rules for Claude, Codex, Cursor, and Other AI-Powered IDEs",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
+  },
+  "4471906d72fe81a1598fba8f4662511d4e6cc5373c65ba13b6d4e99fbe6d88b5": {
+    "zh": "🎥 使用 React 以编程方式制作视频。",
+    "model": "人工校对",
+    "translatedAt": "2026-12-12T23:31:00Z",
+    "original": "🎥 Make videos programmatically with React",
+    "reviewedAt": "2026-12-13",
+    "reviewNote": "中英对照人工校对"
   }
 }

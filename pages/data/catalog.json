@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:29:52Z",
+  "generatedAt": "2026-12-12T23:31:41Z",
   "lastAttemptAt": "2026-12-12T23:29:52Z",
   "refreshing": false,
   "sources": [
@@ -17417,7 +17417,7 @@
     {
       "title": "dbms-coursework",
       "descriptionOriginal": "📘 Master SQL skills with hands-on MySQL practice, covering key DBMS concepts through tutorials, assignments, and real-world examples.",
-      "descriptionZh": "",
+      "descriptionZh": "📘 通过动手练习 MySQL 掌握 SQL 技能；用教程、作业和真实案例学习数据库管理系统（DBMS）的核心概念。",
       "type": "技能",
       "url": "https://github.com/Cahyo78/dbms-coursework",
       "taxonomyPaths": [
@@ -17438,7 +17438,7 @@
       "sourceRank": 75,
       "fetchedAt": "2026-12-12T23:29:34Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "0631f4437e66bb6d418f",
       "fields": [
         "数据分析"
@@ -17450,7 +17450,7 @@
     {
       "title": "free-ai-certification",
       "descriptionOriginal": "Discover free AI certifications and courses with our interactive web app. Enhance your skills in AI, ML, and Data Science today! 🌟👩💻",
-      "descriptionZh": "",
+      "descriptionZh": "通过交互式网页应用寻找免费的 AI 认证与课程，学习 AI、机器学习和数据科学。🌟👩💻",
       "type": "技能",
       "url": "https://github.com/IlyesBaccour/free-ai-certification",
       "taxonomyPaths": [
@@ -17471,7 +17471,7 @@
       "sourceRank": 76,
       "fetchedAt": "2026-12-12T23:29:34Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "e2ccbc60fe79b2152a66",
       "fields": [
         "数据分析"
@@ -17483,7 +17483,7 @@
     {
       "title": "research-skills",
       "descriptionOriginal": "Enhance AI/ML research by automating workflow checks, validating hypotheses, and converting experiment results into presentation slides.",
-      "descriptionZh": "",
+      "descriptionZh": "通过自动检查研究流程、验证假设，以及将实验结果制作成演示幻灯片，提升 AI/机器学习研究效率。",
       "type": "技能",
       "url": "https://github.com/nerk1456/research-skills",
       "taxonomyPaths": [
@@ -17504,7 +17504,7 @@
       "sourceRank": 77,
       "fetchedAt": "2026-12-12T23:29:34Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "03a0e7ba8e42ace5951a",
       "fields": [
         "教育科研"
@@ -17582,7 +17582,7 @@
     {
       "title": "skill-conductor",
       "descriptionOriginal": "Manage the skill lifecycle by designing, building, testing, evaluating, and packaging with architecture-first principles and advanced evaluation tools.",
-      "descriptionZh": "",
+      "descriptionZh": "以架构优先原则和高级评估工具，管理技能从设计、构建、测试、评估到打包的完整生命周期。",
       "type": "技能",
       "url": "https://github.com/Samuelkebede24/skill-conductor",
       "taxonomyPaths": [
@@ -17603,7 +17603,7 @@
       "sourceRank": 80,
       "fetchedAt": "2026-12-12T23:29:34Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "06a3dea52fd68bc8882f",
       "fields": [
         "安全运维"
@@ -17615,7 +17615,7 @@
     {
       "title": "skill-generator",
       "descriptionOriginal": "Generate AI-driven skills efficiently with a comprehensive toolkit designed for creating, managing, and deploying custom AI capabilities.",
-      "descriptionZh": "",
+      "descriptionZh": "提供一套用于创建、管理和部署自定义 AI 能力的工具，帮助高效生成 AI 驱动的技能。",
       "type": "技能",
       "url": "https://github.com/sethikasithum/skill-generator",
       "taxonomyPaths": [
@@ -17636,7 +17636,7 @@
       "sourceRank": 81,
       "fetchedAt": "2026-12-12T23:29:34Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "ec465f365cdc1cd1fca1",
       "fields": [
         "设计创意"
@@ -17648,7 +17648,7 @@
     {
       "title": "imguno-playbook",
       "descriptionOriginal": "Provide reusable AI engineering playbooks and skills to streamline and scale production-ready AI-assisted workflows.",
-      "descriptionZh": "",
+      "descriptionZh": "提供可复用的 AI 工程实践手册与技能，简化并扩展可用于生产环境的 AI 辅助工作流程。",
       "type": "技能",
       "url": "https://github.com/FadhilSyauqiRamadhan/imguno-playbook",
       "taxonomyPaths": [
@@ -17669,7 +17669,7 @@
       "sourceRank": 82,
       "fetchedAt": "2026-12-12T23:29:34Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "0266890ffd724ef72004",
       "fields": [
         "其他"
@@ -17681,7 +17681,7 @@
     {
       "title": "brand-consistency-ai-skill",
       "descriptionOriginal": "Ensure marketing content stays on-brand by using AI to generate, audit, and validate materials across platforms with any large language model.",
-      "descriptionZh": "",
+      "descriptionZh": "使用任意大型语言模型生成、审查和验证跨平台营销素材，帮助内容保持品牌风格一致。",
       "type": "技能",
       "url": "https://github.com/esekasa/brand-consistency-ai-skill",
       "taxonomyPaths": [
@@ -17702,7 +17702,7 @@
       "sourceRank": 83,
       "fetchedAt": "2026-12-12T23:29:34Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "56aab03ce4344db97633",
       "fields": [
         "内容创作"
@@ -17714,7 +17714,7 @@
     {
       "title": "dotskills",
       "descriptionOriginal": "Track and visualize technical skills and project experience with a simple, customizable, and automated CLI tool.",
-      "descriptionZh": "",
+      "descriptionZh": "使用简单、可定制且自动化的命令行工具，跟踪并可视化技术技能与项目经验。",
       "type": "技能",
       "url": "https://github.com/ClickBoom-dev/dotskills",
       "taxonomyPaths": [
@@ -17735,7 +17735,7 @@
       "sourceRank": 84,
       "fetchedAt": "2026-12-12T23:29:34Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "72498c719dedda348a1f",
       "fields": [
         "其他"
@@ -17747,7 +17747,7 @@
     {
       "title": "awesome-econ-ai-stuff",
       "descriptionOriginal": "📊 Automate and enhance your economic research with AI skills for data analysis, modeling, and publication-ready outputs.",
-      "descriptionZh": "",
+      "descriptionZh": "📊 利用 AI 技能进行数据分析、建模并产出可用于发表的成果，自动化并改进经济学研究。",
       "type": "技能",
       "url": "https://github.com/hiharpin/awesome-econ-ai-stuff",
       "taxonomyPaths": [
@@ -17768,7 +17768,7 @@
       "sourceRank": 85,
       "fetchedAt": "2026-12-12T23:29:34Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "aa180dfdce4fbf5dd478",
       "fields": [
         "数据分析"
@@ -17780,7 +17780,7 @@
     {
       "title": "mo-tool",
       "descriptionOriginal": "📱 Streamline SMS testing on Android with MO Tool, a secure and reliable utility for security researchers, educators, and ethical hackers.",
-      "descriptionZh": "",
+      "descriptionZh": "📱 使用 MO Tool 简化 Android 上的短信测试；这是一款面向安全研究人员、教育工作者和道德黑客的安全可靠工具。",
       "type": "技能",
       "url": "https://github.com/Apolo093/mo-tool",
       "taxonomyPaths": [
@@ -17801,7 +17801,7 @@
       "sourceRank": 86,
       "fetchedAt": "2026-12-12T23:29:34Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "45607ae69c75102d1753",
       "fields": [
         "安全运维"
@@ -28102,7 +28102,7 @@
     {
       "title": "desktop-cc-gui",
       "descriptionOriginal": "Multi-engine AI coding desktop client (Tauri). Claude Code, Codex, Gemini, OpenCode, DeepSeek Harness and more in one GUI.",
-      "descriptionZh": "",
+      "descriptionZh": "基于 Tauri 的多引擎 AI 编程桌面客户端，在同一图形界面中使用 Claude Code、Codex、Gemini、OpenCode、DeepSeek Harness 等工具。",
       "type": "技能",
       "url": "https://github.com/zhukunpenglinyutong/desktop-cc-gui",
       "taxonomyPaths": [
@@ -28123,7 +28123,7 @@
       "sourceRank": 11,
       "fetchedAt": "2026-12-12T23:29:41Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "f52aab8b3b8a1fb1f653",
       "fields": [
         "编程开发"
@@ -28300,7 +28300,7 @@
     {
       "title": "EchoBird",
       "descriptionOriginal": "One-click install + model switch:Claude Code,Codex CLI (OpenAI), Grok Build (xAI), Kimi Code (Moonshot) ,Qwen Code,Aider,OpenCode,MiMo Code (Xiaomi),ZCode (Z.AI),OpenClaw,Pi,OpenScience,Vibe-Trading,Claude Desktop (3P profile),ChatGPT desktop,OpenCode Desktop,WorkBuddy (Tencent CodeBuddy).",
-      "descriptionZh": "",
+      "descriptionZh": "一键安装并切换模型：支持 Claude Code、Codex CLI (OpenAI)、Grok Build (xAI)、Kimi Code (Moonshot)、Qwen Code、Aider、OpenCode、MiMo Code (Xiaomi)、ZCode (Z.AI)、OpenClaw、Pi、OpenScience、Vibe-Trading、Claude Desktop (3P profile)、ChatGPT desktop、OpenCode Desktop 和 WorkBuddy (Tencent CodeBuddy)。",
       "type": "技能",
       "url": "https://github.com/edison7009/EchoBird",
       "taxonomyPaths": [
@@ -28321,7 +28321,7 @@
       "sourceRank": 17,
       "fetchedAt": "2026-12-12T23:29:41Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "ae77324292974d7f4775",
       "fields": [
         "编程开发"
@@ -28399,7 +28399,7 @@
     {
       "title": "MTPLX",
       "descriptionOriginal": "The fastest way to run Qwen 3.8 Flash Next and Qwen 3.8 27B on a Mac: 125 tok/s in OpenCode on an M5 Max. Native MTP speculative decoding on Apple Silicon, exact at any temperature. OpenAI and Anthropic compatible local server.",
-      "descriptionZh": "",
+      "descriptionZh": "在 Mac 上运行 Qwen 3.8 Flash Next 和 Qwen 3.8 27B 的高速方案：在 M5 Max 上通过 OpenCode 可达 125 tok/s。支持 Apple Silicon 原生 MTP 推测解码，在任意温度设置下保持精确；提供兼容 OpenAI 和 Anthropic 接口的本地服务器。",
       "type": "技能",
       "url": "https://github.com/youssofal/MTPLX",
       "taxonomyPaths": [
@@ -28420,7 +28420,7 @@
       "sourceRank": 20,
       "fetchedAt": "2026-12-12T23:29:41Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "8555fb5080e2ffb0dc19",
       "fields": [
         "编程开发"
@@ -28498,7 +28498,7 @@
     {
       "title": "onedark.nvim",
       "descriptionOriginal": "One Dark & Light themes for Neovim, VS Code, Sublime Text and terminals. One Dark Classic: 6 styles, each with a light version (Ghostty, kitty, Alacritty, WezTerm, iTerm2, Windows Terminal).",
-      "descriptionZh": "",
+      "descriptionZh": "适用于 Neovim、VS Code、Sublime Text 和终端的 One Dark 与 Light 主题。One Dark Classic 提供 6 种风格，每种都有浅色版本，支持 Ghostty、kitty、Alacritty、WezTerm、iTerm2 和 Windows Terminal。",
       "type": "技能",
       "url": "https://github.com/navarasu/onedark.nvim",
       "taxonomyPaths": [
@@ -28519,7 +28519,7 @@
       "sourceRank": 23,
       "fetchedAt": "2026-12-12T23:29:41Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "7ecdc86417b0f1a2c867",
       "fields": [
         "编程开发"
@@ -28828,7 +28828,7 @@
     {
       "title": "alumnium",
       "descriptionOriginal": "End-to-End Testing Harness",
-      "descriptionZh": "",
+      "descriptionZh": "端到端测试运行框架。",
       "type": "技能",
       "url": "https://github.com/alumnium-hq/alumnium",
       "taxonomyPaths": [
@@ -28849,7 +28849,7 @@
       "sourceRank": 33,
       "fetchedAt": "2026-12-12T23:29:41Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "8631463ae6d86da64f47",
       "fields": [
         "编程开发"
@@ -28927,7 +28927,7 @@
     {
       "title": "CliRelay",
       "descriptionOriginal": "Self-hosted AI gateway for coding CLIs — one OpenAI/Claude/Gemini/Codex-compatible endpoint, with a multi-tenant web console, request logs, and spend quotas.",
-      "descriptionZh": "",
+      "descriptionZh": "面向编程命令行工具的自托管 AI 网关：通过一个兼容 OpenAI、Claude、Gemini 和 Codex 的端点，提供多租户网页控制台、请求日志和支出额度。",
       "type": "技能",
       "url": "https://github.com/kittors/CliRelay",
       "taxonomyPaths": [
@@ -28948,7 +28948,7 @@
       "sourceRank": 36,
       "fetchedAt": "2026-12-12T23:29:41Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "719aabdba2411b25ead8",
       "fields": [
         "编程开发"
@@ -29026,7 +29026,7 @@
     {
       "title": "engram",
       "descriptionOriginal": "Evidence-based learning engine for Claude Code — first-principles curricula, free-recall verification with receipts, FSRS-scheduled memory, and explorable artifacts. Learn anything; keep it.",
-      "descriptionZh": "",
+      "descriptionZh": "面向 Claude Code 的循证学习引擎：包括从第一性原理出发的课程、附证据的自由回忆验证、按 FSRS 安排的记忆复习，以及可探索的学习成果。学习任何内容，并把它留存下来。",
       "type": "技能",
       "url": "https://github.com/nagisanzenin/engram",
       "taxonomyPaths": [
@@ -29047,7 +29047,7 @@
       "sourceRank": 39,
       "fetchedAt": "2026-12-12T23:29:41Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "df526a4af8ccd139d43e",
       "fields": [
         "编程开发"
@@ -29323,7 +29323,7 @@
     {
       "title": "flutter-ai-rules",
       "descriptionOriginal": "Flutter AI Skills and Rules for Claude, Codex, Cursor, and Other AI-Powered IDEs",
-      "descriptionZh": "",
+      "descriptionZh": "适用于 Claude、Codex、Cursor 和其他 AI 辅助 IDE 的 Flutter AI 技能与规则。",
       "type": "技能",
       "url": "https://github.com/evanca/flutter-ai-rules",
       "taxonomyPaths": [
@@ -29344,7 +29344,7 @@
       "sourceRank": 48,
       "fetchedAt": "2026-12-12T23:29:41Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "d3bd2bab2711e72d93f2",
       "fields": [
         "编程开发"
@@ -29488,7 +29488,7 @@
     {
       "title": "remotion",
       "descriptionOriginal": "🎥 Make videos programmatically with React",
-      "descriptionZh": "",
+      "descriptionZh": "🎥 使用 React 以编程方式制作视频。",
       "type": "技能",
       "url": "https://github.com/remotion-dev/remotion",
       "taxonomyPaths": [
@@ -29509,7 +29509,7 @@
       "sourceRank": 53,
       "fetchedAt": "2026-12-12T23:29:41Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "c8e0d0b7ca0f7e400713",
       "fields": [
         "设计创意"
@@ -41930,7 +41930,7 @@
     {
       "title": "diagram-maker",
       "descriptionOriginal": "Create SVG/HTML or Excalidraw diagrams for concepts, architecture, flows, and whiteboards.",
-      "descriptionZh": "",
+      "descriptionZh": "为概念、架构、流程和白板内容创建 SVG/HTML 或 Excalidraw 图表。",
       "type": "技能",
       "url": "https://skillsmp.com/creators/openclaw/openclaw/skills-diagram-maker",
       "taxonomyPaths": [
@@ -41951,7 +41951,7 @@
       "sourceRank": 1,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "9b1df88b7bd1d17e9b29",
       "fields": [
         "设计创意"
@@ -42161,7 +42161,7 @@
     {
       "title": "meme-maker",
       "descriptionOriginal": "Search meme templates, suggest formats, and generate local or hosted image memes.",
-      "descriptionZh": "",
+      "descriptionZh": "搜索表情包模板，推荐合适的形式，并生成保存在本地或托管在网上的表情包图片。",
       "type": "技能",
       "url": "https://skillsmp.com/creators/openclaw/openclaw/skills-meme-maker",
       "taxonomyPaths": [
@@ -42182,7 +42182,7 @@
       "sourceRank": 2,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "672460d72ea4430a79db",
       "fields": [
         "设计创意"
@@ -42194,7 +42194,7 @@
     {
       "title": "article-writing",
       "descriptionOriginal": "Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance. Use when the user wants polished written content longer than a paragraph, especially when voice consistency, structure, and credibility matter.",
-      "descriptionZh": "",
+      "descriptionZh": "根据提供的范例或品牌指南提炼独特文风，撰写文章、指南、博客、教程、电子通讯及其他长篇内容。适用于用户需要精心打磨、超过一段的文字，尤其重视文风一致性、结构和可信度时。",
       "type": "技能",
       "url": "https://skillsmp.com/creators/affaan-m/ecc/agents-skills-article-writing",
       "taxonomyPaths": [
@@ -42215,7 +42215,7 @@
       "sourceRank": 2,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "1429a4395d9718f421c2",
       "fields": [
         "内容创作"
@@ -42227,7 +42227,7 @@
     {
       "title": "brainstorming",
       "descriptionOriginal": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
-      "descriptionZh": "",
+      "descriptionZh": "在进行任何创意工作之前必须使用此技能，包括创建功能、构建组件、添加功能、修改行为，或规划软件内外的新事项（如演讲、商业项目、装修）。",
       "type": "技能",
       "url": "https://skillsmp.com/creators/obra/superpowers/skills-brainstorming",
       "taxonomyPaths": [
@@ -42248,7 +42248,7 @@
       "sourceRank": 2,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "164cd7972c2b611b2c5e",
       "fields": [
         "营销增长"
@@ -42392,7 +42392,7 @@
     {
       "title": "frontend-slides",
       "descriptionOriginal": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration rather than abstract choices.",
-      "descriptionZh": "",
+      "descriptionZh": "从零制作富有动画效果的 HTML 演示文稿，或将 PowerPoint 文件转换为网页演示文稿。适用于用户要制作演示文稿、把 PPT/PPTX 转为网页，或为演讲和提案制作幻灯片时；帮助非设计师通过可视化探索找到适合的审美方向，而非只做抽象选择。",
       "type": "技能",
       "url": "https://skillsmp.com/creators/affaan-m/ecc/agents-skills-frontend-slides",
       "taxonomyPaths": [
@@ -42413,7 +42413,7 @@
       "sourceRank": 3,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "2e43e7ff8d752c9f0d30",
       "fields": [
         "设计创意"
@@ -42425,7 +42425,7 @@
     {
       "title": "brand-voice",
       "descriptionOriginal": "Build a source-derived writing style profile from real posts, essays, launch notes, docs, or site copy, then reuse that profile across content, outreach, and social workflows. Use when the user wants voice consistency without generic AI writing tropes.",
-      "descriptionZh": "",
+      "descriptionZh": "根据真实帖子、文章、发布说明、文档或网站文案，建立有来源依据的写作风格档案，并在内容创作、外联和社交平台工作流程中复用。适用于用户希望保持文风一致、避免泛泛的 AI 写作腔调时。",
       "type": "技能",
       "url": "https://skillsmp.com/creators/affaan-m/ecc/agents-skills-brand-voice",
       "taxonomyPaths": [
@@ -42446,7 +42446,7 @@
       "sourceRank": 3,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "531dc23e7a9139890107",
       "fields": [
         "内容创作"
@@ -42623,7 +42623,7 @@
     {
       "title": "frontend-slides",
       "descriptionOriginal": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration rather than abstract choices.",
-      "descriptionZh": "",
+      "descriptionZh": "从零制作富有动画效果的 HTML 演示文稿，或将 PowerPoint 文件转换为网页演示文稿。适用于用户要制作演示文稿、把 PPT/PPTX 转为网页，或为演讲和提案制作幻灯片时；帮助非设计师通过可视化探索找到适合的审美方向，而非只做抽象选择。",
       "type": "技能",
       "url": "https://skillsmp.com/creators/affaan-m/ecc/cursor-skills-frontend-slides",
       "taxonomyPaths": [
@@ -42644,7 +42644,7 @@
       "sourceRank": 4,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "868df0f883097fa2d5c3",
       "fields": [
         "设计创意"
@@ -42656,7 +42656,7 @@
     {
       "title": "content-engine",
       "descriptionOriginal": "Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns. Use when the user wants social posts, threads, scripts, content calendars, or one source asset adapted cleanly across platforms.",
-      "descriptionZh": "",
+      "descriptionZh": "为 X、LinkedIn、TikTok、YouTube 和电子通讯创建符合各平台特点的内容体系，也支持将同一素材改编为多平台内容活动。适用于社交帖文、长帖、脚本、内容日历，或将单份素材改编用于多个平台。",
       "type": "技能",
       "url": "https://skillsmp.com/creators/affaan-m/ecc/agents-skills-content-engine",
       "taxonomyPaths": [
@@ -42677,7 +42677,7 @@
       "sourceRank": 4,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "1a4ad8803e7118903963",
       "fields": [
         "内容创作"
@@ -42893,7 +42893,7 @@
     {
       "title": "article-writing",
       "descriptionOriginal": "Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance. Use when the user wants polished written content longer than a paragraph, especially when voice consistency, structure, and credibility matter.",
-      "descriptionZh": "",
+      "descriptionZh": "根据提供的范例或品牌指南提炼独特文风，撰写文章、指南、博客、教程、电子通讯及其他长篇内容。适用于用户需要精心打磨、超过一段的文字，尤其重视文风一致性、结构和可信度时。",
       "type": "技能",
       "url": "https://skillsmp.com/creators/affaan-m/ecc/cursor-skills-article-writing",
       "taxonomyPaths": [
@@ -42914,7 +42914,7 @@
       "sourceRank": 5,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "bd748075bf27ed0351a9",
       "fields": [
         "内容创作"
@@ -43058,7 +43058,7 @@
     {
       "title": "frontend-slides",
       "descriptionOriginal": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration rather than abstract choices.",
-      "descriptionZh": "",
+      "descriptionZh": "从零制作富有动画效果的 HTML 演示文稿，或将 PowerPoint 文件转换为网页演示文稿。适用于用户要制作演示文稿、把 PPT/PPTX 转为网页，或为演讲和提案制作幻灯片时；帮助非设计师通过可视化探索找到适合的审美方向，而非只做抽象选择。",
       "type": "技能",
       "url": "https://skillsmp.com/creators/affaan-m/ecc/skills-frontend-slides",
       "taxonomyPaths": [
@@ -43079,7 +43079,7 @@
       "sourceRank": 6,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "cbdae6fe754bd92a5c9f",
       "fields": [
         "设计创意"
@@ -43091,7 +43091,7 @@
     {
       "title": "content-engine",
       "descriptionOriginal": "Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns. Use when the user wants social posts, threads, scripts, content calendars, or one source asset adapted cleanly across platforms.",
-      "descriptionZh": "",
+      "descriptionZh": "为 X、LinkedIn、TikTok、YouTube 和电子通讯创建符合各平台特点的内容体系，也支持将同一素材改编为多平台内容活动。适用于社交帖文、长帖、脚本、内容日历，或将单份素材改编用于多个平台。",
       "type": "技能",
       "url": "https://skillsmp.com/creators/affaan-m/ecc/cursor-skills-content-engine",
       "taxonomyPaths": [
@@ -43112,7 +43112,7 @@
       "sourceRank": 6,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "29253e35dfb45aa23285",
       "fields": [
         "内容创作"
@@ -43190,7 +43190,7 @@
     {
       "title": "api-design",
       "descriptionOriginal": "REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs. Use when designing or reviewing REST endpoints, resource names, status codes, pagination, or versioning.",
-      "descriptionZh": "",
+      "descriptionZh": "面向生产环境的 REST API 设计模式，涵盖资源命名、状态码、分页、筛选、错误响应、版本控制和限流。适用于设计或审查 REST 端点、资源名称、状态码、分页或版本控制。",
       "type": "技能",
       "url": "https://skillsmp.com/creators/affaan-m/ecc/agents-skills-api-design",
       "taxonomyPaths": [
@@ -43211,7 +43211,7 @@
       "sourceRank": 6,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "2f36c8c3259899fef89a",
       "fields": [
         "编程开发"
@@ -44015,7 +44015,7 @@
     {
       "title": "article-writing",
       "descriptionOriginal": "Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance. Use when the user wants polished written content longer than a paragraph, especially when voice consistency, structure, and credibility matter.",
-      "descriptionZh": "",
+      "descriptionZh": "根据提供的范例或品牌指南提炼独特文风，撰写文章、指南、博客、教程、电子通讯及其他长篇内容。适用于用户需要精心打磨、超过一段的文字，尤其重视文风一致性、结构和可信度时。",
       "type": "技能",
       "url": "https://skillsmp.com/creators/affaan-m/ecc/skills-article-writing",
       "taxonomyPaths": [
@@ -44036,7 +44036,7 @@
       "sourceRank": 10,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "5f87085adf0e33e64100",
       "fields": [
         "内容创作"
@@ -44246,7 +44246,7 @@
     {
       "title": "brand-voice",
       "descriptionOriginal": "Build a source-derived writing style profile from real posts, essays, launch notes, docs, or site copy, then reuse that profile across content, outreach, and social workflows. Use when the user wants voice consistency without generic AI writing tropes.",
-      "descriptionZh": "",
+      "descriptionZh": "根据真实帖子、文章、发布说明、文档或网站文案，建立有来源依据的写作风格档案，并在内容创作、外联和社交平台工作流程中复用。适用于用户希望保持文风一致、避免泛泛的 AI 写作腔调时。",
       "type": "技能",
       "url": "https://skillsmp.com/creators/affaan-m/ecc/skills-brand-voice",
       "taxonomyPaths": [
@@ -44267,7 +44267,7 @@
       "sourceRank": 11,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "be2a6da000cb832404cb",
       "fields": [
         "内容创作"
@@ -44477,7 +44477,7 @@
     {
       "title": "content-engine",
       "descriptionOriginal": "Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns. Use when the user wants social posts, threads, scripts, content calendars, or one source asset adapted cleanly across platforms.",
-      "descriptionZh": "",
+      "descriptionZh": "为 X、LinkedIn、TikTok、YouTube 和电子通讯创建符合各平台特点的内容体系，也支持将同一素材改编为多平台内容活动。适用于社交帖文、长帖、脚本、内容日历，或将单份素材改编用于多个平台。",
       "type": "技能",
       "url": "https://skillsmp.com/creators/affaan-m/ecc/skills-content-engine",
       "taxonomyPaths": [
@@ -44498,7 +44498,7 @@
       "sourceRank": 12,
       "fetchedAt": "2026-10-18T16:31:32Z",
       "classificationBasis": "原站分类映射",
-      "translationStatus": "待翻译",
+      "translationStatus": "本机翻译",
       "id": "f6d4952528a06af7635c",
       "fields": [
         "内容创作"
@@ -123103,10 +123103,10 @@
   ],
   "totalItems": 3580,
   "translation": {
-    "done": 2851,
-    "chinese": 2763,
+    "done": 2885,
+    "chinese": 2797,
     "noDescription": 104,
-    "pending": 729,
+    "pending": 695,
     "total": 3580
   }
 }
