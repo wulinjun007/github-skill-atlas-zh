@@ -1,0 +1,72 @@
+name: 更新中文资源快照并发布 Pages
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 1,13 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - name: 读取仓库
+        uses: actions/checkout@v6
+      - name: 安装公开数据采集依赖
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install --disable-pip-version-check -r requirements.txt
+      - name: 抓取来源并构建静态数据
+        run: .venv/bin/python publish_site.py --refresh
+      - name: 检查可发布内容
+        run: |
+          .venv/bin/python - <<'PY'
+          import json
+          from pathlib import Path
+          catalog = json.loads(Path('pages/data/catalog.json').read_text(encoding='utf-8'))
+          trending = json.loads(Path('pages/data/trending.json').read_text(encoding='utf-8'))
+          good_sources = [source for source in catalog['sources'] if source['status'] in {'ok', 'partial'}]
+          assert len(catalog['items']) >= 1000, '目录条目异常减少，已停止发布'
+          assert len(good_sources) >= 5, '可用来源过少，已停止发布'
+          assert any(period['items'] for period in trending['periods'].values()), 'GitHub 热榜全空，已停止发布'
+          assert Path('pages/index.html').exists() and Path('pages/app.js').exists()
+          print('发布检查通过：', len(catalog['items']), '条、', len(good_sources), '个可用来源')
+          PY
+      - name: 保存最新公开快照到 Git
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/catalog_sources data/snapshots data/catalog_meta.json pages/data
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update public source snapshots'
+            git push origin HEAD:main
+          fi
+      - name: 配置 Pages
+        uses: actions/configure-pages@v5
+      - name: 上传静态站点
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ./pages
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 发布到 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
