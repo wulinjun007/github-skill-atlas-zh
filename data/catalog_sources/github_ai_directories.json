@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T23:59:42Z",
+  "fetchedAt": "2026-12-13T14:29:08Z",
   "sourceUrl": "https://github.com/search?q=topic%3Aai-tools-directory&type=repositories&s=stars&o=desc",
   "coverage": {
     "scope": "GitHub repository search: topic:ai-tools-directory，按总 Star 数降序取前 40；不是 Trending 热榜或质量排名",
@@ -444,12 +444,12 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
-      "title": "nishkohli96/awesome-apps-and-skills",
-      "descriptionOriginal": "Curated apps, websites, web tools, libraries, Claude skills and MCP servers, grouped by what you want to do. Whether you are a developer, designer or in marketing, this repo will surely give you tools to enhance your knowledge & take your productivity to the next level. Most of the apps are completely free or are freemium.",
+      "title": "vinggle/ai-tools-directories-list",
+      "descriptionOriginal": "Curated list of AI tools directories and platforms to discover and submit AI tools.",
       "descriptionZh": "",
       "type": "GitHub项目",
-      "url": "https://github.com/nishkohli96/awesome-apps-and-skills",
-      "sourceUrl": "https://github.com/nishkohli96/awesome-apps-and-skills",
+      "url": "https://github.com/vinggle/ai-tools-directories-list",
+      "sourceUrl": "https://github.com/vinggle/ai-tools-directories-list",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
@@ -458,12 +458,12 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
-      "title": "vinggle/ai-tools-directories-list",
-      "descriptionOriginal": "Curated list of AI tools directories and platforms to discover and submit AI tools.",
+      "title": "nishkohli96/awesome-apps-and-skills",
+      "descriptionOriginal": "Curated apps, websites, web tools, libraries, Claude skills and MCP servers, grouped by what you want to do. Whether you are a developer, designer or in marketing, this repo will surely give you tools to enhance your knowledge & take your productivity to the next level. Most of the apps are completely free or are freemium.",
       "descriptionZh": "",
       "type": "GitHub项目",
-      "url": "https://github.com/vinggle/ai-tools-directories-list",
-      "sourceUrl": "https://github.com/vinggle/ai-tools-directories-list",
+      "url": "https://github.com/nishkohli96/awesome-apps-and-skills",
+      "sourceUrl": "https://github.com/nishkohli96/awesome-apps-and-skills",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",

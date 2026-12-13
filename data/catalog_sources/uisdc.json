@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T23:59:41Z",
+  "fetchedAt": "2026-12-13T14:29:06Z",
   "sourceUrl": "https://hao.uisdc.com/ai/",
   "coverage": {
     "scope": "AI 导航页已渲染的工具卡和 h2 原生分类锚点",
@@ -7,7 +7,7 @@
     "collected": 294,
     "maxItems": 500,
     "categoryCount": 20,
-    "fetchedAt": "2026-12-13T07:59:41+08:00",
+    "fetchedAt": "2026-12-13T22:29:06+08:00",
     "note": "原站所称更新频率及推广文案未独立验证；条目链接与原站页面一致。",
     "failures": []
   },
