@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T14:29:08Z",
+  "fetchedAt": "2026-12-14T15:40:55Z",
   "sourceUrl": "https://github.com/search?q=topic%3Aai-tools-directory&type=repositories&s=stars&o=desc",
   "coverage": {
     "scope": "GitHub repository search: topic:ai-tools-directory，按总 Star 数降序取前 40；不是 Trending 热榜或质量排名",
@@ -346,6 +346,20 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
+      "title": "habitoai/Awesome-MCP-Servers-directory",
+      "descriptionOriginal": "A comprehensive collection of Model Context Protocol (MCP) servers categorized by functionality. This repository helps developers and AI enthusiasts discover and utilize the wide array of available MCP servers for various applications.",
+      "descriptionZh": "",
+      "type": "GitHub项目",
+      "url": "https://github.com/habitoai/Awesome-MCP-Servers-directory",
+      "sourceUrl": "https://github.com/habitoai/Awesome-MCP-Servers-directory",
+      "sourceCategoryOriginal": "topic:ai-tools-directory",
+      "sourceCategoryZh": "AI 资源目录项目",
+      "field": "编程开发",
+      "subcategory": "AI 资源目录开源项目",
+      "sourceRank": 25,
+      "classificationBasis": "GitHub topic 标签"
+    },
+    {
       "title": "tomrzv/AI-Directories",
       "descriptionOriginal": "A curated alphabetical list of AI tool directories, listing sites, and discovery platforms to help founders promote AI products and gain visibility.",
       "descriptionZh": "",
@@ -356,7 +370,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 25,
+      "sourceRank": 26,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -366,20 +380,6 @@
       "type": "GitHub项目",
       "url": "https://github.com/coolchange-ai/toolso-ai-open",
       "sourceUrl": "https://github.com/coolchange-ai/toolso-ai-open",
-      "sourceCategoryOriginal": "topic:ai-tools-directory",
-      "sourceCategoryZh": "AI 资源目录项目",
-      "field": "编程开发",
-      "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 26,
-      "classificationBasis": "GitHub topic 标签"
-    },
-    {
-      "title": "habitoai/Awesome-MCP-Servers-directory",
-      "descriptionOriginal": "A comprehensive collection of Model Context Protocol (MCP) servers categorized by functionality. This repository helps developers and AI enthusiasts discover and utilize the wide array of available MCP servers for various applications.",
-      "descriptionZh": "",
-      "type": "GitHub项目",
-      "url": "https://github.com/habitoai/Awesome-MCP-Servers-directory",
-      "sourceUrl": "https://github.com/habitoai/Awesome-MCP-Servers-directory",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
@@ -430,6 +430,20 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
+      "title": "firekinger/ai-nav-site",
+      "descriptionOriginal": "AI Navigation Directory Explore The Best AI Websites & Tools",
+      "descriptionZh": "",
+      "type": "GitHub项目",
+      "url": "https://github.com/firekinger/ai-nav-site",
+      "sourceUrl": "https://github.com/firekinger/ai-nav-site",
+      "sourceCategoryOriginal": "topic:ai-tools-directory",
+      "sourceCategoryZh": "AI 资源目录项目",
+      "field": "编程开发",
+      "subcategory": "AI 资源目录开源项目",
+      "sourceRank": 31,
+      "classificationBasis": "GitHub topic 标签"
+    },
+    {
       "title": "thebesttoolsAI/awesome-ai-tools-curated",
       "descriptionOriginal": "A curated list of 70+ professional AI tools across 8 categories - Quality over Quantity",
       "descriptionZh": "",
@@ -440,7 +454,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 31,
+      "sourceRank": 32,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -454,7 +468,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 32,
+      "sourceRank": 33,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -468,7 +482,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 33,
+      "sourceRank": 34,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -482,7 +496,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 34,
+      "sourceRank": 35,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -496,7 +510,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 35,
+      "sourceRank": 36,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -510,7 +524,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 36,
+      "sourceRank": 37,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -524,35 +538,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 37,
-      "classificationBasis": "GitHub topic 标签"
-    },
-    {
-      "title": "firekinger/ai-nav-site",
-      "descriptionOriginal": "AI Navigation Directory Explore The Best AI Websites & Tools",
-      "descriptionZh": "",
-      "type": "GitHub项目",
-      "url": "https://github.com/firekinger/ai-nav-site",
-      "sourceUrl": "https://github.com/firekinger/ai-nav-site",
-      "sourceCategoryOriginal": "topic:ai-tools-directory",
-      "sourceCategoryZh": "AI 资源目录项目",
-      "field": "编程开发",
-      "subcategory": "AI 资源目录开源项目",
       "sourceRank": 38,
-      "classificationBasis": "GitHub topic 标签"
-    },
-    {
-      "title": "shibley/aisotools-mcp-server",
-      "descriptionOriginal": "MCP server for the AISOTools catalog — search, compare, and find alternatives across 3,000+ AI tools. Hosted Streamable HTTP, no install.",
-      "descriptionZh": "",
-      "type": "GitHub项目",
-      "url": "https://github.com/shibley/aisotools-mcp-server",
-      "sourceUrl": "https://github.com/shibley/aisotools-mcp-server",
-      "sourceCategoryOriginal": "topic:ai-tools-directory",
-      "sourceCategoryZh": "AI 资源目录项目",
-      "field": "编程开发",
-      "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 39,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -562,6 +548,20 @@
       "type": "GitHub项目",
       "url": "https://github.com/harisahmad59/best-saas-directories",
       "sourceUrl": "https://github.com/harisahmad59/best-saas-directories",
+      "sourceCategoryOriginal": "topic:ai-tools-directory",
+      "sourceCategoryZh": "AI 资源目录项目",
+      "field": "编程开发",
+      "subcategory": "AI 资源目录开源项目",
+      "sourceRank": 39,
+      "classificationBasis": "GitHub topic 标签"
+    },
+    {
+      "title": "shibley/aisotools-mcp-server",
+      "descriptionOriginal": "MCP server for the AISOTools catalog — search, compare, and find alternatives across 3,000+ AI tools. Hosted Streamable HTTP, no install.",
+      "descriptionZh": "",
+      "type": "GitHub项目",
+      "url": "https://github.com/shibley/aisotools-mcp-server",
+      "sourceUrl": "https://github.com/shibley/aisotools-mcp-server",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",

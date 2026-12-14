@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T14:28:57Z",
+  "fetchedAt": "2026-12-14T15:40:41Z",
   "sourceUrl": "https://ai-bot.cn/",
   "coverage": "只取首页公开的前 40 个工具卡和 38 个分类锚点；按 robots 限制，不抓搜索页或全站详情。",
   "items": [
@@ -121,6 +121,32 @@
       "sourceRank": 9
     },
     {
+      "title": "Rex",
+      "descriptionOriginal": "Superlogical 推出的 AI 编程智能体协作工具",
+      "descriptionZh": "Superlogical 推出的 AI 编程智能体协作工具",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/91826.html",
+      "sourceUrl": "https://ai-bot.cn/sites/91826.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "编程开发",
+      "subcategory": "AI 工具",
+      "sourceRank": 10
+    },
+    {
+      "title": "Mira",
+      "descriptionOriginal": "多智能体协作工作台",
+      "descriptionZh": "多智能体协作工作台",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/91822.html",
+      "sourceUrl": "https://ai-bot.cn/sites/91822.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "编程开发",
+      "subcategory": "AI 工具",
+      "sourceRank": 11
+    },
+    {
       "title": "Hiburst",
       "descriptionOriginal": "全链路 AIGC 创作协作智能体",
       "descriptionZh": "全链路 AIGC 创作协作智能体",
@@ -131,7 +157,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 10
+      "sourceRank": 12
     },
     {
       "title": "Oil Studio",
@@ -144,7 +170,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "其他",
       "subcategory": "AI 工具",
-      "sourceRank": 11
+      "sourceRank": 13
     },
     {
       "title": "斑马文盾",
@@ -157,7 +183,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "安全运维",
       "subcategory": "AI 工具",
-      "sourceRank": 12
+      "sourceRank": 14
     },
     {
       "title": "Lap",
@@ -169,32 +195,6 @@
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
       "field": "其他",
-      "subcategory": "AI 工具",
-      "sourceRank": 13
-    },
-    {
-      "title": "意兔",
-      "descriptionOriginal": "AI 照片风格转换工具，一键将照片变成漫画、水彩与手绘插画",
-      "descriptionZh": "AI 照片风格转换工具，一键将照片变成漫画、水彩与手绘插画",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/91583.html",
-      "sourceUrl": "https://ai-bot.cn/sites/91583.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "其他",
-      "subcategory": "AI 工具",
-      "sourceRank": 14
-    },
-    {
-      "title": "Multica",
-      "descriptionOriginal": "编程 AI Agent 团队协作平台",
-      "descriptionZh": "编程 AI Agent 团队协作平台",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/91558.html",
-      "sourceUrl": "https://ai-bot.cn/sites/91558.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "编程开发",
       "subcategory": "AI 工具",
       "sourceRank": 15
     },

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T14:29:03Z",
+  "fetchedAt": "2026-12-14T15:40:54Z",
   "sourceUrl": "https://feizhuke.com/",
   "coverage": {
     "scope": "首页已渲染的工具卡；原站标签页的未加载内容不计入",
@@ -7,7 +7,7 @@
     "collected": 500,
     "maxItems": 500,
     "categoryCount": 120,
-    "fetchedAt": "2026-12-13T22:29:03+08:00",
+    "fetchedAt": "2026-12-14T23:40:54+08:00",
     "note": "条目 URL 是原站详情页。未调用 robots.txt 禁止的 /go/、搜索或分页路径，因此未解析部分产品官网。",
     "failures": []
   },
@@ -78,17 +78,17 @@
       "descriptionZh": "fish speech,部署,整合包,教程,模型,tts,安装,微调,AI语音合成工具"
     },
     {
-      "title": "mythex",
-      "descriptionOriginal": "Mythex 是一款通过自然语言聊天构建应用的 AI 工具,提供实时预览 内置数据库和一键发布,让非技术用户也能快速上线 Web 应用和网站",
+      "title": "Orca",
+      "descriptionOriginal": "Orca,面向多代理协作的智能体开发环境,支持从Slack或手机派发任务,自动创建隔离工作树,让多个编程代理并行开发,集中审查差异并合并结果",
       "type": "AI工具",
-      "url": "https://mythex.sjv.io/yZYZ63",
-      "sourceUrl": "https://mythex.sjv.io/yZYZ63",
+      "url": "https://orca.dev/",
+      "sourceUrl": "https://orca.dev/",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 1,
-      "descriptionZh": "Mythex 是一款通过自然语言聊天构建应用的 AI 工具,提供实时预览 内置数据库和一键发布,让非技术用户也能快速上线 Web 应用和网站"
+      "descriptionZh": "Orca,面向多代理协作的智能体开发环境,支持从Slack或手机派发任务,自动创建隔离工作树,让多个编程代理并行开发,集中审查差异并合并结果"
     },
     {
       "title": "DeepSeek Harness",
@@ -169,17 +169,17 @@
       "descriptionZh": "Miora,腾讯推出的智能创意工作室 具备记忆能力的AI设计平台 支持图像视频UI生成"
     },
     {
-      "title": "APINebula",
-      "descriptionOriginal": "APINebula,面向开发者提供统一API入口与实时用量监控,可按模型项目和日期查看token消耗趋势并导出账单,帮助团队精准掌握每次调用费用",
+      "title": "Modelflare",
+      "descriptionOriginal": "Modelflare,聚合GPT与Claude及Gemini等八十款文本图片视频模型用一个API Key和一份余额统一调用并记录用量费用并在控制台查看",
       "type": "AI工具",
-      "url": "https://api.yhlxj.ai/p6sUqO",
-      "sourceUrl": "https://api.yhlxj.ai/p6sUqO",
+      "url": "https://modelflare.dev/sign-up?partner=SYRK3FCSLFKO",
+      "sourceUrl": "https://modelflare.dev/sign-up?partner=SYRK3FCSLFKO",
       "sourceCategoryOriginal": "ai api平台",
       "sourceCategoryZh": "ai api平台",
       "field": "模型平台",
       "subcategory": "ai api平台",
       "sourceRank": 1,
-      "descriptionZh": "APINebula,面向开发者提供统一API入口与实时用量监控,可按模型项目和日期查看token消耗趋势并导出账单,帮助团队精准掌握每次调用费用"
+      "descriptionZh": "Modelflare,聚合GPT与Claude及Gemini等八十款文本图片视频模型用一个API Key和一份余额统一调用并记录用量费用并在控制台查看"
     },
     {
       "title": "纳米AI搜索",
@@ -507,17 +507,17 @@
       "descriptionZh": "ToucanTTS,支持多达7000种语言！颠覆性的免费文本转语音工具"
     },
     {
-      "title": "openhands",
-      "descriptionOriginal": "OpenHands 是一个开源的 AI 软件工程代理平台,提供 GUI,CLI,SDK 和企业控制平面,让代理自动完成代码审查,CI 修复,Issue 分诊等工程任务,支持任意模型与自托管部署",
+      "title": "mythex",
+      "descriptionOriginal": "Mythex 是一款通过自然语言聊天构建应用的 AI 工具,提供实时预览 内置数据库和一键发布,让非技术用户也能快速上线 Web 应用和网站",
       "type": "AI工具",
-      "url": "https://www.openhands.dev/",
-      "sourceUrl": "https://www.openhands.dev/",
+      "url": "https://mythex.sjv.io/yZYZ63",
+      "sourceUrl": "https://mythex.sjv.io/yZYZ63",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 2,
-      "descriptionZh": "OpenHands 是一个开源的 AI 软件工程代理平台,提供 GUI,CLI,SDK 和企业控制平面,让代理自动完成代码审查,CI 修复,Issue 分诊等工程任务,支持任意模型与自托管部署"
+      "descriptionZh": "Mythex 是一款通过自然语言聊天构建应用的 AI 工具,提供实时预览 内置数据库和一键发布,让非技术用户也能快速上线 Web 应用和网站"
     },
     {
       "title": "WorkBuddy",
@@ -598,17 +598,17 @@
       "descriptionZh": "StartAI,基于Photoshop的AI图像处理插件,用AI赋能高效创作"
     },
     {
-      "title": "鱼鱼连线",
-      "descriptionOriginal": "鱼鱼连线,提供AI模型API中转服务支持按量付费无月费可接入Claude GPT Gemini等模型兼容Claude Code, Codex等客户端",
+      "title": "APINebula",
+      "descriptionOriginal": "APINebula,面向开发者提供统一API入口与实时用量监控,可按模型项目和日期查看token消耗趋势并导出账单,帮助团队精准掌握每次调用费用",
       "type": "AI工具",
-      "url": "https://app.yylx.io/",
-      "sourceUrl": "https://app.yylx.io/",
+      "url": "https://api.yhlxj.ai/p6sUqO",
+      "sourceUrl": "https://api.yhlxj.ai/p6sUqO",
       "sourceCategoryOriginal": "ai api平台",
       "sourceCategoryZh": "ai api平台",
       "field": "模型平台",
       "subcategory": "ai api平台",
       "sourceRank": 2,
-      "descriptionZh": "鱼鱼连线,提供AI模型API中转服务支持按量付费无月费可接入Claude GPT Gemini等模型兼容Claude Code, Codex等客户端"
+      "descriptionZh": "APINebula,面向开发者提供统一API入口与实时用量监控,可按模型项目和日期查看token消耗趋势并导出账单,帮助团队精准掌握每次调用费用"
     },
     {
       "title": "百度ai搜索",
@@ -923,17 +923,17 @@
       "descriptionZh": "chattts,一个专为对话场景设计的语音生成模型"
     },
     {
-      "title": "Command Code",
-      "descriptionOriginal": "Command Code,会持续学习你编码品味的AI编码智能体,运行在终端中,由taste-1驱动,交付修复测试重构代码,每次采纳拒绝编辑都是学习信号,自动生成技能,编码快10倍评审快2倍缺陷少5倍",
+      "title": "openhands",
+      "descriptionOriginal": "OpenHands 是一个开源的 AI 软件工程代理平台,提供 GUI,CLI,SDK 和企业控制平面,让代理自动完成代码审查,CI 修复,Issue 分诊等工程任务,支持任意模型与自托管部署",
       "type": "AI工具",
-      "url": "https://commandcode.ai/zh",
-      "sourceUrl": "https://commandcode.ai/zh",
+      "url": "https://www.openhands.dev/",
+      "sourceUrl": "https://www.openhands.dev/",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 3,
-      "descriptionZh": "Command Code,会持续学习你编码品味的AI编码智能体,运行在终端中,由taste-1驱动,交付修复测试重构代码,每次采纳拒绝编辑都是学习信号,自动生成技能,编码快10倍评审快2倍缺陷少5倍"
+      "descriptionZh": "OpenHands 是一个开源的 AI 软件工程代理平台,提供 GUI,CLI,SDK 和企业控制平面,让代理自动完成代码审查,CI 修复,Issue 分诊等工程任务,支持任意模型与自托管部署"
     },
     {
       "title": "trae work",
@@ -1014,17 +1014,17 @@
       "descriptionZh": "MarketingBlocks ai,你的AI营销助理,帮助快速写各类文案"
     },
     {
-      "title": "APIMart-支持超500大模型",
-      "descriptionOriginal": "支持GPT-5、Claude 4.5、Sora 2等500+ai大模型! 一个 API 满足所有需求,节省 30-70%!APIMart是面向开发者公司企业的平台，调用成本可节省约 20%–70%，3 分钟接入，立减模型成本，对标 openrouter / FAL，让你用更低价格、更统一接口调用全球主流大模型",
+      "title": "鱼鱼连线",
+      "descriptionOriginal": "鱼鱼连线,提供AI模型API中转服务支持按量付费无月费可接入Claude GPT Gemini等模型兼容Claude Code, Codex等客户端",
       "type": "AI工具",
-      "url": "https://feizhuke.com/apimart",
-      "sourceUrl": "https://feizhuke.com/apimart",
+      "url": "https://app.yylx.io/",
+      "sourceUrl": "https://app.yylx.io/",
       "sourceCategoryOriginal": "ai api平台",
       "sourceCategoryZh": "ai api平台",
       "field": "模型平台",
       "subcategory": "ai api平台",
       "sourceRank": 3,
-      "descriptionZh": "支持GPT-5、Claude 4.5、Sora 2等500+ai大模型! 一个 API 满足所有需求,节省 30-70%!APIMart是面向开发者公司企业的平台，调用成本可节省约 20%–70%，3 分钟接入，立减模型成本，对标 openrouter / FAL，让你用更低价格、更统一接口调用全球主流大模型"
+      "descriptionZh": "鱼鱼连线,提供AI模型API中转服务支持按量付费无月费可接入Claude GPT Gemini等模型兼容Claude Code, Codex等客户端"
     },
     {
       "title": "Beago",
@@ -1339,17 +1339,17 @@
       "descriptionZh": "wellsaid labs,企业级的ai语音生成器,将文本转换为自然流畅的人类声音"
     },
     {
-      "title": "trae ai-免费ai编程神器",
-      "descriptionOriginal": "免费Claude 3.7,3.5和GPT-4o模型,deepseek r1, v3,限时免费!抓紧!-字节跳动推出的免费ai编程产品",
+      "title": "Command Code",
+      "descriptionOriginal": "Command Code,会持续学习你编码品味的AI编码智能体,运行在终端中,由taste-1驱动,交付修复测试重构代码,每次采纳拒绝编辑都是学习信号,自动生成技能,编码快10倍评审快2倍缺陷少5倍",
       "type": "AI工具",
-      "url": "https://feizhuke.com/trae",
-      "sourceUrl": "https://feizhuke.com/trae",
+      "url": "https://commandcode.ai/zh",
+      "sourceUrl": "https://commandcode.ai/zh",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 4,
-      "descriptionZh": "免费Claude 3.7,3.5和GPT-4o模型,deepseek r1, v3,限时免费!抓紧!-字节跳动推出的免费ai编程产品"
+      "descriptionZh": "Command Code,会持续学习你编码品味的AI编码智能体,运行在终端中,由taste-1驱动,交付修复测试重构代码,每次采纳拒绝编辑都是学习信号,自动生成技能,编码快10倍评审快2倍缺陷少5倍"
     },
     {
       "title": "WorkBuddy",
@@ -1430,17 +1430,17 @@
       "descriptionZh": "一站式 AI 创作与设计平台，一句话生成海报、电商图、小红书图文、公众号文章、PPT、Word、长图文和视频，让想法快速变成可直接使用的成品。"
     },
     {
-      "title": "siliconflow-注册送16元代金券",
-      "descriptionOriginal": "siliconflow,硅基流动SiliconCloud是集合主流开源大模型的一站式云服务平台",
+      "title": "APIMart-支持超500大模型",
+      "descriptionOriginal": "支持GPT-5、Claude 4.5、Sora 2等500+ai大模型! 一个 API 满足所有需求,节省 30-70%!APIMart是面向开发者公司企业的平台，调用成本可节省约 20%–70%，3 分钟接入，立减模型成本，对标 openrouter / FAL，让你用更低价格、更统一接口调用全球主流大模型",
       "type": "AI工具",
-      "url": "https://cloud.siliconflow.cn/i/jKMo9FIA",
-      "sourceUrl": "https://cloud.siliconflow.cn/i/jKMo9FIA",
+      "url": "https://feizhuke.com/apimart",
+      "sourceUrl": "https://feizhuke.com/apimart",
       "sourceCategoryOriginal": "ai api平台",
       "sourceCategoryZh": "ai api平台",
       "field": "模型平台",
       "subcategory": "ai api平台",
       "sourceRank": 4,
-      "descriptionZh": "siliconflow,硅基流动SiliconCloud是集合主流开源大模型的一站式云服务平台"
+      "descriptionZh": "支持GPT-5、Claude 4.5、Sora 2等500+ai大模型! 一个 API 满足所有需求,节省 30-70%!APIMart是面向开发者公司企业的平台，调用成本可节省约 20%–70%，3 分钟接入，立减模型成本，对标 openrouter / FAL，让你用更低价格、更统一接口调用全球主流大模型"
     },
     {
       "title": "you",
@@ -1755,17 +1755,17 @@
       "descriptionZh": "GPT-SoVITS,强大的本地语音克隆工具! 下载,模型,整合包,教程,在线,github,webui,api"
     },
     {
-      "title": "Lovable ai-无代码开发神器",
-      "descriptionOriginal": "Lovable ai,ai代码助手,无需编写代码即可构建高质量软件",
+      "title": "trae ai-免费ai编程神器",
+      "descriptionOriginal": "免费Claude 3.7,3.5和GPT-4o模型,deepseek r1, v3,限时免费!抓紧!-字节跳动推出的免费ai编程产品",
       "type": "AI工具",
-      "url": "https://lovable.dev/#via=moyu",
-      "sourceUrl": "https://lovable.dev/#via=moyu",
+      "url": "https://feizhuke.com/trae",
+      "sourceUrl": "https://feizhuke.com/trae",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 5,
-      "descriptionZh": "Lovable ai,ai代码助手,无需编写代码即可构建高质量软件"
+      "descriptionZh": "免费Claude 3.7,3.5和GPT-4o模型,deepseek r1, v3,限时免费!抓紧!-字节跳动推出的免费ai编程产品"
     },
     {
       "title": "MiniMax Code",
@@ -1846,17 +1846,17 @@
       "descriptionZh": "星流ai,LiblibAI推出的国产一站式AI创作平台,设计agent"
     },
     {
-      "title": "openrouter",
-      "descriptionOriginal": "openrouter ai,为用户提供了一个统一的api接口来访问和使用多种AI模型",
+      "title": "siliconflow-注册送16元代金券",
+      "descriptionOriginal": "siliconflow,硅基流动SiliconCloud是集合主流开源大模型的一站式云服务平台",
       "type": "AI工具",
-      "url": "https://openrouter.ai/?ref=feizhuke.com",
-      "sourceUrl": "https://openrouter.ai/?ref=feizhuke.com",
+      "url": "https://cloud.siliconflow.cn/i/jKMo9FIA",
+      "sourceUrl": "https://cloud.siliconflow.cn/i/jKMo9FIA",
       "sourceCategoryOriginal": "ai api平台",
       "sourceCategoryZh": "ai api平台",
       "field": "模型平台",
       "subcategory": "ai api平台",
       "sourceRank": 5,
-      "descriptionZh": "openrouter ai,为用户提供了一个统一的api接口来访问和使用多种AI模型"
+      "descriptionZh": "siliconflow,硅基流动SiliconCloud是集合主流开源大模型的一站式云服务平台"
     },
     {
       "title": "WisPaper-免费AI学术搜索",
@@ -2171,17 +2171,17 @@
       "descriptionZh": "OpenVoice,免费开源的AI语音克隆项目"
     },
     {
-      "title": "豆包ai编程助手-免费",
-      "descriptionOriginal": "豆包ai编程助手,秒懂代码,智能编码,项目精解",
+      "title": "Lovable ai-无代码开发神器",
+      "descriptionOriginal": "Lovable ai,ai代码助手,无需编写代码即可构建高质量软件",
       "type": "AI工具",
-      "url": "https://feizhuke.com/doubaoai",
-      "sourceUrl": "https://feizhuke.com/doubaoai",
+      "url": "https://lovable.dev/#via=moyu",
+      "sourceUrl": "https://lovable.dev/#via=moyu",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 6,
-      "descriptionZh": "豆包ai编程助手,秒懂代码,智能编码,项目精解"
+      "descriptionZh": "Lovable ai,ai代码助手,无需编写代码即可构建高质量软件"
     },
     {
       "title": "LinkFox Claw",
@@ -2262,17 +2262,17 @@
       "descriptionZh": "零代码在线原型与UI设计协同工具，产品经理、UI设计师、运营及创业者可在浏览器内直接拖拽上万款中文组件与精美模板，快速拼装网页、App、小程序高保真界面"
     },
     {
-      "title": "晨涧云",
-      "descriptionOriginal": "晨涧云是提供稳定高效的GPU租赁服务的AI算力平台，支持多种AI模型和算力需求",
+      "title": "openrouter",
+      "descriptionOriginal": "openrouter ai,为用户提供了一个统一的api接口来访问和使用多种AI模型",
       "type": "AI工具",
-      "url": "https://feizhuke.com/mornai",
-      "sourceUrl": "https://feizhuke.com/mornai",
+      "url": "https://openrouter.ai/?ref=feizhuke.com",
+      "sourceUrl": "https://openrouter.ai/?ref=feizhuke.com",
       "sourceCategoryOriginal": "ai api平台",
       "sourceCategoryZh": "ai api平台",
       "field": "模型平台",
       "subcategory": "ai api平台",
       "sourceRank": 6,
-      "descriptionZh": "晨涧云是提供稳定高效的GPU租赁服务的AI算力平台，支持多种AI模型和算力需求"
+      "descriptionZh": "openrouter ai,为用户提供了一个统一的api接口来访问和使用多种AI模型"
     },
     {
       "title": "Phind",
@@ -2587,17 +2587,17 @@
       "descriptionZh": "Descript,一站式ai视频,音频编辑工具,播客录制,屏幕录制"
     },
     {
-      "title": "OpenCode",
-      "descriptionOriginal": "OpenCode,一个开源AI编程代理帮助用户在终端IDE或桌面端编写代码内置免费模型或连接任意提供商如Claude GPT Gemini等",
+      "title": "豆包ai编程助手-免费",
+      "descriptionOriginal": "豆包ai编程助手,秒懂代码,智能编码,项目精解",
       "type": "AI工具",
-      "url": "https://feizhuke.com/opencode",
-      "sourceUrl": "https://feizhuke.com/opencode",
+      "url": "https://feizhuke.com/doubaoai",
+      "sourceUrl": "https://feizhuke.com/doubaoai",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 7,
-      "descriptionZh": "OpenCode,一个开源AI编程代理帮助用户在终端IDE或桌面端编写代码内置免费模型或连接任意提供商如Claude GPT Gemini等"
+      "descriptionZh": "豆包ai编程助手,秒懂代码,智能编码,项目精解"
     },
     {
       "title": "linkfox agent",
@@ -2678,17 +2678,17 @@
       "descriptionZh": "visily ai,AI驱动的UI设计工具,帮你快速生成高保真线框图和原型图"
     },
     {
-      "title": "优云智算-GPU算力租赁与大模型API",
-      "descriptionOriginal": "优云智算是UCloud优刻得打造的GPU算力租赁与大模型API双引擎平台,全场景模型API服务,一站式接入全球主流AI模型,覆盖图片、视频、语言、语音等场景，一站式接入全球主流模型，按量计费，助力AI应用快速上线。",
+      "title": "晨涧云",
+      "descriptionOriginal": "晨涧云是提供稳定高效的GPU租赁服务的AI算力平台，支持多种AI模型和算力需求",
       "type": "AI工具",
-      "url": "https://feizhuke.com/compshare",
-      "sourceUrl": "https://feizhuke.com/compshare",
+      "url": "https://feizhuke.com/mornai",
+      "sourceUrl": "https://feizhuke.com/mornai",
       "sourceCategoryOriginal": "ai api平台",
       "sourceCategoryZh": "ai api平台",
       "field": "模型平台",
       "subcategory": "ai api平台",
       "sourceRank": 7,
-      "descriptionZh": "优云智算是UCloud优刻得打造的GPU算力租赁与大模型API双引擎平台,全场景模型API服务,一站式接入全球主流AI模型,覆盖图片、视频、语言、语音等场景，一站式接入全球主流模型，按量计费，助力AI应用快速上线。"
+      "descriptionZh": "晨涧云是提供稳定高效的GPU租赁服务的AI算力平台，支持多种AI模型和算力需求"
     },
     {
       "title": "搜索AI伙伴",
@@ -2990,17 +2990,17 @@
       "descriptionZh": "bandlab,音乐创作,数字音频工作站,社交平台,免费ai音频分离工具"
     },
     {
-      "title": "pi agent",
-      "descriptionOriginal": "pi agent,一个最小化的终端AI编程助手支持自定义工作流扩展和AGENTS.md文件可回退到任何先前的消息进行分支并共享整个会话",
+      "title": "OpenCode",
+      "descriptionOriginal": "OpenCode,一个开源AI编程代理帮助用户在终端IDE或桌面端编写代码内置免费模型或连接任意提供商如Claude GPT Gemini等",
       "type": "AI工具",
-      "url": "https://pi.dev/",
-      "sourceUrl": "https://pi.dev/",
+      "url": "https://feizhuke.com/opencode",
+      "sourceUrl": "https://feizhuke.com/opencode",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 8,
-      "descriptionZh": "pi agent,一个最小化的终端AI编程助手支持自定义工作流扩展和AGENTS.md文件可回退到任何先前的消息进行分支并共享整个会话"
+      "descriptionZh": "OpenCode,一个开源AI编程代理帮助用户在终端IDE或桌面端编写代码内置免费模型或连接任意提供商如Claude GPT Gemini等"
     },
     {
       "title": "Accio Work",
@@ -3081,17 +3081,17 @@
       "descriptionZh": "figma ai,ai设计工具,利用人工智能技术来提升设计师的工作效率和创造力"
     },
     {
-      "title": "Deepgram",
-      "descriptionOriginal": "Deepgram,领先的语音AI API接口调用平台,注册送200美金额度",
+      "title": "优云智算-GPU算力租赁与大模型API",
+      "descriptionOriginal": "优云智算是UCloud优刻得打造的GPU算力租赁与大模型API双引擎平台,全场景模型API服务,一站式接入全球主流AI模型,覆盖图片、视频、语言、语音等场景，一站式接入全球主流模型，按量计费，助力AI应用快速上线。",
       "type": "AI工具",
-      "url": "https://deepgram.com/?ref=feizhuke.com",
-      "sourceUrl": "https://deepgram.com/?ref=feizhuke.com",
+      "url": "https://feizhuke.com/compshare",
+      "sourceUrl": "https://feizhuke.com/compshare",
       "sourceCategoryOriginal": "ai api平台",
       "sourceCategoryZh": "ai api平台",
       "field": "模型平台",
       "subcategory": "ai api平台",
       "sourceRank": 8,
-      "descriptionZh": "Deepgram,领先的语音AI API接口调用平台,注册送200美金额度"
+      "descriptionZh": "优云智算是UCloud优刻得打造的GPU算力租赁与大模型API双引擎平台,全场景模型API服务,一站式接入全球主流AI模型,覆盖图片、视频、语言、语音等场景，一站式接入全球主流模型，按量计费，助力AI应用快速上线。"
     },
     {
       "title": "perplexity ai-免费限时领取会员",
@@ -3380,17 +3380,17 @@
       "descriptionZh": "Adobe Podcast,Adobe推出的在线AI音频录制和编辑工具"
     },
     {
-      "title": "ZCode",
-      "descriptionOriginal": "ZCode,智谱推出的一个面向长任务的Agentic Development Environment,集成AI Agent与工具链,支持多Agent协作,自定义命令和插件扩展,让AI稳定可控地完成规划,编码,评审与上线流程",
+      "title": "pi agent",
+      "descriptionOriginal": "pi agent,一个最小化的终端AI编程助手支持自定义工作流扩展和AGENTS.md文件可回退到任何先前的消息进行分支并共享整个会话",
       "type": "AI工具",
-      "url": "https://zcode.z.ai/cn",
-      "sourceUrl": "https://zcode.z.ai/cn",
+      "url": "https://pi.dev/",
+      "sourceUrl": "https://pi.dev/",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 9,
-      "descriptionZh": "ZCode,智谱推出的一个面向长任务的Agentic Development Environment,集成AI Agent与工具链,支持多Agent协作,自定义命令和插件扩展,让AI稳定可控地完成规划,编码,评审与上线流程"
+      "descriptionZh": "pi agent,一个最小化的终端AI编程助手支持自定义工作流扩展和AGENTS.md文件可回退到任何先前的消息进行分支并共享整个会话"
     },
     {
       "title": "autoclaw",
@@ -3471,17 +3471,17 @@
       "descriptionZh": "vizcom,ai辅助设计,草图可直接生成3D渲染效果图"
     },
     {
-      "title": "nebius",
-      "descriptionOriginal": "nebius,ai云平台服务商,gpu云租赁,api调用",
+      "title": "Deepgram",
+      "descriptionOriginal": "Deepgram,领先的语音AI API接口调用平台,注册送200美金额度",
       "type": "AI工具",
-      "url": "https://nebius.com/?ref=feizhuke.com",
-      "sourceUrl": "https://nebius.com/?ref=feizhuke.com",
+      "url": "https://deepgram.com/?ref=feizhuke.com",
+      "sourceUrl": "https://deepgram.com/?ref=feizhuke.com",
       "sourceCategoryOriginal": "ai api平台",
       "sourceCategoryZh": "ai api平台",
       "field": "模型平台",
       "subcategory": "ai api平台",
       "sourceRank": 9,
-      "descriptionZh": "nebius,ai云平台服务商,gpu云租赁,api调用"
+      "descriptionZh": "Deepgram,领先的语音AI API接口调用平台,注册送200美金额度"
     },
     {
       "title": "devv搜索引擎",
@@ -3770,17 +3770,17 @@
       "descriptionZh": "uberduck ai,优步鸭ai唱歌软件,语音合成器"
     },
     {
-      "title": "minimax Coding Plan",
-      "descriptionOriginal": "minimax Coding Plan,针对高频开发者推出的高性价比编程订阅服务",
+      "title": "ZCode",
+      "descriptionOriginal": "ZCode,智谱推出的一个面向长任务的Agentic Development Environment,集成AI Agent与工具链,支持多Agent协作,自定义命令和插件扩展,让AI稳定可控地完成规划,编码,评审与上线流程",
       "type": "AI工具",
-      "url": "https://feizhuke.com/minimax-coding-plan",
-      "sourceUrl": "https://feizhuke.com/minimax-coding-plan",
+      "url": "https://zcode.z.ai/cn",
+      "sourceUrl": "https://zcode.z.ai/cn",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 10,
-      "descriptionZh": "minimax Coding Plan,针对高频开发者推出的高性价比编程订阅服务"
+      "descriptionZh": "ZCode,智谱推出的一个面向长任务的Agentic Development Environment,集成AI Agent与工具链,支持多Agent协作,自定义命令和插件扩展,让AI稳定可控地完成规划,编码,评审与上线流程"
     },
     {
       "title": "WorkBuddy",
@@ -3861,17 +3861,17 @@
       "descriptionZh": "zmoaiAI绘画网站,ai模特,图片生成与设计工具平台,换背景,室内设计,文生图,图生图"
     },
     {
-      "title": "hyperbolic ai",
-      "descriptionOriginal": "hyperbolic ai,通过去中心化的方式提供高效、经济实惠且安全的AI计算服务的公司",
+      "title": "nebius",
+      "descriptionOriginal": "nebius,ai云平台服务商,gpu云租赁,api调用",
       "type": "AI工具",
-      "url": "https://hyperbolic.xyz/?ref=feizhuke.com",
-      "sourceUrl": "https://hyperbolic.xyz/?ref=feizhuke.com",
+      "url": "https://nebius.com/?ref=feizhuke.com",
+      "sourceUrl": "https://nebius.com/?ref=feizhuke.com",
       "sourceCategoryOriginal": "ai api平台",
       "sourceCategoryZh": "ai api平台",
       "field": "模型平台",
       "subcategory": "ai api平台",
       "sourceRank": 10,
-      "descriptionZh": "hyperbolic ai,通过去中心化的方式提供高效、经济实惠且安全的AI计算服务的公司"
+      "descriptionZh": "nebius,ai云平台服务商,gpu云租赁,api调用"
     },
     {
       "title": "360ai搜索",
@@ -4160,17 +4160,17 @@
       "descriptionZh": "通义听悟,基于阿里云AI大模型,每天自动获得自动两小时听转写时长"
     },
     {
-      "title": "kimi code",
-      "descriptionOriginal": "Kimi Code,月之暗面推出的AI编程智能体",
+      "title": "minimax Coding Plan",
+      "descriptionOriginal": "minimax Coding Plan,针对高频开发者推出的高性价比编程订阅服务",
       "type": "AI工具",
-      "url": "https://www.kimi.com/code",
-      "sourceUrl": "https://www.kimi.com/code",
+      "url": "https://feizhuke.com/minimax-coding-plan",
+      "sourceUrl": "https://feizhuke.com/minimax-coding-plan",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 11,
-      "descriptionZh": "Kimi Code,月之暗面推出的AI编程智能体"
+      "descriptionZh": "minimax Coding Plan,针对高频开发者推出的高性价比编程订阅服务"
     },
     {
       "title": "qclaw",
@@ -4238,17 +4238,17 @@
       "descriptionZh": "创客贴,在线设计,抠图,ai商品图,海报设计,海量高品质可商用资源"
     },
     {
-      "title": "novita ai",
-      "descriptionOriginal": "novita ai,整合了模型API、无服务器计算和GPU服务器租用",
+      "title": "hyperbolic ai",
+      "descriptionOriginal": "hyperbolic ai,通过去中心化的方式提供高效、经济实惠且安全的AI计算服务的公司",
       "type": "AI工具",
-      "url": "https://novita.ai/?ref=mze2ymu&utm_source=affiliate",
-      "sourceUrl": "https://novita.ai/?ref=mze2ymu&utm_source=affiliate",
+      "url": "https://hyperbolic.xyz/?ref=feizhuke.com",
+      "sourceUrl": "https://hyperbolic.xyz/?ref=feizhuke.com",
       "sourceCategoryOriginal": "ai api平台",
       "sourceCategoryZh": "ai api平台",
       "field": "模型平台",
       "subcategory": "ai api平台",
       "sourceRank": 11,
-      "descriptionZh": "novita ai,整合了模型API、无服务器计算和GPU服务器租用"
+      "descriptionZh": "hyperbolic ai,通过去中心化的方式提供高效、经济实惠且安全的AI计算服务的公司"
     },
     {
       "title": "crowdview ai",
@@ -4537,17 +4537,17 @@
       "descriptionZh": "Murf AI,多功能的AI语音生成器，人工智能真人声音克隆工具软件"
     },
     {
-      "title": "Mirasim",
-      "descriptionOriginal": "Mirasim,一个AI智能体集成开发环境,支持从构建到评估的全流程,目前仅限邀请制使用",
+      "title": "kimi code",
+      "descriptionOriginal": "Kimi Code,月之暗面推出的AI编程智能体",
       "type": "AI工具",
-      "url": "https://mirasim.ai/",
-      "sourceUrl": "https://mirasim.ai/",
+      "url": "https://www.kimi.com/code",
+      "sourceUrl": "https://www.kimi.com/code",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 12,
-      "descriptionZh": "Mirasim,一个AI智能体集成开发环境,支持从构建到评估的全流程,目前仅限邀请制使用"
+      "descriptionZh": "Kimi Code,月之暗面推出的AI编程智能体"
     },
     {
       "title": "copaw",
@@ -4615,17 +4615,17 @@
       "descriptionZh": "多场景商业设计平台，20w+原创海报平面模板: 电商海报、新媒体配图、H5、PPT、八千万正版素材"
     },
     {
-      "title": "智谱ai APl",
-      "descriptionOriginal": "智谱ai APl,接口申请,价格,费用是多少?新用户免费领2500万tokens，基子领先的千亿级多语言、多模态预训练模型，打造高效率、通用化的\"模型即服务\"Al开发新范式。",
+      "title": "novita ai",
+      "descriptionOriginal": "novita ai,整合了模型API、无服务器计算和GPU服务器租用",
       "type": "AI工具",
-      "url": "https://feizhuke.com/zhipu-ai-api",
-      "sourceUrl": "https://feizhuke.com/zhipu-ai-api",
+      "url": "https://novita.ai/?ref=mze2ymu&utm_source=affiliate",
+      "sourceUrl": "https://novita.ai/?ref=mze2ymu&utm_source=affiliate",
       "sourceCategoryOriginal": "ai api平台",
       "sourceCategoryZh": "ai api平台",
       "field": "模型平台",
       "subcategory": "ai api平台",
       "sourceRank": 12,
-      "descriptionZh": "智谱ai APl,接口申请,价格,费用是多少?新用户免费领2500万tokens，基子领先的千亿级多语言、多模态预训练模型，打造高效率、通用化的\"模型即服务\"Al开发新范式。"
+      "descriptionZh": "novita ai,整合了模型API、无服务器计算和GPU服务器租用"
     },
     {
       "title": "book about",
@@ -4914,17 +4914,17 @@
       "descriptionZh": "fakeyou,音频生成AI,名人文字转语音工具"
     },
     {
-      "title": "Get3W",
-      "descriptionOriginal": "Get3W 是面向开发者的 AI 媒体生成统一入口，一套 API 直连 700+ 图像 / 视频 / 音频 / 数字人模型，换模型不用换接入方式，按量计费最高比直连省约 50%",
+      "title": "Mirasim",
+      "descriptionOriginal": "Mirasim,一个AI智能体集成开发环境,支持从构建到评估的全流程,目前仅限邀请制使用",
       "type": "AI工具",
-      "url": "https://get3w.com",
-      "sourceUrl": "https://get3w.com",
+      "url": "https://mirasim.ai/",
+      "sourceUrl": "https://mirasim.ai/",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 13,
-      "descriptionZh": "Get3W 是面向开发者的 AI 媒体生成统一入口，一套 API 直连 700+ 图像 / 视频 / 音频 / 数字人模型，换模型不用换接入方式，按量计费最高比直连省约 50%"
+      "descriptionZh": "Mirasim,一个AI智能体集成开发环境,支持从构建到评估的全流程,目前仅限邀请制使用"
     },
     {
       "title": "maxclaw",
@@ -4992,17 +4992,17 @@
       "descriptionZh": "0基础也能用，海量优质营销素材，正版商用保障"
     },
     {
-      "title": "openai api",
-      "descriptionOriginal": "openai api官网,为开发者和研究人员提供了访问Open ai人工智能口技术的接口",
+      "title": "智谱ai APl",
+      "descriptionOriginal": "智谱ai APl,接口申请,价格,费用是多少?新用户免费领2500万tokens，基子领先的千亿级多语言、多模态预训练模型，打造高效率、通用化的\"模型即服务\"Al开发新范式。",
       "type": "AI工具",
-      "url": "https://openai.com/api/",
-      "sourceUrl": "https://openai.com/api/",
+      "url": "https://feizhuke.com/zhipu-ai-api",
+      "sourceUrl": "https://feizhuke.com/zhipu-ai-api",
       "sourceCategoryOriginal": "ai api平台",
       "sourceCategoryZh": "ai api平台",
       "field": "模型平台",
       "subcategory": "ai api平台",
       "sourceRank": 13,
-      "descriptionZh": "openai api官网,为开发者和研究人员提供了访问Open ai人工智能口技术的接口"
+      "descriptionZh": "智谱ai APl,接口申请,价格,费用是多少?新用户免费领2500万tokens，基子领先的千亿级多语言、多模态预训练模型，打造高效率、通用化的\"模型即服务\"Al开发新范式。"
     },
     {
       "title": "纳米ai搜索",
@@ -5265,17 +5265,17 @@
       "descriptionZh": "IBM Watson,文字转语音ai自动剪辑"
     },
     {
-      "title": "秒哒-零代码应用搭建平台",
-      "descriptionOriginal": "秒哒AI原生应用开发平台，主打\"零代码、自然语言生成应用\"的核心特色",
+      "title": "Get3W",
+      "descriptionOriginal": "Get3W 是面向开发者的 AI 媒体生成统一入口，一套 API 直连 700+ 图像 / 视频 / 音频 / 数字人模型，换模型不用换接入方式，按量计费最高比直连省约 50%",
       "type": "AI工具",
-      "url": "https://feizhuke.com/miaoda",
-      "sourceUrl": "https://feizhuke.com/miaoda",
+      "url": "https://get3w.com",
+      "sourceUrl": "https://get3w.com",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 14,
-      "descriptionZh": "秒哒AI原生应用开发平台，主打\"零代码、自然语言生成应用\"的核心特色"
+      "descriptionZh": "Get3W 是面向开发者的 AI 媒体生成统一入口，一套 API 直连 700+ 图像 / 视频 / 音频 / 数字人模型，换模型不用换接入方式，按量计费最高比直连省约 50%"
     },
     {
       "title": "LobsterAI",
@@ -5343,17 +5343,17 @@
       "descriptionZh": "ProtoPie官网中文版,免费版,下载,软硬件交互的高保真原型工具"
     },
     {
-      "title": "SiliconCloud",
-      "descriptionOriginal": "SiliconCloud,硅基流动 siliconflow推出的高性价比的GenAl云服务",
+      "title": "openai api",
+      "descriptionOriginal": "openai api官网,为开发者和研究人员提供了访问Open ai人工智能口技术的接口",
       "type": "AI工具",
-      "url": "https://siliconflow.cn/zh-cn/siliconcloud?ref=feizhuke.com",
-      "sourceUrl": "https://siliconflow.cn/zh-cn/siliconcloud?ref=feizhuke.com",
+      "url": "https://openai.com/api/",
+      "sourceUrl": "https://openai.com/api/",
       "sourceCategoryOriginal": "ai api平台",
       "sourceCategoryZh": "ai api平台",
       "field": "模型平台",
       "subcategory": "ai api平台",
       "sourceRank": 14,
-      "descriptionZh": "SiliconCloud,硅基流动 siliconflow推出的高性价比的GenAl云服务"
+      "descriptionZh": "openai api官网,为开发者和研究人员提供了访问Open ai人工智能口技术的接口"
     },
     {
       "title": "everypixel",
@@ -5590,17 +5590,17 @@
       "descriptionZh": "riffusion,ai生成频谱图并制作音乐"
     },
     {
-      "title": "Petdex",
-      "descriptionOriginal": "Petdex,为Codex提供动画伙伴的宠物合集平台,包含多种像素风桌面宠物,支持一键安装使用",
+      "title": "秒哒-零代码应用搭建平台",
+      "descriptionOriginal": "秒哒AI原生应用开发平台，主打\"零代码、自然语言生成应用\"的核心特色",
       "type": "AI工具",
-      "url": "https://petdex.crafter.run/zh",
-      "sourceUrl": "https://petdex.crafter.run/zh",
+      "url": "https://feizhuke.com/miaoda",
+      "sourceUrl": "https://feizhuke.com/miaoda",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 15,
-      "descriptionZh": "Petdex,为Codex提供动画伙伴的宠物合集平台,包含多种像素风桌面宠物,支持一键安装使用"
+      "descriptionZh": "秒哒AI原生应用开发平台，主打\"零代码、自然语言生成应用\"的核心特色"
     },
     {
       "title": "有道龙虾",
@@ -5668,17 +5668,17 @@
       "descriptionZh": "fabrie ai,AI设计助手,将创意可视化,在协作中精进"
     },
     {
-      "title": "deepseek api",
-      "descriptionOriginal": "deepseek api接口,deepseek api购买,调用价格,使用教程",
+      "title": "SiliconCloud",
+      "descriptionOriginal": "SiliconCloud,硅基流动 siliconflow推出的高性价比的GenAl云服务",
       "type": "AI工具",
-      "url": "https://platform.deepseek.com/?ref=feizhuke.com",
-      "sourceUrl": "https://platform.deepseek.com/?ref=feizhuke.com",
+      "url": "https://siliconflow.cn/zh-cn/siliconcloud?ref=feizhuke.com",
+      "sourceUrl": "https://siliconflow.cn/zh-cn/siliconcloud?ref=feizhuke.com",
       "sourceCategoryOriginal": "ai api平台",
       "sourceCategoryZh": "ai api平台",
       "field": "模型平台",
       "subcategory": "ai api平台",
       "sourceRank": 15,
-      "descriptionZh": "deepseek api接口,deepseek api购买,调用价格,使用教程"
+      "descriptionZh": "SiliconCloud,硅基流动 siliconflow推出的高性价比的GenAl云服务"
     },
     {
       "title": "秘塔ai搜索",
@@ -5902,17 +5902,17 @@
       "descriptionZh": "网易天音,一站式AI音乐创作平台"
     },
     {
-      "title": "amp",
-      "descriptionOriginal": "amp,新一代AI编程代理,专为团队开发设计,将AI能力深度融入协作流程",
+      "title": "Petdex",
+      "descriptionOriginal": "Petdex,为Codex提供动画伙伴的宠物合集平台,包含多种像素风桌面宠物,支持一键安装使用",
       "type": "AI工具",
-      "url": "https://ampcode.com/",
-      "sourceUrl": "https://ampcode.com/",
+      "url": "https://petdex.crafter.run/zh",
+      "sourceUrl": "https://petdex.crafter.run/zh",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 16,
-      "descriptionZh": "amp,新一代AI编程代理,专为团队开发设计,将AI能力深度融入协作流程"
+      "descriptionZh": "Petdex,为Codex提供动画伙伴的宠物合集平台,包含多种像素风桌面宠物,支持一键安装使用"
     },
     {
       "title": "ZeroClaw",
@@ -5980,17 +5980,17 @@
       "descriptionZh": "fabrie,新一代的设计师在线协作平台"
     },
     {
-      "title": "星火大模型API-免费领1亿tokens",
-      "descriptionOriginal": "限时! 免费领1亿tokens,整体能力接近GPT 4-Turbo-星火大模型API",
+      "title": "deepseek api",
+      "descriptionOriginal": "deepseek api接口,deepseek api购买,调用价格,使用教程",
       "type": "AI工具",
-      "url": "https://feizhuke.com/xhapi",
-      "sourceUrl": "https://feizhuke.com/xhapi",
+      "url": "https://platform.deepseek.com/?ref=feizhuke.com",
+      "sourceUrl": "https://platform.deepseek.com/?ref=feizhuke.com",
       "sourceCategoryOriginal": "ai api平台",
       "sourceCategoryZh": "ai api平台",
       "field": "模型平台",
       "subcategory": "ai api平台",
       "sourceRank": 16,
-      "descriptionZh": "限时! 免费领1亿tokens,整体能力接近GPT 4-Turbo-星火大模型API"
+      "descriptionZh": "deepseek api接口,deepseek api购买,调用价格,使用教程"
     },
     {
       "title": "lexii.ai",
@@ -6201,17 +6201,17 @@
       "descriptionZh": "Easy-Peasy.AI,ai人工智能写作,绘画,音频转录工具网站"
     },
     {
-      "title": "Droid AI",
-      "descriptionOriginal": "面向大型企业的智能软件开发平台，通过AI驱动的Droids代理实现软件开发生命周期全流程自动化",
+      "title": "amp",
+      "descriptionOriginal": "amp,新一代AI编程代理,专为团队开发设计,将AI能力深度融入协作流程",
       "type": "AI工具",
-      "url": "https://factory.ai/product/ide",
-      "sourceUrl": "https://factory.ai/product/ide",
+      "url": "https://ampcode.com/",
+      "sourceUrl": "https://ampcode.com/",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 17,
-      "descriptionZh": "面向大型企业的智能软件开发平台，通过AI驱动的Droids代理实现软件开发生命周期全流程自动化"
+      "descriptionZh": "amp,新一代AI编程代理,专为团队开发设计,将AI能力深度融入协作流程"
     },
     {
       "title": "Kimi Claw",
@@ -6279,17 +6279,17 @@
       "descriptionZh": "模袋云ai设计工具,免费不限量创作各类建筑效果图"
     },
     {
-      "title": "阿里云百炼deepseek满血版",
-      "descriptionOriginal": "阿里云百炼deepseek满血版,零门槛部署,即刻拥有DeepSeek-R1满血版",
+      "title": "星火大模型API-免费领1亿tokens",
+      "descriptionOriginal": "限时! 免费领1亿tokens,整体能力接近GPT 4-Turbo-星火大模型API",
       "type": "AI工具",
-      "url": "https://www.aliyun.com/solution/tech-solution/deepseek-r1-for-platforms?ref=feizhuke.com",
-      "sourceUrl": "https://www.aliyun.com/solution/tech-solution/deepseek-r1-for-platforms?ref=feizhuke.com",
+      "url": "https://feizhuke.com/xhapi",
+      "sourceUrl": "https://feizhuke.com/xhapi",
       "sourceCategoryOriginal": "ai api平台",
       "sourceCategoryZh": "ai api平台",
       "field": "模型平台",
       "subcategory": "ai api平台",
       "sourceRank": 17,
-      "descriptionZh": "阿里云百炼deepseek满血版,零门槛部署,即刻拥有DeepSeek-R1满血版"
+      "descriptionZh": "限时! 免费领1亿tokens,整体能力接近GPT 4-Turbo-星火大模型API"
     },
     {
       "title": "Komo Search ai",
@@ -6487,11 +6487,11 @@
       "descriptionZh": "Jasper ai,人工智能AI文章内容写作助手,ai绘画,聊天机器人,语音"
     },
     {
-      "title": "Factory AI",
+      "title": "Droid AI",
       "descriptionOriginal": "面向大型企业的智能软件开发平台，通过AI驱动的Droids代理实现软件开发生命周期全流程自动化",
       "type": "AI工具",
-      "url": "https://factory.ai/",
-      "sourceUrl": "https://factory.ai/",
+      "url": "https://factory.ai/product/ide",
+      "sourceUrl": "https://factory.ai/product/ide",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
