@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T15:40:36Z",
+  "fetchedAt": "2026-12-15T20:21:28Z",
   "sourceUrl": "https://www.skill36kr.com/",
   "coverage": "公开任务分类 API：每类按源站默认顺序前 50，去重后 400 条；并非站内全部技能。",
   "items": [
@@ -1304,6 +1304,19 @@
       "sourceRank": 100
     },
     {
+      "title": "markitdown",
+      "descriptionOriginal": "Python tool for converting files and office documents to Markdown.",
+      "descriptionZh": "",
+      "type": "skill",
+      "url": "https://github.com/microsoft/markitdown",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=markitdown",
+      "sourceCategoryOriginal": "Data Processing",
+      "sourceCategoryZh": "数据与研究",
+      "field": "教育科研",
+      "subcategory": "数据与研究",
+      "sourceRank": 101
+    },
+    {
       "title": "Lum1104/understand-anything",
       "descriptionOriginal": "通过多智能体大型语言模型分析，实现交互式代码库知识图谱",
       "descriptionZh": "通过多智能体大型语言模型分析，实现交互式代码库知识图谱",
@@ -1314,7 +1327,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 101
+      "sourceRank": 102
     },
     {
       "title": "daily_stock_analysis",
@@ -1327,7 +1340,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 102
+      "sourceRank": 103
     },
     {
       "title": "mvanhorn/last30days-skill",
@@ -1340,7 +1353,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 103
+      "sourceRank": 104
     },
     {
       "title": "headroom",
@@ -1353,7 +1366,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 104
+      "sourceRank": 105
     },
     {
       "title": "openhuman",
@@ -1366,7 +1379,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 105
+      "sourceRank": 106
     },
     {
       "title": "academic-research-skills",
@@ -1379,7 +1392,20 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 106
+      "sourceRank": 107
+    },
+    {
+      "title": "dbx",
+      "descriptionOriginal": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+      "descriptionZh": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+      "type": "skill",
+      "url": "https://github.com/t8y2/dbx",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=dbx",
+      "sourceCategoryOriginal": "Data Processing",
+      "sourceCategoryZh": "数据与研究",
+      "field": "教育科研",
+      "subcategory": "数据与研究",
+      "sourceRank": 108
     },
     {
       "title": "K-Dense-AI/claude-scientific-skills",
@@ -1392,7 +1418,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 107
+      "sourceRank": 109
     },
     {
       "title": "gpt-researcher",
@@ -1405,7 +1431,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 108
+      "sourceRank": 110
     },
     {
       "title": "CompanyOS",
@@ -1418,7 +1444,20 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 109
+      "sourceRank": 111
+    },
+    {
+      "title": "mcp-toolbox",
+      "descriptionOriginal": "MCP Toolbox for Databases is an open source MCP server for databases.",
+      "descriptionZh": "",
+      "type": "skill",
+      "url": "https://github.com/googleapis/mcp-toolbox",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=mcp-toolbox",
+      "sourceCategoryOriginal": "MCP Servers",
+      "sourceCategoryZh": "数据与研究",
+      "field": "教育科研",
+      "subcategory": "数据与研究",
+      "sourceRank": 112
     },
     {
       "title": "CodexBar",
@@ -1431,7 +1470,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 110
+      "sourceRank": 113
     },
     {
       "title": "OpenMythos",
@@ -1444,7 +1483,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 111
+      "sourceRank": 114
     },
     {
       "title": "OpenMetadata",
@@ -1457,7 +1496,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 112
+      "sourceRank": 115
     },
     {
       "title": "nightingale",
@@ -1470,7 +1509,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 113
+      "sourceRank": 116
     },
     {
       "title": "instagram-agent-skill",
@@ -1483,7 +1522,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 114
+      "sourceRank": 117
     },
     {
       "title": "AgriciDaniel/claude-seo",
@@ -1496,7 +1535,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 115
+      "sourceRank": 118
     },
     {
       "title": "zechenzhangAGI/AI-research-SKILLs",
@@ -1509,7 +1548,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 116
+      "sourceRank": 119
     },
     {
       "title": "feynman",
@@ -1522,7 +1561,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 117
+      "sourceRank": 120
     },
     {
       "title": "QuantDinger",
@@ -1535,7 +1574,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 118
+      "sourceRank": 121
     },
     {
       "title": "Yearning",
@@ -1548,7 +1587,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 119
+      "sourceRank": 122
     },
     {
       "title": "ai-berkshire",
@@ -1561,7 +1600,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 120
+      "sourceRank": 123
     },
     {
       "title": "kreuzberg-dev/kreuzberg",
@@ -1574,7 +1613,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 121
+      "sourceRank": 124
     },
     {
       "title": "google-maps-scraper",
@@ -1587,7 +1626,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 122
+      "sourceRank": 125
     },
     {
       "title": "hermes-web-ui",
@@ -1600,7 +1639,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 123
+      "sourceRank": 126
     },
     {
       "title": "a-stock-data",
@@ -1613,7 +1652,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 124
+      "sourceRank": 127
     },
     {
       "title": "ChatLab",
@@ -1626,7 +1665,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 125
+      "sourceRank": 128
     },
     {
       "title": "darwin-skill",
@@ -1639,7 +1678,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 126
+      "sourceRank": 129
     },
     {
       "title": "AgentGuide",
@@ -1652,7 +1691,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 127
+      "sourceRank": 130
     },
     {
       "title": "MiniMax-AI/minimax-xlsx",
@@ -1665,7 +1704,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 128
+      "sourceRank": 131
     },
     {
       "title": "Auto-claude-code-research-in-sleep",
@@ -1678,7 +1717,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 129
+      "sourceRank": 132
     },
     {
       "title": "trailofbits/variant-analysis",
@@ -1691,7 +1730,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 130
+      "sourceRank": 133
     },
     {
       "title": "czlonkowski/n8n-workflow-patterns",
@@ -1704,7 +1743,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 131
+      "sourceRank": 134
     },
     {
       "title": "ccg-workflow",
@@ -1717,7 +1756,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 132
+      "sourceRank": 135
     },
     {
       "title": "autoresearch",
@@ -1730,7 +1769,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 133
+      "sourceRank": 136
     },
     {
       "title": "claude-seo",
@@ -1743,7 +1782,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 134
+      "sourceRank": 137
     },
     {
       "title": "FinanceToolkit",
@@ -1756,7 +1795,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 135
+      "sourceRank": 138
     },
     {
       "title": "whodb",
@@ -1769,7 +1808,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 136
+      "sourceRank": 139
     },
     {
       "title": "mcp-server-chart",
@@ -1782,7 +1821,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 137
+      "sourceRank": 140
     },
     {
       "title": "AIGC-Interview-Book",
@@ -1795,7 +1834,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 138
+      "sourceRank": 141
     },
     {
       "title": "EvoScientist",
@@ -1808,7 +1847,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 139
+      "sourceRank": 142
     },
     {
       "title": "memgraph",
@@ -1821,7 +1860,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 140
+      "sourceRank": 143
     },
     {
       "title": "browserbase/ui-test",
@@ -1834,7 +1873,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 141
+      "sourceRank": 144
     },
     {
       "title": "dagu",
@@ -1847,7 +1886,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 142
+      "sourceRank": 145
     },
     {
       "title": "tradingview-mcp",
@@ -1860,7 +1899,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 143
+      "sourceRank": 146
     },
     {
       "title": "deeporg",
@@ -1873,7 +1912,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 144
+      "sourceRank": 147
     },
     {
       "title": "serenity-skill",
@@ -1886,7 +1925,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 145
+      "sourceRank": 148
     },
     {
       "title": "dbhub",
@@ -1899,7 +1938,7 @@
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
-      "sourceRank": 146
+      "sourceRank": 149
     },
     {
       "title": "op7418/NanoBanana-PPT-Skills",
@@ -1909,45 +1948,6 @@
       "url": "https://github.com/op7418/NanoBanana-PPT-Skills",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=op7418-nanobanana-ppt-skills",
       "sourceCategoryOriginal": "Community Skills",
-      "sourceCategoryZh": "数据与研究",
-      "field": "教育科研",
-      "subcategory": "数据与研究",
-      "sourceRank": 147
-    },
-    {
-      "title": "SocratiCode",
-      "descriptionOriginal": "企业级（40万+行代码）的代码智能，无需配置，本地和私有插件/技能/扩展或MCP：混合语义搜索、多语言依赖图、符号级别影响分析和调用流程、交互式HTML查看器、跨项目和分支搜索、数据库/API/基础设施知识。 减少了61%的token，减少了84%的调用，速度提高了37倍。 云端功能正在测试中。",
-      "descriptionZh": "企业级（40万+行代码）的代码智能，无需配置，本地和私有插件/技能/扩展或MCP：混合语义搜索、多语言依赖图、符号级别影响分析和调用流程、交互式HTML查看器、跨项目和分支搜索、数据库/API/基础设施知识。 减少了61%的token，减少了84%的调用，速度提高了37倍。 云端功能正在测试中。",
-      "type": "skill",
-      "url": "https://github.com/giancarloerra/SocratiCode",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=socraticode",
-      "sourceCategoryOriginal": "AI Agents",
-      "sourceCategoryZh": "数据与研究",
-      "field": "教育科研",
-      "subcategory": "数据与研究",
-      "sourceRank": 148
-    },
-    {
-      "title": "nowork-studio/NotFair",
-      "descriptionOriginal": "具备 SEO、GEO、Google 广告和 Meta 广告的技能，并能利用实时数据进行优化。",
-      "descriptionZh": "具备 SEO、GEO、Google 广告和 Meta 广告的技能，并能利用实时数据进行优化。",
-      "type": "skill",
-      "url": "https://github.com/nowork-studio/NotFair",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=nowork-studio-notfair",
-      "sourceCategoryOriginal": "Community Skills",
-      "sourceCategoryZh": "数据与研究",
-      "field": "教育科研",
-      "subcategory": "数据与研究",
-      "sourceRank": 149
-    },
-    {
-      "title": "FlyEnv",
-      "descriptionOriginal": "适用于 Windows、macOS 和 Linux 的一体化本地开发环境。 替代 Docker 的 PHP、Node.js、Python 等平台的解决方案。 速度更快的替代方案，可替代 XAMPP、Laragon、MAMP 和 Laravel Herd，并提供数据库、Cron 任务和运行时管理功能。",
-      "descriptionZh": "适用于 Windows、macOS 和 Linux 的一体化本地开发环境。 替代 Docker 的 PHP、Node.js、Python 等平台的解决方案。 速度更快的替代方案，可替代 XAMPP、Laragon、MAMP 和 Laravel Herd，并提供数据库、Cron 任务和运行时管理功能。",
-      "type": "skill",
-      "url": "https://github.com/xpf0000/FlyEnv",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=flyenv",
-      "sourceCategoryOriginal": "AI Agents",
       "sourceCategoryZh": "数据与研究",
       "field": "教育科研",
       "subcategory": "数据与研究",
@@ -2409,6 +2409,19 @@
       "sourceRank": 185
     },
     {
+      "title": "officedex",
+      "descriptionOriginal": "Open-source AI desktop workspace for creating and editing Word (DOCX), Excel (XLSX), and PowerPoint (PPTX) files on macOS and Windows.",
+      "descriptionZh": "",
+      "type": "skill",
+      "url": "https://github.com/officecli/officedex",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=officedex",
+      "sourceCategoryOriginal": "AI Agents",
+      "sourceCategoryZh": "效率与办公",
+      "field": "办公效率",
+      "subcategory": "效率与办公",
+      "sourceRank": 186
+    },
+    {
       "title": "claude-code-config",
       "descriptionOriginal": "Trail of Bits 针对 Claude Code 的默认设置、文档和工作流程",
       "descriptionZh": "Trail of Bits 针对 Claude Code 的默认设置、文档和工作流程",
@@ -2419,7 +2432,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 186
+      "sourceRank": 187
     },
     {
       "title": "RoundTable02/tutor-skills",
@@ -2432,7 +2445,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 187
+      "sourceRank": 188
     },
     {
       "title": "mcp-google-sheets",
@@ -2445,7 +2458,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 188
+      "sourceRank": 189
     },
     {
       "title": "annas-mcp",
@@ -2458,7 +2471,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 189
+      "sourceRank": 190
     },
     {
       "title": "harness-anything",
@@ -2471,7 +2484,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 190
+      "sourceRank": 191
     },
     {
       "title": "loom",
@@ -2484,7 +2497,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 191
+      "sourceRank": 192
     },
     {
       "title": "cupertino",
@@ -2497,7 +2510,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 192
+      "sourceRank": 193
     },
     {
       "title": "UnrealClaude",
@@ -2510,7 +2523,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 193
+      "sourceRank": 194
     },
     {
       "title": "pdf-reader-mcp",
@@ -2523,7 +2536,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 194
+      "sourceRank": 195
     },
     {
       "title": "nextcrm-app",
@@ -2536,7 +2549,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 195
+      "sourceRank": 196
     },
     {
       "title": "openclaw-docs",
@@ -2549,7 +2562,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 196
+      "sourceRank": 197
     },
     {
       "title": "tutor-skills",
@@ -2562,7 +2575,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 197
+      "sourceRank": 198
     },
     {
       "title": "docformat-gui",
@@ -2575,7 +2588,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 198
+      "sourceRank": 199
     },
     {
       "title": "revdiff",
@@ -2584,19 +2597,6 @@
       "type": "skill",
       "url": "https://github.com/umputun/revdiff",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=revdiff",
-      "sourceCategoryOriginal": "AI Agents",
-      "sourceCategoryZh": "效率与办公",
-      "field": "办公效率",
-      "subcategory": "效率与办公",
-      "sourceRank": 199
-    },
-    {
-      "title": "clawd-mochi",
-      "descriptionOriginal": "Clawd Mochi：一款以 Clawd（Claude Code 标志性角色）为灵感的，可以作为办公桌上的物理伙伴。",
-      "descriptionZh": "Clawd Mochi：一款以 Clawd（Claude Code 标志性角色）为灵感的，可以作为办公桌上的物理伙伴。",
-      "type": "skill",
-      "url": "https://github.com/yousifamanuel/clawd-mochi",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=clawd-mochi",
       "sourceCategoryOriginal": "AI Agents",
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
@@ -2968,6 +2968,19 @@
       "sourceRank": 228
     },
     {
+      "title": "playwright-mcp",
+      "descriptionOriginal": "Playwright MCP server",
+      "descriptionZh": "",
+      "type": "skill",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=playwright-mcp-2",
+      "sourceCategoryOriginal": "MCP Servers",
+      "sourceCategoryZh": "自动化与集成",
+      "field": "其他",
+      "subcategory": "自动化与集成",
+      "sourceRank": 229
+    },
+    {
       "title": "chatbox",
       "descriptionOriginal": "强大的AI客户",
       "descriptionZh": "强大的AI客户",
@@ -2978,7 +2991,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 229
+      "sourceRank": 230
     },
     {
       "title": "CodeWhale",
@@ -2991,7 +3004,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 230
+      "sourceRank": 231
     },
     {
       "title": "CLIProxyAPI",
@@ -3004,7 +3017,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 231
+      "sourceRank": 232
     },
     {
       "title": "claude-code-router",
@@ -3017,7 +3030,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 232
+      "sourceRank": 233
     },
     {
       "title": "nuwa-skill",
@@ -3030,7 +3043,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 233
+      "sourceRank": 234
     },
     {
       "title": "UI-TARS-desktop",
@@ -3043,7 +3056,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 234
+      "sourceRank": 235
     },
     {
       "title": "oh-my-claudecode",
@@ -3056,7 +3069,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 235
+      "sourceRank": 236
     },
     {
       "title": "oh-my-opencode",
@@ -3069,7 +3082,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 236
+      "sourceRank": 237
     },
     {
       "title": "next-ai-draw-io",
@@ -3082,7 +3095,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 237
+      "sourceRank": 238
     },
     {
       "title": "CopilotKit",
@@ -3095,7 +3108,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 238
+      "sourceRank": 239
     },
     {
       "title": "atuin",
@@ -3108,7 +3121,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 239
+      "sourceRank": 240
     },
     {
       "title": "Jobs_Applier_AI_Agent_AIHawk",
@@ -3121,7 +3134,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 240
+      "sourceRank": 241
     },
     {
       "title": "Jobs_Applier_AI_Agent",
@@ -3134,7 +3147,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 241
+      "sourceRank": 242
     },
     {
       "title": "invisible_dots",
@@ -3147,7 +3160,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 242
+      "sourceRank": 243
     },
     {
       "title": "invisible_playwright_mcp",
@@ -3160,7 +3173,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 243
+      "sourceRank": 244
     },
     {
       "title": "aihawk_mcp_server",
@@ -3173,7 +3186,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 244
+      "sourceRank": 245
     },
     {
       "title": "claude-plugins-official",
@@ -3186,7 +3199,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 245
+      "sourceRank": 246
     },
     {
       "title": "github-mcp-server",
@@ -3199,7 +3212,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 246
+      "sourceRank": 247
     },
     {
       "title": "AIHawk",
@@ -3212,7 +3225,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 247
+      "sourceRank": 248
     },
     {
       "title": "sub2api",
@@ -3225,7 +3238,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 248
+      "sourceRank": 249
     },
     {
       "title": "openclaude",
@@ -3235,19 +3248,6 @@
       "url": "https://github.com/Gitlawb/openclaude",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=openclaude",
       "sourceCategoryOriginal": "AI Agents",
-      "sourceCategoryZh": "自动化与集成",
-      "field": "其他",
-      "subcategory": "自动化与集成",
-      "sourceRank": 249
-    },
-    {
-      "title": "googleworkspace/gws-workflow",
-      "descriptionOriginal": "跨服务 Google Workspace 生产力工作流程",
-      "descriptionZh": "跨服务 Google Workspace 生产力工作流程",
-      "type": "skill",
-      "url": "https://github.com/googleworkspace/cli/tree/main/skills/gws-workflow",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=googleworkspace-gws-workflow",
-      "sourceCategoryOriginal": "Official Skills by",
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
@@ -3735,6 +3735,19 @@
       "sourceRank": 287
     },
     {
+      "title": "mcp-server-cloudflare",
+      "descriptionOriginal": "Product specific Cloudflare MCP servers",
+      "descriptionZh": "",
+      "type": "skill",
+      "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=mcp-server-cloudflare",
+      "sourceCategoryOriginal": "MCP Servers",
+      "sourceCategoryZh": "设计与产品",
+      "field": "设计创意",
+      "subcategory": "设计与产品",
+      "sourceRank": 288
+    },
+    {
       "title": "muratcankoylan/memory-systems",
       "descriptionOriginal": "设计短期、长期和基于图的内存架构。",
       "descriptionZh": "设计短期、长期和基于图的内存架构。",
@@ -3745,7 +3758,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 288
+      "sourceRank": 289
     },
     {
       "title": "openpencil",
@@ -3758,7 +3771,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 289
+      "sourceRank": 290
     },
     {
       "title": "costrict",
@@ -3771,7 +3784,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 290
+      "sourceRank": 291
     },
     {
       "title": "html-video",
@@ -3784,7 +3797,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 291
+      "sourceRank": 292
     },
     {
       "title": "dembrandt",
@@ -3797,7 +3810,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 292
+      "sourceRank": 293
     },
     {
       "title": "osaurus",
@@ -3810,7 +3823,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 293
+      "sourceRank": 294
     },
     {
       "title": "design-extract",
@@ -3823,7 +3836,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 294
+      "sourceRank": 295
     },
     {
       "title": "KiCAD-MCP-Server",
@@ -3836,7 +3849,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 295
+      "sourceRank": 296
     },
     {
       "title": "ArcReel",
@@ -3849,7 +3862,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 296
+      "sourceRank": 297
     },
     {
       "title": "openai/figma-implement-design",
@@ -3862,7 +3875,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 297
+      "sourceRank": 298
     },
     {
       "title": "ralphy",
@@ -3875,7 +3888,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 298
+      "sourceRank": 299
     },
     {
       "title": "claude-code-local",
@@ -3885,19 +3898,6 @@
       "url": "https://github.com/nicedreamzapp/claude-code-local",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=claude-code-local",
       "sourceCategoryOriginal": "AI Agents",
-      "sourceCategoryZh": "设计与产品",
-      "field": "设计创意",
-      "subcategory": "设计与产品",
-      "sourceRank": 299
-    },
-    {
-      "title": "thesvg",
-      "descriptionOriginal": "The open SVG brand library: 7,600+ brand logos and cloud icons (AWS, Azure, GCP) as official SVG. Search, copy, ship via npm, CDN, CLI, React, Vue, Svelte, Figma, VS Code, Raycast and MCP. Free, MIT, no gatekeeping.",
-      "descriptionZh": "",
-      "type": "skill",
-      "url": "https://github.com/glincker/thesvg",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=thesvg",
-      "sourceCategoryOriginal": "MCP Servers",
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
@@ -4190,6 +4190,19 @@
       "sourceRank": 322
     },
     {
+      "title": "freebuff",
+      "descriptionOriginal": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
+      "descriptionZh": "",
+      "type": "skill",
+      "url": "https://github.com/CodebuffAI/freebuff",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=freebuff",
+      "sourceCategoryOriginal": "AI Agents",
+      "sourceCategoryZh": "运维与安全",
+      "field": "安全运维",
+      "subcategory": "运维与安全",
+      "sourceRank": 323
+    },
+    {
       "title": "SkillSpector",
       "descriptionOriginal": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
       "descriptionZh": "",
@@ -4200,7 +4213,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 323
+      "sourceRank": 324
     },
     {
       "title": "browserless",
@@ -4213,7 +4226,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 324
+      "sourceRank": 325
     },
     {
       "title": "wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -4226,7 +4239,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 325
+      "sourceRank": 326
     },
     {
       "title": "E2B",
@@ -4239,7 +4252,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 326
+      "sourceRank": 327
     },
     {
       "title": "ai-goofish-monitor",
@@ -4252,7 +4265,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 327
+      "sourceRank": 328
     },
     {
       "title": "Anthropic-Cybersecurity-Skills",
@@ -4265,7 +4278,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 328
+      "sourceRank": 329
     },
     {
       "title": "claude-code-system-prompts",
@@ -4278,7 +4291,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 329
+      "sourceRank": 330
     },
     {
       "title": "OpenSandbox",
@@ -4291,7 +4304,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 330
+      "sourceRank": 331
     },
     {
       "title": "open-seo-mcp-claude-skills",
@@ -4304,7 +4317,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 331
+      "sourceRank": 332
     },
     {
       "title": "huggingface/huggingface-gradio",
@@ -4317,7 +4330,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 332
+      "sourceRank": 333
     },
     {
       "title": "hexstrike-ai",
@@ -4330,7 +4343,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 333
+      "sourceRank": 334
     },
     {
       "title": "openstatus",
@@ -4343,7 +4356,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 334
+      "sourceRank": 335
     },
     {
       "title": "evolver",
@@ -4356,7 +4369,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 335
+      "sourceRank": 336
     },
     {
       "title": "Claude-Code-Usage-Monitor",
@@ -4369,7 +4382,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 336
+      "sourceRank": 337
     },
     {
       "title": "lamda",
@@ -4382,7 +4395,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 337
+      "sourceRank": 338
     },
     {
       "title": "browser-tools-mcp",
@@ -4395,7 +4408,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 338
+      "sourceRank": 339
     },
     {
       "title": "nanoclaw",
@@ -4408,7 +4421,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 339
+      "sourceRank": 340
     },
     {
       "title": "unstract",
@@ -4421,7 +4434,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 340
+      "sourceRank": 341
     },
     {
       "title": "claude-ads",
@@ -4434,7 +4447,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 341
+      "sourceRank": 342
     },
     {
       "title": "bifrost",
@@ -4447,7 +4460,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 342
+      "sourceRank": 343
     },
     {
       "title": "OnlySwitch",
@@ -4460,7 +4473,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 343
+      "sourceRank": 344
     },
     {
       "title": "loop-engineering",
@@ -4473,7 +4486,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 344
+      "sourceRank": 345
     },
     {
       "title": "clawd-on-desk",
@@ -4486,7 +4499,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 345
+      "sourceRank": 346
     },
     {
       "title": "creatorhub",
@@ -4499,7 +4512,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 346
+      "sourceRank": 347
     },
     {
       "title": "coreyhaines31/seo-audit",
@@ -4512,7 +4525,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 347
+      "sourceRank": 348
     },
     {
       "title": "mcpo",
@@ -4525,7 +4538,7 @@
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",
       "subcategory": "运维与安全",
-      "sourceRank": 348
+      "sourceRank": 349
     },
     {
       "title": "FedML",
@@ -4534,19 +4547,6 @@
       "type": "skill",
       "url": "https://github.com/FedML-AI/FedML",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=fedml",
-      "sourceCategoryOriginal": "AI Agents",
-      "sourceCategoryZh": "运维与安全",
-      "field": "安全运维",
-      "subcategory": "运维与安全",
-      "sourceRank": 349
-    },
-    {
-      "title": "Claudable",
-      "descriptionOriginal": "Claudable 是一款开源的 Web 构建工具，它利用本地命令行代理，例如 Claude Code、Codex、Gemini CLI、Qwen Code 和 Cursor Agent，可以轻松地构建和部署产品。",
-      "descriptionZh": "Claudable 是一款开源的 Web 构建工具，它利用本地命令行代理，例如 Claude Code、Codex、Gemini CLI、Qwen Code 和 Cursor Agent，可以轻松地构建和部署产品。",
-      "type": "skill",
-      "url": "https://github.com/opactorai/Claudable",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=claudable",
       "sourceCategoryOriginal": "AI Agents",
       "sourceCategoryZh": "运维与安全",
       "field": "安全运维",

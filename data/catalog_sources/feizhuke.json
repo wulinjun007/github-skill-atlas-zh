@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T15:40:54Z",
+  "fetchedAt": "2026-12-15T20:21:34Z",
   "sourceUrl": "https://feizhuke.com/",
   "coverage": {
     "scope": "首页已渲染的工具卡；原站标签页的未加载内容不计入",
@@ -7,7 +7,7 @@
     "collected": 500,
     "maxItems": 500,
     "categoryCount": 120,
-    "fetchedAt": "2026-12-14T23:40:54+08:00",
+    "fetchedAt": "2026-12-16T04:21:34+08:00",
     "note": "条目 URL 是原站详情页。未调用 robots.txt 禁止的 /go/、搜索或分页路径，因此未解析部分产品官网。",
     "failures": []
   },
@@ -52,17 +52,17 @@
       "descriptionZh": "即梦官网入口网页版,即梦aiapp官方下载,电脑版,免费ai图片,视频生成,编辑,一站式平台"
     },
     {
-      "title": "HappyWan",
-      "descriptionOriginal": "HappyWan,阿里巴巴推出的AI视频生成平台支持文生视频图生视频与视频编辑,单次直出45秒视频,最多70个多模态参考输入,并可按时间戳精准修改局部画面",
+      "title": "Pavo AI",
+      "descriptionOriginal": "Pavo AI,内置100多个Skills与创作者挑战赛,支持AI漫剧角色服装设计和营销视频制作,让灵感画布项目资产在同一工作台里一站式高效管理",
       "type": "AI工具",
-      "url": "https://www.happywan.cn/",
-      "sourceUrl": "https://www.happywan.cn/",
+      "url": "https://pavo.cgref.cn/s/dqndogrk2z",
+      "sourceUrl": "https://pavo.cgref.cn/s/dqndogrk2z",
       "sourceCategoryOriginal": "AI视频工具 / AI视频生成",
       "sourceCategoryZh": "AI视频工具 / AI视频生成",
       "field": "内容创作",
       "subcategory": "AI视频生成",
       "sourceRank": 1,
-      "descriptionZh": "HappyWan,阿里巴巴推出的AI视频生成平台支持文生视频图生视频与视频编辑,单次直出45秒视频,最多70个多模态参考输入,并可按时间戳精准修改局部画面"
+      "descriptionZh": "Pavo AI,内置100多个Skills与创作者挑战赛,支持AI漫剧角色服装设计和营销视频制作,让灵感画布项目资产在同一工作台里一站式高效管理"
     },
     {
       "title": "fish speech",
@@ -481,17 +481,17 @@
       "descriptionZh": "哩布哩布ai绘画,国内最大的人工智能绘画模型分享网站之一! 7日免费领取在线模型训练工具,免费在线生图,免费模型下载"
     },
     {
-      "title": "BitaStudio",
-      "descriptionOriginal": "BitaStudio,面向个人创作者与中小团队提供开箱即用的GPU云算力 通过AI镜像一键部署快速完成图片视频数字人和语音创作并降低AI创作门槛",
+      "title": "HappyWan",
+      "descriptionOriginal": "HappyWan,阿里巴巴推出的AI视频生成平台支持文生视频图生视频与视频编辑,单次直出45秒视频,最多70个多模态参考输入,并可按时间戳精准修改局部画面",
       "type": "AI工具",
-      "url": "https://www.bitahub.studio/",
-      "sourceUrl": "https://www.bitahub.studio/",
+      "url": "https://www.happywan.cn/",
+      "sourceUrl": "https://www.happywan.cn/",
       "sourceCategoryOriginal": "AI视频工具 / AI视频生成",
       "sourceCategoryZh": "AI视频工具 / AI视频生成",
       "field": "内容创作",
       "subcategory": "AI视频生成",
       "sourceRank": 2,
-      "descriptionZh": "BitaStudio,面向个人创作者与中小团队提供开箱即用的GPU云算力 通过AI镜像一键部署快速完成图片视频数字人和语音创作并降低AI创作门槛"
+      "descriptionZh": "HappyWan,阿里巴巴推出的AI视频生成平台支持文生视频图生视频与视频编辑,单次直出45秒视频,最多70个多模态参考输入,并可按时间戳精准修改局部画面"
     },
     {
       "title": "ToucanTTS",
@@ -897,17 +897,17 @@
       "descriptionZh": "超强免费ai模特,商品图,listing,产品写作,模特,素材,电商专用,百万卖家的选择"
     },
     {
-      "title": "updream-长视频自动化创作",
-      "descriptionOriginal": "限时送1千积分! 长视频全链路创作 + 节点式无限画布 + AI 智能助手 Agent，一站式整合图文视频大模型，覆盖剧本、分镜、成片全流程，主打中长视频批量自动化创作 UpDream,B站推出的专业级AI视频创作助手 面向UP主和创作者 提供从剧本到成片的全链路AI支持!",
+      "title": "BitaStudio",
+      "descriptionOriginal": "BitaStudio,面向个人创作者与中小团队提供开箱即用的GPU云算力 通过AI镜像一键部署快速完成图片视频数字人和语音创作并降低AI创作门槛",
       "type": "AI工具",
-      "url": "https://feizhuke.com/updream",
-      "sourceUrl": "https://feizhuke.com/updream",
+      "url": "https://www.bitahub.studio/",
+      "sourceUrl": "https://www.bitahub.studio/",
       "sourceCategoryOriginal": "AI视频工具 / AI视频生成",
       "sourceCategoryZh": "AI视频工具 / AI视频生成",
       "field": "内容创作",
       "subcategory": "AI视频生成",
       "sourceRank": 3,
-      "descriptionZh": "限时送1千积分! 长视频全链路创作 + 节点式无限画布 + AI 智能助手 Agent，一站式整合图文视频大模型，覆盖剧本、分镜、成片全流程，主打中长视频批量自动化创作 UpDream,B站推出的专业级AI视频创作助手 面向UP主和创作者 提供从剧本到成片的全链路AI支持!"
+      "descriptionZh": "BitaStudio,面向个人创作者与中小团队提供开箱即用的GPU云算力 通过AI镜像一键部署快速完成图片视频数字人和语音创作并降低AI创作门槛"
     },
     {
       "title": "chattts",
@@ -1313,17 +1313,17 @@
       "descriptionZh": "ai绘画工具,作图神器,ai图片处理"
     },
     {
-      "title": "LiblibAI-免费绘画/视频 超强",
-      "descriptionOriginal": "LiblibAI,中国领先的AI绘画原创模型分享社区及在线创作平台,提供10万+模型免费下载和在线AI绘图工具,支持模型训练,欢迎创作者加入",
+      "title": "updream-长视频自动化创作",
+      "descriptionOriginal": "限时送1千积分! 长视频全链路创作 + 节点式无限画布 + AI 智能助手 Agent，一站式整合图文视频大模型，覆盖剧本、分镜、成片全流程，主打中长视频批量自动化创作 UpDream,B站推出的专业级AI视频创作助手 面向UP主和创作者 提供从剧本到成片的全链路AI支持!",
       "type": "AI工具",
-      "url": "https://feizhuke.com/liblib",
-      "sourceUrl": "https://feizhuke.com/liblib",
+      "url": "https://feizhuke.com/updream",
+      "sourceUrl": "https://feizhuke.com/updream",
       "sourceCategoryOriginal": "AI视频工具 / AI视频生成",
       "sourceCategoryZh": "AI视频工具 / AI视频生成",
       "field": "内容创作",
       "subcategory": "AI视频生成",
       "sourceRank": 4,
-      "descriptionZh": "LiblibAI,中国领先的AI绘画原创模型分享社区及在线创作平台,提供10万+模型免费下载和在线AI绘图工具,支持模型训练,欢迎创作者加入"
+      "descriptionZh": "限时送1千积分! 长视频全链路创作 + 节点式无限画布 + AI 智能助手 Agent，一站式整合图文视频大模型，覆盖剧本、分镜、成片全流程，主打中长视频批量自动化创作 UpDream,B站推出的专业级AI视频创作助手 面向UP主和创作者 提供从剧本到成片的全链路AI支持!"
     },
     {
       "title": "wellsaid labs",
@@ -1729,17 +1729,17 @@
       "descriptionZh": "midjourney是一个人工智能绘图工具，允许用户使用自然语言输入生成高质量的图像"
     },
     {
-      "title": "即梦ai-免费视频生成",
-      "descriptionOriginal": "免费ai视频生成平台,ai图片,故事,音乐创作一站式平台-字节抖音旗下,即梦ai",
+      "title": "LiblibAI-免费绘画/视频 超强",
+      "descriptionOriginal": "LiblibAI,中国领先的AI绘画原创模型分享社区及在线创作平台,提供10万+模型免费下载和在线AI绘图工具,支持模型训练,欢迎创作者加入",
       "type": "AI工具",
-      "url": "https://feizhuke.com/jimeng-ai",
-      "sourceUrl": "https://feizhuke.com/jimeng-ai",
+      "url": "https://feizhuke.com/liblib",
+      "sourceUrl": "https://feizhuke.com/liblib",
       "sourceCategoryOriginal": "AI视频工具 / AI视频生成",
       "sourceCategoryZh": "AI视频工具 / AI视频生成",
       "field": "内容创作",
       "subcategory": "AI视频生成",
       "sourceRank": 5,
-      "descriptionZh": "免费ai视频生成平台,ai图片,故事,音乐创作一站式平台-字节抖音旗下,即梦ai"
+      "descriptionZh": "LiblibAI,中国领先的AI绘画原创模型分享社区及在线创作平台,提供10万+模型免费下载和在线AI绘图工具,支持模型训练,欢迎创作者加入"
     },
     {
       "title": "GPT-SoVITS",
@@ -2145,17 +2145,17 @@
       "descriptionZh": "近期最火最强的ai生图模型,超强的生图能力,中文支持也很好!基于Gemini 3 Pro Image架构，能生成高至4K分辨率的图像。其特色在于强大的逻辑推理能力，可理解复杂物理规律和光影逻辑。此外，它还能调用Google搜索实时数据，生成精准信息图表。在图像编辑方面，支持最多14张参考图和5个角色一致性，可调整相机角度、场景光线等，是创意工作者的得力助手。"
     },
     {
-      "title": "LibTV-免费视频创作神器",
-      "descriptionOriginal": "LibTV,专业视频创作工具平台，提供AI驱动的在线视频生成功能，结合AI绘画模型社区资源，支持用户进行高效视频制作与创意实现，适用于数字内容创作者和视觉艺术工作者",
+      "title": "即梦ai-免费视频生成",
+      "descriptionOriginal": "免费ai视频生成平台,ai图片,故事,音乐创作一站式平台-字节抖音旗下,即梦ai",
       "type": "AI工具",
-      "url": "https://feizhuke.com/liblib",
-      "sourceUrl": "https://feizhuke.com/liblib",
+      "url": "https://feizhuke.com/jimeng-ai",
+      "sourceUrl": "https://feizhuke.com/jimeng-ai",
       "sourceCategoryOriginal": "AI视频工具 / AI视频生成",
       "sourceCategoryZh": "AI视频工具 / AI视频生成",
       "field": "内容创作",
       "subcategory": "AI视频生成",
       "sourceRank": 6,
-      "descriptionZh": "LibTV,专业视频创作工具平台，提供AI驱动的在线视频生成功能，结合AI绘画模型社区资源，支持用户进行高效视频制作与创意实现，适用于数字内容创作者和视觉艺术工作者"
+      "descriptionZh": "免费ai视频生成平台,ai图片,故事,音乐创作一站式平台-字节抖音旗下,即梦ai"
     },
     {
       "title": "OpenVoice",
@@ -2561,17 +2561,17 @@
       "descriptionZh": "ai设计神器,智能抠图,免费在线设计,模板,素材,图片增强,商品图-创客贴"
     },
     {
-      "title": "Pixmax-AI真人短剧-2D/3D漫剧创作平台",
-      "descriptionOriginal": "Pixmax,一站式AI内容创作工作流平台,聚合全球领先大模型,提供视频生成,图像生成等AI创作工具,从灵感到成片一站式完成,支持Seedance 2.0、Kling 3.0、Happy Horse 1.0、GPT Image2、Banana 等全球主流 AI 大模型!",
+      "title": "LibTV-免费视频创作神器",
+      "descriptionOriginal": "LibTV,专业视频创作工具平台，提供AI驱动的在线视频生成功能，结合AI绘画模型社区资源，支持用户进行高效视频制作与创意实现，适用于数字内容创作者和视觉艺术工作者",
       "type": "AI工具",
-      "url": "https://www.pixmax.cn/?utm_source=feizhuke.com_ad",
-      "sourceUrl": "https://www.pixmax.cn/?utm_source=feizhuke.com_ad",
+      "url": "https://feizhuke.com/liblib",
+      "sourceUrl": "https://feizhuke.com/liblib",
       "sourceCategoryOriginal": "AI视频工具 / AI视频生成",
       "sourceCategoryZh": "AI视频工具 / AI视频生成",
       "field": "内容创作",
       "subcategory": "AI视频生成",
       "sourceRank": 7,
-      "descriptionZh": "Pixmax,一站式AI内容创作工作流平台,聚合全球领先大模型,提供视频生成,图像生成等AI创作工具,从灵感到成片一站式完成,支持Seedance 2.0、Kling 3.0、Happy Horse 1.0、GPT Image2、Banana 等全球主流 AI 大模型!"
+      "descriptionZh": "LibTV,专业视频创作工具平台，提供AI驱动的在线视频生成功能，结合AI绘画模型社区资源，支持用户进行高效视频制作与创意实现，适用于数字内容创作者和视觉艺术工作者"
     },
     {
       "title": "Descript",
@@ -2964,17 +2964,17 @@
       "descriptionZh": "无界ai,人工智能绘画软件,app,网页版网址下载"
     },
     {
-      "title": "PixTV",
-      "descriptionOriginal": "PixTV,一站式AI创作平台融合视频生成图像生成与智能编辑功能支持Seedance等模型满足专业创作需求并提供无限画布工作流",
+      "title": "Pixmax-AI真人短剧-2D/3D漫剧创作平台",
+      "descriptionOriginal": "Pixmax,一站式AI内容创作工作流平台,聚合全球领先大模型,提供视频生成,图像生成等AI创作工具,从灵感到成片一站式完成,支持Seedance 2.0、Kling 3.0、Happy Horse 1.0、GPT Image2、Banana 等全球主流 AI 大模型!",
       "type": "AI工具",
-      "url": "https://pixtv.cgref.cn/s/4onypojnjx",
-      "sourceUrl": "https://pixtv.cgref.cn/s/4onypojnjx",
+      "url": "https://www.pixmax.cn/?utm_source=feizhuke.com_ad",
+      "sourceUrl": "https://www.pixmax.cn/?utm_source=feizhuke.com_ad",
       "sourceCategoryOriginal": "AI视频工具 / AI视频生成",
       "sourceCategoryZh": "AI视频工具 / AI视频生成",
       "field": "内容创作",
       "subcategory": "AI视频生成",
       "sourceRank": 8,
-      "descriptionZh": "PixTV,一站式AI创作平台融合视频生成图像生成与智能编辑功能支持Seedance等模型满足专业创作需求并提供无限画布工作流"
+      "descriptionZh": "Pixmax,一站式AI内容创作工作流平台,聚合全球领先大模型,提供视频生成,图像生成等AI创作工具,从灵感到成片一站式完成,支持Seedance 2.0、Kling 3.0、Happy Horse 1.0、GPT Image2、Banana 等全球主流 AI 大模型!"
     },
     {
       "title": "bandlab",
@@ -3354,17 +3354,17 @@
       "descriptionZh": "奇域ai,小红书推出的中式美学Ai绘画平台网站"
     },
     {
-      "title": "PixPix",
-      "descriptionOriginal": "PixPix,专为电商卖家打造,上传商品图一键生成亚马逊Temu速卖通独立站主图场景图详情页,支持AI抠图AI模特和爆款短视频",
+      "title": "PixTV",
+      "descriptionOriginal": "PixTV,一站式AI创作平台融合视频生成图像生成与智能编辑功能支持Seedance等模型满足专业创作需求并提供无限画布工作流",
       "type": "AI工具",
-      "url": "https://pixpix.cgref.cn/s/rpexgq4k90",
-      "sourceUrl": "https://pixpix.cgref.cn/s/rpexgq4k90",
+      "url": "https://pixtv.cgref.cn/s/4onypojnjx",
+      "sourceUrl": "https://pixtv.cgref.cn/s/4onypojnjx",
       "sourceCategoryOriginal": "AI视频工具 / AI视频生成",
       "sourceCategoryZh": "AI视频工具 / AI视频生成",
       "field": "内容创作",
       "subcategory": "AI视频生成",
       "sourceRank": 9,
-      "descriptionZh": "PixPix,专为电商卖家打造,上传商品图一键生成亚马逊Temu速卖通独立站主图场景图详情页,支持AI抠图AI模特和爆款短视频"
+      "descriptionZh": "PixTV,一站式AI创作平台融合视频生成图像生成与智能编辑功能支持Seedance等模型满足专业创作需求并提供无限画布工作流"
     },
     {
       "title": "Adobe Podcast",
@@ -3744,17 +3744,17 @@
       "descriptionZh": "海艺ai,免费高质的ai绘画网站,模型训练,快速文生图、图生图、条件生图等"
     },
     {
-      "title": "linkfox-免费ai视频/图片模特",
-      "descriptionOriginal": "免费ai视频生成,ai模特,ai商品图,视频,ai换衣,一键换色,ai换背景,电商专用,百万卖家的选择-linkfox",
+      "title": "PixPix",
+      "descriptionOriginal": "PixPix,专为电商卖家打造,上传商品图一键生成亚马逊Temu速卖通独立站主图场景图详情页,支持AI抠图AI模特和爆款短视频",
       "type": "AI工具",
-      "url": "https://feizhuke.com/linkfox",
-      "sourceUrl": "https://feizhuke.com/linkfox",
+      "url": "https://pixpix.cgref.cn/s/rpexgq4k90",
+      "sourceUrl": "https://pixpix.cgref.cn/s/rpexgq4k90",
       "sourceCategoryOriginal": "AI视频工具 / AI视频生成",
       "sourceCategoryZh": "AI视频工具 / AI视频生成",
       "field": "内容创作",
       "subcategory": "AI视频生成",
       "sourceRank": 10,
-      "descriptionZh": "免费ai视频生成,ai模特,ai商品图,视频,ai换衣,一键换色,ai换背景,电商专用,百万卖家的选择-linkfox"
+      "descriptionZh": "PixPix,专为电商卖家打造,上传商品图一键生成亚马逊Temu速卖通独立站主图场景图详情页,支持AI抠图AI模特和爆款短视频"
     },
     {
       "title": "uberduck",
@@ -4134,17 +4134,17 @@
       "descriptionZh": "豆包ai,网页版,电脑版,app下载,智能聊天对话问答助手全能工具"
     },
     {
-      "title": "RunningHub",
-      "descriptionOriginal": "RunningHub,原生AI智能体驱动的内容创作平台,提供ComfyUI工作流,AI视频图像生成,模型API及AI应用,支持短视频爆款模板和电商创作",
+      "title": "linkfox-免费ai视频/图片模特",
+      "descriptionOriginal": "免费ai视频生成,ai模特,ai商品图,视频,ai换衣,一键换色,ai换背景,电商专用,百万卖家的选择-linkfox",
       "type": "AI工具",
-      "url": "https://www.runninghub.cn?inviteCode=nwkyqdb3",
-      "sourceUrl": "https://www.runninghub.cn?inviteCode=nwkyqdb3",
+      "url": "https://feizhuke.com/linkfox",
+      "sourceUrl": "https://feizhuke.com/linkfox",
       "sourceCategoryOriginal": "AI视频工具 / AI视频生成",
       "sourceCategoryZh": "AI视频工具 / AI视频生成",
       "field": "内容创作",
       "subcategory": "AI视频生成",
       "sourceRank": 11,
-      "descriptionZh": "RunningHub,原生AI智能体驱动的内容创作平台,提供ComfyUI工作流,AI视频图像生成,模型API及AI应用,支持短视频爆款模板和电商创作"
+      "descriptionZh": "免费ai视频生成,ai模特,ai商品图,视频,ai换衣,一键换色,ai换背景,电商专用,百万卖家的选择-linkfox"
     },
     {
       "title": "通义听悟",
@@ -4511,17 +4511,17 @@
       "descriptionZh": "playground ai,免费ai绘画网站,每天免费1000张"
     },
     {
-      "title": "LiblibAI-免费AI视频/图片",
-      "descriptionOriginal": "LiblibAI,中国领先的AI创作平台与模型社区,提供SD模型下载,在线生成及工作流服务",
+      "title": "RunningHub",
+      "descriptionOriginal": "RunningHub,原生AI智能体驱动的内容创作平台,提供ComfyUI工作流,AI视频图像生成,模型API及AI应用,支持短视频爆款模板和电商创作",
       "type": "AI工具",
-      "url": "https://feizhuke.com/liblib-art",
-      "sourceUrl": "https://feizhuke.com/liblib-art",
+      "url": "https://www.runninghub.cn?inviteCode=nwkyqdb3",
+      "sourceUrl": "https://www.runninghub.cn?inviteCode=nwkyqdb3",
       "sourceCategoryOriginal": "AI视频工具 / AI视频生成",
       "sourceCategoryZh": "AI视频工具 / AI视频生成",
       "field": "内容创作",
       "subcategory": "AI视频生成",
       "sourceRank": 12,
-      "descriptionZh": "LiblibAI,中国领先的AI创作平台与模型社区,提供SD模型下载,在线生成及工作流服务"
+      "descriptionZh": "RunningHub,原生AI智能体驱动的内容创作平台,提供ComfyUI工作流,AI视频图像生成,模型API及AI应用,支持短视频爆款模板和电商创作"
     },
     {
       "title": "Murf AI",
@@ -4888,17 +4888,17 @@
       "descriptionZh": "bertha ai,测评2023,价格,功能,人工智能AI文案写作工具,图片生成器"
     },
     {
-      "title": "OiiOii",
-      "descriptionOriginal": "OiiOii,多智能体协作的AI动画创作平台让用户输入创作需求即可生成角色一致的高质量动画视频适合个人自媒体与社媒内容创作",
+      "title": "LiblibAI-免费AI视频/图片",
+      "descriptionOriginal": "LiblibAI,中国领先的AI创作平台与模型社区,提供SD模型下载,在线生成及工作流服务",
       "type": "AI工具",
-      "url": "https://www.oiioii.tv/home?invite=MIV9RQMTAPW5FJU",
-      "sourceUrl": "https://www.oiioii.tv/home?invite=MIV9RQMTAPW5FJU",
+      "url": "https://feizhuke.com/liblib-art",
+      "sourceUrl": "https://feizhuke.com/liblib-art",
       "sourceCategoryOriginal": "AI视频工具 / AI视频生成",
       "sourceCategoryZh": "AI视频工具 / AI视频生成",
       "field": "内容创作",
       "subcategory": "AI视频生成",
       "sourceRank": 13,
-      "descriptionZh": "OiiOii,多智能体协作的AI动画创作平台让用户输入创作需求即可生成角色一致的高质量动画视频适合个人自媒体与社媒内容创作"
+      "descriptionZh": "LiblibAI,中国领先的AI创作平台与模型社区,提供SD模型下载,在线生成及工作流服务"
     },
     {
       "title": "fakeyou",
@@ -5239,17 +5239,17 @@
       "descriptionZh": "craiyon ai,ai绘图软件,文本提示生成相应图像工具"
     },
     {
-      "title": "小云雀-ai视频神器",
-      "descriptionOriginal": "小云雀,抖音旗下AI内容创作Agent,基于Seedance 2.0模型,支持短剧一键成片,文生图,文生视频,降低创作门槛.",
+      "title": "OiiOii",
+      "descriptionOriginal": "OiiOii,多智能体协作的AI动画创作平台让用户输入创作需求即可生成角色一致的高质量动画视频适合个人自媒体与社媒内容创作",
       "type": "AI工具",
-      "url": "https://feizhuke.com/xiaoyunque",
-      "sourceUrl": "https://feizhuke.com/xiaoyunque",
+      "url": "https://www.oiioii.tv/home?invite=MIV9RQMTAPW5FJU",
+      "sourceUrl": "https://www.oiioii.tv/home?invite=MIV9RQMTAPW5FJU",
       "sourceCategoryOriginal": "AI视频工具 / AI视频生成",
       "sourceCategoryZh": "AI视频工具 / AI视频生成",
       "field": "内容创作",
       "subcategory": "AI视频生成",
       "sourceRank": 14,
-      "descriptionZh": "小云雀,抖音旗下AI内容创作Agent,基于Seedance 2.0模型,支持短剧一键成片,文生图,文生视频,降低创作门槛."
+      "descriptionZh": "OiiOii,多智能体协作的AI动画创作平台让用户输入创作需求即可生成角色一致的高质量动画视频适合个人自媒体与社媒内容创作"
     },
     {
       "title": "IBM Watson ai",
@@ -5564,7 +5564,7 @@
       "descriptionZh": "picso ai,在线ai绘画网站工具软件,照片编辑应用程序"
     },
     {
-      "title": "小云雀-ai视频智能体",
+      "title": "小云雀-ai视频神器",
       "descriptionOriginal": "小云雀,抖音旗下AI内容创作Agent,基于Seedance 2.0模型,支持短剧一键成片,文生图,文生视频,降低创作门槛.",
       "type": "AI工具",
       "url": "https://feizhuke.com/xiaoyunque",
@@ -5876,17 +5876,17 @@
       "descriptionZh": "一款专为普通用户与内容创作者设计的创意图片生成工具，通过上传照片即可自动生成具有趣味性、反差感和视觉冲击力的热门玩法图像。"
     },
     {
-      "title": "星流ai-免费图文/音视频",
-      "descriptionOriginal": "支持图/视频/3D/音频全链路创作与精细化编辑，低门槛实现专业级创意产出;星流AI是LiblibAI打造的一站式多模态AI设计Agent，深度优化中文语境",
+      "title": "小云雀-ai视频智能体",
+      "descriptionOriginal": "小云雀,抖音旗下AI内容创作Agent,基于Seedance 2.0模型,支持短剧一键成片,文生图,文生视频,降低创作门槛.",
       "type": "AI工具",
-      "url": "https://feizhuke.com/xingliu",
-      "sourceUrl": "https://feizhuke.com/xingliu",
+      "url": "https://feizhuke.com/xiaoyunque",
+      "sourceUrl": "https://feizhuke.com/xiaoyunque",
       "sourceCategoryOriginal": "AI视频工具 / AI视频生成",
       "sourceCategoryZh": "AI视频工具 / AI视频生成",
       "field": "内容创作",
       "subcategory": "AI视频生成",
       "sourceRank": 16,
-      "descriptionZh": "支持图/视频/3D/音频全链路创作与精细化编辑，低门槛实现专业级创意产出;星流AI是LiblibAI打造的一站式多模态AI设计Agent，深度优化中文语境"
+      "descriptionZh": "小云雀,抖音旗下AI内容创作Agent,基于Seedance 2.0模型,支持短剧一键成片,文生图,文生视频,降低创作门槛."
     },
     {
       "title": "网易天音",
@@ -6175,17 +6175,17 @@
       "descriptionZh": "mewxai,小海豚ai绘画网站,ai作画小程序,小红书爆火"
     },
     {
-      "title": "Tago AI-生成带货视频",
-      "descriptionOriginal": "\"一句话+一张图”即可生成爆款带货视频的AI视频创作引擎",
+      "title": "星流ai-免费图文/音视频",
+      "descriptionOriginal": "支持图/视频/3D/音频全链路创作与精细化编辑，低门槛实现专业级创意产出;星流AI是LiblibAI打造的一站式多模态AI设计Agent，深度优化中文语境",
       "type": "AI工具",
-      "url": "https://feizhuke.com/tagoai",
-      "sourceUrl": "https://feizhuke.com/tagoai",
+      "url": "https://feizhuke.com/xingliu",
+      "sourceUrl": "https://feizhuke.com/xingliu",
       "sourceCategoryOriginal": "AI视频工具 / AI视频生成",
       "sourceCategoryZh": "AI视频工具 / AI视频生成",
       "field": "内容创作",
       "subcategory": "AI视频生成",
       "sourceRank": 17,
-      "descriptionZh": "\"一句话+一张图”即可生成爆款带货视频的AI视频创作引擎"
+      "descriptionZh": "支持图/视频/3D/音频全链路创作与精细化编辑，低门槛实现专业级创意产出;星流AI是LiblibAI打造的一站式多模态AI设计Agent，深度优化中文语境"
     },
     {
       "title": "easy peasy ai",
@@ -6461,17 +6461,17 @@
       "descriptionZh": "Vega AI ,rightbrain art创作平台,Ai绘画，文生图，图生图，条件,支持风格定制"
     },
     {
-      "title": "星火绘镜-免费ai视频生成",
-      "descriptionOriginal": "超强AI视频创作平台，分镜自动拆分，画面一键生成。支持短剧、MV、预告片多题材，描述及创作，短视频轻松生成。-星火绘镜",
+      "title": "Tago AI-生成带货视频",
+      "descriptionOriginal": "\"一句话+一张图”即可生成爆款带货视频的AI视频创作引擎",
       "type": "AI工具",
-      "url": "https://feizhuke.com/xhhj",
-      "sourceUrl": "https://feizhuke.com/xhhj",
+      "url": "https://feizhuke.com/tagoai",
+      "sourceUrl": "https://feizhuke.com/tagoai",
       "sourceCategoryOriginal": "AI视频工具 / AI视频生成",
       "sourceCategoryZh": "AI视频工具 / AI视频生成",
       "field": "内容创作",
       "subcategory": "AI视频生成",
       "sourceRank": 18,
-      "descriptionZh": "超强AI视频创作平台，分镜自动拆分，画面一键生成。支持短剧、MV、预告片多题材，描述及创作，短视频轻松生成。-星火绘镜"
+      "descriptionZh": "\"一句话+一张图”即可生成爆款带货视频的AI视频创作引擎"
     },
     {
       "title": "Jasper ai",

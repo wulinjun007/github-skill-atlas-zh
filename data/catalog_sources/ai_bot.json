@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2026-12-14T15:40:41Z",
+  "fetchedAt": "2026-12-15T20:21:23Z",
   "sourceUrl": "https://ai-bot.cn/",
   "coverage": "只取首页公开的前 40 个工具卡和 38 个分类锚点；按 robots 限制，不抓搜索页或全站详情。",
   "items": [
     {
-      "title": "办公小浣熊",
-      "descriptionOriginal": "专业 AI 办公智能体",
-      "descriptionZh": "专业 AI 办公智能体",
+      "title": "Loomy",
+      "descriptionOriginal": "桌面端 AI 智能体，每天免费5000积分！",
+      "descriptionZh": "桌面端 AI 智能体，每天免费5000积分！",
       "type": "tool",
-      "url": "https://ai-bot.cn/sites/8516.html",
-      "sourceUrl": "https://ai-bot.cn/sites/8516.html",
+      "url": "https://ai-bot.cn/sites/73695.html",
+      "sourceUrl": "https://ai-bot.cn/sites/73695.html",
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
-      "field": "办公效率",
+      "field": "编程开发",
       "subcategory": "AI 工具",
       "sourceRank": 1
     },
@@ -95,15 +95,15 @@
       "sourceRank": 7
     },
     {
-      "title": "Loomy",
-      "descriptionOriginal": "桌面端 AI 智能体，每天免费5000积分！",
-      "descriptionZh": "桌面端 AI 智能体，每天免费5000积分！",
+      "title": "办公小浣熊",
+      "descriptionOriginal": "专业 AI 办公智能体",
+      "descriptionZh": "专业 AI 办公智能体",
       "type": "tool",
-      "url": "https://ai-bot.cn/sites/73695.html",
-      "sourceUrl": "https://ai-bot.cn/sites/73695.html",
+      "url": "https://ai-bot.cn/sites/8516.html",
+      "sourceUrl": "https://ai-bot.cn/sites/8516.html",
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
-      "field": "编程开发",
+      "field": "办公效率",
       "subcategory": "AI 工具",
       "sourceRank": 8
     },
@@ -420,19 +420,6 @@
       "sourceRank": 32
     },
     {
-      "title": "排版小星",
-      "descriptionOriginal": "AI 智能排版工具，一键生成爆款图文",
-      "descriptionZh": "AI 智能排版工具，一键生成爆款图文",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/82376.html",
-      "sourceUrl": "https://ai-bot.cn/sites/82376.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "其他",
-      "subcategory": "AI 工具",
-      "sourceRank": 33
-    },
-    {
       "title": "新华妙笔",
       "descriptionOriginal": "新华社推出的AI公文写作平台",
       "descriptionZh": "新华社推出的AI公文写作平台",
@@ -443,7 +430,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 34
+      "sourceRank": 33
     },
     {
       "title": "丹青妙笔",
@@ -456,7 +443,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 35
+      "sourceRank": 34
     },
     {
       "title": "FeelFish",
@@ -469,7 +456,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 36
+      "sourceRank": 35
     },
     {
       "title": "Loomi",
@@ -482,7 +469,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 37
+      "sourceRank": 36
     },
     {
       "title": "落笔AI写作",
@@ -495,7 +482,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 38
+      "sourceRank": 37
     },
     {
       "title": "创飞写作",
@@ -508,7 +495,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 39
+      "sourceRank": 38
     },
     {
       "title": "超级小说家",
@@ -520,6 +507,19 @@
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 39
+    },
+    {
+      "title": "材料星AI",
+      "descriptionOriginal": "专为秘书工作设计的AI写作工具",
+      "descriptionZh": "专为秘书工作设计的AI写作工具",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/70397.html",
+      "sourceUrl": "https://ai-bot.cn/sites/70397.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "设计创意",
       "subcategory": "AI 工具",
       "sourceRank": 40
     }

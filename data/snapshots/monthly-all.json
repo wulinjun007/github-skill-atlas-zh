@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://github.com/trending?since=monthly",
-  "fetchedAt": "2026-12-14T15:41:01Z",
+  "fetchedAt": "2026-12-15T20:22:20Z",
   "items": [
     {
       "rank": 1,
@@ -8,19 +8,19 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 41184,
-      "forks": 15014,
-      "periodStars": 37476
+      "stars": 42689,
+      "forks": 15358,
+      "periodStars": 38397
     },
     {
       "rank": 2,
       "name": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 86 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 38323,
-      "forks": 3577,
-      "periodStars": 32751
+      "stars": 38641,
+      "forks": 3606,
+      "periodStars": 32907
     },
     {
       "rank": 3,
@@ -28,9 +28,9 @@
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 47096,
-      "forks": 9807,
-      "periodStars": 6723
+      "stars": 47270,
+      "forks": 9903,
+      "periodStars": 6743
     },
     {
       "rank": 4,
@@ -38,9 +38,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 18068,
-      "forks": 1830,
-      "periodStars": 9345
+      "stars": 18187,
+      "forks": 1818,
+      "periodStars": 9400
     },
     {
       "rank": 5,
@@ -48,9 +48,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 84361,
-      "forks": 7637,
-      "periodStars": 16915
+      "stars": 84736,
+      "forks": 7687,
+      "periodStars": 17116
     },
     {
       "rank": 6,
@@ -58,9 +58,9 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 73454,
-      "forks": 6770,
-      "periodStars": 14691
+      "stars": 73855,
+      "forks": 6801,
+      "periodStars": 15006
     },
     {
       "rank": 7,
@@ -68,29 +68,29 @@
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 100229,
-      "forks": 16891,
-      "periodStars": 40460
+      "stars": 101714,
+      "forks": 17103,
+      "periodStars": 40791
     },
     {
       "rank": 8,
-      "name": "kajisho5/ffmpeg-skill",
-      "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "language": "Python",
-      "stars": 16653,
-      "forks": 1278,
-      "periodStars": 11037
-    },
-    {
-      "rank": 9,
       "name": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 24568,
-      "forks": 2865,
-      "periodStars": 7838
+      "stars": 25272,
+      "forks": 2931,
+      "periodStars": 8361
+    },
+    {
+      "rank": 9,
+      "name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "stars": 77088,
+      "forks": 10051,
+      "periodStars": 11989
     },
     {
       "rank": 10,
@@ -98,59 +98,59 @@
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 207968,
-      "forks": 24361,
-      "periodStars": 14288
+      "stars": 208378,
+      "forks": 24408,
+      "periodStars": 14166
     },
     {
       "rank": 11,
+      "name": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "language": "Python",
+      "stars": 16967,
+      "forks": 1293,
+      "periodStars": 11181
+    },
+    {
+      "rank": 12,
       "name": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 337697,
-      "forks": 30157,
-      "periodStars": 24211
-    },
-    {
-      "rank": 12,
-      "name": "jingyaogong/minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "language": "Python",
-      "stars": 76926,
-      "forks": 10036,
-      "periodStars": 11869
+      "stars": 338421,
+      "forks": 30202,
+      "periodStars": 24353
     },
     {
       "rank": 13,
-      "name": "obsidianmd/obsidian-skills",
-      "url": "https://github.com/obsidianmd/obsidian-skills",
-      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "language": "Shell",
-      "stars": 58783,
-      "forks": 4089,
-      "periodStars": 6484
-    },
-    {
-      "rank": 14,
-      "name": "arjun988/blender-skills",
-      "url": "https://github.com/arjun988/blender-skills",
-      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
-      "language": "TypeScript",
-      "stars": 7706,
-      "forks": 663,
-      "periodStars": 4691
-    },
-    {
-      "rank": 15,
       "name": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 182295,
-      "forks": 11746,
-      "periodStars": 56134
+      "stars": 185740,
+      "forks": 11946,
+      "periodStars": 58260
+    },
+    {
+      "rank": 14,
+      "name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "",
+      "stars": 140893,
+      "forks": 15268,
+      "periodStars": 13525
+    },
+    {
+      "rank": 15,
+      "name": "arjun988/blender-skills",
+      "url": "https://github.com/arjun988/blender-skills",
+      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+      "language": "TypeScript",
+      "stars": 8072,
+      "forks": 677,
+      "periodStars": 4896
     },
     {
       "rank": 16,
@@ -158,9 +158,9 @@
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
-      "stars": 71688,
-      "forks": 3468,
-      "periodStars": 4770
+      "stars": 71838,
+      "forks": 3470,
+      "periodStars": 4881
     }
   ]
 }
