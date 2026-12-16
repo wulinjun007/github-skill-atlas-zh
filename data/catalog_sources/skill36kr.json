@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T12:26:14Z",
+  "fetchedAt": "2026-12-16T21:45:19Z",
   "sourceUrl": "https://www.skill36kr.com/",
   "coverage": "公开任务分类 API：每类按源站默认顺序前 50，去重后 400 条；并非站内全部技能。",
   "items": [
@@ -771,6 +771,19 @@
       "sourceRank": 59
     },
     {
+      "title": "freefall",
+      "descriptionOriginal": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "descriptionZh": "",
+      "type": "skill",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=freefall",
+      "sourceCategoryOriginal": "AI Agents",
+      "sourceCategoryZh": "内容与创意",
+      "field": "设计创意",
+      "subcategory": "内容与创意",
+      "sourceRank": 60
+    },
+    {
       "title": "docker-android",
       "descriptionOriginal": "Android in docker solution with noVNC supported, video recording and mcp server",
       "descriptionZh": "",
@@ -781,7 +794,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 60
+      "sourceRank": 61
     },
     {
       "title": "humanizer",
@@ -794,7 +807,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 61
+      "sourceRank": 62
     },
     {
       "title": "xiaohongshu-mcp",
@@ -807,7 +820,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 62
+      "sourceRank": 63
     },
     {
       "title": "google-gemini/gemini-interactions-api",
@@ -820,7 +833,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 63
+      "sourceRank": 64
     },
     {
       "title": "brag",
@@ -833,7 +846,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 64
+      "sourceRank": 65
     },
     {
       "title": "OpenCreator",
@@ -846,7 +859,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 65
+      "sourceRank": 66
     },
     {
       "title": "Kami",
@@ -859,7 +872,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 66
+      "sourceRank": 67
     },
     {
       "title": "XHS-Downloader",
@@ -872,7 +885,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 67
+      "sourceRank": 68
     },
     {
       "title": "Orchestra-Research/AI-research-SKILLs",
@@ -885,7 +898,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 68
+      "sourceRank": 69
     },
     {
       "title": "openshorts",
@@ -898,7 +911,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 69
+      "sourceRank": 70
     },
     {
       "title": "stop-slop",
@@ -911,7 +924,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 70
+      "sourceRank": 71
     },
     {
       "title": "openmotion",
@@ -924,7 +937,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 71
+      "sourceRank": 72
     },
     {
       "title": "autoclip",
@@ -937,7 +950,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 72
+      "sourceRank": 73
     },
     {
       "title": "claude-obsidian",
@@ -950,7 +963,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 73
+      "sourceRank": 74
     },
     {
       "title": "inkos",
@@ -963,7 +976,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 74
+      "sourceRank": 75
     },
     {
       "title": "stickman-video-director",
@@ -976,7 +989,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 75
+      "sourceRank": 76
     },
     {
       "title": "aigcpanel",
@@ -989,7 +1002,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 76
+      "sourceRank": 77
     },
     {
       "title": "cheating-daddy",
@@ -1002,7 +1015,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 77
+      "sourceRank": 78
     },
     {
       "title": "LobsterAI",
@@ -1015,7 +1028,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 78
+      "sourceRank": 79
     },
     {
       "title": "AI-Coding-Guide-Zh",
@@ -1028,7 +1041,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 79
+      "sourceRank": 80
     },
     {
       "title": "guizang-social-card-skill",
@@ -1041,7 +1054,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 80
+      "sourceRank": 81
     },
     {
       "title": "claude-scholar",
@@ -1054,7 +1067,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 81
+      "sourceRank": 82
     },
     {
       "title": "awesome-openclaw-usecases-zh",
@@ -1067,7 +1080,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 82
+      "sourceRank": 83
     },
     {
       "title": "microfeed",
@@ -1080,7 +1093,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 83
+      "sourceRank": 84
     },
     {
       "title": "remotion-dev/remotion",
@@ -1093,7 +1106,20 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 84
+      "sourceRank": 85
+    },
+    {
+      "title": "open-skydive",
+      "descriptionOriginal": "Open-source voice-and-screen agent. Say it, your Mac does it.",
+      "descriptionZh": "",
+      "type": "skill",
+      "url": "https://github.com/Anil-matcha/open-skydive",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=open-skydive",
+      "sourceCategoryOriginal": "AI Agents",
+      "sourceCategoryZh": "内容与创意",
+      "field": "设计创意",
+      "subcategory": "内容与创意",
+      "sourceRank": 86
     },
     {
       "title": "Generative-Media-Skills",
@@ -1106,7 +1132,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 85
+      "sourceRank": 87
     },
     {
       "title": "oh-story-claudecode",
@@ -1119,7 +1145,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 86
+      "sourceRank": 88
     },
     {
       "title": "arscontexta",
@@ -1132,7 +1158,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 87
+      "sourceRank": 89
     },
     {
       "title": "youtube-automation-agent",
@@ -1145,7 +1171,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 88
+      "sourceRank": 90
     },
     {
       "title": "manju-laoli-skill",
@@ -1158,7 +1184,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 89
+      "sourceRank": 91
     },
     {
       "title": "lean-ctx",
@@ -1171,7 +1197,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 90
+      "sourceRank": 92
     },
     {
       "title": "codex-ppt-skill",
@@ -1184,7 +1210,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 91
+      "sourceRank": 93
     },
     {
       "title": "agent-video-toolkit",
@@ -1197,7 +1223,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 92
+      "sourceRank": 94
     },
     {
       "title": "chinese-novelist-skill",
@@ -1210,7 +1236,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 93
+      "sourceRank": 95
     },
     {
       "title": "xiaohongshu-cli",
@@ -1223,7 +1249,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 94
+      "sourceRank": 96
     },
     {
       "title": "LinguaGacha",
@@ -1236,7 +1262,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 95
+      "sourceRank": 97
     },
     {
       "title": "Agnentic-Voice-AI-SDK",
@@ -1249,7 +1275,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 96
+      "sourceRank": 98
     },
     {
       "title": "Android-MVVM-Architecture-Android-Voice-AI-SDK",
@@ -1262,7 +1288,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 97
+      "sourceRank": 99
     },
     {
       "title": "hacker-podcast",
@@ -1272,32 +1298,6 @@
       "url": "https://github.com/miantiao-me/hacker-podcast",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=hacker-podcast",
       "sourceCategoryOriginal": "AI Agents",
-      "sourceCategoryZh": "内容与创意",
-      "field": "设计创意",
-      "subcategory": "内容与创意",
-      "sourceRank": 98
-    },
-    {
-      "title": "pluely",
-      "descriptionOriginal": "Cluely的开源替代方案 - 这是一个速度极快、以隐私为先的人工智能助手，可以在会议、访谈和对话中无缝运行，并且不会引起任何人的注意。该助手使用 Tauri 构建，具有原生性能，体积仅为 10MB。在视频通话、屏幕共享和录音中完全无法被追踪。",
-      "descriptionZh": "Cluely的开源替代方案 - 这是一个速度极快、以隐私为先的人工智能助手，可以在会议、访谈和对话中无缝运行，并且不会引起任何人的注意。该助手使用 Tauri 构建，具有原生性能，体积仅为 10MB。在视频通话、屏幕共享和录音中完全无法被追踪。",
-      "type": "skill",
-      "url": "https://github.com/iamsrikanthnani/pluely",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=pluely",
-      "sourceCategoryOriginal": "AI Agents",
-      "sourceCategoryZh": "内容与创意",
-      "field": "设计创意",
-      "subcategory": "内容与创意",
-      "sourceRank": 99
-    },
-    {
-      "title": "NVIDIA/video-search-and-summarization/vss-frag",
-      "descriptionOriginal": "使用 VSS 视频搜索片段扩展功能、长视频摘要 (LVS)、企业级 RAG 知识检索以及人工参与参数协同，生成视频摘要报告。",
-      "descriptionZh": "使用 VSS 视频搜索片段扩展功能、长视频摘要 (LVS)、企业级 RAG 知识检索以及人工参与参数协同，生成视频摘要报告。",
-      "type": "skill",
-      "url": "https://github.com/NVIDIA/skills/tree/main/skills/video-search-and-summarization/vss-frag",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=nvidia-video-search-and-summarization-vss-frag",
-      "sourceCategoryOriginal": "video-search-and-summarization",
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
