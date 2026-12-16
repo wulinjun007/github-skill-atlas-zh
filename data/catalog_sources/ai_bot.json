@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T20:21:23Z",
+  "fetchedAt": "2026-12-16T12:26:11Z",
   "sourceUrl": "https://ai-bot.cn/",
   "coverage": "只取首页公开的前 40 个工具卡和 38 个分类锚点；按 robots 限制，不抓搜索页或全站详情。",
   "items": [
@@ -121,6 +121,45 @@
       "sourceRank": 9
     },
     {
+      "title": "漫画小星",
+      "descriptionOriginal": "AI 漫画生成工具",
+      "descriptionZh": "AI 漫画生成工具",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/92031.html",
+      "sourceUrl": "https://ai-bot.cn/sites/92031.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "其他",
+      "subcategory": "AI 工具",
+      "sourceRank": 10
+    },
+    {
+      "title": "简单多MCW",
+      "descriptionOriginal": "营销物料 AI 创作平台",
+      "descriptionZh": "营销物料 AI 创作平台",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/92005.html",
+      "sourceUrl": "https://ai-bot.cn/sites/92005.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 11
+    },
+    {
+      "title": "智作TV",
+      "descriptionOriginal": "讯飞智作推出的画布式 AI 视频创作平台",
+      "descriptionZh": "讯飞智作推出的画布式 AI 视频创作平台",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/91889.html",
+      "sourceUrl": "https://ai-bot.cn/sites/91889.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "设计创意",
+      "subcategory": "AI 工具",
+      "sourceRank": 12
+    },
+    {
       "title": "Rex",
       "descriptionOriginal": "Superlogical 推出的 AI 编程智能体协作工具",
       "descriptionZh": "Superlogical 推出的 AI 编程智能体协作工具",
@@ -131,7 +170,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "编程开发",
       "subcategory": "AI 工具",
-      "sourceRank": 10
+      "sourceRank": 13
     },
     {
       "title": "Mira",
@@ -144,7 +183,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "编程开发",
       "subcategory": "AI 工具",
-      "sourceRank": 11
+      "sourceRank": 14
     },
     {
       "title": "Hiburst",
@@ -156,45 +195,6 @@
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
-      "subcategory": "AI 工具",
-      "sourceRank": 12
-    },
-    {
-      "title": "Oil Studio",
-      "descriptionOriginal": "AI 自动运镜录屏工具",
-      "descriptionZh": "AI 自动运镜录屏工具",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/91631.html",
-      "sourceUrl": "https://ai-bot.cn/sites/91631.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "其他",
-      "subcategory": "AI 工具",
-      "sourceRank": 13
-    },
-    {
-      "title": "斑马文盾",
-      "descriptionOriginal": "离线 AI 文书脱敏安全工具",
-      "descriptionZh": "离线 AI 文书脱敏安全工具",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/91588.html",
-      "sourceUrl": "https://ai-bot.cn/sites/91588.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "安全运维",
-      "subcategory": "AI 工具",
-      "sourceRank": 14
-    },
-    {
-      "title": "Lap",
-      "descriptionOriginal": "腾讯光子工作室推出的游戏资产智能平台",
-      "descriptionZh": "腾讯光子工作室推出的游戏资产智能平台",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/91647.html",
-      "sourceUrl": "https://ai-bot.cn/sites/91647.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "其他",
       "subcategory": "AI 工具",
       "sourceRank": 15
     },

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T20:21:33Z",
+  "fetchedAt": "2026-12-16T12:26:21Z",
   "sourceUrl": "https://www.aigc.cn/",
   "coverage": {
     "scope": "首页静态可见的 AI 工具卡及原站更多工具分类入口",
@@ -7,7 +7,7 @@
     "collected": 377,
     "maxItems": 500,
     "categoryCount": 17,
-    "fetchedAt": "2026-12-16T04:21:33+08:00",
+    "fetchedAt": "2026-12-16T20:26:21+08:00",
     "note": "部分条目经目录方的外跳/推广域名；保留页面原始 URL 和分类，不推断产品官网。",
     "failures": []
   },
@@ -272,7 +272,7 @@
     },
     {
       "title": "即梦AI视频生成",
-      "descriptionOriginal": "SeeDance2.5全球发布，支持多镜头和运镜",
+      "descriptionOriginal": "SeeDance2.6全球发布，支持多镜头和运镜",
       "type": "AI工具",
       "url": "https://jimeng.jianying.com/ai-tool/home/?utm_medium=aitools&utm_source=aigc&utm_campaign=null&utm_content=hw_jm_aigc",
       "sourceUrl": "https://www.aigc.cn/favorites/ai-video-generator",
@@ -281,7 +281,7 @@
       "field": "内容创作",
       "subcategory": "AIGC视频创作",
       "sourceRank": 2,
-      "descriptionZh": "SeeDance2.5全球发布，支持多镜头和运镜"
+      "descriptionZh": "SeeDance2.6全球发布，支持多镜头和运镜"
     },
     {
       "title": "稿定AI-文生图",
@@ -1258,7 +1258,7 @@
       "title": "千问办公",
       "descriptionOriginal": "阿里巴巴推出的一款专业级 AI 协同办公平台，由钉钉业务线主导研发。它并非一个简单的对话式 AI 助手，而是一个能够理解、拆解并执行复杂任务的 AI Agent（智能体）系统，旨在实现从“任务”到“交付”的全流程自动化。",
       "type": "AI工具",
-      "url": "https://assets.qwenwork.cn/release/latest/qwenworkcn-setup-x64.exe?response-content-disposition=attachment%3Bfilename%3Dqwenworkcn-xingdoukejiDownload118_setup-x64.exe",
+      "url": "https://qwenwork.cn/",
       "sourceUrl": "https://www.aigc.cn/favorites/desktop-ai-assistant",
       "sourceCategoryOriginal": "AI 智能体平台",
       "sourceCategoryZh": "AI 智能体平台",
@@ -1553,8 +1553,8 @@
       "descriptionZh": "阿里巴巴达摩院医疗AI医学影像早筛平台达医智影，结合阿里云算力，赋能医学影像癌症AI筛检，致力癌症早筛、肿瘤筛查等各类急症和慢病的早期检查，为实现筛查精准性提升，以及平扫CT+AI多癌筛查能力成为可能。"
     },
     {
-      "title": "即梦AI-Seedance2.5",
-      "descriptionOriginal": "SeeDance2.5 全球发布",
+      "title": "即梦AI-Seedance2.6",
+      "descriptionOriginal": "SeeDance2.6 最新发布",
       "type": "AI工具",
       "url": "https://jimeng.jianying.com/ai-tool/home/?utm_medium=aitools&utm_source=aigc&utm_campaign=null&utm_content=hw_jm_aigc",
       "sourceUrl": "https://www.aigc.cn/",
@@ -1563,7 +1563,7 @@
       "field": "其他",
       "subcategory": "AIGC工具推荐",
       "sourceRank": 8,
-      "descriptionZh": "SeeDance2.5 全球发布"
+      "descriptionZh": "SeeDance2.6 最新发布"
     },
     {
       "title": "讯飞星火",
