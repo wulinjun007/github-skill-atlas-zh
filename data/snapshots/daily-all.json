@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://github.com/trending?since=daily",
-  "fetchedAt": "2026-12-17T07:21:25Z",
+  "fetchedAt": "2026-12-17T18:27:29Z",
   "items": [
     {
       "rank": 1,
@@ -8,119 +8,109 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 10463,
-      "forks": 1284,
-      "periodStars": 620
+      "stars": 11034,
+      "forks": 1324,
+      "periodStars": 1238
     },
     {
       "rank": 2,
-      "name": "danieldaeschle/rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "stars": 2757,
-      "forks": 298,
-      "periodStars": 825
-    },
-    {
-      "rank": 3,
-      "name": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "language": "TypeScript",
-      "stars": 109088,
-      "forks": 10164,
-      "periodStars": 2118
-    },
-    {
-      "rank": 4,
-      "name": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "stars": 71667,
-      "forks": 7050,
-      "periodStars": 753
-    },
-    {
-      "rank": 5,
       "name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 349998,
-      "forks": 29682,
-      "periodStars": 1313
+      "stars": 350630,
+      "forks": 29727,
+      "periodStars": 1341
+    },
+    {
+      "rank": 3,
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 72257,
+      "forks": 7088,
+      "periodStars": 1270
+    },
+    {
+      "rank": 4,
+      "name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 5835,
+      "forks": 635,
+      "periodStars": 242
+    },
+    {
+      "rank": 5,
+      "name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 2987,
+      "forks": 321,
+      "periodStars": 669
     },
     {
       "rank": 6,
-      "name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars": 18313,
-      "forks": 3142,
-      "periodStars": 2614
-    },
-    {
-      "rank": 7,
-      "name": "Zaneris/passenger",
-      "url": "https://github.com/Zaneris/passenger",
-      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "language": "C#",
-      "stars": 1983,
-      "forks": 143,
-      "periodStars": 523
-    },
-    {
-      "rank": 8,
-      "name": "horizon-rust/horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "language": "Rust",
-      "stars": 14968,
-      "forks": 2521,
-      "periodStars": 1040
-    },
-    {
-      "rank": 9,
-      "name": "jamwithai/production-agentic-rag-course",
-      "url": "https://github.com/jamwithai/production-agentic-rag-course",
-      "description": "",
-      "language": "Python",
-      "stars": 11049,
-      "forks": 2364,
-      "periodStars": 173
-    },
-    {
-      "rank": 10,
-      "name": "vllm-project/vllm-ascend",
-      "url": "https://github.com/vllm-project/vllm-ascend",
-      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "language": "Python",
-      "stars": 3415,
-      "forks": 3057,
-      "periodStars": 6
-    },
-    {
-      "rank": 11,
-      "name": "aquasecurity/trivy",
-      "url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "language": "Go",
-      "stars": 40595,
-      "forks": 1073,
-      "periodStars": 48
-    },
-    {
-      "rank": 12,
       "name": "gofiber/fiber",
       "url": "https://github.com/gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
-      "stars": 40783,
-      "forks": 2241,
-      "periodStars": 33
+      "stars": 40911,
+      "forks": 2249,
+      "periodStars": 388
+    },
+    {
+      "rank": 7,
+      "name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": 65164,
+      "forks": 11565,
+      "periodStars": 264
+    },
+    {
+      "rank": 8,
+      "name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 40749,
+      "forks": 1078,
+      "periodStars": 366
+    },
+    {
+      "rank": 9,
+      "name": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "language": "C#",
+      "stars": 2109,
+      "forks": 148,
+      "periodStars": 388
+    },
+    {
+      "rank": 10,
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 18917,
+      "forks": 3220,
+      "periodStars": 1432
+    },
+    {
+      "rank": 11,
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 339647,
+      "forks": 30245,
+      "periodStars": 576
     }
   ]
 }

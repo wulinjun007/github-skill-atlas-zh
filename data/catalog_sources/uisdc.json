@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T07:19:46Z",
+  "fetchedAt": "2026-12-17T18:27:26Z",
   "sourceUrl": "https://hao.uisdc.com/ai/",
   "coverage": {
     "scope": "AI 导航页已渲染的工具卡和 h2 原生分类锚点",
@@ -7,7 +7,7 @@
     "collected": 294,
     "maxItems": 500,
     "categoryCount": 20,
-    "fetchedAt": "2026-12-17T15:19:46+08:00",
+    "fetchedAt": "2026-12-18T02:27:26+08:00",
     "note": "原站所称更新频率及推广文案未独立验证；条目链接与原站页面一致。",
     "failures": []
   },
@@ -3459,7 +3459,7 @@
     },
     {
       "title": "像素蛋糕",
-      "descriptionOriginal": "商业级AI修图神器，摄影师修图效率提10倍",
+      "descriptionOriginal": "PC手机平板全平台！AI追色自然肤质精修，摄影师与个人写真修图神器",
       "type": "AI工具",
       "url": "https://www.pixcakeai.com/",
       "sourceUrl": "https://hao.uisdc.com/ai/#smart9",
@@ -3468,7 +3468,7 @@
       "field": "设计创意",
       "subcategory": "AI图像处理",
       "sourceRank": 19,
-      "descriptionZh": "商业级AI修图神器，摄影师修图效率提10倍"
+      "descriptionZh": "PC手机平板全平台！AI追色自然肤质精修，摄影师与个人写真修图神器"
     },
     {
       "title": "新华妙笔",
