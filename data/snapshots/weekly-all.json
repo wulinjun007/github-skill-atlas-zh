@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://github.com/trending?since=weekly",
-  "fetchedAt": "2026-12-16T21:45:33Z",
+  "fetchedAt": "2026-12-17T07:21:26Z",
   "items": [
     {
       "rank": 1,
@@ -8,9 +8,9 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 41730,
-      "forks": 2770,
-      "periodStars": 5826
+      "stars": 41886,
+      "forks": 2761,
+      "periodStars": 6499
     },
     {
       "rank": 2,
@@ -18,9 +18,9 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 17764,
-      "forks": 3121,
-      "periodStars": 5745
+      "stars": 18313,
+      "forks": 3142,
+      "periodStars": 7756
     },
     {
       "rank": 3,
@@ -28,9 +28,9 @@
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars": 18551,
-      "forks": 2167,
-      "periodStars": 11968
+      "stars": 18840,
+      "forks": 1923,
+      "periodStars": 12710
     },
     {
       "rank": 4,
@@ -38,9 +38,9 @@
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 25283,
-      "forks": 2375,
-      "periodStars": 5036
+      "stars": 25401,
+      "forks": 2352,
+      "periodStars": 5035
     },
     {
       "rank": 5,
@@ -48,9 +48,9 @@
       "url": "https://github.com/MiniMax-AI/minimax-code",
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "language": "TypeScript",
-      "stars": 3678,
-      "forks": 443,
-      "periodStars": 1218
+      "stars": 3712,
+      "forks": 439,
+      "periodStars": 1071
     },
     {
       "rank": 6,
@@ -58,9 +58,9 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 21125,
-      "forks": 1752,
-      "periodStars": 7804
+      "stars": 21388,
+      "forks": 1748,
+      "periodStars": 6972
     },
     {
       "rank": 7,
@@ -68,9 +68,9 @@
       "url": "https://github.com/koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
-      "stars": 95199,
-      "forks": 14791,
-      "periodStars": 3337
+      "stars": 95285,
+      "forks": 14605,
+      "periodStars": 3507
     },
     {
       "rank": 8,
@@ -78,9 +78,9 @@
       "url": "https://github.com/PurpleDoubleD/locally-uncensored",
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
-      "stars": 9607,
-      "forks": 1228,
-      "periodStars": 3996
+      "stars": 9683,
+      "forks": 1240,
+      "periodStars": 3813
     },
     {
       "rank": 9,
@@ -88,9 +88,9 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 7693,
-      "forks": 1267,
-      "periodStars": 2937
+      "stars": 7797,
+      "forks": 1252,
+      "periodStars": 2714
     },
     {
       "rank": 10,
@@ -98,9 +98,9 @@
       "url": "https://github.com/KKKKhazix/khazix-skills",
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
-      "stars": 23956,
-      "forks": 2493,
-      "periodStars": 1038
+      "stars": 24027,
+      "forks": 2498,
+      "periodStars": 1082
     },
     {
       "rank": 11,
@@ -108,9 +108,9 @@
       "url": "https://github.com/forcedotcom/sf-skills",
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
-      "stars": 1717,
-      "forks": 477,
-      "periodStars": 446
+      "stars": 1730,
+      "forks": 471,
+      "periodStars": 483
     },
     {
       "rank": 12,
@@ -118,9 +118,9 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 273521,
-      "forks": 62698,
-      "periodStars": 3788
+      "stars": 273670,
+      "forks": 62454,
+      "periodStars": 4237
     },
     {
       "rank": 13,
@@ -128,9 +128,9 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 188628,
-      "forks": 12174,
-      "periodStars": 19879
+      "stars": 189976,
+      "forks": 12252,
+      "periodStars": 19863
     },
     {
       "rank": 14,
@@ -138,9 +138,9 @@
       "url": "https://github.com/hindsightai/hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
-      "stars": 74016,
-      "forks": 9165,
-      "periodStars": 8856
+      "stars": 74200,
+      "forks": 9181,
+      "periodStars": 7890
     },
     {
       "rank": 15,
@@ -148,9 +148,9 @@
       "url": "https://github.com/RinDig/icm-architect",
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
-      "stars": 12996,
-      "forks": 1095,
-      "periodStars": 3050
+      "stars": 13091,
+      "forks": 1060,
+      "periodStars": 2534
     },
     {
       "rank": 16,
@@ -158,9 +158,9 @@
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars": 214653,
-      "forks": 12759,
-      "periodStars": 6805
+      "stars": 214923,
+      "forks": 12587,
+      "periodStars": 7014
     },
     {
       "rank": 17,
@@ -168,9 +168,9 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 9987,
-      "forks": 1256,
-      "periodStars": 876
+      "stars": 10463,
+      "forks": 1284,
+      "periodStars": 907
     },
     {
       "rank": 18,
@@ -178,9 +178,9 @@
       "url": "https://github.com/ArnasDon/wacrm",
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
-      "stars": 4916,
-      "forks": 8071,
-      "periodStars": 923
+      "stars": 4935,
+      "forks": 8064,
+      "periodStars": 906
     }
   ]
 }

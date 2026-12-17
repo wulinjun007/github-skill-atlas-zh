@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-16T21:45:19Z",
+  "fetchedAt": "2026-12-17T07:19:36Z",
   "sourceUrl": "https://github.com/xx025/carrot",
   "coverage": {
     "scope": "GitHub 仓库 main 分支 README 表格的 12 个原生分组",
-    "availableOnReadPages": 447,
-    "collected": 447,
+    "availableOnReadPages": 461,
+    "collected": 461,
     "maxItems": 500,
     "categoryCount": 12,
-    "fetchedAt": "2026-12-17T05:45:19+08:00",
+    "fetchedAt": "2026-12-17T15:19:36+08:00",
     "note": "README 是人工维护清单；站点价格、可用性和免费标记均未逐一验证。",
     "failures": []
   },
@@ -440,30 +440,30 @@
       "descriptionZh": "款基于ChatGPT3.5，ChatGPT4，DALL·E 3，ERNIE-Bot 4（文言一心）等Ai大模型的工作生活学习相关的聊天对话助手，ChatGPT3.5无需梯子，无需登录，免费使用"
     },
     {
-      "title": "CrestGeo",
-      "descriptionOriginal": "🆕抽样检查品牌在 AI 回答中的提及情况，并检查网站的 robots.txt、结构化数据和 llms.txt 等。",
+      "title": "MaxGrowth.ai",
+      "descriptionOriginal": "🆕面向出海品牌的社区营销服务，提供 MaxGrowth Answers，用于查看品牌在 AI 搜索答案中的提及和引用情况。",
       "type": "AI工具",
-      "url": "https://crestgeo.com/",
+      "url": "https://maxgrowth.ai/services/community-marketing.html",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "营销、商业与客户服务",
       "sourceCategoryZh": "营销、商业与客户服务",
       "field": "营销增长",
       "subcategory": "营销、商业与客户服务",
       "sourceRank": 3,
-      "descriptionZh": "🆕抽样检查品牌在 AI 回答中的提及情况，并检查网站的 robots.txt、结构化数据和 llms.txt 等。"
+      "descriptionZh": "🆕面向出海品牌的社区营销服务，提供 MaxGrowth Answers，用于查看品牌在 AI 搜索答案中的提及和引用情况。"
     },
     {
-      "title": "千里策 ApplyMentor",
-      "descriptionOriginal": "🆕面向求职者的开源本地工具，支持岗位整理、简历定制、投递跟踪和面试练习，可选用 AI，官网提供示例演示。",
+      "title": "蚂蚁游戏 Ant Games",
+      "descriptionOriginal": "🆕原创浏览器游戏平台，部分游戏提供自动设计或自动驾驶，并支持玩家脚本和 AI 智能体参与游戏。",
       "type": "AI工具",
-      "url": "https://fangnster.github.io/applymentor?lang=zh",
+      "url": "https://antgames.ai/zh/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "垂直应用与生活娱乐",
       "sourceCategoryZh": "垂直应用与生活娱乐",
       "field": "生活服务",
       "subcategory": "垂直应用与生活娱乐",
       "sourceRank": 3,
-      "descriptionZh": "🆕面向求职者的开源本地工具，支持岗位整理、简历定制、投递跟踪和面试练习，可选用 AI，官网提供示例演示。"
+      "descriptionZh": "🆕原创浏览器游戏平台，部分游戏提供自动设计或自动驾驶，并支持玩家脚本和 AI 智能体参与游戏。"
     },
     {
       "title": "Gpt Demo",
@@ -596,30 +596,30 @@
       "descriptionZh": "YAGC是一个动态的移动学习平台，提供多样化的教育资源，支持用户随时随地进行学习，促进灵活的教育方式。"
     },
     {
-      "title": "曜道媒介 · GEO 检测与优化",
-      "descriptionOriginal": "🆕面向品牌的 AI 搜索可见度与内容优化服务，提供品牌资料梳理、公开引用核对、内容结构调整与分阶段复测。",
+      "title": "BayDL",
+      "descriptionOriginal": "🆕面向 eBay 商品运营的浏览器扩展，可整理公开刊登页的图片和视频、导出公开评论并分析情感倾向。",
       "type": "AI工具",
-      "url": "https://yaoreach.com/geo",
+      "url": "https://baydl.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "营销、商业与客户服务",
       "sourceCategoryZh": "营销、商业与客户服务",
       "field": "营销增长",
       "subcategory": "营销、商业与客户服务",
       "sourceRank": 4,
-      "descriptionZh": "🆕面向品牌的 AI 搜索可见度与内容优化服务，提供品牌资料梳理、公开引用核对、内容结构调整与分阶段复测。"
+      "descriptionZh": "🆕面向 eBay 商品运营的浏览器扩展，可整理公开刊登页的图片和视频、导出公开评论并分析情感倾向。"
     },
     {
-      "title": "ZeroAi",
-      "descriptionOriginal": "🆕16688 平台上的第三方 AI 会员充值店铺，提供多种 AI 服务的订阅相关商品，交付方式和售后条件以店铺说明为准。",
+      "title": "千里策 ApplyMentor",
+      "descriptionOriginal": "🆕面向求职者的开源本地工具，支持岗位整理、简历定制、投递跟踪和面试练习，可选用 AI，官网提供示例演示。",
       "type": "AI工具",
-      "url": "https://www.16688.com.cn/shop/S679986",
+      "url": "https://fangnster.github.io/applymentor?lang=zh",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "垂直应用与生活娱乐",
       "sourceCategoryZh": "垂直应用与生活娱乐",
       "field": "生活服务",
       "subcategory": "垂直应用与生活娱乐",
       "sourceRank": 4,
-      "descriptionZh": "🆕16688 平台上的第三方 AI 会员充值店铺，提供多种 AI 服务的订阅相关商品，交付方式和售后条件以店铺说明为准。"
+      "descriptionZh": "🆕面向求职者的开源本地工具，支持岗位整理、简历定制、投递跟踪和面试练习，可选用 AI，官网提供示例演示。"
     },
     {
       "title": "Toolkitly",
@@ -751,30 +751,30 @@
       "descriptionZh": "🆕配合常用 AI 助手安排姓名、拼音、笔顺或古诗练习，在字帖库预览并导出可打印的 PDF。"
     },
     {
-      "title": "Frank AI Researcher",
-      "descriptionOriginal": "🆕AI 客户访谈与用户研究工具，可组织语音访谈、整理访谈记录，并分析主题和情绪。",
+      "title": "CrestGeo",
+      "descriptionOriginal": "🆕抽样检查品牌在 AI 回答中的提及情况，并检查网站的 robots.txt、结构化数据和 llms.txt 等。",
       "type": "AI工具",
-      "url": "https://www.hifrank.ai/",
+      "url": "https://crestgeo.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "营销、商业与客户服务",
       "sourceCategoryZh": "营销、商业与客户服务",
       "field": "营销增长",
       "subcategory": "营销、商业与客户服务",
       "sourceRank": 5,
-      "descriptionZh": "🆕AI 客户访谈与用户研究工具，可组织语音访谈、整理访谈记录，并分析主题和情绪。"
+      "descriptionZh": "🆕抽样检查品牌在 AI 回答中的提及情况，并检查网站的 robots.txt、结构化数据和 llms.txt 等。"
     },
     {
-      "title": "Sammi: AI Girlfriend",
-      "descriptionOriginal": "🆕安卓 AI 角色陪伴应用，支持文字聊天、语音互动、角色定制与剧情扮演；Google Play 可免费下载，含应用内购买。",
+      "title": "ZeroAi",
+      "descriptionOriginal": "🆕16688 平台上的第三方 AI 会员充值店铺，提供多种 AI 服务的订阅相关商品，交付方式和售后条件以店铺说明为准。",
       "type": "AI工具",
-      "url": "https://sammiai.app/",
+      "url": "https://www.16688.com.cn/shop/S679986",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "垂直应用与生活娱乐",
       "sourceCategoryZh": "垂直应用与生活娱乐",
       "field": "生活服务",
       "subcategory": "垂直应用与生活娱乐",
       "sourceRank": 5,
-      "descriptionZh": "🆕安卓 AI 角色陪伴应用，支持文字聊天、语音互动、角色定制与剧情扮演；Google Play 可免费下载，含应用内购买。"
+      "descriptionZh": "🆕16688 平台上的第三方 AI 会员充值店铺，提供多种 AI 服务的订阅相关商品，交付方式和售后条件以店铺说明为准。"
     },
     {
       "title": "AI Tools Saver",
@@ -907,30 +907,30 @@
       "descriptionZh": "🆕面向科研与工程的 AI 智能体平台，提供科研工作流、可复用技能与连接器，支持文献检索和数据分析。"
     },
     {
-      "title": "红鸦 AI（RedYA）",
-      "descriptionOriginal": "🆕小红书图文营销与内容运营工具，支持从主题、参考链接或商品图生成标题、正文和配图大纲，并提供批量配图、Live 实况图文和敏感词检测。",
+      "title": "曜道媒介 · GEO 检测与优化",
+      "descriptionOriginal": "🆕面向品牌的 AI 搜索可见度与内容优化服务，提供品牌资料梳理、公开引用核对、内容结构调整与分阶段复测。",
       "type": "AI工具",
-      "url": "https://hy.ithinkai.cn/",
+      "url": "https://yaoreach.com/geo",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "营销、商业与客户服务",
       "sourceCategoryZh": "营销、商业与客户服务",
       "field": "营销增长",
       "subcategory": "营销、商业与客户服务",
       "sourceRank": 6,
-      "descriptionZh": "🆕小红书图文营销与内容运营工具，支持从主题、参考链接或商品图生成标题、正文和配图大纲，并提供批量配图、Live 实况图文和敏感词检测。"
+      "descriptionZh": "🆕面向品牌的 AI 搜索可见度与内容优化服务，提供品牌资料梳理、公开引用核对、内容结构调整与分阶段复测。"
     },
     {
-      "title": "苏哲AI",
-      "descriptionOriginal": "🆕面向中文用户的 AI 会员开通平台，提供 ChatGPT、Gemini 等会员服务，支持支付宝付款与网页自助激活。",
+      "title": "Sammi: AI Girlfriend",
+      "descriptionOriginal": "🆕安卓 AI 角色陪伴应用，支持文字聊天、语音互动、角色定制与剧情扮演；Google Play 可免费下载，含应用内购买。",
       "type": "AI工具",
-      "url": "https://suzhe.ai/",
+      "url": "https://sammiai.app/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "垂直应用与生活娱乐",
       "sourceCategoryZh": "垂直应用与生活娱乐",
       "field": "生活服务",
       "subcategory": "垂直应用与生活娱乐",
       "sourceRank": 6,
-      "descriptionZh": "🆕面向中文用户的 AI 会员开通平台，提供 ChatGPT、Gemini 等会员服务，支持支付宝付款与网页自助激活。"
+      "descriptionZh": "🆕安卓 AI 角色陪伴应用，支持文字聊天、语音互动、角色定制与剧情扮演；Google Play 可免费下载，含应用内购买。"
     },
     {
       "title": "Startup Ai Tools",
@@ -1023,17 +1023,17 @@
       "descriptionZh": "註冊後完全免費無限制使用GPT3.5Turbo ， Claude3 Haiku ， Midjourney Relax模式，專注繁體中文AI 體驗 介面簡潔，支持微信/支付宝 國際信用卡；企業級騰訊雲香港服務器集群，服務SLA 可靠"
     },
     {
-      "title": "云播切片",
-      "descriptionOriginal": "🆕提供网页和桌面直播录制，支持云端回放、下载、弹幕分析和录制片段整理。",
+      "title": "Mixmorrow",
+      "descriptionOriginal": "🆕在线 AI 混音与母带处理工作室，可用文字或参考曲设定音色，并提供分轨和人声分离。",
       "type": "AI工具",
-      "url": "https://live.zyue.wiki/",
+      "url": "https://mixmorrow.com/zh-cn/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 7,
-      "descriptionZh": "🆕提供网页和桌面直播录制，支持云端回放、下载、弹幕分析和录制片段整理。"
+      "descriptionZh": "🆕在线 AI 混音与母带处理工作室，可用文字或参考曲设定音色，并提供分轨和人声分离。"
     },
     {
       "title": "Gamma",
@@ -1062,30 +1062,30 @@
       "descriptionZh": "🆕整理中文 AI 编程与独立开发案例，覆盖需求验证、开发、上线和获客，提供案例解读与原帖入口。"
     },
     {
-      "title": "AmzDL",
-      "descriptionOriginal": "🆕面向亚马逊商品素材整理的 Chrome 和 Edge 扩展，可下载商品视频、高清图片，并将评论导出为 Excel。",
+      "title": "Frank AI Researcher",
+      "descriptionOriginal": "🆕AI 客户访谈与用户研究工具，可组织语音访谈、整理访谈记录，并分析主题和情绪。",
       "type": "AI工具",
-      "url": "https://amzdl.com/",
+      "url": "https://www.hifrank.ai/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "营销、商业与客户服务",
       "sourceCategoryZh": "营销、商业与客户服务",
       "field": "营销增长",
       "subcategory": "营销、商业与客户服务",
       "sourceRank": 7,
-      "descriptionZh": "🆕面向亚马逊商品素材整理的 Chrome 和 Edge 扩展，可下载商品视频、高清图片，并将评论导出为 Excel。"
+      "descriptionZh": "🆕AI 客户访谈与用户研究工具，可组织语音访谈、整理访谈记录，并分析主题和情绪。"
     },
     {
-      "title": "MemeBako 表情包图片大全",
-      "descriptionOriginal": "🆕表情包与网络热梗图片站，提供高清专题、贴纸、GIF、壁纸及在线表情包制作，支持免登录浏览和复制。",
+      "title": "苏哲AI",
+      "descriptionOriginal": "面向中文用户的 AI 会员开通平台，提供 ChatGPT、Gemini 等会员服务，支持支付宝付款与网页自助激活。",
       "type": "AI工具",
-      "url": "https://www.memebako.com/",
+      "url": "https://suzhe.ai/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "垂直应用与生活娱乐",
       "sourceCategoryZh": "垂直应用与生活娱乐",
       "field": "生活服务",
       "subcategory": "垂直应用与生活娱乐",
       "sourceRank": 7,
-      "descriptionZh": "🆕表情包与网络热梗图片站，提供高清专题、贴纸、GIF、壁纸及在线表情包制作，支持免登录浏览和复制。"
+      "descriptionZh": "面向中文用户的 AI 会员开通平台，提供 ChatGPT、Gemini 等会员服务，支持支付宝付款与网页自助激活。"
     },
     {
       "title": "AI TOP100",
@@ -1176,17 +1176,17 @@
       "sourceRank": 8
     },
     {
-      "title": "iSuperVideo 创视台",
-      "descriptionOriginal": "🆕AI 视频创作工作台，支持通过文字、静态图片和参考素材生成视频镜头。",
+      "title": "Magic Hour",
+      "descriptionOriginal": "🆕面向创作者的在线媒体工作台，提供图像生成、图生视频、口型同步及音频工具。",
       "type": "AI工具",
-      "url": "https://isupervideo.com/",
+      "url": "https://magichour.ai/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 8,
-      "descriptionZh": "🆕AI 视频创作工作台，支持通过文字、静态图片和参考素材生成视频镜头。"
+      "descriptionZh": "🆕面向创作者的在线媒体工作台，提供图像生成、图生视频、口型同步及音频工具。"
     },
     {
       "title": "NotebookLM",
@@ -1215,30 +1215,30 @@
       "descriptionZh": "🆕面向数学研究与学习的 Lean 4 工作台，提供公开证明档案、回放和浏览器练习。托管版实时运行需内测权限和兼容的模型密钥。"
     },
     {
-      "title": "ShopEDown",
-      "descriptionOriginal": "🆕面向 Shopee 商品素材整理的 Chrome 扩展，可保存商品视频和原尺寸图片，并将评论导出为 Excel，按商品整理到独立文件夹。",
+      "title": "红鸦 AI（RedYA）",
+      "descriptionOriginal": "🆕小红书图文营销与内容运营工具，支持从主题、参考链接或商品图生成标题、正文和配图大纲，并提供批量配图、Live 实况图文和敏感词检测。",
       "type": "AI工具",
-      "url": "https://shopedown.com/",
+      "url": "https://hy.ithinkai.cn/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "营销、商业与客户服务",
       "sourceCategoryZh": "营销、商业与客户服务",
       "field": "营销增长",
       "subcategory": "营销、商业与客户服务",
       "sourceRank": 8,
-      "descriptionZh": "🆕面向 Shopee 商品素材整理的 Chrome 扩展，可保存商品视频和原尺寸图片，并将评论导出为 Excel，按商品整理到独立文件夹。"
+      "descriptionZh": "🆕小红书图文营销与内容运营工具，支持从主题、参考链接或商品图生成标题、正文和配图大纲，并提供批量配图、Live 实况图文和敏感词检测。"
     },
     {
-      "title": "DisconfirmAI / 证伪AI",
-      "descriptionOriginal": "🆕面向投资研究的阅读与研究平台，整理公开信源、财报与数据，帮助寻找反面证据并构建研究框架，不执行自动交易。",
+      "title": "MemeBako 表情包图片大全",
+      "descriptionOriginal": "表情包与网络热梗图片站，提供高清专题、贴纸、GIF、壁纸及在线表情包制作，支持免登录浏览和复制。",
       "type": "AI工具",
-      "url": "https://disconfirmai.com/zh",
+      "url": "https://www.memebako.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "垂直应用与生活娱乐",
       "sourceCategoryZh": "垂直应用与生活娱乐",
       "field": "生活服务",
       "subcategory": "垂直应用与生活娱乐",
       "sourceRank": 8,
-      "descriptionZh": "🆕面向投资研究的阅读与研究平台，整理公开信源、财报与数据，帮助寻找反面证据并构建研究框架，不执行自动交易。"
+      "descriptionZh": "表情包与网络热梗图片站，提供高清专题、贴纸、GIF、壁纸及在线表情包制作，支持免登录浏览和复制。"
     },
     {
       "title": "https://www.bitaigpt.com/",
@@ -1331,17 +1331,17 @@
       "descriptionZh": "支持GPT4，支持Midjourney绘图"
     },
     {
-      "title": "Clean Voice",
-      "descriptionOriginal": "🆕在线处理音频和视频中的背景噪声，可在保留视频画面的同时清理音轨。",
+      "title": "Make Head Bop",
+      "descriptionOriginal": "🆕在浏览器中从照片自动裁出头像，按节拍制作摇头动画，并导出视频或循环 GIF。",
       "type": "AI工具",
-      "url": "https://cleanvoice.app/",
+      "url": "https://makeheadbop.pro/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 9,
-      "descriptionZh": "🆕在线处理音频和视频中的背景噪声，可在保留视频画面的同时清理音轨。"
+      "descriptionZh": "🆕在浏览器中从照片自动裁出头像，按节拍制作摇头动画，并导出视频或循环 GIF。"
     },
     {
       "title": "Lynote.ai",
@@ -1370,30 +1370,30 @@
       "descriptionZh": "🆕面向学术写作的风格分析与改写工具，可参考范文调整表达，提供修改对照、局部重改及 Word 导出。"
     },
     {
-      "title": "灵感蜂巢 PromptHive",
-      "descriptionOriginal": "🆕面向中文自媒体创作的 AI 提示词库，按平台与创作环节整理带变量槽位的结构化模板。",
+      "title": "AmzDL",
+      "descriptionOriginal": "🆕面向亚马逊商品素材整理的 Chrome 和 Edge 扩展，可下载商品视频、高清图片，并将评论导出为 Excel。",
       "type": "AI工具",
-      "url": "https://www.prompt-hive.net/",
+      "url": "https://amzdl.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "营销、商业与客户服务",
       "sourceCategoryZh": "营销、商业与客户服务",
       "field": "营销增长",
       "subcategory": "营销、商业与客户服务",
       "sourceRank": 9,
-      "descriptionZh": "🆕面向中文自媒体创作的 AI 提示词库，按平台与创作环节整理带变量槽位的结构化模板。"
+      "descriptionZh": "🆕面向亚马逊商品素材整理的 Chrome 和 Edge 扩展，可下载商品视频、高清图片，并将评论导出为 Excel。"
     },
     {
-      "title": "Color Genius",
-      "descriptionOriginal": "🆕通过拖动 RGB 滑块还原目标颜色的浏览器色感测试小游戏，无需注册。",
+      "title": "DisconfirmAI / 证伪AI",
+      "descriptionOriginal": "面向投资研究的阅读与研究平台，整理公开信源、财报与数据，帮助寻找反面证据并构建研究框架，不执行自动交易。",
       "type": "AI工具",
-      "url": "https://colorgenius.art/",
+      "url": "https://disconfirmai.com/zh",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "垂直应用与生活娱乐",
       "sourceCategoryZh": "垂直应用与生活娱乐",
       "field": "生活服务",
       "subcategory": "垂直应用与生活娱乐",
       "sourceRank": 9,
-      "descriptionZh": "🆕通过拖动 RGB 滑块还原目标颜色的浏览器色感测试小游戏，无需注册。"
+      "descriptionZh": "面向投资研究的阅读与研究平台，整理公开信源、财报与数据，帮助寻找反面证据并构建研究框架，不执行自动交易。"
     },
     {
       "title": "MeoAI",
@@ -1487,17 +1487,17 @@
       "descriptionZh": "Canva内置AI创意套件，支持生成设计、图像、文案、演示和视频。"
     },
     {
-      "title": "MotionSwap",
-      "descriptionOriginal": "🆕浏览器视频编辑工具，支持替换角色、服装、产品或背景，并尽量保留原有的镜头运动和构图。",
+      "title": "Genjutsu AI",
+      "descriptionOriginal": "🆕用参考图替换视频中的角色、服装或物体，或把原镜头的动作迁移到新角色。",
       "type": "AI工具",
-      "url": "https://motionswap.org/",
+      "url": "https://genjutsu.video/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 10,
-      "descriptionZh": "🆕浏览器视频编辑工具，支持替换角色、服装、产品或背景，并尽量保留原有的镜头运动和构图。"
+      "descriptionZh": "🆕用参考图替换视频中的角色、服装或物体，或把原镜头的动作迁移到新角色。"
     },
     {
       "title": "opao.xyz",
@@ -1525,30 +1525,30 @@
       "descriptionZh": "🆕面向中文 AI 初学者的提示词学习指南，通过任务示例对照不同写法，说明目标、背景和交付要求的表达方式。"
     },
     {
-      "title": "星云业务通",
-      "descriptionOriginal": "🆕连接 AI 工作入口与企业 ERP、CRM、OA 系统，支持自然语言查询、分析与业务办理，并提供授权、人工确认和审计。",
+      "title": "ShopEDown",
+      "descriptionOriginal": "🆕面向 Shopee 商品素材整理的 Chrome 扩展，可保存商品视频和原尺寸图片，并将评论导出为 Excel，按商品整理到独立文件夹。",
       "type": "AI工具",
-      "url": "https://www.xingyunzuo.cn/ai-system-connector",
+      "url": "https://shopedown.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "营销、商业与客户服务",
       "sourceCategoryZh": "营销、商业与客户服务",
       "field": "营销增长",
       "subcategory": "营销、商业与客户服务",
       "sourceRank": 10,
-      "descriptionZh": "🆕连接 AI 工作入口与企业 ERP、CRM、OA 系统，支持自然语言查询、分析与业务办理，并提供授权、人工确认和审计。"
+      "descriptionZh": "🆕面向 Shopee 商品素材整理的 Chrome 扩展，可保存商品视频和原尺寸图片，并将评论导出为 Excel，按商品整理到独立文件夹。"
     },
     {
-      "title": "MESL 机场",
-      "descriptionOriginal": "🆕提供多地区节点的网络订阅服务，采用 BGP 入口与 IEPL/IPLC 中继，面向 AI 工具访问与日常网络需求。",
+      "title": "Color Genius",
+      "descriptionOriginal": "通过拖动 RGB 滑块还原目标颜色的浏览器色感测试小游戏，无需注册。",
       "type": "AI工具",
-      "url": "https://dg.meslcloud.org/",
+      "url": "https://colorgenius.art/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "垂直应用与生活娱乐",
       "sourceCategoryZh": "垂直应用与生活娱乐",
       "field": "生活服务",
       "subcategory": "垂直应用与生活娱乐",
       "sourceRank": 10,
-      "descriptionZh": "🆕提供多地区节点的网络订阅服务，采用 BGP 入口与 IEPL/IPLC 中继，面向 AI 工具访问与日常网络需求。"
+      "descriptionZh": "通过拖动 RGB 滑块还原目标颜色的浏览器色感测试小游戏，无需注册。"
     },
     {
       "title": "ai导航-好导航94c",
@@ -1642,17 +1642,17 @@
       "descriptionZh": "字节跳动旗下AI创作平台，支持文生图、图生图与视频生成编辑。"
     },
     {
-      "title": "拓元AI",
-      "descriptionOriginal": "🆕面向短剧与漫剧创作者的制作平台，可把剧本拆为场景和分镜，管理角色素材并剪辑成片。",
+      "title": "云播切片",
+      "descriptionOriginal": "🆕提供网页和桌面直播录制，支持云端回放、下载、弹幕分析和录制片段整理。",
       "type": "AI工具",
-      "url": "https://tuoyuanai.com/",
+      "url": "https://live.zyue.wiki/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 11,
-      "descriptionZh": "🆕面向短剧与漫剧创作者的制作平台，可把剧本拆为场景和分镜，管理角色素材并剪辑成片。"
+      "descriptionZh": "🆕提供网页和桌面直播录制，支持云端回放、下载、弹幕分析和录制片段整理。"
     },
     {
       "title": "TextHuman",
@@ -1681,30 +1681,30 @@
       "descriptionZh": "🆕HSK 3.0 一级至九级限时模拟测试，提供即时评分、逐题解析、词汇练习和 AI 作文批改。"
     },
     {
-      "title": "奇荐GEO",
-      "descriptionOriginal": "🆕面向企业的 AI 搜索品牌监测与 GEO 分析工具，追踪品牌提及、竞品表现及引用来源，并保留回答与页面快照。",
+      "title": "灵感蜂巢 PromptHive",
+      "descriptionOriginal": "面向中文自媒体创作的 AI 提示词库，按平台与创作环节整理带变量槽位的结构化模板。",
       "type": "AI工具",
-      "url": "https://geo.speedai.com/",
+      "url": "https://www.prompt-hive.net/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "营销、商业与客户服务",
       "sourceCategoryZh": "营销、商业与客户服务",
       "field": "营销增长",
       "subcategory": "营销、商业与客户服务",
       "sourceRank": 11,
-      "descriptionZh": "🆕面向企业的 AI 搜索品牌监测与 GEO 分析工具，追踪品牌提及、竞品表现及引用来源，并保留回答与页面快照。"
+      "descriptionZh": "面向中文自媒体创作的 AI 提示词库，按平台与创作环节整理带变量槽位的结构化模板。"
     },
     {
-      "title": "DeepSeek酱语录",
-      "descriptionOriginal": "DeepSeek 娘化梗图库，支持瀑布流浏览、台词搜索、图片保存和分享图生成。",
+      "title": "MESL 机场",
+      "descriptionOriginal": "提供多地区节点的网络订阅服务，采用 BGP 入口与 IEPL/IPLC 中继，面向 AI 工具访问与日常网络需求。",
       "type": "AI工具",
-      "url": "https://ai-meme.cdqyfdbymn.me/",
+      "url": "https://dg.meslcloud.org/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "垂直应用与生活娱乐",
       "sourceCategoryZh": "垂直应用与生活娱乐",
       "field": "生活服务",
       "subcategory": "垂直应用与生活娱乐",
       "sourceRank": 11,
-      "descriptionZh": "DeepSeek 娘化梗图库，支持瀑布流浏览、台词搜索、图片保存和分享图生成。"
+      "descriptionZh": "提供多地区节点的网络订阅服务，采用 BGP 入口与 IEPL/IPLC 中继，面向 AI 工具访问与日常网络需求。"
     },
     {
       "title": "Tool List Ai",
@@ -1796,17 +1796,17 @@
       "descriptionZh": "面向创作者的AI视觉平台，提供图像生成、编辑、画布与视频创作工具。"
     },
     {
-      "title": "ClipPrism",
-      "descriptionOriginal": "🆕面向播客和视频创作者，可按逐字稿与主题寻找片段，调整字幕和竖屏构图，导出视频或动态波形短片。",
+      "title": "iSuperVideo 创视台",
+      "descriptionOriginal": "🆕AI 视频创作工作台，支持通过文字、静态图片和参考素材生成视频镜头。",
       "type": "AI工具",
-      "url": "https://www.clipprism.com/",
+      "url": "https://isupervideo.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 12,
-      "descriptionZh": "🆕面向播客和视频创作者，可按逐字稿与主题寻找片段，调整字幕和竖屏构图，导出视频或动态波形短片。"
+      "descriptionZh": "🆕AI 视频创作工作台，支持通过文字、静态图片和参考素材生成视频镜头。"
     },
     {
       "title": "票汇 Pro（Piaohui）",
@@ -1823,7 +1823,7 @@
     },
     {
       "title": "海螺知物",
-      "descriptionOriginal": "🆕面向 0—6 岁儿童的睡前故事与 AI 绘本网站，提供年龄分级故事、插画绘本、英文点读和打印。",
+      "descriptionOriginal": "面向 0—6 岁儿童的睡前故事与 AI 绘本网站，提供年龄分级故事、插画绘本、英文点读和打印。",
       "type": "AI工具",
       "url": "https://haloweava.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -1832,46 +1832,46 @@
       "field": "教育科研",
       "subcategory": "学习、教育与科研",
       "sourceRank": 12,
-      "descriptionZh": "🆕面向 0—6 岁儿童的睡前故事与 AI 绘本网站，提供年龄分级故事、插画绘本、英文点读和打印。"
+      "descriptionZh": "面向 0—6 岁儿童的睡前故事与 AI 绘本网站，提供年龄分级故事、插画绘本、英文点读和打印。"
     },
     {
-      "title": "SocialEcho",
-      "descriptionOriginal": "面向出海企业和营销团队的全社媒 AI 工作台，支持内容、发布、客服、监听、分析与自动化。",
+      "title": "星云业务通",
+      "descriptionOriginal": "连接 AI 工作入口与企业 ERP、CRM、OA 系统，支持自然语言查询、分析与业务办理，并提供授权、人工确认和审计。",
       "type": "AI工具",
-      "url": "https://socialecho.cn/",
+      "url": "https://www.xingyunzuo.cn/ai-system-connector",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "营销、商业与客户服务",
       "sourceCategoryZh": "营销、商业与客户服务",
       "field": "营销增长",
       "subcategory": "营销、商业与客户服务",
       "sourceRank": 12,
-      "descriptionZh": "面向出海企业和营销团队的全社媒 AI 工作台，支持内容、发布、客服、监听、分析与自动化。"
+      "descriptionZh": "连接 AI 工作入口与企业 ERP、CRM、OA 系统，支持自然语言查询、分析与业务办理，并提供授权、人工确认和审计。"
     },
     {
-      "title": "aigZero",
-      "descriptionOriginal": "提供 AI 内容检测、查重、事实核查与文本 Humanize 的在线工具。",
+      "title": "DeepSeek酱语录",
+      "descriptionOriginal": "DeepSeek 娘化梗图库，支持瀑布流浏览、台词搜索、图片保存和分享图生成。",
       "type": "AI工具",
-      "url": "https://aigzero.ai/",
+      "url": "https://ai-meme.cdqyfdbymn.me/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "垂直应用与生活娱乐",
       "sourceCategoryZh": "垂直应用与生活娱乐",
       "field": "生活服务",
       "subcategory": "垂直应用与生活娱乐",
       "sourceRank": 12,
-      "descriptionZh": "提供 AI 内容检测、查重、事实核查与文本 Humanize 的在线工具。"
+      "descriptionZh": "DeepSeek 娘化梗图库，支持瀑布流浏览、台词搜索、图片保存和分享图生成。"
     },
     {
-      "title": "MCPX Windows 图文教程",
-      "descriptionOriginal": "🆕Anagnoraxis 发布的中文第三方指南，介绍 MCPX 在 Windows 上的安装、连接、目录权限和操作验收。",
+      "title": "OpenCSG 开放传神",
+      "descriptionOriginal": "🆕大模型开源社区与平台，提供模型和数据集资源，以及用于管理模型、数据集和智能体的 CSGHub。",
       "type": "AI工具",
-      "url": "https://anagnoraxis.com/builds/mcpx-web-local-windows",
+      "url": "https://opencsg.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 12,
-      "descriptionZh": "🆕Anagnoraxis 发布的中文第三方指南，介绍 MCPX 在 Windows 上的安装、连接、目录权限和操作验收。"
+      "descriptionZh": "🆕大模型开源社区与平台，提供模型和数据集资源，以及用于管理模型、数据集和智能体的 CSGHub。"
     },
     {
       "title": "Claude",
@@ -1952,17 +1952,17 @@
       "descriptionZh": "HelloGen 是 AI 图片和视频生成工作台，生图免费不限量、无水印且带商用授权。图片可选 Z-Image Turbo、Qwen Image Edit、GPT Image 2、Nano Banana、Seedream，视频可选 Seedance 2、Veo 3.1、Kling 3.0、MiniMax H3；也可以直接用大白话描述需求，由助手选模型。视频按秒计费，生成前先报价，失败不扣费。"
     },
     {
-      "title": "TinyMusic",
-      "descriptionOriginal": "🆕从文字描述或歌词生成歌曲，可调整歌词、人声或尾奏，并提供音效生成和人声分离工具。",
+      "title": "Clean Voice",
+      "descriptionOriginal": "🆕在线处理音频和视频中的背景噪声，可在保留视频画面的同时清理音轨。",
       "type": "AI工具",
-      "url": "https://tinymusic.ai/",
+      "url": "https://cleanvoice.app/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 13,
-      "descriptionZh": "🆕从文字描述或歌词生成歌曲，可调整歌词、人声或尾奏，并提供音效生成和人声分离工具。"
+      "descriptionZh": "🆕在线处理音频和视频中的背景噪声，可在保留视频画面的同时清理音轨。"
     },
     {
       "title": "Save Gmail Emails as PDF in Bulk",
@@ -1979,7 +1979,7 @@
     },
     {
       "title": "3D Solar System",
-      "descriptionOriginal": "🆕浏览器端交互太阳系模拟器，支持真实或压缩尺度及公转动画，用于科普与课堂展示，无需安装。",
+      "descriptionOriginal": "浏览器端交互太阳系模拟器，支持真实或压缩尺度及公转动画，用于科普与课堂展示，无需安装。",
       "type": "AI工具",
       "url": "https://3dsolarsystem.net/",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -1988,33 +1988,46 @@
       "field": "教育科研",
       "subcategory": "学习、教育与科研",
       "sourceRank": 13,
-      "descriptionZh": "🆕浏览器端交互太阳系模拟器，支持真实或压缩尺度及公转动画，用于科普与课堂展示，无需安装。"
+      "descriptionZh": "浏览器端交互太阳系模拟器，支持真实或压缩尺度及公转动画，用于科普与课堂展示，无需安装。"
     },
     {
-      "title": "Beepop",
-      "descriptionOriginal": "将单张 SKU 图片生成 Amazon 商品详情内容和可销售的商品图片。",
+      "title": "奇荐GEO",
+      "descriptionOriginal": "面向企业的 AI 搜索品牌监测与 GEO 分析工具，追踪品牌提及、竞品表现及引用来源，并保留回答与页面快照。",
       "type": "AI工具",
-      "url": "https://beepop.ai/",
+      "url": "https://geo.speedai.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "营销、商业与客户服务",
       "sourceCategoryZh": "营销、商业与客户服务",
       "field": "营销增长",
       "subcategory": "营销、商业与客户服务",
       "sourceRank": 13,
-      "descriptionZh": "将单张 SKU 图片生成 Amazon 商品详情内容和可销售的商品图片。"
+      "descriptionZh": "面向企业的 AI 搜索品牌监测与 GEO 分析工具，追踪品牌提及、竞品表现及引用来源，并保留回答与页面快照。"
     },
     {
-      "title": "SaaSCity",
-      "descriptionOriginal": "🆕以交互式城市地图展示新发布的 SaaS 和 AI 产品，可浏览每周发布、参与投票或提交产品。",
+      "title": "aigZero",
+      "descriptionOriginal": "提供 AI 内容检测、查重、事实核查与文本 Humanize 的在线工具。",
       "type": "AI工具",
-      "url": "https://saascity.io/",
+      "url": "https://aigzero.ai/",
+      "sourceUrl": "https://github.com/xx025/carrot",
+      "sourceCategoryOriginal": "垂直应用与生活娱乐",
+      "sourceCategoryZh": "垂直应用与生活娱乐",
+      "field": "生活服务",
+      "subcategory": "垂直应用与生活娱乐",
+      "sourceRank": 13,
+      "descriptionZh": "提供 AI 内容检测、查重、事实核查与文本 Humanize 的在线工具。"
+    },
+    {
+      "title": "MeetNewAI",
+      "descriptionOriginal": "🆕按任务查找 AI 工具，比较模型 API 定价，并按注册条件和额度有效方式筛选免费 API 资源。",
+      "type": "AI工具",
+      "url": "https://meetnewai.com/zh",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 13,
-      "descriptionZh": "🆕以交互式城市地图展示新发布的 SaaS 和 AI 产品，可浏览每周发布、参与投票或提交产品。"
+      "descriptionZh": "🆕按任务查找 AI 工具，比较模型 API 定价，并按注册条件和额度有效方式筛选免费 API 资源。"
     },
     {
       "title": "Grok",
@@ -2069,17 +2082,17 @@
       "descriptionZh": "WZH团队推出的第二代语言模型，提供免费API供开发者调用，支持联网"
     },
     {
-      "title": "PlayDrop Studio",
-      "descriptionOriginal": "🆕用文字描述制作可在浏览器试玩的 2D 或 3D 游戏，并在预览中调整规则；提供中文创作指南。",
+      "title": "Gemini Mac CLI",
+      "descriptionOriginal": "🆕独立的 macOS 命令行工具，通过已登录的 Gemini Mac 客户端在终端或 Antigravity 中继续编程对话。",
       "type": "AI工具",
-      "url": "https://www.playdrop.ai/zh-hans/create",
+      "url": "https://morton-wu-pm.github.io/gemini-mac-cli/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
       "sourceRank": 14,
-      "descriptionZh": "🆕用文字描述制作可在浏览器试玩的 2D 或 3D 游戏，并在预览中调整规则；提供中文创作指南。"
+      "descriptionZh": "🆕独立的 macOS 命令行工具，通过已登录的 Gemini Mac 客户端在终端或 Antigravity 中继续编程对话。"
     },
     {
       "title": "ArtImageHub",
@@ -2095,17 +2108,17 @@
       "descriptionZh": "AI 老照片修复工具，修复划痕、褪色、损坏照片，支持上色，免费试用"
     },
     {
-      "title": "magi2",
-      "descriptionOriginal": "🆕独立第三方网页视频工具，基于 MAGI-2 模型将文字或参考图片生成带声音的短视频。",
+      "title": "MotionSwap",
+      "descriptionOriginal": "🆕浏览器视频编辑工具，支持替换角色、服装、产品或背景，并尽量保留原有的镜头运动和构图。",
       "type": "AI工具",
-      "url": "https://magi-2-ai.me/",
+      "url": "https://motionswap.org/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 14,
-      "descriptionZh": "🆕独立第三方网页视频工具，基于 MAGI-2 模型将文字或参考图片生成带声音的短视频。"
+      "descriptionZh": "🆕浏览器视频编辑工具，支持替换角色、服装、产品或背景，并尽量保留原有的镜头运动和构图。"
     },
     {
       "title": "Traductor Total",
@@ -2134,30 +2147,30 @@
       "descriptionZh": "提供雅思听力、阅读、写作与口语在线练习和备考支持。"
     },
     {
-      "title": "TWTchat智能客服",
-      "descriptionOriginal": "集成在线客服、工单、群聊、远程协助、音视频与 AI 的全球化智能服务协作平台。",
+      "title": "SocialEcho",
+      "descriptionOriginal": "面向出海企业和营销团队的全社媒 AI 工作台，支持内容、发布、客服、监听、分析与自动化。",
       "type": "AI工具",
-      "url": "https://twt.com/",
+      "url": "https://socialecho.cn/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "营销、商业与客户服务",
       "sourceCategoryZh": "营销、商业与客户服务",
       "field": "营销增长",
       "subcategory": "营销、商业与客户服务",
       "sourceRank": 14,
-      "descriptionZh": "集成在线客服、工单、群聊、远程协助、音视频与 AI 的全球化智能服务协作平台。"
+      "descriptionZh": "面向出海企业和营销团队的全社媒 AI 工作台，支持内容、发布、客服、监听、分析与自动化。"
     },
     {
-      "title": "小豆实战蓝皮书",
-      "descriptionOriginal": "🆕豆包小豆的非官方中文图解指南，介绍开通步骤，并通过截图演示定时提醒、商品盯价和用会议记录整理周报。",
+      "title": "MCPX Windows 图文教程",
+      "descriptionOriginal": "🆕Anagnoraxis 发布的中文第三方指南，介绍 MCPX 在 Windows 上的安装、连接、目录权限和操作验收。",
       "type": "AI工具",
-      "url": "https://xiaodouji.com/",
+      "url": "https://anagnoraxis.com/builds/mcpx-web-local-windows",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 14,
-      "descriptionZh": "🆕豆包小豆的非官方中文图解指南，介绍开通步骤，并通过截图演示定时提醒、商品盯价和用会议记录整理周报。"
+      "descriptionZh": "🆕Anagnoraxis 发布的中文第三方指南，介绍 MCPX 在 Windows 上的安装、连接、目录权限和操作验收。"
     },
     {
       "title": "Character.AI",
@@ -2211,17 +2224,17 @@
       "descriptionZh": "🔑WZH团队推出的第二代语言模型，提供免费API供开发者调用，支持联网"
     },
     {
-      "title": "AI Game Makers",
-      "descriptionOriginal": "🆕面向 Roblox 的 AI 游戏制作工具，可根据文字描述生成地图、脚本和界面，在网页预览后导入 Roblox Studio。",
+      "title": "PlayDrop Studio",
+      "descriptionOriginal": "🆕用文字描述制作可在浏览器试玩的 2D 或 3D 游戏，并在预览中调整规则；提供中文创作指南。",
       "type": "AI工具",
-      "url": "https://aigamemakers.com/",
+      "url": "https://www.playdrop.ai/zh-hans/create",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
       "sourceRank": 15,
-      "descriptionZh": "🆕面向 Roblox 的 AI 游戏制作工具，可根据文字描述生成地图、脚本和界面，在网页预览后导入 Roblox Studio。"
+      "descriptionZh": "🆕用文字描述制作可在浏览器试玩的 2D 或 3D 游戏，并在预览中调整规则；提供中文创作指南。"
     },
     {
       "title": "nano-banana PRO中文版",
@@ -2237,17 +2250,17 @@
       "descriptionZh": "nano-banana PRO 纳米香蕉中文官方站|Ai生成高清4K图片|手绘手办节日提示词大全"
     },
     {
-      "title": "Tera Studio",
-      "descriptionOriginal": "🆕在线 AI 翻唱工作室，可用本人录制的歌声创建声音模型，再为选定或上传的歌曲生成翻唱。",
+      "title": "拓元AI",
+      "descriptionOriginal": "🆕面向短剧与漫剧创作者的制作平台，可把剧本拆为场景和分镜，管理角色素材并剪辑成片。",
       "type": "AI工具",
-      "url": "https://terastudio.co/zh-hans",
+      "url": "https://tuoyuanai.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 15,
-      "descriptionZh": "🆕在线 AI 翻唱工作室，可用本人录制的歌声创建声音模型，再为选定或上传的歌曲生成翻唱。"
+      "descriptionZh": "🆕面向短剧与漫剧创作者的制作平台，可把剧本拆为场景和分镜，管理角色素材并剪辑成片。"
     },
     {
       "title": "HumanPen",
@@ -2276,30 +2289,30 @@
       "descriptionZh": "提供 PTE 口语、写作等能力的在线练习、模拟考试与备考支持。"
     },
     {
-      "title": "Jasper.AI",
-      "descriptionOriginal": "面向企业营销团队的 AI 副驾驶",
+      "title": "Beepop",
+      "descriptionOriginal": "将单张 SKU 图片生成 Amazon 商品详情内容和可销售的商品图片。",
       "type": "AI工具",
-      "url": "https://www.jasper.ai/",
+      "url": "https://beepop.ai/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "营销、商业与客户服务",
       "sourceCategoryZh": "营销、商业与客户服务",
       "field": "营销增长",
       "subcategory": "营销、商业与客户服务",
       "sourceRank": 15,
-      "descriptionZh": "面向企业营销团队的 AI 副驾驶"
+      "descriptionZh": "将单张 SKU 图片生成 Amazon 商品详情内容和可销售的商品图片。"
     },
     {
-      "title": "资料星球 · AI 与编程资料目录",
-      "descriptionOriginal": "🆕按主题浏览中文 AI 与编程学习资料的索引，提供条目介绍和目录预览，领取方式以各条目页面为准。",
+      "title": "SaaSCity",
+      "descriptionOriginal": "🆕以交互式城市地图展示新发布的 SaaS 和 AI 产品，可浏览每周发布、参与投票或提交产品。",
       "type": "AI工具",
-      "url": "https://resources.packscena.com/categories/ai",
+      "url": "https://saascity.io/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 15,
-      "descriptionZh": "🆕按主题浏览中文 AI 与编程学习资料的索引，提供条目介绍和目录预览，领取方式以各条目页面为准。"
+      "descriptionZh": "🆕以交互式城市地图展示新发布的 SaaS 和 AI 产品，可浏览每周发布、参与投票或提交产品。"
     },
     {
       "title": "Perplexity",
@@ -2353,17 +2366,17 @@
       "sourceRank": 16
     },
     {
-      "title": "云起 Claude Code 远程开发电脑",
-      "descriptionOriginal": "🆕可在浏览器访问的第三方 Linux 远程开发桌面，预装 Claude Code 和 VS Code，支持保留项目文件。Claude 账号需自行准备。",
+      "title": "AI Game Makers",
+      "descriptionOriginal": "🆕面向 Roblox 的 AI 游戏制作工具，可根据文字描述生成地图、脚本和界面，在网页预览后导入 Roblox Studio。",
       "type": "AI工具",
-      "url": "https://m.mingfeng-mall.xyz/rd.html",
+      "url": "https://aigamemakers.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
       "sourceRank": 16,
-      "descriptionZh": "🆕可在浏览器访问的第三方 Linux 远程开发桌面，预装 Claude Code 和 VS Code，支持保留项目文件。Claude 账号需自行准备。"
+      "descriptionZh": "🆕面向 Roblox 的 AI 游戏制作工具，可根据文字描述生成地图、脚本和界面，在网页预览后导入 Roblox Studio。"
     },
     {
       "title": "nano-banana PRO中文版",
@@ -2379,17 +2392,17 @@
       "descriptionZh": "nano-banana PRO 纳米香蕉中文官方站|Ai生成高清4K图片|手绘手办节日提示词大全"
     },
     {
-      "title": "Clipping AI",
-      "descriptionOriginal": "🆕在线 AI 视频剪辑工具，可从长视频提取片段，自动生成字幕并调整为竖屏构图。",
+      "title": "ClipPrism",
+      "descriptionOriginal": "🆕面向播客和视频创作者，可按逐字稿与主题寻找片段，调整字幕和竖屏构图，导出视频或动态波形短片。",
       "type": "AI工具",
-      "url": "https://clippingai.org/",
+      "url": "https://www.clipprism.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 16,
-      "descriptionZh": "🆕在线 AI 视频剪辑工具，可从长视频提取片段，自动生成字幕并调整为竖屏构图。"
+      "descriptionZh": "🆕面向播客和视频创作者，可按逐字稿与主题寻找片段，调整字幕和竖屏构图，导出视频或动态波形短片。"
     },
     {
       "title": "ImagineYourBook",
@@ -2405,17 +2418,30 @@
       "descriptionZh": "🆕AI 整本书写作工具，支持书稿生成、改写与系列续写，附封面并可导出 Word、EPUB 和 Markdown；7 天零元试用需绑卡，之后 $24.99/月。"
     },
     {
-      "title": "Creati.ai",
-      "descriptionOriginal": "🆕多语言 AI 工具、智能体与 MCP 导航目录，支持按任务和平台查找工具，提供 AI 资讯与排行。",
+      "title": "TWTchat智能客服",
+      "descriptionOriginal": "集成在线客服、工单、群聊、远程协助、音视频与 AI 的全球化智能服务协作平台。",
       "type": "AI工具",
-      "url": "https://creati.ai/",
+      "url": "https://twt.com/",
+      "sourceUrl": "https://github.com/xx025/carrot",
+      "sourceCategoryOriginal": "营销、商业与客户服务",
+      "sourceCategoryZh": "营销、商业与客户服务",
+      "field": "营销增长",
+      "subcategory": "营销、商业与客户服务",
+      "sourceRank": 16,
+      "descriptionZh": "集成在线客服、工单、群聊、远程协助、音视频与 AI 的全球化智能服务协作平台。"
+    },
+    {
+      "title": "小豆实战蓝皮书",
+      "descriptionOriginal": "🆕豆包小豆的非官方中文图解指南，介绍开通步骤，并通过截图演示定时提醒、商品盯价和用会议记录整理周报。",
+      "type": "AI工具",
+      "url": "https://xiaodouji.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 16,
-      "descriptionZh": "🆕多语言 AI 工具、智能体与 MCP 导航目录，支持按任务和平台查找工具，提供 AI 资讯与排行。"
+      "descriptionZh": "🆕豆包小豆的非官方中文图解指南，介绍开通步骤，并通过截图演示定时提醒、商品盯价和用会议记录整理周报。"
     },
     {
       "title": "PolyBuzz",
@@ -2457,30 +2483,30 @@
       "descriptionZh": "🆕用于发现和跟进公开社交媒体销售线索的 MCP 集成，可查看原帖、线索相关性和回复草稿，由用户审核后决定如何跟进。"
     },
     {
-      "title": "Colab Tools",
-      "descriptionOriginal": "🆕面向 Windows 和 macOS 的开源 Google Colab 桌面工具，支持 GPU 任务排队、ComfyUI 工作流和空闲时关闭会话。",
+      "title": "11book",
+      "descriptionOriginal": "🆕第三方多模型 API 网关，提供兼容 OpenAI 和 Anthropic 的接入方式，按调用量计费并公开模型价格。",
       "type": "AI工具",
-      "url": "https://colab.tools/en",
+      "url": "https://11book.ai/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 17,
-      "descriptionZh": "🆕面向 Windows 和 macOS 的开源 Google Colab 桌面工具，支持 GPU 任务排队、ComfyUI 工作流和空闲时关闭会话。"
+      "descriptionZh": "🆕第三方多模型 API 网关，提供兼容 OpenAI 和 Anthropic 的接入方式，按调用量计费并公开模型价格。"
     },
     {
-      "title": "Tesseract",
-      "descriptionOriginal": "🆕桌面智能体 IDE，在同一应用中使用多种编程智能体，集成代码编辑器、终端和实时预览，可使用自己的账号或 API Key。",
+      "title": "云起 Claude Code 远程开发电脑",
+      "descriptionOriginal": "🆕可在浏览器访问的第三方 Linux 远程开发桌面，预装 Claude Code 和 VS Code，支持保留项目文件。Claude 账号需自行准备。",
       "type": "AI工具",
-      "url": "https://tesseract.dev/zh-Hans/agentic-ide",
+      "url": "https://m.mingfeng-mall.xyz/rd.html",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
       "sourceRank": 17,
-      "descriptionZh": "🆕桌面智能体 IDE，在同一应用中使用多种编程智能体，集成代码编辑器、终端和实时预览，可使用自己的账号或 API Key。"
+      "descriptionZh": "🆕可在浏览器访问的第三方 Linux 远程开发桌面，预装 Claude Code 和 VS Code，支持保留项目文件。Claude 账号需自行准备。"
     },
     {
       "title": "瓜皮AI绘画 (MJ)",
@@ -2496,21 +2522,21 @@
       "descriptionZh": "瓜皮AI绘画是基于 Midjourney 的一款 AI 绘图工具"
     },
     {
-      "title": "一幕 YiMoo",
-      "descriptionOriginal": "🆕在线 AI 视频处理工具，支持中英日韩配音与字幕转译，以及视频字幕和水印清理。按处理时长计费。",
+      "title": "TinyMusic",
+      "descriptionOriginal": "🆕从文字描述或歌词生成歌曲，可调整歌词、人声或尾奏，并提供音效生成和人声分离工具。",
       "type": "AI工具",
-      "url": "https://yimoo.cc/",
+      "url": "https://tinymusic.ai/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 17,
-      "descriptionZh": "🆕在线 AI 视频处理工具，支持中英日韩配音与字幕转译，以及视频字幕和水印清理。按处理时长计费。"
+      "descriptionZh": "🆕从文字描述或歌词生成歌曲，可调整歌词、人声或尾奏，并提供音效生成和人声分离工具。"
     },
     {
       "title": "kdpbook.io",
-      "descriptionOriginal": "🆕对话式 AI 图书工作室，支持写作、配图、排版，并导出 Amazon KDP 内页、封面 PDF 和 Kindle 电子书。",
+      "descriptionOriginal": "对话式 AI 图书工作室，支持写作、配图、排版，并导出 Amazon KDP 内页、封面 PDF 和 Kindle 电子书。",
       "type": "AI工具",
       "url": "https://kdpbook.io/",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -2519,20 +2545,33 @@
       "field": "内容创作",
       "subcategory": "写作、办公与知识管理",
       "sourceRank": 17,
-      "descriptionZh": "🆕对话式 AI 图书工作室，支持写作、配图、排版，并导出 Amazon KDP 内页、封面 PDF 和 Kindle 电子书。"
+      "descriptionZh": "对话式 AI 图书工作室，支持写作、配图、排版，并导出 Amazon KDP 内页、封面 PDF 和 Kindle 电子书。"
     },
     {
-      "title": "Rise of Machine",
-      "descriptionOriginal": "🆕面向创作者与中小企业的 AI 工具导航，通过智能体整理工具，支持按类别浏览、搜索和收藏。",
+      "title": "Jasper.AI",
+      "descriptionOriginal": "面向企业营销团队的 AI 副驾驶",
       "type": "AI工具",
-      "url": "https://riseofmachine.com/",
+      "url": "https://www.jasper.ai/",
+      "sourceUrl": "https://github.com/xx025/carrot",
+      "sourceCategoryOriginal": "营销、商业与客户服务",
+      "sourceCategoryZh": "营销、商业与客户服务",
+      "field": "营销增长",
+      "subcategory": "营销、商业与客户服务",
+      "sourceRank": 17,
+      "descriptionZh": "面向企业营销团队的 AI 副驾驶"
+    },
+    {
+      "title": "资料星球 · AI 与编程资料目录",
+      "descriptionOriginal": "🆕按主题浏览中文 AI 与编程学习资料的索引，提供条目介绍和目录预览，领取方式以各条目页面为准。",
+      "type": "AI工具",
+      "url": "https://resources.packscena.com/categories/ai",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 17,
-      "descriptionZh": "🆕面向创作者与中小企业的 AI 工具导航，通过智能体整理工具，支持按类别浏览、搜索和收藏。"
+      "descriptionZh": "🆕按主题浏览中文 AI 与编程学习资料的索引，提供条目介绍和目录预览，领取方式以各条目页面为准。"
     },
     {
       "title": "Muse",
@@ -2574,30 +2613,30 @@
       "descriptionZh": "🆕为多个编程智能体提供共享协作空间，可互发消息、认领任务、共享上下文并交接工作，提供开源组件和托管服务。"
     },
     {
-      "title": "Impact Relay",
-      "descriptionOriginal": "🆕第三方多模型 API 网关，提供 OpenAI 兼容接口，可查看模型目录及请求用量。",
+      "title": "GrooRoute",
+      "descriptionOriginal": "🆕第三方多模型 API 网关，提供 OpenAI 兼容接口和公开接入文档，按实际调用量计费。",
       "type": "AI工具",
-      "url": "https://impact-relay.com/",
+      "url": "https://grooroute.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 18,
-      "descriptionZh": "🆕第三方多模型 API 网关，提供 OpenAI 兼容接口，可查看模型目录及请求用量。"
+      "descriptionZh": "🆕第三方多模型 API 网关，提供 OpenAI 兼容接口和公开接入文档，按实际调用量计费。"
     },
     {
-      "title": "Kliv",
-      "descriptionOriginal": "🆕通过自然语言构建并托管应用的 AI 开发平台，集成数据库、用户登录、支付、邮件和自定义域名。",
+      "title": "Tesseract",
+      "descriptionOriginal": "🆕桌面智能体 IDE，在同一应用中使用多种编程智能体，集成代码编辑器、终端和实时预览，可使用自己的账号或 API Key。",
       "type": "AI工具",
-      "url": "https://kliv.dev/zh",
+      "url": "https://tesseract.dev/zh-Hans/agentic-ide",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
       "sourceRank": 18,
-      "descriptionZh": "🆕通过自然语言构建并托管应用的 AI 开发平台，集成数据库、用户登录、支付、邮件和自定义域名。"
+      "descriptionZh": "🆕桌面智能体 IDE，在同一应用中使用多种编程智能体，集成代码编辑器、终端和实时预览，可使用自己的账号或 API Key。"
     },
     {
       "title": "closeai.red",
@@ -2613,21 +2652,21 @@
       "descriptionZh": "🔑AI对话、文生图、文字生成PPT"
     },
     {
-      "title": "Live Face Swap",
-      "descriptionOriginal": "🆕浏览器端视频创作工具，可预览摄像头画面，并试用实时换脸、画面风格转换和虚拟试衣。AI 处理按积分使用。",
+      "title": "magi2",
+      "descriptionOriginal": "🆕独立第三方网页视频工具，基于 MAGI-2 模型将文字或参考图片生成带声音的短视频。",
       "type": "AI工具",
-      "url": "https://live-face-swap.net/",
+      "url": "https://magi-2-ai.me/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 18,
-      "descriptionZh": "🆕浏览器端视频创作工具，可预览摄像头画面，并试用实时换脸、画面风格转换和虚拟试衣。AI 处理按积分使用。"
+      "descriptionZh": "🆕独立第三方网页视频工具，基于 MAGI-2 模型将文字或参考图片生成带声音的短视频。"
     },
     {
       "title": "Pagekin（AI 小说作家）",
-      "descriptionOriginal": "🆕开源长篇小说创作桌面软件，在同一工作台管理角色、世界观、大纲、章节、审稿与修稿。",
+      "descriptionOriginal": "开源长篇小说创作桌面软件，在同一工作台管理角色、世界观、大纲、章节、审稿与修稿。",
       "type": "AI工具",
       "url": "https://www.orz.md/ai-novel-writer",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -2636,20 +2675,20 @@
       "field": "内容创作",
       "subcategory": "写作、办公与知识管理",
       "sourceRank": 18,
-      "descriptionZh": "🆕开源长篇小说创作桌面软件，在同一工作台管理角色、世界观、大纲、章节、审稿与修稿。"
+      "descriptionZh": "开源长篇小说创作桌面软件，在同一工作台管理角色、世界观、大纲、章节、审稿与修稿。"
     },
     {
-      "title": "AI Tools Radar",
-      "descriptionOriginal": "🆕AI 工具导航与产业资讯站，提供工具发现、产品对比、新闻、博客和每日 Newsletter。",
+      "title": "Creati.ai",
+      "descriptionOriginal": "🆕多语言 AI 工具、智能体与 MCP 导航目录，支持按任务和平台查找工具，提供 AI 资讯与排行。",
       "type": "AI工具",
-      "url": "https://aitoolsradar.com/",
+      "url": "https://creati.ai/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 18,
-      "descriptionZh": "🆕AI 工具导航与产业资讯站，提供工具发现、产品对比、新闻、博客和每日 Newsletter。"
+      "descriptionZh": "🆕多语言 AI 工具、智能体与 MCP 导航目录，支持按任务和平台查找工具，提供 AI 资讯与排行。"
     },
     {
       "title": "Meta AI",
@@ -2691,30 +2730,30 @@
       "descriptionZh": "🆕面向知识工作的桌面 AI 智能体，可搜索和利用文件、网页、会议、邮件等资料，并生成可编辑的 Word 文档、Excel 表格和 PowerPoint 演示文稿。"
     },
     {
-      "title": "小辰 AI 中转站",
-      "descriptionOriginal": "🆕第三方 AI API 中转服务，提供统一接入入口、模型与价格目录及用量管理。",
+      "title": "Outrun",
+      "descriptionOriginal": "🆕按量计费的第三方 AI API，通过 OpenAI 兼容接口接入文本、图像和视频模型，提供公开模型价格表。",
       "type": "AI工具",
-      "url": "https://api.208314.xyz/",
+      "url": "https://outrun.to/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 19,
-      "descriptionZh": "🆕第三方 AI API 中转服务，提供统一接入入口、模型与价格目录及用量管理。"
+      "descriptionZh": "🆕按量计费的第三方 AI API，通过 OpenAI 兼容接口接入文本、图像和视频模型，提供公开模型价格表。"
     },
     {
-      "title": "Public Free Suffix",
-      "descriptionOriginal": "🆕面向开发者、学生和 AI 应用的免费子域名与 Anycast DNS 托管服务，提供 REST API 和 MCP，支持域名注册及 DNS 记录管理。",
+      "title": "Kliv",
+      "descriptionOriginal": "🆕通过自然语言构建并托管应用的 AI 开发平台，集成数据库、用户登录、支付、邮件和自定义域名。",
       "type": "AI工具",
-      "url": "https://publicfreesuffix.org/",
+      "url": "https://kliv.dev/zh",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
       "sourceRank": 19,
-      "descriptionZh": "🆕面向开发者、学生和 AI 应用的免费子域名与 Anycast DNS 托管服务，提供 REST API 和 MCP，支持域名注册及 DNS 记录管理。"
+      "descriptionZh": "🆕通过自然语言构建并托管应用的 AI 开发平台，集成数据库、用户登录、支付、邮件和自定义域名。"
     },
     {
       "title": "有样 Youyang",
@@ -2730,21 +2769,21 @@
       "descriptionZh": "🆕包装设计工作台，可编辑盒型刀线和图案、预览 3D 折叠效果，并导出 PNG、SVG 或 PDF。"
     },
     {
-      "title": "Suno Checker",
-      "descriptionOriginal": "🆕在线 AI 音乐检测工具，可分析音频文件或录制的声音，呈现疑似 AI 生成信号，并提供可能的生成工具及版本推测。",
+      "title": "Tera Studio",
+      "descriptionOriginal": "🆕在线 AI 翻唱工作室，可用本人录制的歌声创建声音模型，再为选定或上传的歌曲生成翻唱。",
       "type": "AI工具",
-      "url": "https://sunochecker.com/zh",
+      "url": "https://terastudio.co/zh-hans",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 19,
-      "descriptionZh": "🆕在线 AI 音乐检测工具，可分析音频文件或录制的声音，呈现疑似 AI 生成信号，并提供可能的生成工具及版本推测。"
+      "descriptionZh": "🆕在线 AI 翻唱工作室，可用本人录制的歌声创建声音模型，再为选定或上传的歌曲生成翻唱。"
     },
     {
       "title": "ORANO",
-      "descriptionOriginal": "🆕将收藏的视频、文章和 PDF 整理为可搜索的摘要、要点和行动计划，支持网页及移动端，另有 Pro 订阅。",
+      "descriptionOriginal": "将收藏的视频、文章和 PDF 整理为可搜索的摘要、要点和行动计划，支持网页及移动端，另有 Pro 订阅。",
       "type": "AI工具",
       "url": "https://oranoai.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -2753,20 +2792,20 @@
       "field": "内容创作",
       "subcategory": "写作、办公与知识管理",
       "sourceRank": 19,
-      "descriptionZh": "🆕将收藏的视频、文章和 PDF 整理为可搜索的摘要、要点和行动计划，支持网页及移动端，另有 Pro 订阅。"
+      "descriptionZh": "将收藏的视频、文章和 PDF 整理为可搜索的摘要、要点和行动计划，支持网页及移动端，另有 Pro 订阅。"
     },
     {
-      "title": "AI Price Institute",
-      "descriptionOriginal": "🆕AI 服务价格与免费额度资讯站，整理官方价格、第三方 API 报价和额度信息，并提供数字订阅比价工具。",
+      "title": "Rise of Machine",
+      "descriptionOriginal": "🆕面向创作者与中小企业的 AI 工具导航，通过智能体整理工具，支持按类别浏览、搜索和收藏。",
       "type": "AI工具",
-      "url": "https://www.china-ai-arbitrage.xyz/",
+      "url": "https://riseofmachine.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 19,
-      "descriptionZh": "🆕AI 服务价格与免费额度资讯站，整理官方价格、第三方 API 报价和额度信息，并提供数字订阅比价工具。"
+      "descriptionZh": "🆕面向创作者与中小企业的 AI 工具导航，通过智能体整理工具，支持按类别浏览、搜索和收藏。"
     },
     {
       "title": "Microsoft 365 Copilot",
@@ -2796,7 +2835,7 @@
     },
     {
       "title": "SourceWeft",
-      "descriptionOriginal": "🆕开源、可自托管的 AI 工作空间，结合多智能体协作、Skills、MCP 与带引用的知识库，支持研究、规划和创作，提供 Web 与桌面端。",
+      "descriptionOriginal": "开源、可自托管的 AI 工作空间，结合多智能体协作、Skills、MCP 与带引用的知识库，支持研究、规划和创作，提供 Web 与桌面端。",
       "type": "AI工具",
       "url": "https://sourceweft.com/zh-CN",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -2805,33 +2844,33 @@
       "field": "模型平台",
       "subcategory": "Agent 与自动化",
       "sourceRank": 20,
-      "descriptionZh": "🆕开源、可自托管的 AI 工作空间，结合多智能体协作、Skills、MCP 与带引用的知识库，支持研究、规划和创作，提供 Web 与桌面端。"
+      "descriptionZh": "开源、可自托管的 AI 工作空间，结合多智能体协作、Skills、MCP 与带引用的知识库，支持研究、规划和创作，提供 Web 与桌面端。"
     },
     {
-      "title": "CChello",
-      "descriptionOriginal": "🆕为 Windows 和 macOS 上的 Claude 桌面应用提供第三方接入和配置指南，控制台可查看按请求统计的用量。",
+      "title": "iAgent",
+      "descriptionOriginal": "🆕第三方多模型 API 网关，提供代码调用和客户端接入文档，可按模型和令牌查看用量及费用。",
       "type": "AI工具",
-      "url": "https://cchello.com/",
+      "url": "https://ai.iagent.dev/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 20,
-      "descriptionZh": "🆕为 Windows 和 macOS 上的 Claude 桌面应用提供第三方接入和配置指南，控制台可查看按请求统计的用量。"
+      "descriptionZh": "🆕第三方多模型 API 网关，提供代码调用和客户端接入文档，可按模型和令牌查看用量及费用。"
     },
     {
-      "title": "POMOAI",
-      "descriptionOriginal": "🆕面向中文用户的开源 AI 工作台，提供 GitHub 项目发现、活跃度分析、部署说明和桌面端一键启动。",
+      "title": "Public Free Suffix",
+      "descriptionOriginal": "面向开发者、学生和 AI 应用的免费子域名与 Anycast DNS 托管服务，提供 REST API 和 MCP，支持域名注册及 DNS 记录管理。",
       "type": "AI工具",
-      "url": "https://www.pomoai.com/",
+      "url": "https://publicfreesuffix.org/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
       "sourceRank": 20,
-      "descriptionZh": "🆕面向中文用户的开源 AI 工作台，提供 GitHub 项目发现、活跃度分析、部署说明和桌面端一键启动。"
+      "descriptionZh": "面向开发者、学生和 AI 应用的免费子域名与 Anycast DNS 托管服务，提供 REST API 和 MCP，支持域名注册及 DNS 记录管理。"
     },
     {
       "title": "Imagera",
@@ -2847,21 +2886,21 @@
       "descriptionZh": "🆕AI 创作工作台，用于生成和编辑图片、制作短视频、保持跨镜头角色一致性，并生成配音和音乐。"
     },
     {
-      "title": "气泡AI音乐工作台",
-      "descriptionOriginal": "🆕在线 AI 音乐创作与后期工具，支持歌词创作、按描述生成歌曲、中文发音优化，以及智能母带和人声伴奏分轨。",
+      "title": "Clipping AI",
+      "descriptionOriginal": "🆕在线 AI 视频剪辑工具，可从长视频提取片段，自动生成字幕并调整为竖屏构图。",
       "type": "AI工具",
-      "url": "https://music.qipaoai.com/",
+      "url": "https://clippingai.org/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 20,
-      "descriptionZh": "🆕在线 AI 音乐创作与后期工具，支持歌词创作、按描述生成歌曲、中文发音优化，以及智能母带和人声伴奏分轨。"
+      "descriptionZh": "🆕在线 AI 视频剪辑工具，可从长视频提取片段，自动生成字幕并调整为竖屏构图。"
     },
     {
       "title": "漫画翻译器",
-      "descriptionOriginal": "🆕识别并翻译漫画图片中的文字，支持批量翻译、在线校对与排版编辑，并提供 API 接入。",
+      "descriptionOriginal": "识别并翻译漫画图片中的文字，支持批量翻译、在线校对与排版编辑，并提供 API 接入。",
       "type": "AI工具",
       "url": "https://www.mangatranslate.com/zh-CN",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -2870,20 +2909,20 @@
       "field": "内容创作",
       "subcategory": "写作、办公与知识管理",
       "sourceRank": 20,
-      "descriptionZh": "🆕识别并翻译漫画图片中的文字，支持批量翻译、在线校对与排版编辑，并提供 API 接入。"
+      "descriptionZh": "识别并翻译漫画图片中的文字，支持批量翻译、在线校对与排版编辑，并提供 API 接入。"
     },
     {
-      "title": "51发现导航",
-      "descriptionOriginal": "🆕中文 AI 工具导航，按任务整理工具，标注国内访问与免费情况，并提供工具对比和热榜。",
+      "title": "AI Tools Radar",
+      "descriptionOriginal": "AI 工具导航与产业资讯站，提供工具发现、产品对比、新闻、博客和每日 Newsletter。",
       "type": "AI工具",
-      "url": "https://51cgw9.cc/",
+      "url": "https://aitoolsradar.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 20,
-      "descriptionZh": "🆕中文 AI 工具导航，按任务整理工具，标注国内访问与免费情况，并提供工具对比和热榜。"
+      "descriptionZh": "AI 工具导航与产业资讯站，提供工具发现、产品对比、新闻、博客和每日 Newsletter。"
     },
     {
       "title": "Qwen Chat",
@@ -2913,7 +2952,7 @@
     },
     {
       "title": "Orkas",
-      "descriptionOriginal": "🆕开源、本地优先的 AI 团队桌面应用，通过 Commander 对话协调专业 Agent，并接入多种本地编程智能体会话。",
+      "descriptionOriginal": "开源、本地优先的 AI 团队桌面应用，通过 Commander 对话协调专业 Agent，并接入多种本地编程智能体会话。",
       "type": "AI工具",
       "url": "https://orkas.ai/",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -2922,33 +2961,33 @@
       "field": "模型平台",
       "subcategory": "Agent 与自动化",
       "sourceRank": 21,
-      "descriptionZh": "🆕开源、本地优先的 AI 团队桌面应用，通过 Commander 对话协调专业 Agent，并接入多种本地编程智能体会话。"
+      "descriptionZh": "开源、本地优先的 AI 团队桌面应用，通过 Commander 对话协调专业 Agent，并接入多种本地编程智能体会话。"
     },
     {
-      "title": "NiceAI",
-      "descriptionOriginal": "🆕第三方多模型 API 中转服务，兼容 OpenAI 和 Anthropic 协议，提供公开的客户端接入文档。",
+      "title": "Colab Tools",
+      "descriptionOriginal": "🆕面向 Windows 和 macOS 的开源 Google Colab 桌面工具，支持 GPU 任务排队、ComfyUI 工作流和空闲时关闭会话。",
       "type": "AI工具",
-      "url": "https://niceai.dev/",
+      "url": "https://colab.tools/en",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 21,
-      "descriptionZh": "🆕第三方多模型 API 中转服务，兼容 OpenAI 和 Anthropic 协议，提供公开的客户端接入文档。"
+      "descriptionZh": "🆕面向 Windows 和 macOS 的开源 Google Colab 桌面工具，支持 GPU 任务排队、ComfyUI 工作流和空闲时关闭会话。"
     },
     {
-      "title": "Xquik",
-      "descriptionOriginal": "🆕提供 X / Twitter 搜索、推文与账号数据导出、回复及关注者查询的开发工具，支持 API 和 MCP 接入。",
+      "title": "POMOAI",
+      "descriptionOriginal": "面向中文用户的开源 AI 工作台，提供 GitHub 项目发现、活跃度分析、部署说明和桌面端一键启动。",
       "type": "AI工具",
-      "url": "https://xquik.com/",
+      "url": "https://www.pomoai.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
       "sourceRank": 21,
-      "descriptionZh": "🆕提供 X / Twitter 搜索、推文与账号数据导出、回复及关注者查询的开发工具，支持 API 和 MCP 接入。"
+      "descriptionZh": "面向中文用户的开源 AI 工作台，提供 GitHub 项目发现、活跃度分析、部署说明和桌面端一键启动。"
     },
     {
       "title": "ImgDesk",
@@ -2964,21 +3003,21 @@
       "descriptionZh": "🆕根据文字描述或参考图生成与编辑图片，提供人像、商品图和视觉风格的示例。"
     },
     {
-      "title": "FastScribe",
-      "descriptionOriginal": "🆕在线音视频转写工具，提供带时间戳的逐字稿、内容整理，以及 TXT、DOCX、XLSX 和 SRT 导出。",
+      "title": "一幕 YiMoo",
+      "descriptionOriginal": "🆕在线 AI 视频处理工具，支持中英日韩配音与字幕转译，以及视频字幕和水印清理。按处理时长计费。",
       "type": "AI工具",
-      "url": "https://fastscribe.org/",
+      "url": "https://yimoo.cc/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 21,
-      "descriptionZh": "🆕在线音视频转写工具，提供带时间戳的逐字稿、内容整理，以及 TXT、DOCX、XLSX 和 SRT 导出。"
+      "descriptionZh": "🆕在线 AI 视频处理工具，支持中英日韩配音与字幕转译，以及视频字幕和水印清理。按处理时长计费。"
     },
     {
       "title": "Doc2X",
-      "descriptionOriginal": "🆕AI 文档解析与翻译工具，将 PDF、扫描件和图片转换为 Word、Markdown 或 LaTeX，识别公式与表格，提供插件和 API。",
+      "descriptionOriginal": "AI 文档解析与翻译工具，将 PDF、扫描件和图片转换为 Word、Markdown 或 LaTeX，识别公式与表格，提供插件和 API。",
       "type": "AI工具",
       "url": "https://doc2x.noedgeai.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -2987,20 +3026,20 @@
       "field": "内容创作",
       "subcategory": "写作、办公与知识管理",
       "sourceRank": 21,
-      "descriptionZh": "🆕AI 文档解析与翻译工具，将 PDF、扫描件和图片转换为 Word、Markdown 或 LaTeX，识别公式与表格，提供插件和 API。"
+      "descriptionZh": "AI 文档解析与翻译工具，将 PDF、扫描件和图片转换为 Word、Markdown 或 LaTeX，识别公式与表格，提供插件和 API。"
     },
     {
-      "title": "WarpNav 曲速导航 · AI 模型应用导航",
-      "descriptionOriginal": "🆕中文 AI 应用导航，按视频、图像、文本、编码和多模态分类整理官方入口，并提供教程与技术科普。",
+      "title": "AI Price Institute",
+      "descriptionOriginal": "AI 服务价格与免费额度资讯站，整理官方价格、第三方 API 报价和额度信息，并提供数字订阅比价工具。",
       "type": "AI工具",
-      "url": "https://warpnav.com/favorites/ai-apps",
+      "url": "https://www.china-ai-arbitrage.xyz/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 21,
-      "descriptionZh": "🆕中文 AI 应用导航，按视频、图像、文本、编码和多模态分类整理官方入口，并提供教程与技术科普。"
+      "descriptionZh": "AI 服务价格与免费额度资讯站，整理官方价格、第三方 API 报价和额度信息，并提供数字订阅比价工具。"
     },
     {
       "title": "CnsGPT.fun",
@@ -3017,7 +3056,7 @@
     },
     {
       "title": "精酿 BrewReel",
-      "descriptionOriginal": "🆕开源视频创作 Agent Skill，通过模型编写分镜 JSON、Remotion 渲染竖版宣传片，提供配方、行业模板和配乐。",
+      "descriptionOriginal": "开源视频创作 Agent Skill，通过模型编写分镜 JSON、Remotion 渲染竖版宣传片，提供配方、行业模板和配乐。",
       "type": "AI工具",
       "url": "https://brewreel.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -3026,33 +3065,33 @@
       "field": "模型平台",
       "subcategory": "Agent 与自动化",
       "sourceRank": 22,
-      "descriptionZh": "🆕开源视频创作 Agent Skill，通过模型编写分镜 JSON、Remotion 渲染竖版宣传片，提供配方、行业模板和配乐。"
+      "descriptionZh": "开源视频创作 Agent Skill，通过模型编写分镜 JSON、Remotion 渲染竖版宣传片，提供配方、行业模板和配乐。"
     },
     {
-      "title": "WAMO 万模汇",
-      "descriptionOriginal": "🆕面向开发者的第三方多模型 API 接入服务，提供模型调用、在线对话和图像视频创作入口，官网列有接入文档。",
+      "title": "Impact Relay",
+      "descriptionOriginal": "🆕第三方多模型 API 网关，提供 OpenAI 兼容接口，可查看模型目录及请求用量。",
       "type": "AI工具",
-      "url": "https://aiwmh.com/",
+      "url": "https://impact-relay.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 22,
-      "descriptionZh": "🆕面向开发者的第三方多模型 API 接入服务，提供模型调用、在线对话和图像视频创作入口，官网列有接入文档。"
+      "descriptionZh": "🆕第三方多模型 API 网关，提供 OpenAI 兼容接口，可查看模型目录及请求用量。"
     },
     {
-      "title": "agent-qa",
-      "descriptionOriginal": "🆕面向网页、Android 与 iOS 应用的测试智能体，提供 CLI、MCP 和持久记忆，输出可复核的测试证据。",
+      "title": "Xquik",
+      "descriptionOriginal": "提供 X / Twitter 搜索、推文与账号数据导出、回复及关注者查询的开发工具，支持 API 和 MCP 接入。",
       "type": "AI工具",
-      "url": "https://vostride.com/",
+      "url": "https://xquik.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
       "sourceRank": 22,
-      "descriptionZh": "🆕面向网页、Android 与 iOS 应用的测试智能体，提供 CLI、MCP 和持久记忆，输出可复核的测试证据。"
+      "descriptionZh": "提供 X / Twitter 搜索、推文与账号数据导出、回复及关注者查询的开发工具，支持 API 和 MCP 接入。"
     },
     {
       "title": "Nano Banana 3（第三方工具）",
@@ -3068,21 +3107,21 @@
       "descriptionZh": "🆕独立第三方图像工具，可根据文字生成图片、局部编辑并导出透明背景 PNG，非 Google 官方入口。"
     },
     {
-      "title": "Mimi",
-      "descriptionOriginal": "🆕免费开源的实时双语字幕工具，可将系统声音转成悬浮字幕；云端语音与翻译服务需要自行配置凭证，可能按用量收费。",
+      "title": "Live Face Swap",
+      "descriptionOriginal": "🆕浏览器端视频创作工具，可预览摄像头画面，并试用实时换脸、画面风格转换和虚拟试衣。AI 处理按积分使用。",
       "type": "AI工具",
-      "url": "https://mimi.yuxino.cn/",
+      "url": "https://live-face-swap.net/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 22,
-      "descriptionZh": "🆕免费开源的实时双语字幕工具，可将系统声音转成悬浮字幕；云端语音与翻译服务需要自行配置凭证，可能按用量收费。"
+      "descriptionZh": "🆕浏览器端视频创作工具，可预览摄像头画面，并试用实时换脸、画面风格转换和虚拟试衣。AI 处理按积分使用。"
     },
     {
       "title": "HumanizeAI",
-      "descriptionOriginal": "🆕将 AI 生成的英文草稿改写为更自然的文字，支持多种风格，提供免注册使用入口。",
+      "descriptionOriginal": "将 AI 生成的英文草稿改写为更自然的文字，支持多种风格，提供免注册使用入口。",
       "type": "AI工具",
       "url": "https://www.humanizeaiwork.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -3091,20 +3130,20 @@
       "field": "内容创作",
       "subcategory": "写作、办公与知识管理",
       "sourceRank": 22,
-      "descriptionZh": "🆕将 AI 生成的英文草稿改写为更自然的文字，支持多种风格，提供免注册使用入口。"
+      "descriptionZh": "将 AI 生成的英文草稿改写为更自然的文字，支持多种风格，提供免注册使用入口。"
     },
     {
-      "title": "探兔AI导航",
-      "descriptionOriginal": "🆕提供 AI 工具推荐与 AI 应用分类发现的中文导航站。",
+      "title": "51发现导航",
+      "descriptionOriginal": "中文 AI 工具导航，按任务整理工具，标注国内访问与免费情况，并提供工具对比和热榜。",
       "type": "AI工具",
-      "url": "https://www.navtool.cn/",
+      "url": "https://51cgw9.cc/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 22,
-      "descriptionZh": "🆕提供 AI 工具推荐与 AI 应用分类发现的中文导航站。"
+      "descriptionZh": "中文 AI 工具导航，按任务整理工具，标注国内访问与免费情况，并提供工具对比和热榜。"
     },
     {
       "title": "Skybyte Free AI Chat",
@@ -3120,7 +3159,7 @@
     },
     {
       "title": "Mobile AI Use - 智能手机AI自动化",
-      "descriptionOriginal": "🆕通过浏览器以自然语言操作手机设备的自动化智能体，可理解指令并与应用界面交互执行任务。",
+      "descriptionOriginal": "通过浏览器以自然语言操作手机设备的自动化智能体，可理解指令并与应用界面交互执行任务。",
       "type": "AI工具",
       "url": "https://mobile-ai-use.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -3129,33 +3168,33 @@
       "field": "模型平台",
       "subcategory": "Agent 与自动化",
       "sourceRank": 23,
-      "descriptionZh": "🆕通过浏览器以自然语言操作手机设备的自动化智能体，可理解指令并与应用界面交互执行任务。"
+      "descriptionZh": "通过浏览器以自然语言操作手机设备的自动化智能体，可理解指令并与应用界面交互执行任务。"
     },
     {
-      "title": "shenmeai",
-      "descriptionOriginal": "🆕第三方多模型 API 网关，提供 OpenAI 兼容的文本、图像和视频接口，官网公开接入文档和计费说明。",
+      "title": "小辰 AI 中转站",
+      "descriptionOriginal": "🆕第三方 AI API 中转服务，提供统一接入入口、模型与价格目录及用量管理。",
       "type": "AI工具",
-      "url": "https://shenmeai.vip/",
+      "url": "https://api.208314.xyz/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 23,
-      "descriptionZh": "🆕第三方多模型 API 网关，提供 OpenAI 兼容的文本、图像和视频接口，官网公开接入文档和计费说明。"
+      "descriptionZh": "🆕第三方 AI API 中转服务，提供统一接入入口、模型与价格目录及用量管理。"
     },
     {
-      "title": "ReadGZH",
-      "descriptionOriginal": "🆕将微信公众号文章转换为适合 AI 读取的精简页面，提供 REST API、MCP 与有限免费额度。",
+      "title": "agent-qa",
+      "descriptionOriginal": "面向网页、Android 与 iOS 应用的测试智能体，提供 CLI、MCP 和持久记忆，输出可复核的测试证据。",
       "type": "AI工具",
-      "url": "https://readgzh.site/",
+      "url": "https://vostride.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
       "sourceRank": 23,
-      "descriptionZh": "🆕将微信公众号文章转换为适合 AI 读取的精简页面，提供 REST API、MCP 与有限免费额度。"
+      "descriptionZh": "面向网页、Android 与 iOS 应用的测试智能体，提供 CLI、MCP 和持久记忆，输出可复核的测试证据。"
     },
     {
       "title": "Wipe AI Metadata",
@@ -3171,17 +3210,17 @@
       "descriptionZh": "🆕在浏览器本地查看、清理图片中的 AI 生成信息、C2PA 内容凭据和 EXIF 定位数据。"
     },
     {
-      "title": "GetYouTubeTranscript",
-      "descriptionOriginal": "🆕YouTube 文字稿提取工具，支持时间戳、字幕下载、AI 摘要与对话，并提供 REST API 与 MCP；免费账户含 100 一次性积分，付费方案 $5/月起。",
+      "title": "Suno Checker",
+      "descriptionOriginal": "🆕在线 AI 音乐检测工具，可分析音频文件或录制的声音，呈现疑似 AI 生成信号，并提供可能的生成工具及版本推测。",
       "type": "AI工具",
-      "url": "https://getyoutubetranscript.com/",
+      "url": "https://sunochecker.com/zh",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 23,
-      "descriptionZh": "🆕YouTube 文字稿提取工具，支持时间戳、字幕下载、AI 摘要与对话，并提供 REST API 与 MCP；免费账户含 100 一次性积分，付费方案 $5/月起。"
+      "descriptionZh": "🆕在线 AI 音乐检测工具，可分析音频文件或录制的声音，呈现疑似 AI 生成信号，并提供可能的生成工具及版本推测。"
     },
     {
       "title": "Voxt",
@@ -3197,17 +3236,17 @@
       "descriptionZh": "AI 语音生产力应用，提供转录、翻译、语音对话、笔记、自动化以及会议字幕和摘要。"
     },
     {
-      "title": "巨浪 AI",
-      "descriptionOriginal": "🆕面向模型 API 使用者的中文报价查询站，整理服务商公开价格与来源，并提供接入和故障排查指南。",
+      "title": "WarpNav 曲速导航 · AI 模型应用导航",
+      "descriptionOriginal": "中文 AI 应用导航，按视频、图像、文本、编码和多模态分类整理官方入口，并提供教程与技术科普。",
       "type": "AI工具",
-      "url": "https://jvlangai.com/",
+      "url": "https://warpnav.com/favorites/ai-apps",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 23,
-      "descriptionZh": "🆕面向模型 API 使用者的中文报价查询站，整理服务商公开价格与来源，并提供接入和故障排查指南。"
+      "descriptionZh": "中文 AI 应用导航，按视频、图像、文本、编码和多模态分类整理官方入口，并提供教程与技术科普。"
     },
     {
       "title": "Temporary AI ChatBot",
@@ -3224,7 +3263,7 @@
     },
     {
       "title": "小蓝助手 Blue（BlueDoAI）",
-      "descriptionOriginal": "🆕面向 Windows 的桌面智能体，在授权后处理本地文档、图片、脚本与多步骤任务，可自配 API 或使用付费托管模型。",
+      "descriptionOriginal": "面向 Windows 的桌面智能体，在授权后处理本地文档、图片、脚本与多步骤任务，可自配 API 或使用付费托管模型。",
       "type": "AI工具",
       "url": "https://www.bluedoai.com/tools",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -3233,33 +3272,33 @@
       "field": "模型平台",
       "subcategory": "Agent 与自动化",
       "sourceRank": 24,
-      "descriptionZh": "🆕面向 Windows 的桌面智能体，在授权后处理本地文档、图片、脚本与多步骤任务，可自配 API 或使用付费托管模型。"
+      "descriptionZh": "面向 Windows 的桌面智能体，在授权后处理本地文档、图片、脚本与多步骤任务，可自配 API 或使用付费托管模型。"
     },
     {
-      "title": "比克 API（BIKAPI）",
-      "descriptionOriginal": "🆕面向办公工具的第三方多模型 API 接入服务，按用量计费，官网提供 WorkBuddy、Cherry Studio 等客户端的接入指导。",
+      "title": "CChello",
+      "descriptionOriginal": "🆕为 Windows 和 macOS 上的 Claude 桌面应用提供第三方接入和配置指南，控制台可查看按请求统计的用量。",
       "type": "AI工具",
-      "url": "https://bikapi.net/",
+      "url": "https://cchello.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 24,
-      "descriptionZh": "🆕面向办公工具的第三方多模型 API 接入服务，按用量计费，官网提供 WorkBuddy、Cherry Studio 等客户端的接入指导。"
+      "descriptionZh": "🆕为 Windows 和 macOS 上的 Claude 桌面应用提供第三方接入和配置指南，控制台可查看按请求统计的用量。"
     },
     {
-      "title": "FaviconDL",
-      "descriptionOriginal": "🆕按网址查找并下载网站发布的 ICO、PNG 和 SVG 图标，提供免 Key JSON API 与图片转 favicon 功能。",
+      "title": "ReadGZH",
+      "descriptionOriginal": "将微信公众号文章转换为适合 AI 读取的精简页面，提供 REST API、MCP 与有限免费额度。",
       "type": "AI工具",
-      "url": "https://favicondl.com/",
+      "url": "https://readgzh.site/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
       "sourceRank": 24,
-      "descriptionZh": "🆕按网址查找并下载网站发布的 ICO、PNG 和 SVG 图标，提供免 Key JSON API 与图片转 favicon 功能。"
+      "descriptionZh": "将微信公众号文章转换为适合 AI 读取的精简页面，提供 REST API、MCP 与有限免费额度。"
     },
     {
       "title": "BeardStyles",
@@ -3275,17 +3314,17 @@
       "descriptionZh": "🆕在线胡须造型试戴工具，可用自拍生成不同造型的预览，并浏览造型图鉴。"
     },
     {
-      "title": "光梦 AlphaDrama",
-      "descriptionOriginal": "🆕AI 短剧、漫剧与带货视频创作平台，支持小说转剧本、角色形象一致性、自动分镜、配音字幕和多模型视频生成；国内入口为 ad.yosweet.cn。",
+      "title": "气泡AI音乐工作台",
+      "descriptionOriginal": "🆕在线 AI 音乐创作与后期工具，支持歌词创作、按描述生成歌曲、中文发音优化，以及智能母带和人声伴奏分轨。",
       "type": "AI工具",
-      "url": "https://www.getalphadrama.com/",
+      "url": "https://music.qipaoai.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 24,
-      "descriptionZh": "🆕AI 短剧、漫剧与带货视频创作平台，支持小说转剧本、角色形象一致性、自动分镜、配音字幕和多模型视频生成；国内入口为 ad.yosweet.cn。"
+      "descriptionZh": "🆕在线 AI 音乐创作与后期工具，支持歌词创作、按描述生成歌曲、中文发音优化，以及智能母带和人声伴奏分轨。"
     },
     {
       "title": "Talks-AI",
@@ -3301,17 +3340,17 @@
       "descriptionZh": "😄5分钟训练你的专属AI聊天机器人，秒懂文档，类似chatpdf\\chatdoc\\quivr\\chatgpt，效率神器。"
     },
     {
-      "title": "听说了吗？（AnyMesgs）",
-      "descriptionOriginal": "🆕提供 AI 与科技资讯解读，说明事件与背景，支持中文、英文和日文，附原始来源与 RSS。",
+      "title": "探兔AI导航",
+      "descriptionOriginal": "提供 AI 工具推荐与 AI 应用分类发现的中文导航站。",
       "type": "AI工具",
-      "url": "https://anymesgs.com/",
+      "url": "https://www.navtool.cn/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 24,
-      "descriptionZh": "🆕提供 AI 与科技资讯解读，说明事件与背景，支持中文、英文和日文，附原始来源与 RSS。"
+      "descriptionZh": "提供 AI 工具推荐与 AI 应用分类发现的中文导航站。"
     },
     {
       "title": "免费且免登录GPT",
@@ -3328,7 +3367,7 @@
     },
     {
       "title": "PlaceCall",
-      "descriptionOriginal": "🆕为 AI Agent 提供真实电话任务，可联系美国商家订位、预约和询价，返回结果、文字记录与录音，提供 MCP 和 REST API。",
+      "descriptionOriginal": "为 AI Agent 提供真实电话任务，可联系美国商家订位、预约和询价，返回结果、文字记录与录音，提供 MCP 和 REST API。",
       "type": "AI工具",
       "url": "https://voygr.tech/placecall",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -3337,33 +3376,33 @@
       "field": "模型平台",
       "subcategory": "Agent 与自动化",
       "sourceRank": 25,
-      "descriptionZh": "🆕为 AI Agent 提供真实电话任务，可联系美国商家订位、预约和询价，返回结果、文字记录与录音，提供 MCP 和 REST API。"
+      "descriptionZh": "为 AI Agent 提供真实电话任务，可联系美国商家订位、预约和询价，返回结果、文字记录与录音，提供 MCP 和 REST API。"
     },
     {
-      "title": "北洛API",
-      "descriptionOriginal": "🆕面向开发者的第三方多模型 API 接入服务，提供 OpenAI、Claude 和 Gemini 兼容接口及用量、额度管理。",
+      "title": "NiceAI",
+      "descriptionOriginal": "🆕第三方多模型 API 中转服务，兼容 OpenAI 和 Anthropic 协议，提供公开的客户端接入文档。",
       "type": "AI工具",
-      "url": "https://beiluoxi.xyz/",
+      "url": "https://niceai.dev/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 25,
-      "descriptionZh": "🆕面向开发者的第三方多模型 API 接入服务，提供 OpenAI、Claude 和 Gemini 兼容接口及用量、额度管理。"
+      "descriptionZh": "🆕第三方多模型 API 中转服务，兼容 OpenAI 和 Anthropic 协议，提供公开的客户端接入文档。"
     },
     {
-      "title": "All API Hub",
-      "descriptionOriginal": "🆕AI API 中转站账号管理扩展，集中查看余额与用量，提供模型比价及自动签到。",
+      "title": "FaviconDL",
+      "descriptionOriginal": "按网址查找并下载网站发布的 ICO、PNG 和 SVG 图标，提供免 Key JSON API 与图片转 favicon 功能。",
       "type": "AI工具",
-      "url": "https://all-api-hub.qixing1217.top/",
+      "url": "https://favicondl.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
       "sourceRank": 25,
-      "descriptionZh": "🆕AI API 中转站账号管理扩展，集中查看余额与用量，提供模型比价及自动签到。"
+      "descriptionZh": "按网址查找并下载网站发布的 ICO、PNG 和 SVG 图标，提供免 Key JSON API 与图片转 favicon 功能。"
     },
     {
       "title": "帧灵 FrameSprite",
@@ -3379,17 +3418,17 @@
       "descriptionZh": "🆕用单张角色图生成 2D 游戏动作，可导出透明 PNG 序列帧、GIF 或精灵图。"
     },
     {
-      "title": "LiveFaceSwap",
-      "descriptionOriginal": "🆕面向实时摄像头画面的换脸工具，可通过虚拟摄像头接入 OBS、Zoom 等应用，云端处理按积分使用。",
+      "title": "FastScribe",
+      "descriptionOriginal": "🆕在线音视频转写工具，提供带时间戳的逐字稿、内容整理，以及 TXT、DOCX、XLSX 和 SRT 导出。",
       "type": "AI工具",
-      "url": "https://livefaceswap.ai/",
+      "url": "https://fastscribe.org/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 25,
-      "descriptionZh": "🆕面向实时摄像头画面的换脸工具，可通过虚拟摄像头接入 OBS、Zoom 等应用，云端处理按积分使用。"
+      "descriptionZh": "🆕在线音视频转写工具，提供带时间戳的逐字稿、内容整理，以及 TXT、DOCX、XLSX 和 SRT 导出。"
     },
     {
       "title": "ChatDOC",
@@ -3405,17 +3444,17 @@
       "descriptionZh": "AI Chat with PDF Documents | 与文件交谈获取即时答案，并附带引用来源。"
     },
     {
-      "title": "Nano Banana 指南",
-      "descriptionOriginal": "🆕整理 Nano Banana / Gemini 图像 API 用法和本地、离线替代方案的开发者资源指南。",
+      "title": "巨浪 AI",
+      "descriptionOriginal": "面向模型 API 使用者的中文报价查询站，整理服务商公开价格与来源，并提供接入和故障排查指南。",
       "type": "AI工具",
-      "url": "https://nano-banana.live/",
+      "url": "https://jvlangai.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 25,
-      "descriptionZh": "🆕整理 Nano Banana / Gemini 图像 API 用法和本地、离线替代方案的开发者资源指南。"
+      "descriptionZh": "面向模型 API 使用者的中文报价查询站，整理服务商公开价格与来源，并提供接入和故障排查指南。"
     },
     {
       "title": "ChatPro",
@@ -3444,30 +3483,30 @@
       "descriptionZh": "面向 AI Agent 与 AI 工作流的可复用 Skill 中心，提供调研、项目拆解、任务链和多 Agent 交接等工作流。"
     },
     {
-      "title": "YisamaAPI",
-      "descriptionOriginal": "🆕第三方多模型 API 网关，提供文本、图像和视频模型接入，支持兼容接口，并按模型和分组计费用量。",
+      "title": "WAMO 万模汇",
+      "descriptionOriginal": "🆕面向开发者的第三方多模型 API 接入服务，提供模型调用、在线对话和图像视频创作入口，官网列有接入文档。",
       "type": "AI工具",
-      "url": "https://api.yisama.asia/",
+      "url": "https://aiwmh.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 26,
-      "descriptionZh": "🆕第三方多模型 API 网关，提供文本、图像和视频模型接入，支持兼容接口，并按模型和分组计费用量。"
+      "descriptionZh": "🆕面向开发者的第三方多模型 API 接入服务，提供模型调用、在线对话和图像视频创作入口，官网列有接入文档。"
     },
     {
-      "title": "FlashData Google Search 与 YouTube 数据工具（MCP / CLI）",
-      "descriptionOriginal": "🆕为 AI Agent 提供 Google 搜索、YouTube 搜索与元数据、已有字幕及媒体交付的数据工具，支持 MCP 与 CLI，API 按 Credits 计费。",
+      "title": "All API Hub",
+      "descriptionOriginal": "AI API 中转站账号管理扩展，集中查看余额与用量，提供模型比价及自动签到。",
       "type": "AI工具",
-      "url": "https://flashdata.dev/",
+      "url": "https://all-api-hub.qixing1217.top/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
       "sourceRank": 26,
-      "descriptionZh": "🆕为 AI Agent 提供 Google 搜索、YouTube 搜索与元数据、已有字幕及媒体交付的数据工具，支持 MCP 与 CLI，API 按 Credits 计费。"
+      "descriptionZh": "AI API 中转站账号管理扩展，集中查看余额与用量，提供模型比价及自动签到。"
     },
     {
       "title": "MiniMax H3 Image",
@@ -3483,17 +3522,17 @@
       "descriptionZh": "🆕使用 MiniMax H3 Image 的独立第三方图像工具，可用文字或参考图生成和编辑图片。"
     },
     {
-      "title": "压缩 (yasuo.app) / NeatCompress",
-      "descriptionOriginal": "🆕在浏览器本地压缩视频、图片和 PDF，使用 WebCodecs 与 WebAssembly，无需上传文件。",
+      "title": "Mimi",
+      "descriptionOriginal": "🆕免费开源的实时双语字幕工具，可将系统声音转成悬浮字幕；云端语音与翻译服务需要自行配置凭证，可能按用量收费。",
       "type": "AI工具",
-      "url": "https://yasuo.app/",
+      "url": "https://mimi.yuxino.cn/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 26,
-      "descriptionZh": "🆕在浏览器本地压缩视频、图片和 PDF，使用 WebCodecs 与 WebAssembly，无需上传文件。"
+      "descriptionZh": "🆕免费开源的实时双语字幕工具，可将系统声音转成悬浮字幕；云端语音与翻译服务需要自行配置凭证，可能按用量收费。"
     },
     {
       "title": "DocsGPT",
@@ -3508,17 +3547,17 @@
       "sourceRank": 26
     },
     {
-      "title": "DSH Meme Hub",
-      "descriptionOriginal": "DeepSeek Harness 社区插件导航站，收录插件、分类与每日 Star 排行榜。",
+      "title": "听说了吗？（AnyMesgs）",
+      "descriptionOriginal": "提供 AI 与科技资讯解读，说明事件与背景，支持中文、英文和日文，附原始来源与 RSS。",
       "type": "AI工具",
-      "url": "https://dsh-meme-hub.cdqyfdbymn.me/",
+      "url": "https://anymesgs.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 26,
-      "descriptionZh": "DeepSeek Harness 社区插件导航站，收录插件、分类与每日 Star 排行榜。"
+      "descriptionZh": "提供 AI 与科技资讯解读，说明事件与背景，支持中文、英文和日文，附原始来源与 RSS。"
     },
     {
       "title": "GPT-Plus共享",
@@ -3547,30 +3586,30 @@
       "descriptionZh": "豆包及通义千问智能体的数据备份、人设导出、迁移指南和替代平台横评。"
     },
     {
-      "title": "MoeRouter",
-      "descriptionOriginal": "🆕多模型 API 网关，一个 API Key 接入多种模型，兼容 OpenAI、Anthropic 等接口，支持线路选择与故障切换，注册后按实际用量以人民币计费。",
+      "title": "shenmeai",
+      "descriptionOriginal": "🆕第三方多模型 API 网关，提供 OpenAI 兼容的文本、图像和视频接口，官网公开接入文档和计费说明。",
       "type": "AI工具",
-      "url": "https://moerouter.com/",
+      "url": "https://shenmeai.vip/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 27,
-      "descriptionZh": "🆕多模型 API 网关，一个 API Key 接入多种模型，兼容 OpenAI、Anthropic 等接口，支持线路选择与故障切换，注册后按实际用量以人民币计费。"
+      "descriptionZh": "🆕第三方多模型 API 网关，提供 OpenAI 兼容的文本、图像和视频接口，官网公开接入文档和计费说明。"
     },
     {
-      "title": "easi.run",
-      "descriptionOriginal": "🆕可自托管的 Chrome 浏览器会话服务，供外部 AI Agent 通过 MCP 或 REST 操作，支持实时查看、人工接管与隔离配置。",
+      "title": "FlashData Google Search 与 YouTube 数据工具（MCP / CLI）",
+      "descriptionOriginal": "为 AI Agent 提供 Google 搜索、YouTube 搜索与元数据、已有字幕及媒体交付的数据工具，支持 MCP 与 CLI，API 按 Credits 计费。",
       "type": "AI工具",
-      "url": "https://easi.run/",
+      "url": "https://flashdata.dev/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
       "sourceRank": 27,
-      "descriptionZh": "🆕可自托管的 Chrome 浏览器会话服务，供外部 AI Agent 通过 MCP 或 REST 操作，支持实时查看、人工接管与隔离配置。"
+      "descriptionZh": "为 AI Agent 提供 Google 搜索、YouTube 搜索与元数据、已有字幕及媒体交付的数据工具，支持 MCP 与 CLI，API 按 Credits 计费。"
     },
     {
       "title": "ImageToPrompts",
@@ -3586,17 +3625,17 @@
       "descriptionZh": "🆕将参考图像转换成可编辑的绘图提示词，可从图片提取主体、构图、光线和风格等信息。"
     },
     {
-      "title": "Hotel Lobby AI",
-      "descriptionOriginal": "🆕基于短视频模板或自备视频替换经授权的成年人肖像，另有双人图像创作工具，提供有限试用。",
+      "title": "GetYouTubeTranscript",
+      "descriptionOriginal": "🆕YouTube 文字稿提取工具，支持时间戳、字幕下载、AI 摘要与对话，并提供 REST API 与 MCP；免费账户含 100 一次性积分，付费方案 $5/月起。",
       "type": "AI工具",
-      "url": "https://hotellobbyaigenerator.co/",
+      "url": "https://getyoutubetranscript.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 27,
-      "descriptionZh": "🆕基于短视频模板或自备视频替换经授权的成年人肖像，另有双人图像创作工具，提供有限试用。"
+      "descriptionZh": "🆕YouTube 文字稿提取工具，支持时间戳、字幕下载、AI 摘要与对话，并提供 REST API 与 MCP；免费账户含 100 一次性积分，付费方案 $5/月起。"
     },
     {
       "title": "DeepL Write",
@@ -3612,17 +3651,17 @@
       "descriptionZh": "人工智能驱动的写作助手"
     },
     {
-      "title": "OkkMax",
-      "descriptionOriginal": "AI 中转站点评与监测工具，用于在使用或充值前评估站点。",
+      "title": "Nano Banana 指南",
+      "descriptionOriginal": "整理 Nano Banana / Gemini 图像 API 用法和本地、离线替代方案的开发者资源指南。",
       "type": "AI工具",
-      "url": "https://okkmax.com/",
+      "url": "https://nano-banana.live/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 27,
-      "descriptionZh": "AI 中转站点评与监测工具，用于在使用或充值前评估站点。"
+      "descriptionZh": "整理 Nano Banana / Gemini 图像 API 用法和本地、离线替代方案的开发者资源指南。"
     },
     {
       "title": "Fast Palm AI ChatBot",
@@ -3651,30 +3690,30 @@
       "descriptionZh": "即插即用的私人 AI 计算机，可运行应用、管理工作流并自动执行任务。"
     },
     {
-      "title": "9Link 久连",
-      "descriptionOriginal": "🆕第三方模型 API 接入服务，兼容 Anthropic、OpenAI 接口及 Responses API，可配置用于 Claude Code、Codex CLI 等开发工具；需注册，按实际用量计费。",
+      "title": "比克 API（BIKAPI）",
+      "descriptionOriginal": "🆕面向办公工具的第三方多模型 API 接入服务，按用量计费，官网提供 WorkBuddy、Cherry Studio 等客户端的接入指导。",
       "type": "AI工具",
-      "url": "https://9linkai.com/",
+      "url": "https://bikapi.net/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 28,
-      "descriptionZh": "🆕第三方模型 API 接入服务，兼容 Anthropic、OpenAI 接口及 Responses API，可配置用于 Claude Code、Codex CLI 等开发工具；需注册，按实际用量计费。"
+      "descriptionZh": "🆕面向办公工具的第三方多模型 API 接入服务，按用量计费，官网提供 WorkBuddy、Cherry Studio 等客户端的接入指导。"
     },
     {
-      "title": "Aural",
-      "descriptionOriginal": "开源、可自托管的 AI 面试平台，支持多模态面试、自适应追问、评分、代码编辑器与白板。",
+      "title": "easi.run",
+      "descriptionOriginal": "可自托管的 Chrome 浏览器会话服务，供外部 AI Agent 通过 MCP 或 REST 操作，支持实时查看、人工接管与隔离配置。",
       "type": "AI工具",
-      "url": "https://aural-ai.com/",
+      "url": "https://easi.run/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
       "sourceRank": 28,
-      "descriptionZh": "开源、可自托管的 AI 面试平台，支持多模态面试、自适应追问、评分、代码编辑器与白板。"
+      "descriptionZh": "可自托管的 Chrome 浏览器会话服务，供外部 AI Agent 通过 MCP 或 REST 操作，支持实时查看、人工接管与隔离配置。"
     },
     {
       "title": "Mint Modeler",
@@ -3690,17 +3729,17 @@
       "descriptionZh": "🆕在浏览器中通过文本描述或参考图片创建 3D 模型，支持下载带纹理的 GLB 文件，并提供公开模型示例。"
     },
     {
-      "title": "VocalRemove Studio",
-      "descriptionOriginal": "🆕提供 AI 人声分离、降噪和多轨拆分，另含浏览器本地音频裁剪、拼接及格式转换；AI 功能需登录及会员。",
+      "title": "光梦 AlphaDrama",
+      "descriptionOriginal": "AI 短剧、漫剧与带货视频创作平台，支持小说转剧本、角色形象一致性、自动分镜、配音字幕和多模型视频生成；国内入口为 ad.yosweet.cn。",
       "type": "AI工具",
-      "url": "https://www.echoseq.com/zh",
+      "url": "https://www.getalphadrama.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 28,
-      "descriptionZh": "🆕提供 AI 人声分离、降噪和多轨拆分，另含浏览器本地音频裁剪、拼接及格式转换；AI 功能需登录及会员。"
+      "descriptionZh": "AI 短剧、漫剧与带货视频创作平台，支持小说转剧本、角色形象一致性、自动分镜、配音字幕和多模型视频生成；国内入口为 ad.yosweet.cn。"
     },
     {
       "title": "朱鸾AI写作助手",
@@ -3716,17 +3755,17 @@
       "descriptionZh": "AI文章生成器"
     },
     {
-      "title": "白嫖 BaiPiao",
-      "descriptionOriginal": "面向程序员的免费 AI API 额度、编程工具、算力和镜像站聚合导航。",
+      "title": "DSH Meme Hub",
+      "descriptionOriginal": "DeepSeek Harness 社区插件导航站，收录插件、分类与每日 Star 排行榜。",
       "type": "AI工具",
-      "url": "https://baipiao.org/",
+      "url": "https://dsh-meme-hub.cdqyfdbymn.me/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 28,
-      "descriptionZh": "面向程序员的免费 AI API 额度、编程工具、算力和镜像站聚合导航。"
+      "descriptionZh": "DeepSeek Harness 社区插件导航站，收录插件、分类与每日 Star 排行榜。"
     },
     {
       "title": "免费Claude 3.5 Sonnet",
@@ -3742,30 +3781,30 @@
       "descriptionZh": "😄无需注册登录，国内可用，限120次/天"
     },
     {
-      "title": "HiAPI",
-      "descriptionOriginal": "🆕按量付费的 AI API 聚合平台，提供图片、视频、音频及文本模型接口，支持异步任务、回调和公开模型定价。",
+      "title": "北洛API",
+      "descriptionOriginal": "🆕面向开发者的第三方多模型 API 接入服务，提供 OpenAI、Claude 和 Gemini 兼容接口及用量、额度管理。",
       "type": "AI工具",
-      "url": "https://hiapi.ai/",
+      "url": "https://beiluoxi.xyz/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 29,
-      "descriptionZh": "🆕按量付费的 AI API 聚合平台，提供图片、视频、音频及文本模型接口，支持异步任务、回调和公开模型定价。"
+      "descriptionZh": "🆕面向开发者的第三方多模型 API 接入服务，提供 OpenAI、Claude 和 Gemini 兼容接口及用量、额度管理。"
     },
     {
-      "title": "AI代码生成器",
-      "descriptionOriginal": "😄Amazon AI代码生成器",
+      "title": "Aural",
+      "descriptionOriginal": "开源、可自托管的 AI 面试平台，支持多模态面试、自适应追问、评分、代码编辑器与白板。",
       "type": "AI工具",
-      "url": "https://aws.amazon.com/cn/codewhisperer/",
+      "url": "https://aural-ai.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
       "sourceRank": 29,
-      "descriptionZh": "😄Amazon AI代码生成器"
+      "descriptionZh": "开源、可自托管的 AI 面试平台，支持多模态面试、自适应追问、评分、代码编辑器与白板。"
     },
     {
       "title": "Kite",
@@ -3781,17 +3820,17 @@
       "descriptionZh": "🆕供团队与 AI 智能体共同编辑的设计画布，支持组件、自动布局和可编辑图层，可与 Figma 交换设计内容。"
     },
     {
-      "title": "声之帆 VoxSail",
-      "descriptionOriginal": "🆕音视频本地化工作台，支持转写、字幕翻译、AI 配音、在线校对与媒体导出，提供体验积分及付费订阅。",
+      "title": "LiveFaceSwap",
+      "descriptionOriginal": "面向实时摄像头画面的换脸工具，可通过虚拟摄像头接入 OBS、Zoom 等应用，云端处理按积分使用。",
       "type": "AI工具",
-      "url": "https://voxsail.com/zh",
+      "url": "https://livefaceswap.ai/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 29,
-      "descriptionZh": "🆕音视频本地化工作台，支持转写、字幕翻译、AI 配音、在线校对与媒体导出，提供体验积分及付费订阅。"
+      "descriptionZh": "面向实时摄像头画面的换脸工具，可通过虚拟摄像头接入 OBS、Zoom 等应用，云端处理按积分使用。"
     },
     {
       "title": "Friday AI",
@@ -3807,17 +3846,17 @@
       "descriptionZh": "Friday AI, 智能写作系统"
     },
     {
-      "title": "YiceKit",
-      "descriptionOriginal": "中文 AI 工具导航与在线工具箱，覆盖写作、绘画、视频、编程、办公、营销和 SEO。",
+      "title": "OkkMax",
+      "descriptionOriginal": "AI 中转站点评与监测工具，用于在使用或充值前评估站点。",
       "type": "AI工具",
-      "url": "https://yicekit.com/",
+      "url": "https://okkmax.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 29,
-      "descriptionZh": "中文 AI 工具导航与在线工具箱，覆盖写作、绘画、视频、编程、办公、营销和 SEO。"
+      "descriptionZh": "AI 中转站点评与监测工具，用于在使用或充值前评估站点。"
     },
     {
       "title": "AI365",
@@ -3833,30 +3872,30 @@
       "descriptionZh": "打开即用 免费gpt-3.5 gpt4o和claude-3-haiku-20240307"
     },
     {
-      "title": "GPTZZZ",
-      "descriptionOriginal": "🆕面向中文开发者的第三方 AI API 中转服务，提供多厂商模型、OpenAI 兼容接口和 Claude Messages 接口。",
+      "title": "YisamaAPI",
+      "descriptionOriginal": "🆕第三方多模型 API 网关，提供文本、图像和视频模型接入，支持兼容接口，并按模型和分组计费用量。",
       "type": "AI工具",
-      "url": "https://gptzzz.ai/",
+      "url": "https://api.yisama.asia/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 30,
-      "descriptionZh": "🆕面向中文开发者的第三方 AI API 中转服务，提供多厂商模型、OpenAI 兼容接口和 Claude Messages 接口。"
+      "descriptionZh": "🆕第三方多模型 API 网关，提供文本、图像和视频模型接入，支持兼容接口，并按模型和分组计费用量。"
     },
     {
-      "title": "智普AI",
-      "descriptionOriginal": "认知大模型",
+      "title": "AI代码生成器",
+      "descriptionOriginal": "😄Amazon AI代码生成器",
       "type": "AI工具",
-      "url": "http://models.aminer.cn/",
+      "url": "https://aws.amazon.com/cn/codewhisperer/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
       "sourceRank": 30,
-      "descriptionZh": "认知大模型"
+      "descriptionZh": "😄Amazon AI代码生成器"
     },
     {
       "title": "Image2AI",
@@ -3872,17 +3911,17 @@
       "descriptionZh": "🆕在线 AI 图像生成与图片编辑工具，支持多模型选择，按积分使用，并提供图片处理工具。"
     },
     {
-      "title": "kxAI 音频转录专家",
-      "descriptionOriginal": "提供音视频和实时内容转文字及翻译。",
+      "title": "压缩 (yasuo.app) / NeatCompress",
+      "descriptionOriginal": "在浏览器本地压缩视频、图片和 PDF，使用 WebCodecs 与 WebAssembly，无需上传文件。",
       "type": "AI工具",
-      "url": "https://kx.bamboochat.cn/",
+      "url": "https://yasuo.app/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 30,
-      "descriptionZh": "提供音视频和实时内容转文字及翻译。"
+      "descriptionZh": "在浏览器本地压缩视频、图片和 PDF，使用 WebCodecs 与 WebAssembly，无需上传文件。"
     },
     {
       "title": "Writesonic",
@@ -3897,17 +3936,17 @@
       "sourceRank": 30
     },
     {
-      "title": "主流好用的AI镜像平台",
-      "descriptionOriginal": "[推广]官网一致、稳定、免费（GPT、Claude、Grok等）",
+      "title": "白嫖 BaiPiao",
+      "descriptionOriginal": "面向程序员的免费 AI API 额度、编程工具、算力和镜像站聚合导航。",
       "type": "AI工具",
-      "url": "https://oai.oooai.cc/",
+      "url": "https://baipiao.org/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 30,
-      "descriptionZh": "[推广]官网一致、稳定、免费（GPT、Claude、Grok等）"
+      "descriptionZh": "面向程序员的免费 AI API 额度、编程工具、算力和镜像站聚合导航。"
     },
     {
       "title": "毕方AI助手",
@@ -3923,29 +3962,30 @@
       "descriptionZh": "登录后永久免费使用GPT4"
     },
     {
-      "title": "TokenWorks（硅碳相变 Token工厂）",
-      "descriptionOriginal": "🆕大模型 API 聚合网关，接入 DeepSeek、Kimi、GLM、通义千问、MiniMax 等模型，兼容 OpenAI 与 Anthropic 协议。",
+      "title": "MoeRouter",
+      "descriptionOriginal": "🆕多模型 API 网关，一个 API Key 接入多种模型，兼容 OpenAI、Anthropic 等接口，支持线路选择与故障切换，注册后按实际用量以人民币计费。",
       "type": "AI工具",
-      "url": "https://www.token8341.com/",
+      "url": "https://moerouter.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 31,
-      "descriptionZh": "🆕大模型 API 聚合网关，接入 DeepSeek、Kimi、GLM、通义千问、MiniMax 等模型，兼容 OpenAI 与 Anthropic 协议。"
+      "descriptionZh": "🆕多模型 API 网关，一个 API Key 接入多种模型，兼容 OpenAI、Anthropic 等接口，支持线路选择与故障切换，注册后按实际用量以人民币计费。"
     },
     {
-      "title": "Tabnine AI",
-      "descriptionOriginal": "The AI coding assistant that you control",
+      "title": "智普AI",
+      "descriptionOriginal": "认知大模型",
       "type": "AI工具",
-      "url": "https://www.tabnine.com/",
+      "url": "http://models.aminer.cn/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
-      "sourceRank": 31
+      "sourceRank": 31,
+      "descriptionZh": "认知大模型"
     },
     {
       "title": "PicYep",
@@ -3961,17 +4001,17 @@
       "descriptionZh": "🆕浏览器端 AI 写真与图片编辑工具，支持通过文字或参考照片生成职业照、全家福、宠物写真和产品图，并提供图生视频；按点数付费。"
     },
     {
-      "title": "思畅AI",
-      "descriptionOriginal": "私密、无审查的中文 AI 角色扮演、沉浸对话及图像视频创作平台。",
+      "title": "Hotel Lobby AI",
+      "descriptionOriginal": "基于短视频模板或自备视频替换经授权的成年人肖像，另有双人图像创作工具，提供有限试用。",
       "type": "AI工具",
-      "url": "https://sichang.xyz/",
+      "url": "https://hotellobbyaigenerator.co/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 31,
-      "descriptionZh": "私密、无审查的中文 AI 角色扮演、沉浸对话及图像视频创作平台。"
+      "descriptionZh": "基于短视频模板或自备视频替换经授权的成年人肖像，另有双人图像创作工具，提供有限试用。"
     },
     {
       "title": "MotionGo",
@@ -3987,17 +4027,17 @@
       "descriptionZh": "命令式智能对话一键生成PPT，让PPT文档表达更加快速、高效"
     },
     {
-      "title": "未来百科",
-      "descriptionOriginal": "为发现全球优质AI工具产品而生",
+      "title": "YiceKit",
+      "descriptionOriginal": "中文 AI 工具导航与在线工具箱，覆盖写作、绘画、视频、编程、办公、营销和 SEO。",
       "type": "AI工具",
-      "url": "https://www.huntagi.com/",
+      "url": "https://yicekit.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 31,
-      "descriptionZh": "为发现全球优质AI工具产品而生"
+      "descriptionZh": "中文 AI 工具导航与在线工具箱，覆盖写作、绘画、视频、编程、办公、营销和 SEO。"
     },
     {
       "title": "AIChatOS",
@@ -4013,23 +4053,23 @@
       "descriptionZh": "😀无限制的GPT-3.5 服务"
     },
     {
-      "title": "LinkAGI",
-      "descriptionOriginal": "🆕面向开发者的 AI API 中转服务，提供 GPT、Claude、Gemini 等模型、独立 API Key、按量计费与用量查询。",
+      "title": "9Link 久连",
+      "descriptionOriginal": "🆕第三方模型 API 接入服务，兼容 Anthropic、OpenAI 接口及 Responses API，可配置用于 Claude Code、Codex CLI 等开发工具；需注册，按实际用量计费。",
       "type": "AI工具",
-      "url": "https://api.linktoagi.com/",
+      "url": "https://9linkai.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 32,
-      "descriptionZh": "🆕面向开发者的 AI API 中转服务，提供 GPT、Claude、Gemini 等模型、独立 API Key、按量计费与用量查询。"
+      "descriptionZh": "🆕第三方模型 API 接入服务，兼容 Anthropic、OpenAI 接口及 Responses API，可配置用于 Claude Code、Codex CLI 等开发工具；需注册，按实际用量计费。"
     },
     {
-      "title": "Notion AI",
-      "descriptionOriginal": "Knowledge, answers, ideas. One click away.",
+      "title": "Tabnine AI",
+      "descriptionOriginal": "The AI coding assistant that you control",
       "type": "AI工具",
-      "url": "https://www.notion.so/product/ai",
+      "url": "https://www.tabnine.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
@@ -4039,7 +4079,7 @@
     },
     {
       "title": "TattooStencil",
-      "descriptionOriginal": "🆕将照片、手稿或手写字转换为可打印的纹身转印线稿，提供免费预览与按额度生成。",
+      "descriptionOriginal": "将照片、手稿或手写字转换为可打印的纹身转印线稿，提供免费预览与按额度生成。",
       "type": "AI工具",
       "url": "https://tattoostencil.org/",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -4048,20 +4088,20 @@
       "field": "设计创意",
       "subcategory": "图像、设计与视觉创作",
       "sourceRank": 32,
-      "descriptionZh": "🆕将照片、手稿或手写字转换为可打印的纹身转印线稿，提供免费预览与按额度生成。"
+      "descriptionZh": "将照片、手稿或手写字转换为可打印的纹身转印线稿，提供免费预览与按额度生成。"
     },
     {
-      "title": "优秀同传",
-      "descriptionOriginal": "面向会议、课堂、旅行和日常交流的实时语音识别与翻译工具。",
+      "title": "VocalRemove Studio",
+      "descriptionOriginal": "提供 AI 人声分离、降噪和多轨拆分，另含浏览器本地音频裁剪、拼接及格式转换；AI 功能需登录及会员。",
       "type": "AI工具",
-      "url": "https://interpreter.youshowedu.com/",
+      "url": "https://www.echoseq.com/zh",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 32,
-      "descriptionZh": "面向会议、课堂、旅行和日常交流的实时语音识别与翻译工具。"
+      "descriptionZh": "提供 AI 人声分离、降噪和多轨拆分，另含浏览器本地音频裁剪、拼接及格式转换；AI 功能需登录及会员。"
     },
     {
       "title": "OnePoint",
@@ -4077,17 +4117,17 @@
       "descriptionZh": "😄AI 聊天、编写、阅读和编码"
     },
     {
-      "title": "AIGC导航",
-      "descriptionOriginal": "生成式AI工具导航平台-全品类AI应用商店",
+      "title": "主流好用的AI镜像平台",
+      "descriptionOriginal": "[推广]官网一致、稳定、免费（GPT、Claude、Grok等）",
       "type": "AI工具",
-      "url": "https://www.aigc.cn/",
+      "url": "https://oai.oooai.cc/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 32,
-      "descriptionZh": "生成式AI工具导航平台-全品类AI应用商店"
+      "descriptionZh": "[推广]官网一致、稳定、免费（GPT、Claude、Grok等）"
     },
     {
       "title": "数字玩家",
@@ -4103,23 +4143,23 @@
       "descriptionZh": "使用免费的ChatGPT账户"
     },
     {
-      "title": "apimodels.app",
-      "descriptionOriginal": "🆕通过一套 OpenAI 兼容接口调用图像、视频、语音与语言模型的聚合 API 平台。",
+      "title": "HiAPI",
+      "descriptionOriginal": "🆕按量付费的 AI API 聚合平台，提供图片、视频、音频及文本模型接口，支持异步任务、回调和公开模型定价。",
       "type": "AI工具",
-      "url": "https://apimodels.app/zh",
+      "url": "https://hiapi.ai/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 33,
-      "descriptionZh": "🆕通过一套 OpenAI 兼容接口调用图像、视频、语音与语言模型的聚合 API 平台。"
+      "descriptionZh": "🆕按量付费的 AI API 聚合平台，提供图片、视频、音频及文本模型接口，支持异步任务、回调和公开模型定价。"
     },
     {
-      "title": "github.com",
-      "descriptionOriginal": "GitHubCopilot",
+      "title": "Notion AI",
+      "descriptionOriginal": "Knowledge, answers, ideas. One click away.",
       "type": "AI工具",
-      "url": "https://github.com/features/copilot/",
+      "url": "https://www.notion.so/product/ai",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
@@ -4129,7 +4169,7 @@
     },
     {
       "title": "Vivify GPT Image 2.5",
-      "descriptionOriginal": "🆕文生图与参考图编辑工具，提供 GPT Image 2.5 模型选项，适用于产品图、海报和社交素材，按积分生成。",
+      "descriptionOriginal": "文生图与参考图编辑工具，提供 GPT Image 2.5 模型选项，适用于产品图、海报和社交素材，按积分生成。",
       "type": "AI工具",
       "url": "https://vivify.video/models/gpt-image-2-5",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -4138,20 +4178,20 @@
       "field": "设计创意",
       "subcategory": "图像、设计与视觉创作",
       "sourceRank": 33,
-      "descriptionZh": "🆕文生图与参考图编辑工具，提供 GPT Image 2.5 模型选项，适用于产品图、海报和社交素材，按积分生成。"
+      "descriptionZh": "文生图与参考图编辑工具，提供 GPT Image 2.5 模型选项，适用于产品图、海报和社交素材，按积分生成。"
     },
     {
-      "title": "BibiGPT",
-      "descriptionOriginal": "一键总结音视频内容",
+      "title": "声之帆 VoxSail",
+      "descriptionOriginal": "音视频本地化工作台，支持转写、字幕翻译、AI 配音、在线校对与媒体导出，提供体验积分及付费订阅。",
       "type": "AI工具",
-      "url": "https://bibigpt.co/",
+      "url": "https://voxsail.com/zh",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "音频、视频与数字人",
       "sourceCategoryZh": "音频、视频与数字人",
       "field": "内容创作",
       "subcategory": "音频、视频与数字人",
       "sourceRank": 33,
-      "descriptionZh": "一键总结音视频内容"
+      "descriptionZh": "音视频本地化工作台，支持转写、字幕翻译、AI 配音、在线校对与媒体导出，提供体验积分及付费订阅。"
     },
     {
       "title": "xiezuocat.com",
@@ -4167,17 +4207,17 @@
       "descriptionZh": "密塔写作猫"
     },
     {
-      "title": "AI导航网",
-      "descriptionOriginal": "精选AI人工智能工具",
+      "title": "未来百科",
+      "descriptionOriginal": "为发现全球优质AI工具产品而生",
       "type": "AI工具",
-      "url": "https://www.ainav.cn/",
+      "url": "https://www.huntagi.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 33,
-      "descriptionZh": "精选AI人工智能工具"
+      "descriptionZh": "为发现全球优质AI工具产品而生"
     },
     {
       "title": "智能AI助手",
@@ -4193,23 +4233,23 @@
       "descriptionZh": "😄免费的gpt3.5，免登录，可以免费使用newbing、百度文心一言、Gemini pro"
     },
     {
-      "title": "Twinkle Model",
-      "descriptionOriginal": "🆕提供 GPT、Claude 及国产大模型的第三方 API 中转服务，可在模型广场查询公开价格。",
+      "title": "GPTZZZ",
+      "descriptionOriginal": "面向中文开发者的第三方 AI API 中转服务，提供多厂商模型、OpenAI 兼容接口和 Claude Messages 接口。",
       "type": "AI工具",
-      "url": "https://big-model.smart-agi.com/",
+      "url": "https://gptzzz.ai/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 34,
-      "descriptionZh": "🆕提供 GPT、Claude 及国产大模型的第三方 API 中转服务，可在模型广场查询公开价格。"
+      "descriptionZh": "面向中文开发者的第三方 AI API 中转服务，提供多厂商模型、OpenAI 兼容接口和 Claude Messages 接口。"
     },
     {
-      "title": "aihelperbot.com",
-      "descriptionOriginal": "AI Build SQL",
+      "title": "github.com",
+      "descriptionOriginal": "GitHubCopilot",
       "type": "AI工具",
-      "url": "https://aihelperbot.com/",
+      "url": "https://github.com/features/copilot/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
@@ -4219,7 +4259,7 @@
     },
     {
       "title": "aigeneratornsfw.com",
-      "descriptionOriginal": "🆕面向成年用户的浏览器图像与视频创作工具，支持参考图编辑、图生视频和文生视频，提供有限免费积分及付费选项。",
+      "descriptionOriginal": "面向成年用户的浏览器图像与视频创作工具，支持参考图编辑、图生视频和文生视频，提供有限免费积分及付费选项。",
       "type": "AI工具",
       "url": "https://aigeneratornsfw.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -4228,20 +4268,33 @@
       "field": "设计创意",
       "subcategory": "图像、设计与视觉创作",
       "sourceRank": 34,
-      "descriptionZh": "🆕面向成年用户的浏览器图像与视频创作工具，支持参考图编辑、图生视频和文生视频，提供有限免费积分及付费选项。"
+      "descriptionZh": "面向成年用户的浏览器图像与视频创作工具，支持参考图编辑、图生视频和文生视频，提供有限免费积分及付费选项。"
     },
     {
-      "title": "AIHub",
-      "descriptionOriginal": "发现最新优质AI工具",
+      "title": "kxAI 音频转录专家",
+      "descriptionOriginal": "提供音视频和实时内容转文字及翻译。",
       "type": "AI工具",
-      "url": "https://www.aihub.cn/",
+      "url": "https://kx.bamboochat.cn/",
+      "sourceUrl": "https://github.com/xx025/carrot",
+      "sourceCategoryOriginal": "音频、视频与数字人",
+      "sourceCategoryZh": "音频、视频与数字人",
+      "field": "内容创作",
+      "subcategory": "音频、视频与数字人",
+      "sourceRank": 34,
+      "descriptionZh": "提供音视频和实时内容转文字及翻译。"
+    },
+    {
+      "title": "AIGC导航",
+      "descriptionOriginal": "生成式AI工具导航平台-全品类AI应用商店",
+      "type": "AI工具",
+      "url": "https://www.aigc.cn/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 34,
-      "descriptionZh": "发现最新优质AI工具"
+      "descriptionZh": "生成式AI工具导航平台-全品类AI应用商店"
     },
     {
       "title": "ChatGPTPlus.cn",
@@ -4257,34 +4310,33 @@
       "descriptionZh": "RawChat公益站点"
     },
     {
-      "title": "Teapot Router",
-      "descriptionOriginal": "🆕面向开发者的 AI API 网关，兼容 Anthropic 与 OpenAI 协议，支持编程工具接入和按量计费。",
+      "title": "TokenWorks（硅碳相变 Token工厂）",
+      "descriptionOriginal": "大模型 API 聚合网关，接入 DeepSeek、Kimi、GLM、通义千问、MiniMax 等模型，兼容 OpenAI 与 Anthropic 协议。",
       "type": "AI工具",
-      "url": "https://teapotrouter.com/",
+      "url": "https://www.token8341.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 35,
-      "descriptionZh": "🆕面向开发者的 AI API 网关，兼容 Anthropic 与 OpenAI 协议，支持编程工具接入和按量计费。"
+      "descriptionZh": "大模型 API 聚合网关，接入 DeepSeek、Kimi、GLM、通义千问、MiniMax 等模型，兼容 OpenAI 与 Anthropic 协议。"
     },
     {
-      "title": "bito.ai",
-      "descriptionOriginal": "AI编程辅助工具",
+      "title": "aihelperbot.com",
+      "descriptionOriginal": "AI Build SQL",
       "type": "AI工具",
-      "url": "https://bito.ai/",
+      "url": "https://aihelperbot.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
-      "sourceRank": 35,
-      "descriptionZh": "AI编程辅助工具"
+      "sourceRank": 35
     },
     {
       "title": "Fomrix",
-      "descriptionOriginal": "🆕从文字或参考图生成 GLB 三维资产，另提供浏览器模型查看与格式转换工具；AI 生成需账号和积分。",
+      "descriptionOriginal": "从文字或参考图生成 GLB 三维资产，另提供浏览器模型查看与格式转换工具；AI 生成需账号和积分。",
       "type": "AI工具",
       "url": "https://fomrix.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -4293,19 +4345,33 @@
       "field": "设计创意",
       "subcategory": "图像、设计与视觉创作",
       "sourceRank": 35,
-      "descriptionZh": "🆕从文字或参考图生成 GLB 三维资产，另提供浏览器模型查看与格式转换工具；AI 生成需账号和积分。"
+      "descriptionZh": "从文字或参考图生成 GLB 三维资产，另提供浏览器模型查看与格式转换工具；AI 生成需账号和积分。"
     },
     {
-      "title": "AI工具导航",
-      "descriptionOriginal": "",
+      "title": "思畅AI",
+      "descriptionOriginal": "私密、无审查的中文 AI 角色扮演、沉浸对话及图像视频创作平台。",
       "type": "AI工具",
-      "url": "https://www.uxmap.cn/page/#/uxmap/preview?id=38218",
+      "url": "https://sichang.xyz/",
+      "sourceUrl": "https://github.com/xx025/carrot",
+      "sourceCategoryOriginal": "音频、视频与数字人",
+      "sourceCategoryZh": "音频、视频与数字人",
+      "field": "内容创作",
+      "subcategory": "音频、视频与数字人",
+      "sourceRank": 35,
+      "descriptionZh": "私密、无审查的中文 AI 角色扮演、沉浸对话及图像视频创作平台。"
+    },
+    {
+      "title": "AI导航网",
+      "descriptionOriginal": "精选AI人工智能工具",
+      "type": "AI工具",
+      "url": "https://www.ainav.cn/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
-      "sourceRank": 35
+      "sourceRank": 35,
+      "descriptionZh": "精选AI人工智能工具"
     },
     {
       "title": "ChatForAI",
@@ -4321,33 +4387,34 @@
       "descriptionZh": "😄无限制的GPT-3.5 服务"
     },
     {
-      "title": "qionggeme",
-      "descriptionOriginal": "面向开发者的 OpenAI-compatible 多模型 AI API 中转服务。",
+      "title": "LinkAGI",
+      "descriptionOriginal": "面向开发者的 AI API 中转服务，提供 GPT、Claude、Gemini 等模型、独立 API Key、按量计费与用量查询。",
       "type": "AI工具",
-      "url": "https://qionggeme.com/",
+      "url": "https://api.linktoagi.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 36,
-      "descriptionZh": "面向开发者的 OpenAI-compatible 多模型 AI API 中转服务。"
+      "descriptionZh": "面向开发者的 AI API 中转服务，提供 GPT、Claude、Gemini 等模型、独立 API Key、按量计费与用量查询。"
     },
     {
-      "title": "replit.com",
-      "descriptionOriginal": "😄",
+      "title": "bito.ai",
+      "descriptionOriginal": "AI编程辅助工具",
       "type": "AI工具",
-      "url": "https://replit.com/site/ghostwriter",
+      "url": "https://bito.ai/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
-      "sourceRank": 36
+      "sourceRank": 36,
+      "descriptionZh": "AI编程辅助工具"
     },
     {
       "title": "Describe Image",
-      "descriptionOriginal": "🆕将图片、截图和文档转换为描述、替代文本、OCR 文本与提示词，另支持视觉问答和视频笔记，含有限免费额度。",
+      "descriptionOriginal": "将图片、截图和文档转换为描述、替代文本、OCR 文本与提示词，另支持视觉问答和视频笔记，含有限免费额度。",
       "type": "AI工具",
       "url": "https://describeimage.io/",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -4356,19 +4423,33 @@
       "field": "设计创意",
       "subcategory": "图像、设计与视觉创作",
       "sourceRank": 36,
-      "descriptionZh": "🆕将图片、截图和文档转换为描述、替代文本、OCR 文本与提示词，另支持视觉问答和视频笔记，含有限免费额度。"
+      "descriptionZh": "将图片、截图和文档转换为描述、替代文本、OCR 文本与提示词，另支持视觉问答和视频笔记，含有限免费额度。"
     },
     {
-      "title": "AI Ddepot",
-      "descriptionOriginal": "Discover The Best New AI Tools",
+      "title": "优秀同传",
+      "descriptionOriginal": "面向会议、课堂、旅行和日常交流的实时语音识别与翻译工具。",
       "type": "AI工具",
-      "url": "https://aidepot.co/",
+      "url": "https://interpreter.youshowedu.com/",
+      "sourceUrl": "https://github.com/xx025/carrot",
+      "sourceCategoryOriginal": "音频、视频与数字人",
+      "sourceCategoryZh": "音频、视频与数字人",
+      "field": "内容创作",
+      "subcategory": "音频、视频与数字人",
+      "sourceRank": 36,
+      "descriptionZh": "面向会议、课堂、旅行和日常交流的实时语音识别与翻译工具。"
+    },
+    {
+      "title": "AIHub",
+      "descriptionOriginal": "发现最新优质AI工具",
+      "type": "AI工具",
+      "url": "https://www.aihub.cn/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
-      "sourceRank": 36
+      "sourceRank": 36,
+      "descriptionZh": "发现最新优质AI工具"
     },
     {
       "title": "ChatGPT原生态",
@@ -4384,34 +4465,33 @@
       "descriptionZh": "原生态、流式响应、免登录、随时无限使用、免梯子"
     },
     {
-      "title": "TeamoRouter",
-      "descriptionOriginal": "兼容 Anthropic 与 OpenAI 协议的多模型 AI API 网关，面向国内开发者和编程客户端。",
+      "title": "apimodels.app",
+      "descriptionOriginal": "通过一套 OpenAI 兼容接口调用图像、视频、语音与语言模型的聚合 API 平台。",
       "type": "AI工具",
-      "url": "https://teamorouter.com/",
+      "url": "https://apimodels.app/zh",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 37,
-      "descriptionZh": "兼容 Anthropic 与 OpenAI 协议的多模型 AI API 网关，面向国内开发者和编程客户端。"
+      "descriptionZh": "通过一套 OpenAI 兼容接口调用图像、视频、语音与语言模型的聚合 API 平台。"
     },
     {
-      "title": "regex.ai",
-      "descriptionOriginal": "AI正则表达式",
+      "title": "replit.com",
+      "descriptionOriginal": "😄",
       "type": "AI工具",
-      "url": "https://regex.ai/",
+      "url": "https://replit.com/site/ghostwriter",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
-      "sourceRank": 37,
-      "descriptionZh": "AI正则表达式"
+      "sourceRank": 37
     },
     {
       "title": "BabyVideo.ai",
-      "descriptionOriginal": "🆕基于经授权的照片生成娱乐性未来宝宝预览，并提供照片动画与创意视频功能，使用签到或付费积分。",
+      "descriptionOriginal": "基于经授权的照片生成娱乐性未来宝宝预览，并提供照片动画与创意视频功能，使用签到或付费积分。",
       "type": "AI工具",
       "url": "https://babyvideo.ai/",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -4420,13 +4500,26 @@
       "field": "设计创意",
       "subcategory": "图像、设计与视觉创作",
       "sourceRank": 37,
-      "descriptionZh": "🆕基于经授权的照片生成娱乐性未来宝宝预览，并提供照片动画与创意视频功能，使用签到或付费积分。"
+      "descriptionZh": "基于经授权的照片生成娱乐性未来宝宝预览，并提供照片动画与创意视频功能，使用签到或付费积分。"
     },
     {
-      "title": "Creaitives.com",
-      "descriptionOriginal": "Browse the largest database of AI",
+      "title": "BibiGPT",
+      "descriptionOriginal": "一键总结音视频内容",
       "type": "AI工具",
-      "url": "https://www.creaitives.com/tools",
+      "url": "https://bibigpt.co/",
+      "sourceUrl": "https://github.com/xx025/carrot",
+      "sourceCategoryOriginal": "音频、视频与数字人",
+      "sourceCategoryZh": "音频、视频与数字人",
+      "field": "内容创作",
+      "subcategory": "音频、视频与数字人",
+      "sourceRank": 37,
+      "descriptionZh": "一键总结音视频内容"
+    },
+    {
+      "title": "AI工具导航",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://www.uxmap.cn/page/#/uxmap/preview?id=38218",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
@@ -4447,29 +4540,30 @@
       "sourceRank": 38
     },
     {
-      "title": "DaoXE",
-      "descriptionOriginal": "面向非中国大陆地区中文开发者的多协议 AI API 网关。",
+      "title": "Twinkle Model",
+      "descriptionOriginal": "提供 GPT、Claude 及国产大模型的第三方 API 中转服务，可在模型广场查询公开价格。",
       "type": "AI工具",
-      "url": "https://daoxe.com/",
+      "url": "https://big-model.smart-agi.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 38,
-      "descriptionZh": "面向非中国大陆地区中文开发者的多协议 AI API 网关。"
+      "descriptionZh": "提供 GPT、Claude 及国产大模型的第三方 API 中转服务，可在模型广场查询公开价格。"
     },
     {
-      "title": "codeium.com",
-      "descriptionOriginal": "😄",
+      "title": "regex.ai",
+      "descriptionOriginal": "AI正则表达式",
       "type": "AI工具",
-      "url": "https://codeium.com/",
+      "url": "https://regex.ai/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
-      "sourceRank": 38
+      "sourceRank": 38,
+      "descriptionZh": "AI正则表达式"
     },
     {
       "title": "中文 AI 创作卡片工具",
@@ -4485,10 +4579,10 @@
       "descriptionZh": "帮助小红书、短视频、朋友圈、电商和职场场景快速生成中文内容的 AI 创作卡片工具。"
     },
     {
-      "title": "Futurepedia",
-      "descriptionOriginal": "Discover what AI can do for you",
+      "title": "AI Ddepot",
+      "descriptionOriginal": "Discover The Best New AI Tools",
       "type": "AI工具",
-      "url": "https://www.futurepedia.io/",
+      "url": "https://aidepot.co/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
@@ -4509,30 +4603,29 @@
       "sourceRank": 39
     },
     {
-      "title": "呆呆兽中转站",
-      "descriptionOriginal": "提供 Claude 与 Codex 模型的 AI API 中转服务。",
+      "title": "Teapot Router",
+      "descriptionOriginal": "面向开发者的 AI API 网关，兼容 Anthropic 与 OpenAI 协议，支持编程工具接入和按量计费。",
       "type": "AI工具",
-      "url": "https://ddshub.cc/home",
+      "url": "https://teapotrouter.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 39,
-      "descriptionZh": "提供 Claude 与 Codex 模型的 AI API 中转服务。"
+      "descriptionZh": "面向开发者的 AI API 网关，兼容 Anthropic 与 OpenAI 协议，支持编程工具接入和按量计费。"
     },
     {
-      "title": "kodezi.com",
-      "descriptionOriginal": "AI编程助手",
+      "title": "codeium.com",
+      "descriptionOriginal": "😄",
       "type": "AI工具",
-      "url": "https://kodezi.com/",
+      "url": "https://codeium.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "编程与开发工具",
       "sourceCategoryZh": "编程与开发工具",
       "field": "编程开发",
       "subcategory": "编程与开发工具",
-      "sourceRank": 39,
-      "descriptionZh": "AI编程助手"
+      "sourceRank": 39
     },
     {
       "title": "InnerCanvas",
@@ -4548,10 +4641,10 @@
       "descriptionZh": "通过绘画提示生成非诊断性的 AI 引导反思报告，用于私人自我觉察和日记。"
     },
     {
-      "title": "TopTools",
-      "descriptionOriginal": "AI tools directory and discover the best AI tools",
+      "title": "Creaitives.com",
+      "descriptionOriginal": "Browse the largest database of AI",
       "type": "AI工具",
-      "url": "https://www.toptools.ai/",
+      "url": "https://www.creaitives.com/tools",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
@@ -4573,17 +4666,30 @@
       "descriptionZh": "🔑不用梯子，就可使用的集成了openai.gpt-4o,claude3.5的AI搜索网站工具"
     },
     {
-      "title": "ApiSmart",
-      "descriptionOriginal": "通过兼容 API 统一接入多个主流 AI 模型的平台。",
+      "title": "qionggeme",
+      "descriptionOriginal": "面向开发者的 OpenAI-compatible 多模型 AI API 中转服务。",
       "type": "AI工具",
-      "url": "https://apismart.ai/",
+      "url": "https://qionggeme.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 40,
-      "descriptionZh": "通过兼容 API 统一接入多个主流 AI 模型的平台。"
+      "descriptionZh": "面向开发者的 OpenAI-compatible 多模型 AI API 中转服务。"
+    },
+    {
+      "title": "kodezi.com",
+      "descriptionOriginal": "AI编程助手",
+      "type": "AI工具",
+      "url": "https://kodezi.com/",
+      "sourceUrl": "https://github.com/xx025/carrot",
+      "sourceCategoryOriginal": "编程与开发工具",
+      "sourceCategoryZh": "编程与开发工具",
+      "field": "编程开发",
+      "subcategory": "编程与开发工具",
+      "sourceRank": 40,
+      "descriptionZh": "AI编程助手"
     },
     {
       "title": "pixsolo.com",
@@ -4599,10 +4705,10 @@
       "descriptionZh": "基于 Web 的 Apple App Store 和 Google Play 商店截图设计与美化工具。"
     },
     {
-      "title": "AI Tool Navigation",
-      "descriptionOriginal": "Discover the best AI tools",
+      "title": "Futurepedia",
+      "descriptionOriginal": "Discover what AI can do for you",
       "type": "AI工具",
-      "url": "https://www.aitoolnavigation.com/",
+      "url": "https://www.futurepedia.io/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
@@ -4624,17 +4730,17 @@
       "descriptionZh": "多模型聚合平台，支持GPT3.5、GPT4.0，谷歌Gemini，通义千问等模型"
     },
     {
-      "title": "CoderPlan",
-      "descriptionOriginal": "统一 LLM API 网关，支持 Claude、OpenAI 和 Gemini 系列模型。",
+      "title": "TeamoRouter",
+      "descriptionOriginal": "兼容 Anthropic 与 OpenAI 协议的多模型 AI API 网关，面向国内开发者和编程客户端。",
       "type": "AI工具",
-      "url": "https://coderplan.ai/",
+      "url": "https://teamorouter.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 41,
-      "descriptionZh": "统一 LLM API 网关，支持 Claude、OpenAI 和 Gemini 系列模型。"
+      "descriptionZh": "兼容 Anthropic 与 OpenAI 协议的多模型 AI API 网关，面向国内开发者和编程客户端。"
     },
     {
       "title": "Easy Remove Watermark",
@@ -4650,10 +4756,10 @@
       "descriptionZh": "在浏览器本地去除 Gemini 生成图片右下角可见水印的免费工具。"
     },
     {
-      "title": "AI Valley",
-      "descriptionOriginal": "",
+      "title": "TopTools",
+      "descriptionOriginal": "AI tools directory and discover the best AI tools",
       "type": "AI工具",
-      "url": "https://www.theaivalley.com/",
+      "url": "https://www.toptools.ai/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
@@ -4674,17 +4780,17 @@
       "sourceRank": 42
     },
     {
-      "title": "玄枢API",
-      "descriptionOriginal": "面向企业、团队和开发者的多模型 AI 网关，统一接入 Claude、GPT、Grok 和 Gemini。",
+      "title": "DaoXE",
+      "descriptionOriginal": "面向非中国大陆地区中文开发者的多协议 AI API 网关。",
       "type": "AI工具",
-      "url": "https://xuanshuapi.com/register",
+      "url": "https://daoxe.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 42,
-      "descriptionZh": "面向企业、团队和开发者的多模型 AI 网关，统一接入 Claude、GPT、Grok 和 Gemini。"
+      "descriptionZh": "面向非中国大陆地区中文开发者的多协议 AI API 网关。"
     },
     {
       "title": "AI Colors",
@@ -4699,10 +4805,10 @@
       "sourceRank": 42
     },
     {
-      "title": "Future Tools",
-      "descriptionOriginal": "Find The Exact AI Tool For Your Needs",
+      "title": "AI Tool Navigation",
+      "descriptionOriginal": "Discover the best AI tools",
       "type": "AI工具",
-      "url": "https://www.futuretools.io/",
+      "url": "https://www.aitoolnavigation.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
@@ -4723,30 +4829,29 @@
       "sourceRank": 43
     },
     {
-      "title": "飞源 API",
-      "descriptionOriginal": "面向 AI 客户端、IDE、Agent 和自动化脚本的 OpenAI-compatible 多模型 API 服务。",
+      "title": "呆呆兽中转站",
+      "descriptionOriginal": "提供 Claude 与 Codex 模型的 AI API 中转服务。",
       "type": "AI工具",
-      "url": "https://feiyuanapi.com/",
+      "url": "https://ddshub.cc/home",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
       "sourceRank": 43,
-      "descriptionZh": "面向 AI 客户端、IDE、Agent 和自动化脚本的 OpenAI-compatible 多模型 API 服务。"
+      "descriptionZh": "提供 Claude 与 Codex 模型的 AI API 中转服务。"
     },
     {
-      "title": "aiagc.com",
-      "descriptionOriginal": "😄AIAGC 导航",
+      "title": "AI Valley",
+      "descriptionOriginal": "",
       "type": "AI工具",
-      "url": "https://www.aiagc.com/",
+      "url": "https://www.theaivalley.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
-      "sourceRank": 43,
-      "descriptionZh": "😄AIAGC 导航"
+      "sourceRank": 43
     },
     {
       "title": "xiamoai.top",
@@ -4762,22 +4867,23 @@
       "descriptionZh": "😄免费chatgpt3，以及各种工具"
     },
     {
-      "title": "openkey.cloud",
-      "descriptionOriginal": "😄Free ChatGPT API",
+      "title": "ApiSmart",
+      "descriptionOriginal": "通过兼容 API 统一接入多个主流 AI 模型的平台。",
       "type": "AI工具",
-      "url": "https://faucet.openkey.cloud/",
+      "url": "https://apismart.ai/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "模型、API 与算力",
       "sourceCategoryZh": "模型、API 与算力",
       "field": "模型平台",
       "subcategory": "模型、API 与算力",
-      "sourceRank": 44
+      "sourceRank": 44,
+      "descriptionZh": "通过兼容 API 统一接入多个主流 AI 模型的平台。"
     },
     {
-      "title": "图钉AI导航网",
-      "descriptionOriginal": "😄",
+      "title": "Future Tools",
+      "descriptionOriginal": "Find The Exact AI Tool For Your Needs",
       "type": "AI工具",
-      "url": "https://ai.tboxn.com/",
+      "url": "https://www.futuretools.io/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
@@ -4798,16 +4904,30 @@
       "sourceRank": 45
     },
     {
-      "title": "AI研究所",
-      "descriptionOriginal": "",
+      "title": "CoderPlan",
+      "descriptionOriginal": "统一 LLM API 网关，支持 Claude、OpenAI 和 Gemini 系列模型。",
       "type": "AI工具",
-      "url": "https://www.aiyjs.com/",
+      "url": "https://coderplan.ai/",
+      "sourceUrl": "https://github.com/xx025/carrot",
+      "sourceCategoryOriginal": "模型、API 与算力",
+      "sourceCategoryZh": "模型、API 与算力",
+      "field": "模型平台",
+      "subcategory": "模型、API 与算力",
+      "sourceRank": 45,
+      "descriptionZh": "统一 LLM API 网关，支持 Claude、OpenAI 和 Gemini 系列模型。"
+    },
+    {
+      "title": "aiagc.com",
+      "descriptionOriginal": "😄AIAGC 导航",
+      "type": "AI工具",
+      "url": "https://www.aiagc.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
-      "sourceRank": 45
+      "sourceRank": 45,
+      "descriptionZh": "😄AIAGC 导航"
     },
     {
       "title": "1ai.fun",
@@ -4822,17 +4942,29 @@
       "sourceRank": 46
     },
     {
-      "title": "AI导航",
-      "descriptionOriginal": "最新最前沿的AI产品",
+      "title": "玄枢API",
+      "descriptionOriginal": "面向企业、团队和开发者的多模型 AI 网关，统一接入 Claude、GPT、Grok 和 Gemini。",
       "type": "AI工具",
-      "url": "https://www.ainavpro.com/",
+      "url": "https://xuanshuapi.com/register",
+      "sourceUrl": "https://github.com/xx025/carrot",
+      "sourceCategoryOriginal": "模型、API 与算力",
+      "sourceCategoryZh": "模型、API 与算力",
+      "field": "模型平台",
+      "subcategory": "模型、API 与算力",
+      "sourceRank": 46,
+      "descriptionZh": "面向企业、团队和开发者的多模型 AI 网关，统一接入 Claude、GPT、Grok 和 Gemini。"
+    },
+    {
+      "title": "图钉AI导航网",
+      "descriptionOriginal": "😄",
+      "type": "AI工具",
+      "url": "https://ai.tboxn.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
-      "sourceRank": 46,
-      "descriptionZh": "最新最前沿的AI产品"
+      "sourceRank": 46
     },
     {
       "title": "智慧虾米AI",
@@ -4848,17 +4980,29 @@
       "descriptionZh": "😄扫码登录 直达官方页面 可使用官网所有功能 免梯免魔法 稳定"
     },
     {
-      "title": "深度导航",
-      "descriptionOriginal": "分享互联网最具价值的网站",
+      "title": "飞源 API",
+      "descriptionOriginal": "面向 AI 客户端、IDE、Agent 和自动化脚本的 OpenAI-compatible 多模型 API 服务。",
       "type": "AI工具",
-      "url": "https://www.deepdh.com/",
+      "url": "https://feiyuanapi.com/",
+      "sourceUrl": "https://github.com/xx025/carrot",
+      "sourceCategoryOriginal": "模型、API 与算力",
+      "sourceCategoryZh": "模型、API 与算力",
+      "field": "模型平台",
+      "subcategory": "模型、API 与算力",
+      "sourceRank": 47,
+      "descriptionZh": "面向 AI 客户端、IDE、Agent 和自动化脚本的 OpenAI-compatible 多模型 API 服务。"
+    },
+    {
+      "title": "AI研究所",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://www.aiyjs.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
-      "sourceRank": 47,
-      "descriptionZh": "分享互联网最具价值的网站"
+      "sourceRank": 47
     },
     {
       "title": "ChatGPTWeb",
@@ -4874,16 +5018,29 @@
       "descriptionZh": "😄免费的ChatGPT平台，ChatGPT镜像站，国内使用无限制"
     },
     {
-      "title": "图翼AI导航",
-      "descriptionOriginal": "",
+      "title": "openkey.cloud",
+      "descriptionOriginal": "😄Free ChatGPT API",
       "type": "AI工具",
-      "url": "https://www.tuyiyi.com/show-34",
+      "url": "https://faucet.openkey.cloud/",
+      "sourceUrl": "https://github.com/xx025/carrot",
+      "sourceCategoryOriginal": "模型、API 与算力",
+      "sourceCategoryZh": "模型、API 与算力",
+      "field": "模型平台",
+      "subcategory": "模型、API 与算力",
+      "sourceRank": 48
+    },
+    {
+      "title": "AI导航",
+      "descriptionOriginal": "最新最前沿的AI产品",
+      "type": "AI工具",
+      "url": "https://www.ainavpro.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
-      "sourceRank": 48
+      "sourceRank": 48,
+      "descriptionZh": "最新最前沿的AI产品"
     },
     {
       "title": "AIVESA 智能",
@@ -4899,17 +5056,17 @@
       "descriptionZh": "😄Aivesa智能 - 免费可联网的人工智能服务"
     },
     {
-      "title": "优设AI导航",
-      "descriptionOriginal": "专业AIGC网站导航 - 热门AI工具每周更新",
+      "title": "深度导航",
+      "descriptionOriginal": "分享互联网最具价值的网站",
       "type": "AI工具",
-      "url": "https://hao.uisdc.com/ai/",
+      "url": "https://www.deepdh.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
       "sourceRank": 49,
-      "descriptionZh": "专业AIGC网站导航 - 热门AI工具每周更新"
+      "descriptionZh": "分享互联网最具价值的网站"
     },
     {
       "title": "ic.free-chat.asia",
@@ -4924,17 +5081,16 @@
       "sourceRank": 50
     },
     {
-      "title": "explainthis.io",
-      "descriptionOriginal": "AI 工具导航",
+      "title": "图翼AI导航",
+      "descriptionOriginal": "",
       "type": "AI工具",
-      "url": "https://www.explainthis.io/zh-hant/ai-toolkit",
+      "url": "https://www.tuyiyi.com/show-34",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
-      "sourceRank": 50,
-      "descriptionZh": "AI 工具导航"
+      "sourceRank": 50
     },
     {
       "title": "EasyGPT",
@@ -4949,16 +5105,17 @@
       "sourceRank": 51
     },
     {
-      "title": "easywithai.com",
-      "descriptionOriginal": "",
+      "title": "优设AI导航",
+      "descriptionOriginal": "专业AIGC网站导航 - 热门AI工具每周更新",
       "type": "AI工具",
-      "url": "https://easywithai.com/",
+      "url": "https://hao.uisdc.com/ai/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
-      "sourceRank": 51
+      "sourceRank": 51,
+      "descriptionZh": "专业AIGC网站导航 - 热门AI工具每周更新"
     },
     {
       "title": "ai.ls",
@@ -4973,16 +5130,17 @@
       "sourceRank": 52
     },
     {
-      "title": "ai-bot.cn",
-      "descriptionOriginal": "😄",
+      "title": "explainthis.io",
+      "descriptionOriginal": "AI 工具导航",
       "type": "AI工具",
-      "url": "https://ai-bot.cn/",
+      "url": "https://www.explainthis.io/zh-hant/ai-toolkit",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
       "field": "其他",
       "subcategory": "导航、资讯与社区",
-      "sourceRank": 52
+      "sourceRank": 52,
+      "descriptionZh": "AI 工具导航"
     },
     {
       "title": "free-accounts.vercel.app",
@@ -4998,10 +5156,10 @@
       "descriptionZh": "😄账号分享"
     },
     {
-      "title": "allthingsai.com",
+      "title": "easywithai.com",
       "descriptionOriginal": "",
       "type": "AI工具",
-      "url": "https://allthingsai.com/",
+      "url": "https://easywithai.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
@@ -5022,10 +5180,10 @@
       "sourceRank": 54
     },
     {
-      "title": "saasaitools.com",
-      "descriptionOriginal": "",
+      "title": "ai-bot.cn",
+      "descriptionOriginal": "😄",
       "type": "AI工具",
-      "url": "https://saasaitools.com/",
+      "url": "https://ai-bot.cn/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
@@ -5047,10 +5205,10 @@
       "descriptionZh": "阿里巴巴旗下AI搜索与智能助手，支持问答、总结、创作和多模态工具。"
     },
     {
-      "title": "topai.tools",
+      "title": "allthingsai.com",
       "descriptionOriginal": "",
       "type": "AI工具",
-      "url": "https://topai.tools/",
+      "url": "https://allthingsai.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
@@ -5072,10 +5230,10 @@
       "descriptionZh": "360推出的多智能体AI助手，提供搜索、问答、创作及任务协作能力。"
     },
     {
-      "title": "aitoolsdirectory.com",
+      "title": "saasaitools.com",
       "descriptionOriginal": "",
       "type": "AI工具",
-      "url": "https://aitoolsdirectory.com/",
+      "url": "https://saasaitools.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
@@ -5097,10 +5255,10 @@
       "descriptionZh": "元宝-体验DeepSeek全新版-高效AI助手"
     },
     {
-      "title": "feizhuke.com",
+      "title": "topai.tools",
       "descriptionOriginal": "",
       "type": "AI工具",
-      "url": "https://feizhuke.com/",
+      "url": "https://topai.tools/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
@@ -5122,10 +5280,10 @@
       "descriptionZh": "PcPc.AI是一个一站式AI聚合平台，支持Gemini 3、GPT 5 等大模型"
     },
     {
-      "title": "iforai.com",
+      "title": "aitoolsdirectory.com",
       "descriptionOriginal": "",
       "type": "AI工具",
-      "url": "https://iforai.com/",
+      "url": "https://aitoolsdirectory.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
@@ -5147,10 +5305,10 @@
       "descriptionZh": "讯飞星火认知大模型"
     },
     {
-      "title": "0mo.com",
+      "title": "feizhuke.com",
       "descriptionOriginal": "",
       "type": "AI工具",
-      "url": "https://0mo.com/",
+      "url": "https://feizhuke.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
@@ -5172,10 +5330,10 @@
       "descriptionZh": "360智脑 — 以人为本，安全可信"
     },
     {
-      "title": "cooltools.top",
+      "title": "iforai.com",
       "descriptionOriginal": "",
       "type": "AI工具",
-      "url": "https://cooltools.top/ai.html",
+      "url": "https://iforai.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
       "sourceCategoryOriginal": "导航、资讯与社区",
       "sourceCategoryZh": "导航、资讯与社区",
@@ -5197,6 +5355,18 @@
       "descriptionZh": "天工超能AI — 江苏卫视《最强大脑》特约合作伙伴"
     },
     {
+      "title": "0mo.com",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://0mo.com/",
+      "sourceUrl": "https://github.com/xx025/carrot",
+      "sourceCategoryOriginal": "导航、资讯与社区",
+      "sourceCategoryZh": "导航、资讯与社区",
+      "field": "其他",
+      "subcategory": "导航、资讯与社区",
+      "sourceRank": 61
+    },
+    {
       "title": "秘塔AI搜索",
       "descriptionOriginal": "秘塔AI搜索是由上海秘塔网络科技有限公司开发的一款基于大模型技术的智能搜索引擎。它通过理解用户的搜索意图，为用户提供无广告、高质量的搜索结果。接入了DEEPSEEK。",
       "type": "AI工具",
@@ -5208,6 +5378,18 @@
       "subcategory": "通用助手与智能搜索",
       "sourceRank": 62,
       "descriptionZh": "秘塔AI搜索是由上海秘塔网络科技有限公司开发的一款基于大模型技术的智能搜索引擎。它通过理解用户的搜索意图，为用户提供无广告、高质量的搜索结果。接入了DEEPSEEK。"
+    },
+    {
+      "title": "cooltools.top",
+      "descriptionOriginal": "",
+      "type": "AI工具",
+      "url": "https://cooltools.top/ai.html",
+      "sourceUrl": "https://github.com/xx025/carrot",
+      "sourceCategoryOriginal": "导航、资讯与社区",
+      "sourceCategoryZh": "导航、资讯与社区",
+      "field": "其他",
+      "subcategory": "导航、资讯与社区",
+      "sourceRank": 62
     },
     {
       "title": "小浣熊家族 Raccoon - AI 智能助手",
@@ -5601,7 +5783,7 @@
     },
     {
       "title": "onomeo",
-      "descriptionOriginal": "🆕多模型网页对话与 OpenAI 兼容 API 服务，提供按次数限制的免费模型、图像生成和按量付费选项。",
+      "descriptionOriginal": "多模型网页对话与 OpenAI 兼容 API 服务，提供按次数限制的免费模型、图像生成和按量付费选项。",
       "type": "AI工具",
       "url": "https://onomeo.com/zh",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -5610,11 +5792,11 @@
       "field": "办公效率",
       "subcategory": "通用助手与智能搜索",
       "sourceRank": 94,
-      "descriptionZh": "🆕多模型网页对话与 OpenAI 兼容 API 服务，提供按次数限制的免费模型、图像生成和按量付费选项。"
+      "descriptionZh": "多模型网页对话与 OpenAI 兼容 API 服务，提供按次数限制的免费模型、图像生成和按量付费选项。"
     },
     {
       "title": "Honer AI — HONER 的 Android AI 助手",
-      "descriptionOriginal": "🆕面向 Android 的 AI 助手，支持俄语和英语聊天、写作、翻译、网络搜索及照片和文档分析，含听写与朗读功能。",
+      "descriptionOriginal": "面向 Android 的 AI 助手，支持俄语和英语聊天、写作、翻译、网络搜索及照片和文档分析，含听写与朗读功能。",
       "type": "AI工具",
       "url": "https://xoner4.github.io/",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -5623,11 +5805,11 @@
       "field": "办公效率",
       "subcategory": "通用助手与智能搜索",
       "sourceRank": 95,
-      "descriptionZh": "🆕面向 Android 的 AI 助手，支持俄语和英语聊天、写作、翻译、网络搜索及照片和文档分析，含听写与朗读功能。"
+      "descriptionZh": "面向 Android 的 AI 助手，支持俄语和英语聊天、写作、翻译、网络搜索及照片和文档分析，含听写与朗读功能。"
     },
     {
       "title": "Jev 聊天助手",
-      "descriptionOriginal": "🆕开源聊天辅助工具，分析当前对话并起草候选回复，由用户决定是否发送，需自备模型 API Key。",
+      "descriptionOriginal": "开源聊天辅助工具，分析当前对话并起草候选回复，由用户决定是否发送，需自备模型 API Key。",
       "type": "AI工具",
       "url": "https://chatjevs.com/",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -5636,11 +5818,11 @@
       "field": "办公效率",
       "subcategory": "通用助手与智能搜索",
       "sourceRank": 96,
-      "descriptionZh": "🆕开源聊天辅助工具，分析当前对话并起草候选回复，由用户决定是否发送，需自备模型 API Key。"
+      "descriptionZh": "开源聊天辅助工具，分析当前对话并起草候选回复，由用户决定是否发送，需自备模型 API Key。"
     },
     {
       "title": "樱桃茶·智域GPT",
-      "descriptionOriginal": "🆕多模型 AI 平台，提供对话、绘画、视频、音乐与知识库功能，支持中文和英文，需登录并按积分付费。",
+      "descriptionOriginal": "多模型 AI 平台，提供对话、绘画、视频、音乐与知识库功能，支持中文和英文，需登录并按积分付费。",
       "type": "AI工具",
       "url": "https://gpt.cherrychat.org/v2/home",
       "sourceUrl": "https://github.com/xx025/carrot",
@@ -5649,7 +5831,7 @@
       "field": "办公效率",
       "subcategory": "通用助手与智能搜索",
       "sourceRank": 97,
-      "descriptionZh": "🆕多模型 AI 平台，提供对话、绘画、视频、音乐与知识库功能，支持中文和英文，需登录并按积分付费。"
+      "descriptionZh": "多模型 AI 平台，提供对话、绘画、视频、音乐与知识库功能，支持中文和英文，需登录并按积分付费。"
     },
     {
       "title": "Chaos AI Assistant",

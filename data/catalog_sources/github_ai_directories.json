@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T21:45:28Z",
+  "fetchedAt": "2026-12-17T07:19:48Z",
   "sourceUrl": "https://github.com/search?q=topic%3Aai-tools-directory&type=repositories&s=stars&o=desc",
   "coverage": {
     "scope": "GitHub repository search: topic:ai-tools-directory，按总 Star 数降序取前 40；不是 Trending 热榜或质量排名",
@@ -444,12 +444,12 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
-      "title": "nishkohli96/awesome-apps-and-skills",
-      "descriptionOriginal": "Curated apps, websites, web tools, libraries, Claude skills and MCP servers, grouped by what you want to do. Whether you are a developer, designer or in marketing, this repo will surely give you tools to enhance your knowledge & take your productivity to the next level. Most of the apps are completely free or are freemium.",
+      "title": "thebesttoolsAI/awesome-ai-tools-curated",
+      "descriptionOriginal": "A curated list of 70+ professional AI tools across 8 categories - Quality over Quantity",
       "descriptionZh": "",
       "type": "GitHub项目",
-      "url": "https://github.com/nishkohli96/awesome-apps-and-skills",
-      "sourceUrl": "https://github.com/nishkohli96/awesome-apps-and-skills",
+      "url": "https://github.com/thebesttoolsAI/awesome-ai-tools-curated",
+      "sourceUrl": "https://github.com/thebesttoolsAI/awesome-ai-tools-curated",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
@@ -472,12 +472,12 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
-      "title": "thebesttoolsAI/awesome-ai-tools-curated",
-      "descriptionOriginal": "A curated list of 70+ professional AI tools across 8 categories - Quality over Quantity",
+      "title": "nishkohli96/awesome-apps-and-skills",
+      "descriptionOriginal": "Curated apps, websites, web tools, libraries, Claude skills and MCP servers, grouped by what you want to do. Whether you are a developer, designer or in marketing, this repo will surely give you tools to enhance your knowledge & take your productivity to the next level. Most of the apps are completely free or are freemium.",
       "descriptionZh": "",
       "type": "GitHub项目",
-      "url": "https://github.com/thebesttoolsAI/awesome-ai-tools-curated",
-      "sourceUrl": "https://github.com/thebesttoolsAI/awesome-ai-tools-curated",
+      "url": "https://github.com/nishkohli96/awesome-apps-and-skills",
+      "sourceUrl": "https://github.com/nishkohli96/awesome-apps-and-skills",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
