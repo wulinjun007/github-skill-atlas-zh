@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T18:27:25Z",
+  "fetchedAt": "2026-12-18T06:37:16Z",
   "sourceUrl": "https://feizhuke.com/",
   "coverage": {
     "scope": "首页已渲染的工具卡；原站标签页的未加载内容不计入",
@@ -7,7 +7,7 @@
     "collected": 500,
     "maxItems": 500,
     "categoryCount": 120,
-    "fetchedAt": "2026-12-18T02:27:25+08:00",
+    "fetchedAt": "2026-12-18T14:37:16+08:00",
     "note": "条目 URL 是原站详情页。未调用 robots.txt 禁止的 /go/、搜索或分页路径，因此未解析部分产品官网。",
     "failures": []
   },
@@ -78,17 +78,17 @@
       "descriptionZh": "fish speech,部署,整合包,教程,模型,tts,安装,微调,AI语音合成工具"
     },
     {
-      "title": "Orca",
-      "descriptionOriginal": "Orca,面向多代理协作的智能体开发环境,支持从Slack或手机派发任务,自动创建隔离工作树,让多个编程代理并行开发,集中审查差异并合并结果",
+      "title": "paseo",
+      "descriptionOriginal": "Paseo是一款面向编程Agent的开源开发环境,支持同时运行多个Agent并在桌面 手机 Web和CLI间无缝切换,内置端到端加密中继,无遥测且数据留在本地",
       "type": "AI工具",
-      "url": "https://orca.dev/",
-      "sourceUrl": "https://orca.dev/",
+      "url": "https://paseo.sh/zh-CN",
+      "sourceUrl": "https://paseo.sh/zh-CN",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 1,
-      "descriptionZh": "Orca,面向多代理协作的智能体开发环境,支持从Slack或手机派发任务,自动创建隔离工作树,让多个编程代理并行开发,集中审查差异并合并结果"
+      "descriptionZh": "Paseo是一款面向编程Agent的开源开发环境,支持同时运行多个Agent并在桌面 手机 Web和CLI间无缝切换,内置端到端加密中继,无遥测且数据留在本地"
     },
     {
       "title": "DeepSeek Harness",
@@ -507,17 +507,17 @@
       "descriptionZh": "ToucanTTS,支持多达7000种语言！颠覆性的免费文本转语音工具"
     },
     {
-      "title": "mythex",
-      "descriptionOriginal": "Mythex 是一款通过自然语言聊天构建应用的 AI 工具,提供实时预览 内置数据库和一键发布,让非技术用户也能快速上线 Web 应用和网站",
+      "title": "Orca",
+      "descriptionOriginal": "Orca,面向多代理协作的智能体开发环境,支持从Slack或手机派发任务,自动创建隔离工作树,让多个编程代理并行开发,集中审查差异并合并结果",
       "type": "AI工具",
-      "url": "https://mythex.sjv.io/yZYZ63",
-      "sourceUrl": "https://mythex.sjv.io/yZYZ63",
+      "url": "https://orca.dev/",
+      "sourceUrl": "https://orca.dev/",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 2,
-      "descriptionZh": "Mythex 是一款通过自然语言聊天构建应用的 AI 工具,提供实时预览 内置数据库和一键发布,让非技术用户也能快速上线 Web 应用和网站"
+      "descriptionZh": "Orca,面向多代理协作的智能体开发环境,支持从Slack或手机派发任务,自动创建隔离工作树,让多个编程代理并行开发,集中审查差异并合并结果"
     },
     {
       "title": "WorkBuddy",
@@ -923,17 +923,17 @@
       "descriptionZh": "chattts,一个专为对话场景设计的语音生成模型"
     },
     {
-      "title": "openhands",
-      "descriptionOriginal": "OpenHands 是一个开源的 AI 软件工程代理平台,提供 GUI,CLI,SDK 和企业控制平面,让代理自动完成代码审查,CI 修复,Issue 分诊等工程任务,支持任意模型与自托管部署",
+      "title": "mythex",
+      "descriptionOriginal": "Mythex 是一款通过自然语言聊天构建应用的 AI 工具,提供实时预览 内置数据库和一键发布,让非技术用户也能快速上线 Web 应用和网站",
       "type": "AI工具",
-      "url": "https://www.openhands.dev/",
-      "sourceUrl": "https://www.openhands.dev/",
+      "url": "https://mythex.sjv.io/yZYZ63",
+      "sourceUrl": "https://mythex.sjv.io/yZYZ63",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 3,
-      "descriptionZh": "OpenHands 是一个开源的 AI 软件工程代理平台,提供 GUI,CLI,SDK 和企业控制平面,让代理自动完成代码审查,CI 修复,Issue 分诊等工程任务,支持任意模型与自托管部署"
+      "descriptionZh": "Mythex 是一款通过自然语言聊天构建应用的 AI 工具,提供实时预览 内置数据库和一键发布,让非技术用户也能快速上线 Web 应用和网站"
     },
     {
       "title": "trae work",
@@ -1339,17 +1339,17 @@
       "descriptionZh": "wellsaid labs,企业级的ai语音生成器,将文本转换为自然流畅的人类声音"
     },
     {
-      "title": "Command Code",
-      "descriptionOriginal": "Command Code,会持续学习你编码品味的AI编码智能体,运行在终端中,由taste-1驱动,交付修复测试重构代码,每次采纳拒绝编辑都是学习信号,自动生成技能,编码快10倍评审快2倍缺陷少5倍",
+      "title": "openhands",
+      "descriptionOriginal": "OpenHands 是一个开源的 AI 软件工程代理平台,提供 GUI,CLI,SDK 和企业控制平面,让代理自动完成代码审查,CI 修复,Issue 分诊等工程任务,支持任意模型与自托管部署",
       "type": "AI工具",
-      "url": "https://commandcode.ai/zh",
-      "sourceUrl": "https://commandcode.ai/zh",
+      "url": "https://www.openhands.dev/",
+      "sourceUrl": "https://www.openhands.dev/",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 4,
-      "descriptionZh": "Command Code,会持续学习你编码品味的AI编码智能体,运行在终端中,由taste-1驱动,交付修复测试重构代码,每次采纳拒绝编辑都是学习信号,自动生成技能,编码快10倍评审快2倍缺陷少5倍"
+      "descriptionZh": "OpenHands 是一个开源的 AI 软件工程代理平台,提供 GUI,CLI,SDK 和企业控制平面,让代理自动完成代码审查,CI 修复,Issue 分诊等工程任务,支持任意模型与自托管部署"
     },
     {
       "title": "WorkBuddy",
@@ -1755,17 +1755,17 @@
       "descriptionZh": "GPT-SoVITS,强大的本地语音克隆工具! 下载,模型,整合包,教程,在线,github,webui,api"
     },
     {
-      "title": "trae ai-免费ai编程神器",
-      "descriptionOriginal": "免费Claude 3.7,3.5和GPT-4o模型,deepseek r1, v3,限时免费!抓紧!-字节跳动推出的免费ai编程产品",
+      "title": "Command Code",
+      "descriptionOriginal": "Command Code,会持续学习你编码品味的AI编码智能体,运行在终端中,由taste-1驱动,交付修复测试重构代码,每次采纳拒绝编辑都是学习信号,自动生成技能,编码快10倍评审快2倍缺陷少5倍",
       "type": "AI工具",
-      "url": "https://feizhuke.com/trae",
-      "sourceUrl": "https://feizhuke.com/trae",
+      "url": "https://commandcode.ai/zh",
+      "sourceUrl": "https://commandcode.ai/zh",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 5,
-      "descriptionZh": "免费Claude 3.7,3.5和GPT-4o模型,deepseek r1, v3,限时免费!抓紧!-字节跳动推出的免费ai编程产品"
+      "descriptionZh": "Command Code,会持续学习你编码品味的AI编码智能体,运行在终端中,由taste-1驱动,交付修复测试重构代码,每次采纳拒绝编辑都是学习信号,自动生成技能,编码快10倍评审快2倍缺陷少5倍"
     },
     {
       "title": "MiniMax Code",
@@ -2171,17 +2171,17 @@
       "descriptionZh": "OpenVoice,免费开源的AI语音克隆项目"
     },
     {
-      "title": "Lovable ai-无代码开发神器",
-      "descriptionOriginal": "Lovable ai,ai代码助手,无需编写代码即可构建高质量软件",
+      "title": "trae ai-免费ai编程神器",
+      "descriptionOriginal": "免费Claude 3.7,3.5和GPT-4o模型,deepseek r1, v3,限时免费!抓紧!-字节跳动推出的免费ai编程产品",
       "type": "AI工具",
-      "url": "https://lovable.dev/#via=moyu",
-      "sourceUrl": "https://lovable.dev/#via=moyu",
+      "url": "https://feizhuke.com/trae",
+      "sourceUrl": "https://feizhuke.com/trae",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 6,
-      "descriptionZh": "Lovable ai,ai代码助手,无需编写代码即可构建高质量软件"
+      "descriptionZh": "免费Claude 3.7,3.5和GPT-4o模型,deepseek r1, v3,限时免费!抓紧!-字节跳动推出的免费ai编程产品"
     },
     {
       "title": "LinkFox Claw",
@@ -2587,17 +2587,17 @@
       "descriptionZh": "Descript,一站式ai视频,音频编辑工具,播客录制,屏幕录制"
     },
     {
-      "title": "豆包ai编程助手-免费",
-      "descriptionOriginal": "豆包ai编程助手,秒懂代码,智能编码,项目精解",
+      "title": "Lovable ai-无代码开发神器",
+      "descriptionOriginal": "Lovable ai,ai代码助手,无需编写代码即可构建高质量软件",
       "type": "AI工具",
-      "url": "https://feizhuke.com/doubaoai",
-      "sourceUrl": "https://feizhuke.com/doubaoai",
+      "url": "https://lovable.dev/#via=moyu",
+      "sourceUrl": "https://lovable.dev/#via=moyu",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 7,
-      "descriptionZh": "豆包ai编程助手,秒懂代码,智能编码,项目精解"
+      "descriptionZh": "Lovable ai,ai代码助手,无需编写代码即可构建高质量软件"
     },
     {
       "title": "linkfox agent",
@@ -2990,17 +2990,17 @@
       "descriptionZh": "bandlab,音乐创作,数字音频工作站,社交平台,免费ai音频分离工具"
     },
     {
-      "title": "OpenCode",
-      "descriptionOriginal": "OpenCode,一个开源AI编程代理帮助用户在终端IDE或桌面端编写代码内置免费模型或连接任意提供商如Claude GPT Gemini等",
+      "title": "豆包ai编程助手-免费",
+      "descriptionOriginal": "豆包ai编程助手,秒懂代码,智能编码,项目精解",
       "type": "AI工具",
-      "url": "https://feizhuke.com/opencode",
-      "sourceUrl": "https://feizhuke.com/opencode",
+      "url": "https://feizhuke.com/doubaoai",
+      "sourceUrl": "https://feizhuke.com/doubaoai",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 8,
-      "descriptionZh": "OpenCode,一个开源AI编程代理帮助用户在终端IDE或桌面端编写代码内置免费模型或连接任意提供商如Claude GPT Gemini等"
+      "descriptionZh": "豆包ai编程助手,秒懂代码,智能编码,项目精解"
     },
     {
       "title": "Accio Work",
@@ -3380,17 +3380,17 @@
       "descriptionZh": "Adobe Podcast,Adobe推出的在线AI音频录制和编辑工具"
     },
     {
-      "title": "pi agent",
-      "descriptionOriginal": "pi agent,一个最小化的终端AI编程助手支持自定义工作流扩展和AGENTS.md文件可回退到任何先前的消息进行分支并共享整个会话",
+      "title": "OpenCode",
+      "descriptionOriginal": "OpenCode,一个开源AI编程代理帮助用户在终端IDE或桌面端编写代码内置免费模型或连接任意提供商如Claude GPT Gemini等",
       "type": "AI工具",
-      "url": "https://pi.dev/",
-      "sourceUrl": "https://pi.dev/",
+      "url": "https://feizhuke.com/opencode",
+      "sourceUrl": "https://feizhuke.com/opencode",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 9,
-      "descriptionZh": "pi agent,一个最小化的终端AI编程助手支持自定义工作流扩展和AGENTS.md文件可回退到任何先前的消息进行分支并共享整个会话"
+      "descriptionZh": "OpenCode,一个开源AI编程代理帮助用户在终端IDE或桌面端编写代码内置免费模型或连接任意提供商如Claude GPT Gemini等"
     },
     {
       "title": "autoclaw",
@@ -3770,17 +3770,17 @@
       "descriptionZh": "uberduck ai,优步鸭ai唱歌软件,语音合成器"
     },
     {
-      "title": "ZCode",
-      "descriptionOriginal": "ZCode,智谱推出的一个面向长任务的Agentic Development Environment,集成AI Agent与工具链,支持多Agent协作,自定义命令和插件扩展,让AI稳定可控地完成规划,编码,评审与上线流程",
+      "title": "pi agent",
+      "descriptionOriginal": "pi agent,一个最小化的终端AI编程助手支持自定义工作流扩展和AGENTS.md文件可回退到任何先前的消息进行分支并共享整个会话",
       "type": "AI工具",
-      "url": "https://zcode.z.ai/cn",
-      "sourceUrl": "https://zcode.z.ai/cn",
+      "url": "https://pi.dev/",
+      "sourceUrl": "https://pi.dev/",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 10,
-      "descriptionZh": "ZCode,智谱推出的一个面向长任务的Agentic Development Environment,集成AI Agent与工具链,支持多Agent协作,自定义命令和插件扩展,让AI稳定可控地完成规划,编码,评审与上线流程"
+      "descriptionZh": "pi agent,一个最小化的终端AI编程助手支持自定义工作流扩展和AGENTS.md文件可回退到任何先前的消息进行分支并共享整个会话"
     },
     {
       "title": "WorkBuddy",
@@ -4160,17 +4160,17 @@
       "descriptionZh": "通义听悟,基于阿里云AI大模型,每天自动获得自动两小时听转写时长"
     },
     {
-      "title": "minimax Coding Plan",
-      "descriptionOriginal": "minimax Coding Plan,针对高频开发者推出的高性价比编程订阅服务",
+      "title": "ZCode",
+      "descriptionOriginal": "ZCode,智谱推出的一个面向长任务的Agentic Development Environment,集成AI Agent与工具链,支持多Agent协作,自定义命令和插件扩展,让AI稳定可控地完成规划,编码,评审与上线流程",
       "type": "AI工具",
-      "url": "https://feizhuke.com/minimax-coding-plan",
-      "sourceUrl": "https://feizhuke.com/minimax-coding-plan",
+      "url": "https://zcode.z.ai/cn",
+      "sourceUrl": "https://zcode.z.ai/cn",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 11,
-      "descriptionZh": "minimax Coding Plan,针对高频开发者推出的高性价比编程订阅服务"
+      "descriptionZh": "ZCode,智谱推出的一个面向长任务的Agentic Development Environment,集成AI Agent与工具链,支持多Agent协作,自定义命令和插件扩展,让AI稳定可控地完成规划,编码,评审与上线流程"
     },
     {
       "title": "qclaw",
@@ -4537,17 +4537,17 @@
       "descriptionZh": "Murf AI,多功能的AI语音生成器，人工智能真人声音克隆工具软件"
     },
     {
-      "title": "kimi code",
-      "descriptionOriginal": "Kimi Code,月之暗面推出的AI编程智能体",
+      "title": "minimax Coding Plan",
+      "descriptionOriginal": "minimax Coding Plan,针对高频开发者推出的高性价比编程订阅服务",
       "type": "AI工具",
-      "url": "https://www.kimi.com/code",
-      "sourceUrl": "https://www.kimi.com/code",
+      "url": "https://feizhuke.com/minimax-coding-plan",
+      "sourceUrl": "https://feizhuke.com/minimax-coding-plan",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 12,
-      "descriptionZh": "Kimi Code,月之暗面推出的AI编程智能体"
+      "descriptionZh": "minimax Coding Plan,针对高频开发者推出的高性价比编程订阅服务"
     },
     {
       "title": "copaw",
@@ -4914,17 +4914,17 @@
       "descriptionZh": "fakeyou,音频生成AI,名人文字转语音工具"
     },
     {
-      "title": "Mirasim",
-      "descriptionOriginal": "Mirasim,一个AI智能体集成开发环境,支持从构建到评估的全流程,目前仅限邀请制使用",
+      "title": "kimi code",
+      "descriptionOriginal": "Kimi Code,月之暗面推出的AI编程智能体",
       "type": "AI工具",
-      "url": "https://mirasim.ai/",
-      "sourceUrl": "https://mirasim.ai/",
+      "url": "https://www.kimi.com/code",
+      "sourceUrl": "https://www.kimi.com/code",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 13,
-      "descriptionZh": "Mirasim,一个AI智能体集成开发环境,支持从构建到评估的全流程,目前仅限邀请制使用"
+      "descriptionZh": "Kimi Code,月之暗面推出的AI编程智能体"
     },
     {
       "title": "maxclaw",
@@ -5265,17 +5265,17 @@
       "descriptionZh": "IBM Watson,文字转语音ai自动剪辑"
     },
     {
-      "title": "Get3W",
-      "descriptionOriginal": "Get3W 是面向开发者的 AI 媒体生成统一入口，一套 API 直连 700+ 图像 / 视频 / 音频 / 数字人模型，换模型不用换接入方式，按量计费最高比直连省约 50%",
+      "title": "Mirasim",
+      "descriptionOriginal": "Mirasim,一个AI智能体集成开发环境,支持从构建到评估的全流程,目前仅限邀请制使用",
       "type": "AI工具",
-      "url": "https://get3w.com",
-      "sourceUrl": "https://get3w.com",
+      "url": "https://mirasim.ai/",
+      "sourceUrl": "https://mirasim.ai/",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 14,
-      "descriptionZh": "Get3W 是面向开发者的 AI 媒体生成统一入口，一套 API 直连 700+ 图像 / 视频 / 音频 / 数字人模型，换模型不用换接入方式，按量计费最高比直连省约 50%"
+      "descriptionZh": "Mirasim,一个AI智能体集成开发环境,支持从构建到评估的全流程,目前仅限邀请制使用"
     },
     {
       "title": "LobsterAI",
@@ -5590,17 +5590,17 @@
       "descriptionZh": "riffusion,ai生成频谱图并制作音乐"
     },
     {
-      "title": "秒哒-零代码应用搭建平台",
-      "descriptionOriginal": "秒哒AI原生应用开发平台，主打\"零代码、自然语言生成应用\"的核心特色",
+      "title": "Get3W",
+      "descriptionOriginal": "Get3W 是面向开发者的 AI 媒体生成统一入口，一套 API 直连 700+ 图像 / 视频 / 音频 / 数字人模型，换模型不用换接入方式，按量计费最高比直连省约 50%",
       "type": "AI工具",
-      "url": "https://feizhuke.com/miaoda",
-      "sourceUrl": "https://feizhuke.com/miaoda",
+      "url": "https://get3w.com",
+      "sourceUrl": "https://get3w.com",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 15,
-      "descriptionZh": "秒哒AI原生应用开发平台，主打\"零代码、自然语言生成应用\"的核心特色"
+      "descriptionZh": "Get3W 是面向开发者的 AI 媒体生成统一入口，一套 API 直连 700+ 图像 / 视频 / 音频 / 数字人模型，换模型不用换接入方式，按量计费最高比直连省约 50%"
     },
     {
       "title": "有道龙虾",
@@ -5902,17 +5902,17 @@
       "descriptionZh": "网易天音,一站式AI音乐创作平台"
     },
     {
-      "title": "Petdex",
-      "descriptionOriginal": "Petdex,为Codex提供动画伙伴的宠物合集平台,包含多种像素风桌面宠物,支持一键安装使用",
+      "title": "秒哒-零代码应用搭建平台",
+      "descriptionOriginal": "秒哒AI原生应用开发平台，主打\"零代码、自然语言生成应用\"的核心特色",
       "type": "AI工具",
-      "url": "https://petdex.crafter.run/zh",
-      "sourceUrl": "https://petdex.crafter.run/zh",
+      "url": "https://feizhuke.com/miaoda",
+      "sourceUrl": "https://feizhuke.com/miaoda",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 16,
-      "descriptionZh": "Petdex,为Codex提供动画伙伴的宠物合集平台,包含多种像素风桌面宠物,支持一键安装使用"
+      "descriptionZh": "秒哒AI原生应用开发平台，主打\"零代码、自然语言生成应用\"的核心特色"
     },
     {
       "title": "ZeroClaw",
@@ -6201,17 +6201,17 @@
       "descriptionZh": "Easy-Peasy.AI,ai人工智能写作,绘画,音频转录工具网站"
     },
     {
-      "title": "amp",
-      "descriptionOriginal": "amp,新一代AI编程代理,专为团队开发设计,将AI能力深度融入协作流程",
+      "title": "Petdex",
+      "descriptionOriginal": "Petdex,为Codex提供动画伙伴的宠物合集平台,包含多种像素风桌面宠物,支持一键安装使用",
       "type": "AI工具",
-      "url": "https://ampcode.com/",
-      "sourceUrl": "https://ampcode.com/",
+      "url": "https://petdex.crafter.run/zh",
+      "sourceUrl": "https://petdex.crafter.run/zh",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 17,
-      "descriptionZh": "amp,新一代AI编程代理,专为团队开发设计,将AI能力深度融入协作流程"
+      "descriptionZh": "Petdex,为Codex提供动画伙伴的宠物合集平台,包含多种像素风桌面宠物,支持一键安装使用"
     },
     {
       "title": "Kimi Claw",
@@ -6487,17 +6487,17 @@
       "descriptionZh": "Jasper ai,人工智能AI文章内容写作助手,ai绘画,聊天机器人,语音"
     },
     {
-      "title": "Droid AI",
-      "descriptionOriginal": "面向大型企业的智能软件开发平台，通过AI驱动的Droids代理实现软件开发生命周期全流程自动化",
+      "title": "amp",
+      "descriptionOriginal": "amp,新一代AI编程代理,专为团队开发设计,将AI能力深度融入协作流程",
       "type": "AI工具",
-      "url": "https://factory.ai/product/ide",
-      "sourceUrl": "https://factory.ai/product/ide",
+      "url": "https://ampcode.com/",
+      "sourceUrl": "https://ampcode.com/",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 18,
-      "descriptionZh": "面向大型企业的智能软件开发平台，通过AI驱动的Droids代理实现软件开发生命周期全流程自动化"
+      "descriptionZh": "amp,新一代AI编程代理,专为团队开发设计,将AI能力深度融入协作流程"
     },
     {
       "title": "Nanobot",

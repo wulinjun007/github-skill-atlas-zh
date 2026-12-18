@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://github.com/trending?since=weekly",
-  "fetchedAt": "2026-12-17T18:27:31Z",
+  "fetchedAt": "2026-12-18T06:38:21Z",
   "items": [
     {
       "rank": 1,
@@ -8,9 +8,9 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 18918,
-      "forks": 3220,
-      "periodStars": 7756
+      "stars": 19425,
+      "forks": 3274,
+      "periodStars": 8324
     },
     {
       "rank": 2,
@@ -18,9 +18,9 @@
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars": 19197,
-      "forks": 1967,
-      "periodStars": 12710
+      "stars": 19482,
+      "forks": 1991,
+      "periodStars": 13305
     },
     {
       "rank": 3,
@@ -28,9 +28,9 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 42075,
-      "forks": 2774,
-      "periodStars": 6499
+      "stars": 42230,
+      "forks": 2783,
+      "periodStars": 6461
     },
     {
       "rank": 4,
@@ -38,9 +38,9 @@
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 25551,
-      "forks": 2365,
-      "periodStars": 5035
+      "stars": 25664,
+      "forks": 2383,
+      "periodStars": 4378
     },
     {
       "rank": 5,
@@ -48,9 +48,9 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 21654,
-      "forks": 1776,
-      "periodStars": 6972
+      "stars": 21901,
+      "forks": 1801,
+      "periodStars": 5835
     },
     {
       "rank": 6,
@@ -58,9 +58,9 @@
       "url": "https://github.com/koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
-      "stars": 95375,
-      "forks": 14613,
-      "periodStars": 3507
+      "stars": 95472,
+      "forks": 14627,
+      "periodStars": 3418
     },
     {
       "rank": 7,
@@ -68,9 +68,9 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 11034,
-      "forks": 1324,
-      "periodStars": 907
+      "stars": 11547,
+      "forks": 1356,
+      "periodStars": 2209
     },
     {
       "rank": 8,
@@ -78,9 +78,9 @@
       "url": "https://github.com/MiniMax-AI/minimax-code",
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "language": "TypeScript",
-      "stars": 3749,
-      "forks": 440,
-      "periodStars": 1071
+      "stars": 3793,
+      "forks": 443,
+      "periodStars": 940
     },
     {
       "rank": 9,
@@ -88,9 +88,9 @@
       "url": "https://github.com/KKKKhazix/khazix-skills",
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
-      "stars": 24091,
-      "forks": 2503,
-      "periodStars": 1082
+      "stars": 24158,
+      "forks": 2505,
+      "periodStars": 952
     },
     {
       "rank": 10,
@@ -98,9 +98,9 @@
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 72257,
-      "forks": 7088,
-      "periodStars": 1319
+      "stars": 72811,
+      "forks": 7114,
+      "periodStars": 2256
     },
     {
       "rank": 11,
@@ -108,9 +108,9 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 273859,
-      "forks": 62514,
-      "periodStars": 4237
+      "stars": 274013,
+      "forks": 62568,
+      "periodStars": 4257
     },
     {
       "rank": 12,
@@ -118,9 +118,9 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 7952,
-      "forks": 1270,
-      "periodStars": 2714
+      "stars": 8101,
+      "forks": 1301,
+      "periodStars": 2461
     },
     {
       "rank": 13,
@@ -128,9 +128,9 @@
       "url": "https://github.com/hindsightai/hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
-      "stars": 74481,
-      "forks": 9217,
-      "periodStars": 7890
+      "stars": 74615,
+      "forks": 9224,
+      "periodStars": 6103
     },
     {
       "rank": 14,
@@ -138,9 +138,9 @@
       "url": "https://github.com/forcedotcom/sf-skills",
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
-      "stars": 1746,
-      "forks": 474,
-      "periodStars": 483
+      "stars": 1768,
+      "forks": 476,
+      "periodStars": 506
     },
     {
       "rank": 15,
@@ -148,9 +148,9 @@
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars": 215272,
-      "forks": 12617,
-      "periodStars": 7014
+      "stars": 215586,
+      "forks": 12645,
+      "periodStars": 7133
     }
   ]
 }
