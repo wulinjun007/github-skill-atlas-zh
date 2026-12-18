@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T06:37:11Z",
+  "fetchedAt": "2026-12-18T18:08:40Z",
   "sourceUrl": "https://www.aigc.cn/",
   "coverage": {
     "scope": "首页静态可见的 AI 工具卡及原站更多工具分类入口",
@@ -7,7 +7,7 @@
     "collected": 377,
     "maxItems": 500,
     "categoryCount": 17,
-    "fetchedAt": "2026-12-18T14:37:11+08:00",
+    "fetchedAt": "2026-12-19T02:08:40+08:00",
     "note": "部分条目经目录方的外跳/推广域名；保留页面原始 URL 和分类，不推断产品官网。",
     "failures": []
   },
@@ -375,17 +375,17 @@
       "descriptionZh": "AIGC教程涵盖了GPT进阶教程、AI绘画教程(例如Midjourney、Stable Diffusion)、电商设计等多种AI设计培训课。"
     },
     {
-      "title": "WorkBuddy",
-      "descriptionOriginal": "桌面智能体 办公新范式",
+      "title": "千问办公",
+      "descriptionOriginal": "阿里巴巴推出的一款专业级 AI 协同办公平台，由钉钉业务线主导研发。它并非一个简单的对话式 AI 助手，而是一个能够理解、拆解并执行复杂任务的 AI Agent（智能体）系统，旨在实现从“任务”到“交付”的全流程自动化。",
       "type": "AI工具",
-      "url": "https://dis.chatdesks.cn/workbuddy/?channel=aigc",
+      "url": "https://qwenwork.cn/download?utm_source=hengwei&utm_content=banner02",
       "sourceUrl": "https://www.aigc.cn/favorites/desktop-ai-assistant",
       "sourceCategoryOriginal": "AI 智能体平台",
       "sourceCategoryZh": "AI 智能体平台",
       "field": "模型平台",
       "subcategory": "AI 智能体平台",
       "sourceRank": 2,
-      "descriptionZh": "桌面智能体 办公新范式"
+      "descriptionZh": "阿里巴巴推出的一款专业级 AI 协同办公平台，由钉钉业务线主导研发。它并非一个简单的对话式 AI 助手，而是一个能够理解、拆解并执行复杂任务的 AI Agent（智能体）系统，旨在实现从“任务”到“交付”的全流程自动化。"
     },
     {
       "title": "小浣熊AI助手",
@@ -815,17 +815,17 @@
       "descriptionZh": "小白也能看懂的Codex入门课程：这是一门面向新手的入门课程，主要教授如何下载和安装 Codex 桌面版。"
     },
     {
-      "title": "ArkClaw",
-      "descriptionOriginal": "火山引擎推出的7×24在线专属智能伙伴",
+      "title": "WorkBuddy",
+      "descriptionOriginal": "桌面智能体 办公新范式",
       "type": "AI工具",
-      "url": "http://dis.chatdesks.cn/chatdesk/hsyqaigc.html",
+      "url": "https://dis.chatdesks.cn/workbuddy/?channel=aigc",
       "sourceUrl": "https://www.aigc.cn/favorites/desktop-ai-assistant",
       "sourceCategoryOriginal": "AI 智能体平台",
       "sourceCategoryZh": "AI 智能体平台",
       "field": "模型平台",
       "subcategory": "AI 智能体平台",
       "sourceRank": 4,
-      "descriptionZh": "火山引擎推出的7×24在线专属智能伙伴"
+      "descriptionZh": "桌面智能体 办公新范式"
     },
     {
       "title": "Meoo 秒悟",
@@ -1035,17 +1035,17 @@
       "descriptionZh": "每天一节免费AIGC视频课！"
     },
     {
-      "title": "DuMate",
-      "descriptionOriginal": "国产企业级满血版 OpenClaw（龙虾）AI 智能体框架",
+      "title": "ArkClaw",
+      "descriptionOriginal": "火山引擎推出的7×24在线专属智能伙伴",
       "type": "AI工具",
-      "url": "https://dumate.cn/download?track=1063479t&sub_track=02cE&dutoken=3.s%3A%2F%C2%A5%5EYrSKf2Qacn%5E%25",
+      "url": "http://dis.chatdesks.cn/chatdesk/hsyqaigc.html",
       "sourceUrl": "https://www.aigc.cn/favorites/desktop-ai-assistant",
       "sourceCategoryOriginal": "AI 智能体平台",
       "sourceCategoryZh": "AI 智能体平台",
       "field": "模型平台",
       "subcategory": "AI 智能体平台",
       "sourceRank": 5,
-      "descriptionZh": "国产企业级满血版 OpenClaw（龙虾）AI 智能体框架"
+      "descriptionZh": "火山引擎推出的7×24在线专属智能伙伴"
     },
     {
       "title": "CodeBuddy",
@@ -1255,17 +1255,17 @@
       "descriptionZh": "每天一节免费AIGC视频课！"
     },
     {
-      "title": "千问办公",
-      "descriptionOriginal": "阿里巴巴推出的一款专业级 AI 协同办公平台，由钉钉业务线主导研发。它并非一个简单的对话式 AI 助手，而是一个能够理解、拆解并执行复杂任务的 AI Agent（智能体）系统，旨在实现从“任务”到“交付”的全流程自动化。",
+      "title": "DuMate",
+      "descriptionOriginal": "国产企业级满血版 OpenClaw（龙虾）AI 智能体框架",
       "type": "AI工具",
-      "url": "https://qwenwork.cn/",
+      "url": "https://dumate.cn/download?track=1063479t&sub_track=02cE&dutoken=3.s%3A%2F%C2%A5%5EYrSKf2Qacn%5E%25",
       "sourceUrl": "https://www.aigc.cn/favorites/desktop-ai-assistant",
       "sourceCategoryOriginal": "AI 智能体平台",
       "sourceCategoryZh": "AI 智能体平台",
       "field": "模型平台",
       "subcategory": "AI 智能体平台",
       "sourceRank": 6,
-      "descriptionZh": "阿里巴巴推出的一款专业级 AI 协同办公平台，由钉钉业务线主导研发。它并非一个简单的对话式 AI 助手，而是一个能够理解、拆解并执行复杂任务的 AI Agent（智能体）系统，旨在实现从“任务”到“交付”的全流程自动化。"
+      "descriptionZh": "国产企业级满血版 OpenClaw（龙虾）AI 智能体框架"
     },
     {
       "title": "网易智企-Codewave",
@@ -2421,17 +2421,17 @@
       "descriptionZh": "通过语音识别、图片识别、大语言模型等技术，帮助医生自动生成病历，提升病历书写效率和质量，同时保护患者隐私"
     },
     {
-      "title": "闪剪AI",
-      "descriptionOriginal": "让视频创作更简单，AI一键成片！",
+      "title": "千问办公",
+      "descriptionOriginal": "阿里巴巴推出的一款专业级 AI 协同办公平台",
       "type": "AI工具",
-      "url": "https://app.shanjian.tv/?channel=base_channel&gravity_p=rmdma59HsEMUu0oD&turbo_vid=gravity",
+      "url": "https://qwenwork.cn/download?utm_source=hengwei&utm_content=banner02",
       "sourceUrl": "https://www.aigc.cn/",
       "sourceCategoryOriginal": "AIGC工具推荐",
       "sourceCategoryZh": "AIGC工具推荐",
       "field": "其他",
       "subcategory": "AIGC工具推荐",
       "sourceRank": 12,
-      "descriptionZh": "让视频创作更简单，AI一键成片！"
+      "descriptionZh": "阿里巴巴推出的一款专业级 AI 协同办公平台"
     },
     {
       "title": "切问学术 – 学术Codex",
@@ -3045,17 +3045,17 @@
       "descriptionZh": "基于人工智能与数据可视化技术为您提供全面直观的食物营养成分与科学食疗方案。"
     },
     {
-      "title": "UP求职 – 发现职位",
-      "descriptionOriginal": "专业的求职顾问 AI，帮你搞定写简历、找职位、面试全流程，一路陪你拿 Offer",
+      "title": "闪剪AI",
+      "descriptionOriginal": "让视频创作更简单，AI一键成片！",
       "type": "AI工具",
-      "url": "https://upcv.tech/invite/INV1CHOLBT6",
+      "url": "https://app.shanjian.tv/?channel=base_channel&gravity_p=rmdma59HsEMUu0oD&turbo_vid=gravity",
       "sourceUrl": "https://www.aigc.cn/",
       "sourceCategoryOriginal": "AIGC工具推荐",
       "sourceCategoryZh": "AIGC工具推荐",
       "field": "其他",
       "subcategory": "AIGC工具推荐",
       "sourceRank": 15,
-      "descriptionZh": "专业的求职顾问 AI，帮你搞定写简历、找职位、面试全流程，一路陪你拿 Offer"
+      "descriptionZh": "让视频创作更简单，AI一键成片！"
     },
     {
       "title": "Paperpal",

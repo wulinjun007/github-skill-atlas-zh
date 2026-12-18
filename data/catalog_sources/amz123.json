@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-18T06:38:19Z",
+  "fetchedAt": "2026-12-18T18:08:36Z",
   "sourceUrl": "https://www.amz123.com/ai",
   "coverage": {
     "scope": "AI 工具箱首页的 16 个可见页内大类",
-    "availableOnReadPages": 1222,
+    "availableOnReadPages": 1223,
     "collected": 500,
     "maxItems": 500,
     "categoryCount": 16,
-    "fetchedAt": "2026-12-18T14:38:19+08:00",
+    "fetchedAt": "2026-12-19T02:08:36+08:00",
     "note": "原站分类为 JavaScript 页内标签，没有独立分类 URL；均衡取各类前排条目，上限 500。",
     "failures": []
   },
@@ -5720,17 +5720,17 @@
       "descriptionZh": "阿里巴巴达摩院推出的超大规模中文预训练模型(M6)"
     },
     {
-      "title": "Anthropic",
-      "descriptionOriginal": "Anthropic发布的与ChatGPT竞争的聊天机器人",
+      "title": "万小智AI建站",
+      "descriptionOriginal": "一句话建站，一键部署上线",
       "type": "AI工具",
-      "url": "https://www.anthropic.com/",
+      "url": "https://wanwang.aliyun.com/website/index?userCode=ja0nsw2a",
       "sourceUrl": "https://www.amz123.com/ai",
       "sourceCategoryOriginal": "聊天AI",
       "sourceCategoryZh": "聊天AI",
       "field": "其他",
       "subcategory": "聊天AI",
       "sourceRank": 30,
-      "descriptionZh": "Anthropic发布的与ChatGPT竞争的聊天机器人"
+      "descriptionZh": "一句话建站，一键部署上线"
     },
     {
       "title": "天才助理",
@@ -5889,17 +5889,17 @@
       "descriptionZh": "低门槛快速定制大语言模型的引擎"
     },
     {
-      "title": "Perplexity",
-      "descriptionOriginal": "智能总结并展示信息源",
+      "title": "Anthropic",
+      "descriptionOriginal": "Anthropic发布的与ChatGPT竞争的聊天机器人",
       "type": "AI工具",
-      "url": "https://www.perplexity.ai/",
+      "url": "https://www.anthropic.com/",
       "sourceUrl": "https://www.amz123.com/ai",
       "sourceCategoryOriginal": "聊天AI",
       "sourceCategoryZh": "聊天AI",
       "field": "其他",
       "subcategory": "聊天AI",
       "sourceRank": 31,
-      "descriptionZh": "智能总结并展示信息源"
+      "descriptionZh": "Anthropic发布的与ChatGPT竞争的聊天机器人"
     },
     {
       "title": "小冰智能",
@@ -6045,17 +6045,17 @@
       "descriptionZh": "Stability Al推出的开源的类ChatGPT大语言模型"
     },
     {
-      "title": "Poe",
-      "descriptionOriginal": "问答社区Quora推出的问答机器人工具",
+      "title": "Perplexity",
+      "descriptionOriginal": "智能总结并展示信息源",
       "type": "AI工具",
-      "url": "https://poe.com",
+      "url": "https://www.perplexity.ai/",
       "sourceUrl": "https://www.amz123.com/ai",
       "sourceCategoryOriginal": "聊天AI",
       "sourceCategoryZh": "聊天AI",
       "field": "其他",
       "subcategory": "聊天AI",
       "sourceRank": 32,
-      "descriptionZh": "问答社区Quora推出的问答机器人工具"
+      "descriptionZh": "智能总结并展示信息源"
     },
     {
       "title": "liblib哩布哩布",
@@ -6188,17 +6188,17 @@
       "descriptionZh": "Runway最新推出的AI视频生成模型"
     },
     {
-      "title": "Character.AI",
-      "descriptionOriginal": "创建虚拟角色并与其对话",
+      "title": "Poe",
+      "descriptionOriginal": "问答社区Quora推出的问答机器人工具",
       "type": "AI工具",
-      "url": "https://character.ai",
+      "url": "https://poe.com",
       "sourceUrl": "https://www.amz123.com/ai",
       "sourceCategoryOriginal": "聊天AI",
       "sourceCategoryZh": "聊天AI",
       "field": "其他",
       "subcategory": "聊天AI",
       "sourceRank": 33,
-      "descriptionZh": "创建虚拟角色并与其对话"
+      "descriptionZh": "问答社区Quora推出的问答机器人工具"
     },
     {
       "title": "Fooocus",
@@ -6331,17 +6331,17 @@
       "descriptionZh": "微软开源的低成本实现类似ChatGPT的模型训练"
     },
     {
-      "title": "YouChat",
-      "descriptionOriginal": "AI搜索对话工具",
+      "title": "Character.AI",
+      "descriptionOriginal": "创建虚拟角色并与其对话",
       "type": "AI工具",
-      "url": "https://you.com/chat",
+      "url": "https://character.ai",
       "sourceUrl": "https://www.amz123.com/ai",
       "sourceCategoryOriginal": "聊天AI",
       "sourceCategoryZh": "聊天AI",
       "field": "其他",
       "subcategory": "聊天AI",
       "sourceRank": 34,
-      "descriptionZh": "AI搜索对话工具"
+      "descriptionZh": "创建虚拟角色并与其对话"
     },
     {
       "title": "TryEmoji",
@@ -6474,17 +6474,17 @@
       "descriptionZh": "Google的下一代大语言模型，超过3400亿参数"
     },
     {
-      "title": "ChatSonic",
-      "descriptionOriginal": "WriteSonic出品的ChatGPT竞品",
+      "title": "YouChat",
+      "descriptionOriginal": "AI搜索对话工具",
       "type": "AI工具",
-      "url": "https://writesonic.com/chat",
+      "url": "https://you.com/chat",
       "sourceUrl": "https://www.amz123.com/ai",
       "sourceCategoryOriginal": "聊天AI",
       "sourceCategoryZh": "聊天AI",
       "field": "其他",
       "subcategory": "聊天AI",
       "sourceRank": 35,
-      "descriptionZh": "WriteSonic出品的ChatGPT竞品"
+      "descriptionZh": "AI搜索对话工具"
     },
     {
       "title": "Imagine with Me",
