@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T18:08:40Z",
+  "fetchedAt": "2026-12-19T06:13:18Z",
   "sourceUrl": "https://www.aigc.cn/",
   "coverage": {
     "scope": "首页静态可见的 AI 工具卡及原站更多工具分类入口",
@@ -7,7 +7,7 @@
     "collected": 377,
     "maxItems": 500,
     "categoryCount": 17,
-    "fetchedAt": "2026-12-19T02:08:40+08:00",
+    "fetchedAt": "2026-12-19T14:13:18+08:00",
     "note": "部分条目经目录方的外跳/推广域名；保留页面原始 URL 和分类，不推断产品官网。",
     "failures": []
   },

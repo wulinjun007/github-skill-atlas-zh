@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://github.com/trending?since=daily",
-  "fetchedAt": "2026-12-18T18:08:51Z",
+  "fetchedAt": "2026-12-19T06:13:58Z",
   "items": [
     {
       "rank": 1,
@@ -8,9 +8,9 @@
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 351845,
-      "forks": 29832,
-      "periodStars": 1242
+      "stars": 352267,
+      "forks": 29871,
+      "periodStars": 1243
     },
     {
       "rank": 2,
@@ -18,9 +18,9 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": 3693,
-      "forks": 259,
-      "periodStars": 768
+      "stars": 4278,
+      "forks": 287,
+      "periodStars": 677
     },
     {
       "rank": 3,
@@ -28,9 +28,9 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 11900,
-      "forks": 1397,
-      "periodStars": 1117
+      "stars": 12091,
+      "forks": 1418,
+      "periodStars": 1136
     },
     {
       "rank": 4,
@@ -38,9 +38,9 @@
       "url": "https://github.com/php/php-src",
       "description": "The PHP Interpreter",
       "language": "C",
-      "stars": 41962,
-      "forks": 8563,
-      "periodStars": 41
+      "stars": 42005,
+      "forks": 8566,
+      "periodStars": 24
     },
     {
       "rank": 5,
@@ -48,9 +48,9 @@
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars": 6481,
-      "forks": 673,
-      "periodStars": 711
+      "stars": 6672,
+      "forks": 684,
+      "periodStars": 718
     },
     {
       "rank": 6,
@@ -58,9 +58,9 @@
       "url": "https://github.com/commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
-      "stars": 65736,
-      "forks": 11609,
-      "periodStars": 715
+      "stars": 65905,
+      "forks": 11623,
+      "periodStars": 719
     },
     {
       "rank": 7,
@@ -68,9 +68,9 @@
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 73309,
-      "forks": 7134,
-      "periodStars": 1179
+      "stars": 73742,
+      "forks": 7154,
+      "periodStars": 1184
     },
     {
       "rank": 8,
@@ -78,9 +78,9 @@
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 340303,
-      "forks": 30293,
-      "periodStars": 715
+      "stars": 340529,
+      "forks": 30309,
+      "periodStars": 712
     },
     {
       "rank": 9,
@@ -88,9 +88,9 @@
       "url": "https://github.com/unitycatalog/unitycatalog",
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
-      "stars": 3877,
-      "forks": 749,
-      "periodStars": 112
+      "stars": 4105,
+      "forks": 761,
+      "periodStars": 68
     },
     {
       "rank": 10,
@@ -98,9 +98,9 @@
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars": 10421,
-      "forks": 881,
-      "periodStars": 16
+      "stars": 10683,
+      "forks": 889,
+      "periodStars": 24
     },
     {
       "rank": 11,
@@ -108,9 +108,9 @@
       "url": "https://github.com/aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
-      "stars": 41040,
-      "forks": 1088,
-      "periodStars": 320
+      "stars": 41149,
+      "forks": 1093,
+      "periodStars": 323
     },
     {
       "rank": 12,
@@ -118,9 +118,9 @@
       "url": "https://github.com/vllm-project/vllm-ascend",
       "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "language": "Python",
-      "stars": 3489,
+      "stars": 3528,
       "forks": 3081,
-      "periodStars": 30
+      "periodStars": 22
     },
     {
       "rank": 13,
@@ -128,9 +128,9 @@
       "url": "https://github.com/NVIDIA/physicsnemo",
       "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
       "language": "Python",
-      "stars": 3756,
-      "forks": 888,
-      "periodStars": 37
+      "stars": 3876,
+      "forks": 894,
+      "periodStars": 38
     }
   ]
 }
