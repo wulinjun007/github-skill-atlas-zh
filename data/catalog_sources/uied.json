@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T22:55:20Z",
+  "fetchedAt": "2026-12-19T17:39:45Z",
   "sourceUrl": "https://hao.uied.cn/",
   "coverage": {
     "scope": "JavaScript 首页中的 SEO 预渲染链接，不含客户端动态加载列表",
@@ -7,7 +7,7 @@
     "collected": 24,
     "maxItems": 500,
     "categoryCount": 24,
-    "fetchedAt": "2026-12-13T06:55:20+08:00",
+    "fetchedAt": "2026-12-20T01:39:45+08:00",
     "note": "预渲染链接只有标题和详情 URL；简介及所属分类未在首页提供，因此留空并标为“相关内容”。",
     "failures": []
   },

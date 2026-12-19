@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T06:13:21Z",
+  "fetchedAt": "2026-12-19T17:39:48Z",
   "sourceUrl": "https://github.com/best-of-ai/best-of-ai",
   "coverage": {
     "scope": "上游 CC0 内容库 tools / models / skills 三类各均衡取最多 60 条；不是全库或质量排名",
@@ -11,7 +11,7 @@
       "skills": 60
     },
     "archiveBytes": 14417711,
-    "fetchedAt": "2026-12-19T06:13:21Z",
+    "fetchedAt": "2026-12-19T17:39:48Z",
     "license": "https://github.com/best-of-ai/best-of-ai/blob/main/LICENSE",
     "note": "仅复用源仓库标明为 CC0 的内容字段；价格、模型能力、许可证等随时可能变化，未在本站独立核验。英文简介保留原文，中文简介需翻译后才显示。"
   },
