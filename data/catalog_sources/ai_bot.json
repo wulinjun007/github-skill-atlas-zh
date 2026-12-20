@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T17:39:33Z",
+  "fetchedAt": "2026-12-20T06:21:19Z",
   "sourceUrl": "https://ai-bot.cn/",
   "coverage": "只取首页公开的前 40 个工具卡和 38 个分类锚点；按 robots 限制，不抓搜索页或全站详情。",
   "items": [
@@ -108,17 +108,43 @@
       "sourceRank": 8
     },
     {
-      "title": "可灵AI",
-      "descriptionOriginal": "快手推出的AI图像和视频创作平台",
-      "descriptionZh": "快手推出的AI图像和视频创作平台",
+      "title": "AniShort",
+      "descriptionOriginal": "AI影视剧协同创作平台，重构短剧生产流程",
+      "descriptionZh": "AI影视剧协同创作平台，重构短剧生产流程",
       "type": "tool",
-      "url": "https://ai-bot.cn/sites/13002.html",
-      "sourceUrl": "https://ai-bot.cn/sites/13002.html",
+      "url": "https://ai-bot.cn/sites/73422.html",
+      "sourceUrl": "https://ai-bot.cn/sites/73422.html",
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
-      "field": "设计创意",
+      "field": "内容创作",
       "subcategory": "AI 工具",
       "sourceRank": 9
+    },
+    {
+      "title": "leapsea AI",
+      "descriptionOriginal": "面向科学与研发方向的 AI Agent",
+      "descriptionZh": "面向科学与研发方向的 AI Agent",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/92341.html",
+      "sourceUrl": "https://ai-bot.cn/sites/92341.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "编程开发",
+      "subcategory": "AI 工具",
+      "sourceRank": 10
+    },
+    {
+      "title": "企鹅微单",
+      "descriptionOriginal": "腾讯推出的 AI 技能撮合平台",
+      "descriptionZh": "腾讯推出的 AI 技能撮合平台",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/92354.html",
+      "sourceUrl": "https://ai-bot.cn/sites/92354.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "其他",
+      "subcategory": "AI 工具",
+      "sourceRank": 11
     },
     {
       "title": "时踪 Sodalyn",
@@ -131,7 +157,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "编程开发",
       "subcategory": "AI 工具",
-      "sourceRank": 10
+      "sourceRank": 12
     },
     {
       "title": "漫画小星",
@@ -144,7 +170,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "其他",
       "subcategory": "AI 工具",
-      "sourceRank": 11
+      "sourceRank": 13
     },
     {
       "title": "简单多MCW",
@@ -157,7 +183,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 12
+      "sourceRank": 14
     },
     {
       "title": "智作TV",
@@ -169,32 +195,6 @@
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
       "field": "设计创意",
-      "subcategory": "AI 工具",
-      "sourceRank": 13
-    },
-    {
-      "title": "Rex",
-      "descriptionOriginal": "Superlogical 推出的 AI 编程智能体协作工具",
-      "descriptionZh": "Superlogical 推出的 AI 编程智能体协作工具",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/91826.html",
-      "sourceUrl": "https://ai-bot.cn/sites/91826.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "编程开发",
-      "subcategory": "AI 工具",
-      "sourceRank": 14
-    },
-    {
-      "title": "Mira",
-      "descriptionOriginal": "多智能体协作工作台",
-      "descriptionZh": "多智能体协作工作台",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/91822.html",
-      "sourceUrl": "https://ai-bot.cn/sites/91822.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "编程开发",
       "subcategory": "AI 工具",
       "sourceRank": 15
     },
