@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T06:21:31Z",
+  "fetchedAt": "2026-12-20T17:46:58Z",
   "sourceUrl": "https://feizhuke.com/",
   "coverage": {
     "scope": "首页已渲染的工具卡；原站标签页的未加载内容不计入",
@@ -7,7 +7,7 @@
     "collected": 500,
     "maxItems": 500,
     "categoryCount": 120,
-    "fetchedAt": "2026-12-20T14:21:31+08:00",
+    "fetchedAt": "2026-12-21T01:46:58+08:00",
     "note": "条目 URL 是原站详情页。未调用 robots.txt 禁止的 /go/、搜索或分页路径，因此未解析部分产品官网。",
     "failures": []
   },
@@ -6136,17 +6136,17 @@
       "descriptionZh": "科技创投与创业信息平台,36氪官网,36Kr"
     },
     {
-      "title": "秒悟-注册送1.2万积分",
-      "descriptionOriginal": "注册送1万2积分,每日登录送2000积分! 是阿里云推出的零代码AI应用创作平台，无需编程基础，仅靠自然语言描述需求，即可依托多模型协同，分钟级生成含前后端、数据库的完整网页与应用，自动调配云端资源并一键部署上线，适配个人建站、活动页面、简易后台搭建等多元场景，大幅降低应用开发门槛。",
+      "title": "数码荔枝-低价正版软件折扣",
+      "descriptionOriginal": "数码荔枝,专注正版软件销售,为Windows和Mac及iOS安卓用户提供优惠价格的正版授权,覆盖办公影音设计和系统优化等品类,并附教程与客服支持",
       "type": "AI工具",
-      "url": "https://feizhuke.com/meoo",
-      "sourceUrl": "https://feizhuke.com/meoo",
+      "url": "https://lizhi.shop/?cid=ngybn5k8",
+      "sourceUrl": "https://lizhi.shop/?cid=ngybn5k8",
       "sourceCategoryOriginal": "AI热门工具",
       "sourceCategoryZh": "AI热门工具",
       "field": "其他",
       "subcategory": "AI热门工具",
       "sourceRank": 17,
-      "descriptionZh": "注册送1万2积分,每日登录送2000积分! 是阿里云推出的零代码AI应用创作平台，无需编程基础，仅靠自然语言描述需求，即可依托多模型协同，分钟级生成含前后端、数据库的完整网页与应用，自动调配云端资源并一键部署上线，适配个人建站、活动页面、简易后台搭建等多元场景，大幅降低应用开发门槛。"
+      "descriptionZh": "数码荔枝,专注正版软件销售,为Windows和Mac及iOS安卓用户提供优惠价格的正版授权,覆盖办公影音设计和系统优化等品类,并附教程与客服支持"
     },
     {
       "title": "秘塔写作猫",
@@ -6422,17 +6422,17 @@
       "descriptionZh": "51cto,IT技术社区和媒体平台"
     },
     {
-      "title": "135维视-AI生图/视频工作流",
-      "descriptionOriginal": "135维视,支持古诗词课件PPT品牌IP设计全案笔记套装旅游攻略漫画长图多尺寸视频等工作流,用户只需设定主题或上传文章即可在数分钟内获得成套统一风格成品",
+      "title": "秒悟-注册送1.2万积分",
+      "descriptionOriginal": "注册送1万2积分,每日登录送2000积分! 是阿里云推出的零代码AI应用创作平台，无需编程基础，仅靠自然语言描述需求，即可依托多模型协同，分钟级生成含前后端、数据库的完整网页与应用，自动调配云端资源并一键部署上线，适配个人建站、活动页面、简易后台搭建等多元场景，大幅降低应用开发门槛。",
       "type": "AI工具",
-      "url": "https://www.135editor.com/inspo/?source=bmy&track_id=40&hmmd=bmy",
-      "sourceUrl": "https://www.135editor.com/inspo/?source=bmy&track_id=40&hmmd=bmy",
+      "url": "https://feizhuke.com/meoo",
+      "sourceUrl": "https://feizhuke.com/meoo",
       "sourceCategoryOriginal": "AI热门工具",
       "sourceCategoryZh": "AI热门工具",
       "field": "其他",
       "subcategory": "AI热门工具",
       "sourceRank": 18,
-      "descriptionZh": "135维视,支持古诗词课件PPT品牌IP设计全案笔记套装旅游攻略漫画长图多尺寸视频等工作流,用户只需设定主题或上传文章即可在数分钟内获得成套统一风格成品"
+      "descriptionZh": "注册送1万2积分,每日登录送2000积分! 是阿里云推出的零代码AI应用创作平台，无需编程基础，仅靠自然语言描述需求，即可依托多模型协同，分钟级生成含前后端、数据库的完整网页与应用，自动调配云端资源并一键部署上线，适配个人建站、活动页面、简易后台搭建等多元场景，大幅降低应用开发门槛。"
     },
     {
       "title": "火龙果写作",
