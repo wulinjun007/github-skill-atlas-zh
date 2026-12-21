@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T07:17:11Z",
+  "fetchedAt": "2026-12-21T21:41:12Z",
   "sourceUrl": "https://feizhuke.com/",
   "coverage": {
     "scope": "首页已渲染的工具卡；原站标签页的未加载内容不计入",
@@ -7,7 +7,7 @@
     "collected": 500,
     "maxItems": 500,
     "categoryCount": 120,
-    "fetchedAt": "2026-12-21T15:17:11+08:00",
+    "fetchedAt": "2026-12-22T05:41:12+08:00",
     "note": "条目 URL 是原站详情页。未调用 robots.txt 禁止的 /go/、搜索或分页路径，因此未解析部分产品官网。",
     "failures": []
   },
@@ -78,30 +78,30 @@
       "descriptionZh": "fish speech,部署,整合包,教程,模型,tts,安装,微调,AI语音合成工具"
     },
     {
-      "title": "paseo",
-      "descriptionOriginal": "Paseo是一款面向编程Agent的开源开发环境,支持同时运行多个Agent并在桌面 手机 Web和CLI间无缝切换,内置端到端加密中继,无遥测且数据留在本地",
+      "title": "cindy",
+      "descriptionOriginal": "Cindy是心动网络开源的AI Agent,整合Claude Code Codex与Pi多引擎,支持电脑手机跨设备协同与远程桌面,让AI在真实环境完成工作.",
       "type": "AI工具",
-      "url": "https://paseo.sh/zh-CN",
-      "sourceUrl": "https://paseo.sh/zh-CN",
+      "url": "https://cindy.app/",
+      "sourceUrl": "https://cindy.app/",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 1,
-      "descriptionZh": "Paseo是一款面向编程Agent的开源开发环境,支持同时运行多个Agent并在桌面 手机 Web和CLI间无缝切换,内置端到端加密中继,无遥测且数据留在本地"
+      "descriptionZh": "Cindy是心动网络开源的AI Agent,整合Claude Code Codex与Pi多引擎,支持电脑手机跨设备协同与远程桌面,让AI在真实环境完成工作."
     },
     {
-      "title": "DeepSeek Harness",
-      "descriptionOriginal": "DeepSeek Harness,面向全球开放测试的AI智能体平台以自由组合插件拓展Agent能力支持桌面与网页双端运行",
+      "title": "cindy",
+      "descriptionOriginal": "Cindy是心动网络开源的AI Agent,整合Claude Code Codex与Pi多引擎,支持电脑手机跨设备协同与远程桌面,让AI在真实环境完成工作.",
       "type": "AI工具",
-      "url": "https://www.deepseek.com/harness/",
-      "sourceUrl": "https://www.deepseek.com/harness/",
+      "url": "https://cindy.app/",
+      "sourceUrl": "https://cindy.app/",
       "sourceCategoryOriginal": "AI智能体平台",
       "sourceCategoryZh": "AI智能体平台",
       "field": "模型平台",
       "subcategory": "AI智能体平台",
       "sourceRank": 1,
-      "descriptionZh": "DeepSeek Harness,面向全球开放测试的AI智能体平台以自由组合插件拓展Agent能力支持桌面与网页双端运行"
+      "descriptionZh": "Cindy是心动网络开源的AI Agent,整合Claude Code Codex与Pi多引擎,支持电脑手机跨设备协同与远程桌面,让AI在真实环境完成工作."
     },
     {
       "title": "Writefull",
@@ -507,30 +507,30 @@
       "descriptionZh": "ToucanTTS,支持多达7000种语言！颠覆性的免费文本转语音工具"
     },
     {
-      "title": "Orca",
-      "descriptionOriginal": "Orca,面向多代理协作的智能体开发环境,支持从Slack或手机派发任务,自动创建隔离工作树,让多个编程代理并行开发,集中审查差异并合并结果",
+      "title": "paseo",
+      "descriptionOriginal": "Paseo是一款面向编程Agent的开源开发环境,支持同时运行多个Agent并在桌面 手机 Web和CLI间无缝切换,内置端到端加密中继,无遥测且数据留在本地",
       "type": "AI工具",
-      "url": "https://orca.dev/",
-      "sourceUrl": "https://orca.dev/",
+      "url": "https://paseo.sh/zh-CN",
+      "sourceUrl": "https://paseo.sh/zh-CN",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 2,
-      "descriptionZh": "Orca,面向多代理协作的智能体开发环境,支持从Slack或手机派发任务,自动创建隔离工作树,让多个编程代理并行开发,集中审查差异并合并结果"
+      "descriptionZh": "Paseo是一款面向编程Agent的开源开发环境,支持同时运行多个Agent并在桌面 手机 Web和CLI间无缝切换,内置端到端加密中继,无遥测且数据留在本地"
     },
     {
-      "title": "WorkBuddy",
-      "descriptionOriginal": "WorkBuddy是腾讯推出的全场景AI智能办公平台,用户描述需求后由多个AI代理并行规划执行任务,端到端交付完整成果.",
+      "title": "DeepSeek Harness",
+      "descriptionOriginal": "DeepSeek Harness,面向全球开放测试的AI智能体平台以自由组合插件拓展Agent能力支持桌面与网页双端运行",
       "type": "AI工具",
-      "url": "https://feizhuke.com/workbody",
-      "sourceUrl": "https://feizhuke.com/workbody",
+      "url": "https://www.deepseek.com/harness/",
+      "sourceUrl": "https://www.deepseek.com/harness/",
       "sourceCategoryOriginal": "AI智能体平台",
       "sourceCategoryZh": "AI智能体平台",
       "field": "模型平台",
       "subcategory": "AI智能体平台",
       "sourceRank": 2,
-      "descriptionZh": "WorkBuddy是腾讯推出的全场景AI智能办公平台,用户描述需求后由多个AI代理并行规划执行任务,端到端交付完整成果."
+      "descriptionZh": "DeepSeek Harness,面向全球开放测试的AI智能体平台以自由组合插件拓展Agent能力支持桌面与网页双端运行"
     },
     {
       "title": "Jenni AI",
@@ -923,30 +923,30 @@
       "descriptionZh": "chattts,一个专为对话场景设计的语音生成模型"
     },
     {
-      "title": "mythex",
-      "descriptionOriginal": "Mythex 是一款通过自然语言聊天构建应用的 AI 工具,提供实时预览 内置数据库和一键发布,让非技术用户也能快速上线 Web 应用和网站",
+      "title": "Orca",
+      "descriptionOriginal": "Orca,面向多代理协作的智能体开发环境,支持从Slack或手机派发任务,自动创建隔离工作树,让多个编程代理并行开发,集中审查差异并合并结果",
       "type": "AI工具",
-      "url": "https://mythex.sjv.io/yZYZ63",
-      "sourceUrl": "https://mythex.sjv.io/yZYZ63",
+      "url": "https://orca.dev/",
+      "sourceUrl": "https://orca.dev/",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 3,
-      "descriptionZh": "Mythex 是一款通过自然语言聊天构建应用的 AI 工具,提供实时预览 内置数据库和一键发布,让非技术用户也能快速上线 Web 应用和网站"
+      "descriptionZh": "Orca,面向多代理协作的智能体开发环境,支持从Slack或手机派发任务,自动创建隔离工作树,让多个编程代理并行开发,集中审查差异并合并结果"
     },
     {
-      "title": "trae work",
-      "descriptionOriginal": "TRAE,提供AI IDE和智能工作助手,助力开发者高效编码与协作,TRAE Work提供桌面与网页双端同步的独立客户端，内置 Work 与 Code 双模式一键切换，全面覆盖从专业开发到日常办公的全场景需求",
+      "title": "WorkBuddy",
+      "descriptionOriginal": "WorkBuddy是腾讯推出的全场景AI智能办公平台,用户描述需求后由多个AI代理并行规划执行任务,端到端交付完整成果.",
       "type": "AI工具",
-      "url": "https://feizhuke.com/trae",
-      "sourceUrl": "https://feizhuke.com/trae",
+      "url": "https://feizhuke.com/workbody",
+      "sourceUrl": "https://feizhuke.com/workbody",
       "sourceCategoryOriginal": "AI智能体平台",
       "sourceCategoryZh": "AI智能体平台",
       "field": "模型平台",
       "subcategory": "AI智能体平台",
       "sourceRank": 3,
-      "descriptionZh": "TRAE,提供AI IDE和智能工作助手,助力开发者高效编码与协作,TRAE Work提供桌面与网页双端同步的独立客户端，内置 Work 与 Code 双模式一键切换，全面覆盖从专业开发到日常办公的全场景需求"
+      "descriptionZh": "WorkBuddy是腾讯推出的全场景AI智能办公平台,用户描述需求后由多个AI代理并行规划执行任务,端到端交付完整成果."
     },
     {
       "title": "Paperpal",
@@ -1339,30 +1339,30 @@
       "descriptionZh": "wellsaid labs,企业级的ai语音生成器,将文本转换为自然流畅的人类声音"
     },
     {
-      "title": "openhands",
-      "descriptionOriginal": "OpenHands 是一个开源的 AI 软件工程代理平台,提供 GUI,CLI,SDK 和企业控制平面,让代理自动完成代码审查,CI 修复,Issue 分诊等工程任务,支持任意模型与自托管部署",
+      "title": "mythex",
+      "descriptionOriginal": "Mythex 是一款通过自然语言聊天构建应用的 AI 工具,提供实时预览 内置数据库和一键发布,让非技术用户也能快速上线 Web 应用和网站",
       "type": "AI工具",
-      "url": "https://www.openhands.dev/",
-      "sourceUrl": "https://www.openhands.dev/",
+      "url": "https://mythex.sjv.io/yZYZ63",
+      "sourceUrl": "https://mythex.sjv.io/yZYZ63",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 4,
-      "descriptionZh": "OpenHands 是一个开源的 AI 软件工程代理平台,提供 GUI,CLI,SDK 和企业控制平面,让代理自动完成代码审查,CI 修复,Issue 分诊等工程任务,支持任意模型与自托管部署"
+      "descriptionZh": "Mythex 是一款通过自然语言聊天构建应用的 AI 工具,提供实时预览 内置数据库和一键发布,让非技术用户也能快速上线 Web 应用和网站"
     },
     {
-      "title": "WorkBuddy",
-      "descriptionOriginal": "WorkBuddy,腾讯出品的全场景AI办公工作台,一句话指令自主规划并交付完整成果,支持多专家多模型协同",
+      "title": "trae work",
+      "descriptionOriginal": "TRAE,提供AI IDE和智能工作助手,助力开发者高效编码与协作,TRAE Work提供桌面与网页双端同步的独立客户端，内置 Work 与 Code 双模式一键切换，全面覆盖从专业开发到日常办公的全场景需求",
       "type": "AI工具",
-      "url": "https://www.workbuddy.cn/",
-      "sourceUrl": "https://www.workbuddy.cn/",
+      "url": "https://feizhuke.com/trae",
+      "sourceUrl": "https://feizhuke.com/trae",
       "sourceCategoryOriginal": "AI智能体平台",
       "sourceCategoryZh": "AI智能体平台",
       "field": "模型平台",
       "subcategory": "AI智能体平台",
       "sourceRank": 4,
-      "descriptionZh": "WorkBuddy,腾讯出品的全场景AI办公工作台,一句话指令自主规划并交付完整成果,支持多专家多模型协同"
+      "descriptionZh": "TRAE,提供AI IDE和智能工作助手,助力开发者高效编码与协作,TRAE Work提供桌面与网页双端同步的独立客户端，内置 Work 与 Code 双模式一键切换，全面覆盖从专业开发到日常办公的全场景需求"
     },
     {
       "title": "SciSpace",
@@ -1755,30 +1755,30 @@
       "descriptionZh": "GPT-SoVITS,强大的本地语音克隆工具! 下载,模型,整合包,教程,在线,github,webui,api"
     },
     {
-      "title": "Command Code",
-      "descriptionOriginal": "Command Code,会持续学习你编码品味的AI编码智能体,运行在终端中,由taste-1驱动,交付修复测试重构代码,每次采纳拒绝编辑都是学习信号,自动生成技能,编码快10倍评审快2倍缺陷少5倍",
+      "title": "openhands",
+      "descriptionOriginal": "OpenHands 是一个开源的 AI 软件工程代理平台,提供 GUI,CLI,SDK 和企业控制平面,让代理自动完成代码审查,CI 修复,Issue 分诊等工程任务,支持任意模型与自托管部署",
       "type": "AI工具",
-      "url": "https://commandcode.ai/zh",
-      "sourceUrl": "https://commandcode.ai/zh",
+      "url": "https://www.openhands.dev/",
+      "sourceUrl": "https://www.openhands.dev/",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 5,
-      "descriptionZh": "Command Code,会持续学习你编码品味的AI编码智能体,运行在终端中,由taste-1驱动,交付修复测试重构代码,每次采纳拒绝编辑都是学习信号,自动生成技能,编码快10倍评审快2倍缺陷少5倍"
+      "descriptionZh": "OpenHands 是一个开源的 AI 软件工程代理平台,提供 GUI,CLI,SDK 和企业控制平面,让代理自动完成代码审查,CI 修复,Issue 分诊等工程任务,支持任意模型与自托管部署"
     },
     {
-      "title": "MiniMax Code",
-      "descriptionOriginal": "MiniMax Code,基于顶尖多模态大语言模型打造的智能AI伙伴,提供精准搜索解答,图像识别,语音对话,创意写作,文档速读等全方位智能体验",
+      "title": "WorkBuddy",
+      "descriptionOriginal": "WorkBuddy,腾讯出品的全场景AI办公工作台,一句话指令自主规划并交付完整成果,支持多专家多模型协同",
       "type": "AI工具",
-      "url": "https://agent.minimaxi.com/download",
-      "sourceUrl": "https://agent.minimaxi.com/download",
+      "url": "https://www.workbuddy.cn/",
+      "sourceUrl": "https://www.workbuddy.cn/",
       "sourceCategoryOriginal": "AI智能体平台",
       "sourceCategoryZh": "AI智能体平台",
       "field": "模型平台",
       "subcategory": "AI智能体平台",
       "sourceRank": 5,
-      "descriptionZh": "MiniMax Code,基于顶尖多模态大语言模型打造的智能AI伙伴,提供精准搜索解答,图像识别,语音对话,创意写作,文档速读等全方位智能体验"
+      "descriptionZh": "WorkBuddy,腾讯出品的全场景AI办公工作台,一句话指令自主规划并交付完整成果,支持多专家多模型协同"
     },
     {
       "title": "Consensus",
@@ -2171,30 +2171,30 @@
       "descriptionZh": "OpenVoice,免费开源的AI语音克隆项目"
     },
     {
-      "title": "trae ai-免费ai编程神器",
-      "descriptionOriginal": "免费Claude 3.7,3.5和GPT-4o模型,deepseek r1, v3,限时免费!抓紧!-字节跳动推出的免费ai编程产品",
+      "title": "Command Code",
+      "descriptionOriginal": "Command Code,会持续学习你编码品味的AI编码智能体,运行在终端中,由taste-1驱动,交付修复测试重构代码,每次采纳拒绝编辑都是学习信号,自动生成技能,编码快10倍评审快2倍缺陷少5倍",
       "type": "AI工具",
-      "url": "https://feizhuke.com/trae",
-      "sourceUrl": "https://feizhuke.com/trae",
+      "url": "https://commandcode.ai/zh",
+      "sourceUrl": "https://commandcode.ai/zh",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 6,
-      "descriptionZh": "免费Claude 3.7,3.5和GPT-4o模型,deepseek r1, v3,限时免费!抓紧!-字节跳动推出的免费ai编程产品"
+      "descriptionZh": "Command Code,会持续学习你编码品味的AI编码智能体,运行在终端中,由taste-1驱动,交付修复测试重构代码,每次采纳拒绝编辑都是学习信号,自动生成技能,编码快10倍评审快2倍缺陷少5倍"
     },
     {
-      "title": "LinkFox Claw",
-      "descriptionOriginal": "LinkFox Claw官网:专为跨境电商打造的云端AI智能体,主打\"开箱即用,全链路自动,安全私有\"的极致体验",
+      "title": "MiniMax Code",
+      "descriptionOriginal": "MiniMax Code,基于顶尖多模态大语言模型打造的智能AI伙伴,提供精准搜索解答,图像识别,语音对话,创意写作,文档速读等全方位智能体验",
       "type": "AI工具",
-      "url": "https://feizhuke.com/linkfox-claw",
-      "sourceUrl": "https://feizhuke.com/linkfox-claw",
+      "url": "https://agent.minimaxi.com/download",
+      "sourceUrl": "https://agent.minimaxi.com/download",
       "sourceCategoryOriginal": "AI智能体平台",
       "sourceCategoryZh": "AI智能体平台",
       "field": "模型平台",
       "subcategory": "AI智能体平台",
       "sourceRank": 6,
-      "descriptionZh": "LinkFox Claw官网:专为跨境电商打造的云端AI智能体,主打\"开箱即用,全链路自动,安全私有\"的极致体验"
+      "descriptionZh": "MiniMax Code,基于顶尖多模态大语言模型打造的智能AI伙伴,提供精准搜索解答,图像识别,语音对话,创意写作,文档速读等全方位智能体验"
     },
     {
       "title": "Elicit",
@@ -2587,30 +2587,30 @@
       "descriptionZh": "Descript,一站式ai视频,音频编辑工具,播客录制,屏幕录制"
     },
     {
-      "title": "Lovable ai-无代码开发神器",
-      "descriptionOriginal": "Lovable ai,ai代码助手,无需编写代码即可构建高质量软件",
+      "title": "trae ai-免费ai编程神器",
+      "descriptionOriginal": "免费Claude 3.7,3.5和GPT-4o模型,deepseek r1, v3,限时免费!抓紧!-字节跳动推出的免费ai编程产品",
       "type": "AI工具",
-      "url": "https://lovable.dev/#via=moyu",
-      "sourceUrl": "https://lovable.dev/#via=moyu",
+      "url": "https://feizhuke.com/trae",
+      "sourceUrl": "https://feizhuke.com/trae",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 7,
-      "descriptionZh": "Lovable ai,ai代码助手,无需编写代码即可构建高质量软件"
+      "descriptionZh": "免费Claude 3.7,3.5和GPT-4o模型,deepseek r1, v3,限时免费!抓紧!-字节跳动推出的免费ai编程产品"
     },
     {
-      "title": "linkfox agent",
-      "descriptionOriginal": "全平台跨境电商AI运营助手，专为Amazon、TikTok、Shopify、Temu及Mercado等多平台电商卖家设计，提供从数据挖掘、智能选品到内容生成的一站式智能化运营解决方案。",
+      "title": "LinkFox Claw",
+      "descriptionOriginal": "LinkFox Claw官网:专为跨境电商打造的云端AI智能体,主打\"开箱即用,全链路自动,安全私有\"的极致体验",
       "type": "AI工具",
-      "url": "https://feizhuke.com/linkfox-agent",
-      "sourceUrl": "https://feizhuke.com/linkfox-agent",
+      "url": "https://feizhuke.com/linkfox-claw",
+      "sourceUrl": "https://feizhuke.com/linkfox-claw",
       "sourceCategoryOriginal": "AI智能体平台",
       "sourceCategoryZh": "AI智能体平台",
       "field": "模型平台",
       "subcategory": "AI智能体平台",
       "sourceRank": 7,
-      "descriptionZh": "全平台跨境电商AI运营助手，专为Amazon、TikTok、Shopify、Temu及Mercado等多平台电商卖家设计，提供从数据挖掘、智能选品到内容生成的一站式智能化运营解决方案。"
+      "descriptionZh": "LinkFox Claw官网:专为跨境电商打造的云端AI智能体,主打\"开箱即用,全链路自动,安全私有\"的极致体验"
     },
     {
       "title": "PaperRed",
@@ -2990,30 +2990,30 @@
       "descriptionZh": "bandlab,音乐创作,数字音频工作站,社交平台,免费ai音频分离工具"
     },
     {
-      "title": "豆包ai编程助手-免费",
-      "descriptionOriginal": "豆包ai编程助手,秒懂代码,智能编码,项目精解",
+      "title": "Lovable ai-无代码开发神器",
+      "descriptionOriginal": "Lovable ai,ai代码助手,无需编写代码即可构建高质量软件",
       "type": "AI工具",
-      "url": "https://feizhuke.com/doubaoai",
-      "sourceUrl": "https://feizhuke.com/doubaoai",
+      "url": "https://lovable.dev/#via=moyu",
+      "sourceUrl": "https://lovable.dev/#via=moyu",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 8,
-      "descriptionZh": "豆包ai编程助手,秒懂代码,智能编码,项目精解"
+      "descriptionZh": "Lovable ai,ai代码助手,无需编写代码即可构建高质量软件"
     },
     {
-      "title": "Accio Work",
-      "descriptionOriginal": "Accio,阿里巴巴旗下AI智能采购代理平台 集成阿里巴巴 1688 淘宝等资源 通过AI对话实现商品设计 趋势分析 全球采购 供应商验证等一站式服务",
+      "title": "linkfox agent",
+      "descriptionOriginal": "全平台跨境电商AI运营助手，专为Amazon、TikTok、Shopify、Temu及Mercado等多平台电商卖家设计，提供从数据挖掘、智能选品到内容生成的一站式智能化运营解决方案。",
       "type": "AI工具",
-      "url": "https://www.accio.com/",
-      "sourceUrl": "https://www.accio.com/",
+      "url": "https://feizhuke.com/linkfox-agent",
+      "sourceUrl": "https://feizhuke.com/linkfox-agent",
       "sourceCategoryOriginal": "AI智能体平台",
       "sourceCategoryZh": "AI智能体平台",
       "field": "模型平台",
       "subcategory": "AI智能体平台",
       "sourceRank": 8,
-      "descriptionZh": "Accio,阿里巴巴旗下AI智能采购代理平台 集成阿里巴巴 1688 淘宝等资源 通过AI对话实现商品设计 趋势分析 全球采购 供应商验证等一站式服务"
+      "descriptionZh": "全平台跨境电商AI运营助手，专为Amazon、TikTok、Shopify、Temu及Mercado等多平台电商卖家设计，提供从数据挖掘、智能选品到内容生成的一站式智能化运营解决方案。"
     },
     {
       "title": "68爱写",
@@ -3380,30 +3380,30 @@
       "descriptionZh": "Adobe Podcast,Adobe推出的在线AI音频录制和编辑工具"
     },
     {
-      "title": "OpenCode",
-      "descriptionOriginal": "OpenCode,一个开源AI编程代理帮助用户在终端IDE或桌面端编写代码内置免费模型或连接任意提供商如Claude GPT Gemini等",
+      "title": "豆包ai编程助手-免费",
+      "descriptionOriginal": "豆包ai编程助手,秒懂代码,智能编码,项目精解",
       "type": "AI工具",
-      "url": "https://feizhuke.com/opencode",
-      "sourceUrl": "https://feizhuke.com/opencode",
+      "url": "https://feizhuke.com/doubaoai",
+      "sourceUrl": "https://feizhuke.com/doubaoai",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 9,
-      "descriptionZh": "OpenCode,一个开源AI编程代理帮助用户在终端IDE或桌面端编写代码内置免费模型或连接任意提供商如Claude GPT Gemini等"
+      "descriptionZh": "豆包ai编程助手,秒懂代码,智能编码,项目精解"
     },
     {
-      "title": "autoclaw",
-      "descriptionOriginal": "autoclaw,智谱AI发布的一键安装本地版智能体平台",
+      "title": "Accio Work",
+      "descriptionOriginal": "Accio,阿里巴巴旗下AI智能采购代理平台 集成阿里巴巴 1688 淘宝等资源 通过AI对话实现商品设计 趋势分析 全球采购 供应商验证等一站式服务",
       "type": "AI工具",
-      "url": "https://autoglm.zhipuai.cn/autoclaw",
-      "sourceUrl": "https://autoglm.zhipuai.cn/autoclaw",
+      "url": "https://www.accio.com/",
+      "sourceUrl": "https://www.accio.com/",
       "sourceCategoryOriginal": "AI智能体平台",
       "sourceCategoryZh": "AI智能体平台",
       "field": "模型平台",
       "subcategory": "AI智能体平台",
       "sourceRank": 9,
-      "descriptionZh": "autoclaw,智谱AI发布的一键安装本地版智能体平台"
+      "descriptionZh": "Accio,阿里巴巴旗下AI智能采购代理平台 集成阿里巴巴 1688 淘宝等资源 通过AI对话实现商品设计 趋势分析 全球采购 供应商验证等一站式服务"
     },
     {
       "title": "毕业之家AI",
@@ -3770,30 +3770,30 @@
       "descriptionZh": "uberduck ai,优步鸭ai唱歌软件,语音合成器"
     },
     {
-      "title": "pi agent",
-      "descriptionOriginal": "pi agent,一个最小化的终端AI编程助手支持自定义工作流扩展和AGENTS.md文件可回退到任何先前的消息进行分支并共享整个会话",
+      "title": "OpenCode",
+      "descriptionOriginal": "OpenCode,一个开源AI编程代理帮助用户在终端IDE或桌面端编写代码内置免费模型或连接任意提供商如Claude GPT Gemini等",
       "type": "AI工具",
-      "url": "https://pi.dev/",
-      "sourceUrl": "https://pi.dev/",
+      "url": "https://feizhuke.com/opencode",
+      "sourceUrl": "https://feizhuke.com/opencode",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 10,
-      "descriptionZh": "pi agent,一个最小化的终端AI编程助手支持自定义工作流扩展和AGENTS.md文件可回退到任何先前的消息进行分支并共享整个会话"
+      "descriptionZh": "OpenCode,一个开源AI编程代理帮助用户在终端IDE或桌面端编写代码内置免费模型或连接任意提供商如Claude GPT Gemini等"
     },
     {
-      "title": "WorkBuddy",
-      "descriptionOriginal": "WorkBuddy 是腾讯云代码助手推出的 AI Agent 办公工具，自主规划并交付多模态复杂任务结果，支持多 Agents 并行工作，极致提效。",
+      "title": "autoclaw",
+      "descriptionOriginal": "autoclaw,智谱AI发布的一键安装本地版智能体平台",
       "type": "AI工具",
-      "url": "https://www.codebuddy.cn/work/",
-      "sourceUrl": "https://www.codebuddy.cn/work/",
+      "url": "https://autoglm.zhipuai.cn/autoclaw",
+      "sourceUrl": "https://autoglm.zhipuai.cn/autoclaw",
       "sourceCategoryOriginal": "AI智能体平台",
       "sourceCategoryZh": "AI智能体平台",
       "field": "模型平台",
       "subcategory": "AI智能体平台",
       "sourceRank": 10,
-      "descriptionZh": "WorkBuddy 是腾讯云代码助手推出的 AI Agent 办公工具，自主规划并交付多模态复杂任务结果，支持多 Agents 并行工作，极致提效。"
+      "descriptionZh": "autoclaw,智谱AI发布的一键安装本地版智能体平台"
     },
     {
       "title": "Paperpal-免费AI学术写作",
@@ -4160,30 +4160,30 @@
       "descriptionZh": "通义听悟,基于阿里云AI大模型,每天自动获得自动两小时听转写时长"
     },
     {
-      "title": "ZCode",
-      "descriptionOriginal": "ZCode,智谱推出的一个面向长任务的Agentic Development Environment,集成AI Agent与工具链,支持多Agent协作,自定义命令和插件扩展,让AI稳定可控地完成规划,编码,评审与上线流程",
+      "title": "pi agent",
+      "descriptionOriginal": "pi agent,一个最小化的终端AI编程助手支持自定义工作流扩展和AGENTS.md文件可回退到任何先前的消息进行分支并共享整个会话",
       "type": "AI工具",
-      "url": "https://zcode.z.ai/cn",
-      "sourceUrl": "https://zcode.z.ai/cn",
+      "url": "https://pi.dev/",
+      "sourceUrl": "https://pi.dev/",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 11,
-      "descriptionZh": "ZCode,智谱推出的一个面向长任务的Agentic Development Environment,集成AI Agent与工具链,支持多Agent协作,自定义命令和插件扩展,让AI稳定可控地完成规划,编码,评审与上线流程"
+      "descriptionZh": "pi agent,一个最小化的终端AI编程助手支持自定义工作流扩展和AGENTS.md文件可回退到任何先前的消息进行分支并共享整个会话"
     },
     {
-      "title": "qclaw",
-      "descriptionOriginal": "Qclaw,腾讯电脑管家出品的桌面端AI效率工具,支持微信远程操控电脑,内置Kimi2.5模型,提供5000+Skills生态,本地部署更安全",
+      "title": "WorkBuddy",
+      "descriptionOriginal": "WorkBuddy 是腾讯云代码助手推出的 AI Agent 办公工具，自主规划并交付多模态复杂任务结果，支持多 Agents 并行工作，极致提效。",
       "type": "AI工具",
-      "url": "https://claw.guanjia.qq.com/",
-      "sourceUrl": "https://claw.guanjia.qq.com/",
+      "url": "https://www.codebuddy.cn/work/",
+      "sourceUrl": "https://www.codebuddy.cn/work/",
       "sourceCategoryOriginal": "AI智能体平台",
       "sourceCategoryZh": "AI智能体平台",
       "field": "模型平台",
       "subcategory": "AI智能体平台",
       "sourceRank": 11,
-      "descriptionZh": "Qclaw,腾讯电脑管家出品的桌面端AI效率工具,支持微信远程操控电脑,内置Kimi2.5模型,提供5000+Skills生态,本地部署更安全"
+      "descriptionZh": "WorkBuddy 是腾讯云代码助手推出的 AI Agent 办公工具，自主规划并交付多模态复杂任务结果，支持多 Agents 并行工作，极致提效。"
     },
     {
       "title": "uuxie-ai论文写作",
@@ -4537,30 +4537,30 @@
       "descriptionZh": "Murf AI,多功能的AI语音生成器，人工智能真人声音克隆工具软件"
     },
     {
-      "title": "minimax Coding Plan",
-      "descriptionOriginal": "minimax Coding Plan,针对高频开发者推出的高性价比编程订阅服务",
+      "title": "ZCode",
+      "descriptionOriginal": "ZCode,智谱推出的一个面向长任务的Agentic Development Environment,集成AI Agent与工具链,支持多Agent协作,自定义命令和插件扩展,让AI稳定可控地完成规划,编码,评审与上线流程",
       "type": "AI工具",
-      "url": "https://feizhuke.com/minimax-coding-plan",
-      "sourceUrl": "https://feizhuke.com/minimax-coding-plan",
+      "url": "https://zcode.z.ai/cn",
+      "sourceUrl": "https://zcode.z.ai/cn",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 12,
-      "descriptionZh": "minimax Coding Plan,针对高频开发者推出的高性价比编程订阅服务"
+      "descriptionZh": "ZCode,智谱推出的一个面向长任务的Agentic Development Environment,集成AI Agent与工具链,支持多Agent协作,自定义命令和插件扩展,让AI稳定可控地完成规划,编码,评审与上线流程"
     },
     {
-      "title": "copaw",
-      "descriptionOriginal": "CoPaw,专为本地和云端部署而设计的AI个人助理框架",
+      "title": "qclaw",
+      "descriptionOriginal": "Qclaw,腾讯电脑管家出品的桌面端AI效率工具,支持微信远程操控电脑,内置Kimi2.5模型,提供5000+Skills生态,本地部署更安全",
       "type": "AI工具",
-      "url": "https://copaw.agentscope.io/",
-      "sourceUrl": "https://copaw.agentscope.io/",
+      "url": "https://claw.guanjia.qq.com/",
+      "sourceUrl": "https://claw.guanjia.qq.com/",
       "sourceCategoryOriginal": "AI智能体平台",
       "sourceCategoryZh": "AI智能体平台",
       "field": "模型平台",
       "subcategory": "AI智能体平台",
       "sourceRank": 12,
-      "descriptionZh": "CoPaw,专为本地和云端部署而设计的AI个人助理框架"
+      "descriptionZh": "Qclaw,腾讯电脑管家出品的桌面端AI效率工具,支持微信远程操控电脑,内置Kimi2.5模型,提供5000+Skills生态,本地部署更安全"
     },
     {
       "title": "星火科研助手",
@@ -4914,30 +4914,30 @@
       "descriptionZh": "fakeyou,音频生成AI,名人文字转语音工具"
     },
     {
-      "title": "kimi code",
-      "descriptionOriginal": "Kimi Code,月之暗面推出的AI编程智能体",
+      "title": "minimax Coding Plan",
+      "descriptionOriginal": "minimax Coding Plan,针对高频开发者推出的高性价比编程订阅服务",
       "type": "AI工具",
-      "url": "https://www.kimi.com/code",
-      "sourceUrl": "https://www.kimi.com/code",
+      "url": "https://feizhuke.com/minimax-coding-plan",
+      "sourceUrl": "https://feizhuke.com/minimax-coding-plan",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 13,
-      "descriptionZh": "Kimi Code,月之暗面推出的AI编程智能体"
+      "descriptionZh": "minimax Coding Plan,针对高频开发者推出的高性价比编程订阅服务"
     },
     {
-      "title": "maxclaw",
-      "descriptionOriginal": "maxclaw,直接集成在MiniMax Agent网页端,实现一键云端部署和7×24小时在线运行",
+      "title": "copaw",
+      "descriptionOriginal": "CoPaw,专为本地和云端部署而设计的AI个人助理框架",
       "type": "AI工具",
-      "url": "https://agent.minimaxi.com/max-claw",
-      "sourceUrl": "https://agent.minimaxi.com/max-claw",
+      "url": "https://copaw.agentscope.io/",
+      "sourceUrl": "https://copaw.agentscope.io/",
       "sourceCategoryOriginal": "AI智能体平台",
       "sourceCategoryZh": "AI智能体平台",
       "field": "模型平台",
       "subcategory": "AI智能体平台",
       "sourceRank": 13,
-      "descriptionZh": "maxclaw,直接集成在MiniMax Agent网页端,实现一键云端部署和7×24小时在线运行"
+      "descriptionZh": "CoPaw,专为本地和云端部署而设计的AI个人助理框架"
     },
     {
       "title": "笔目鱼英文论文写作器",
@@ -5265,30 +5265,30 @@
       "descriptionZh": "IBM Watson,文字转语音ai自动剪辑"
     },
     {
-      "title": "Mirasim",
-      "descriptionOriginal": "Mirasim,一个AI智能体集成开发环境,支持从构建到评估的全流程,目前仅限邀请制使用",
+      "title": "kimi code",
+      "descriptionOriginal": "Kimi Code,月之暗面推出的AI编程智能体",
       "type": "AI工具",
-      "url": "https://mirasim.ai/",
-      "sourceUrl": "https://mirasim.ai/",
+      "url": "https://www.kimi.com/code",
+      "sourceUrl": "https://www.kimi.com/code",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 14,
-      "descriptionZh": "Mirasim,一个AI智能体集成开发环境,支持从构建到评估的全流程,目前仅限邀请制使用"
+      "descriptionZh": "Kimi Code,月之暗面推出的AI编程智能体"
     },
     {
-      "title": "LobsterAI",
-      "descriptionOriginal": "LobsterAI,全场景个人助理,桌面级AI智能体,更安全,网易有道龙虾",
+      "title": "maxclaw",
+      "descriptionOriginal": "maxclaw,直接集成在MiniMax Agent网页端,实现一键云端部署和7×24小时在线运行",
       "type": "AI工具",
-      "url": "https://lobsterai.youdao.com/",
-      "sourceUrl": "https://lobsterai.youdao.com/",
+      "url": "https://agent.minimaxi.com/max-claw",
+      "sourceUrl": "https://agent.minimaxi.com/max-claw",
       "sourceCategoryOriginal": "AI智能体平台",
       "sourceCategoryZh": "AI智能体平台",
       "field": "模型平台",
       "subcategory": "AI智能体平台",
       "sourceRank": 14,
-      "descriptionZh": "LobsterAI,全场景个人助理,桌面级AI智能体,更安全,网易有道龙虾"
+      "descriptionZh": "maxclaw,直接集成在MiniMax Agent网页端,实现一键云端部署和7×24小时在线运行"
     },
     {
       "title": "千笔ai论文",
@@ -5590,21 +5590,21 @@
       "descriptionZh": "riffusion,ai生成频谱图并制作音乐"
     },
     {
-      "title": "Get3W",
-      "descriptionOriginal": "Get3W 是面向开发者的 AI 媒体生成统一入口，一套 API 直连 700+ 图像 / 视频 / 音频 / 数字人模型，换模型不用换接入方式，按量计费最高比直连省约 50%",
+      "title": "Mirasim",
+      "descriptionOriginal": "Mirasim,一个AI智能体集成开发环境,支持从构建到评估的全流程,目前仅限邀请制使用",
       "type": "AI工具",
-      "url": "https://get3w.com",
-      "sourceUrl": "https://get3w.com",
+      "url": "https://mirasim.ai/",
+      "sourceUrl": "https://mirasim.ai/",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 15,
-      "descriptionZh": "Get3W 是面向开发者的 AI 媒体生成统一入口，一套 API 直连 700+ 图像 / 视频 / 音频 / 数字人模型，换模型不用换接入方式，按量计费最高比直连省约 50%"
+      "descriptionZh": "Mirasim,一个AI智能体集成开发环境,支持从构建到评估的全流程,目前仅限邀请制使用"
     },
     {
-      "title": "有道龙虾",
-      "descriptionOriginal": "有道龙虾,网易有道推出的全新桌面级AI智能体,更安全",
+      "title": "LobsterAI",
+      "descriptionOriginal": "LobsterAI,全场景个人助理,桌面级AI智能体,更安全,网易有道龙虾",
       "type": "AI工具",
       "url": "https://lobsterai.youdao.com/",
       "sourceUrl": "https://lobsterai.youdao.com/",
@@ -5613,7 +5613,7 @@
       "field": "模型平台",
       "subcategory": "AI智能体平台",
       "sourceRank": 15,
-      "descriptionZh": "有道龙虾,网易有道推出的全新桌面级AI智能体,更安全"
+      "descriptionZh": "LobsterAI,全场景个人助理,桌面级AI智能体,更安全,网易有道龙虾"
     },
     {
       "title": "逢君学术-专业科研绘图工具",
@@ -5902,30 +5902,30 @@
       "descriptionZh": "网易天音,一站式AI音乐创作平台"
     },
     {
-      "title": "秒哒-零代码应用搭建平台",
-      "descriptionOriginal": "秒哒AI原生应用开发平台，主打\"零代码、自然语言生成应用\"的核心特色",
+      "title": "Get3W",
+      "descriptionOriginal": "Get3W 是面向开发者的 AI 媒体生成统一入口，一套 API 直连 700+ 图像 / 视频 / 音频 / 数字人模型，换模型不用换接入方式，按量计费最高比直连省约 50%",
       "type": "AI工具",
-      "url": "https://feizhuke.com/miaoda",
-      "sourceUrl": "https://feizhuke.com/miaoda",
+      "url": "https://get3w.com",
+      "sourceUrl": "https://get3w.com",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 16,
-      "descriptionZh": "秒哒AI原生应用开发平台，主打\"零代码、自然语言生成应用\"的核心特色"
+      "descriptionZh": "Get3W 是面向开发者的 AI 媒体生成统一入口，一套 API 直连 700+ 图像 / 视频 / 音频 / 数字人模型，换模型不用换接入方式，按量计费最高比直连省约 50%"
     },
     {
-      "title": "ZeroClaw",
-      "descriptionOriginal": "ZeroClaw,ZeroClaw,OpenClaw的极致轻量级替代方案",
+      "title": "有道龙虾",
+      "descriptionOriginal": "有道龙虾,网易有道推出的全新桌面级AI智能体,更安全",
       "type": "AI工具",
-      "url": "http://zeroclaw.org/zh",
-      "sourceUrl": "http://zeroclaw.org/zh",
+      "url": "https://lobsterai.youdao.com/",
+      "sourceUrl": "https://lobsterai.youdao.com/",
       "sourceCategoryOriginal": "AI智能体平台",
       "sourceCategoryZh": "AI智能体平台",
       "field": "模型平台",
       "subcategory": "AI智能体平台",
       "sourceRank": 16,
-      "descriptionZh": "ZeroClaw,ZeroClaw,OpenClaw的极致轻量级替代方案"
+      "descriptionZh": "有道龙虾,网易有道推出的全新桌面级AI智能体,更安全"
     },
     {
       "title": "PaperFake-免费一键ai论文",
@@ -6201,30 +6201,30 @@
       "descriptionZh": "Easy-Peasy.AI,ai人工智能写作,绘画,音频转录工具网站"
     },
     {
-      "title": "Petdex",
-      "descriptionOriginal": "Petdex,为Codex提供动画伙伴的宠物合集平台,包含多种像素风桌面宠物,支持一键安装使用",
+      "title": "秒哒-零代码应用搭建平台",
+      "descriptionOriginal": "秒哒AI原生应用开发平台，主打\"零代码、自然语言生成应用\"的核心特色",
       "type": "AI工具",
-      "url": "https://petdex.crafter.run/zh",
-      "sourceUrl": "https://petdex.crafter.run/zh",
+      "url": "https://feizhuke.com/miaoda",
+      "sourceUrl": "https://feizhuke.com/miaoda",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 17,
-      "descriptionZh": "Petdex,为Codex提供动画伙伴的宠物合集平台,包含多种像素风桌面宠物,支持一键安装使用"
+      "descriptionZh": "秒哒AI原生应用开发平台，主打\"零代码、自然语言生成应用\"的核心特色"
     },
     {
-      "title": "Kimi Claw",
-      "descriptionOriginal": "Kimi Claw,月之暗面推出的云端原生AI代理服务",
+      "title": "ZeroClaw",
+      "descriptionOriginal": "ZeroClaw,ZeroClaw,OpenClaw的极致轻量级替代方案",
       "type": "AI工具",
-      "url": "https://www.kimi.com/bot",
-      "sourceUrl": "https://www.kimi.com/bot",
+      "url": "http://zeroclaw.org/zh",
+      "sourceUrl": "http://zeroclaw.org/zh",
       "sourceCategoryOriginal": "AI智能体平台",
       "sourceCategoryZh": "AI智能体平台",
       "field": "模型平台",
       "subcategory": "AI智能体平台",
       "sourceRank": 17,
-      "descriptionZh": "Kimi Claw,月之暗面推出的云端原生AI代理服务"
+      "descriptionZh": "ZeroClaw,ZeroClaw,OpenClaw的极致轻量级替代方案"
     },
     {
       "title": "笔灵AI论文",
@@ -6487,30 +6487,30 @@
       "descriptionZh": "Jasper ai,人工智能AI文章内容写作助手,ai绘画,聊天机器人,语音"
     },
     {
-      "title": "amp",
-      "descriptionOriginal": "amp,新一代AI编程代理,专为团队开发设计,将AI能力深度融入协作流程",
+      "title": "Petdex",
+      "descriptionOriginal": "Petdex,为Codex提供动画伙伴的宠物合集平台,包含多种像素风桌面宠物,支持一键安装使用",
       "type": "AI工具",
-      "url": "https://ampcode.com/",
-      "sourceUrl": "https://ampcode.com/",
+      "url": "https://petdex.crafter.run/zh",
+      "sourceUrl": "https://petdex.crafter.run/zh",
       "sourceCategoryOriginal": "AI开发编程 / AI编程工具",
       "sourceCategoryZh": "AI开发编程 / AI编程工具",
       "field": "编程开发",
       "subcategory": "AI编程工具",
       "sourceRank": 18,
-      "descriptionZh": "amp,新一代AI编程代理,专为团队开发设计,将AI能力深度融入协作流程"
+      "descriptionZh": "Petdex,为Codex提供动画伙伴的宠物合集平台,包含多种像素风桌面宠物,支持一键安装使用"
     },
     {
-      "title": "Nanobot",
-      "descriptionOriginal": "Nanobot,香港大学推出的开源超轻量级个人AI桌面助理",
+      "title": "Kimi Claw",
+      "descriptionOriginal": "Kimi Claw,月之暗面推出的云端原生AI代理服务",
       "type": "AI工具",
-      "url": "https://workany.ai/zh/bot",
-      "sourceUrl": "https://workany.ai/zh/bot",
+      "url": "https://www.kimi.com/bot",
+      "sourceUrl": "https://www.kimi.com/bot",
       "sourceCategoryOriginal": "AI智能体平台",
       "sourceCategoryZh": "AI智能体平台",
       "field": "模型平台",
       "subcategory": "AI智能体平台",
       "sourceRank": 18,
-      "descriptionZh": "Nanobot,香港大学推出的开源超轻量级个人AI桌面助理"
+      "descriptionZh": "Kimi Claw,月之暗面推出的云端原生AI代理服务"
     }
   ],
   "categories": [
