@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://github.com/trending?since=daily",
-  "fetchedAt": "2026-12-20T17:48:28Z",
+  "fetchedAt": "2026-12-21T07:17:25Z",
   "items": [
     {
       "rank": 1,
@@ -8,9 +8,9 @@
       "url": "https://github.com/google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
-      "stars": 3854,
-      "forks": 361,
-      "periodStars": 1241
+      "stars": 4822,
+      "forks": 423,
+      "periodStars": 1240
     },
     {
       "rank": 2,
@@ -18,9 +18,9 @@
       "url": "https://github.com/HiveForensics-AI/knolo-core",
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
-      "stars": 691,
-      "forks": 302,
-      "periodStars": 326
+      "stars": 976,
+      "forks": 340,
+      "periodStars": 327
     },
     {
       "rank": 3,
@@ -28,9 +28,9 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": 6454,
-      "forks": 425,
-      "periodStars": 1368
+      "stars": 7484,
+      "forks": 487,
+      "periodStars": 1369
     },
     {
       "rank": 4,
@@ -38,9 +38,9 @@
       "url": "https://github.com/ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "stars": 23227,
-      "forks": 2059,
-      "periodStars": 91
+      "stars": 23520,
+      "forks": 2073,
+      "periodStars": 57
     },
     {
       "rank": 5,
@@ -48,8 +48,8 @@
       "url": "https://github.com/1jehuang/jcode",
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
-      "stars": 22953,
-      "forks": 2716,
+      "stars": 23216,
+      "forks": 2738,
       "periodStars": 180
     },
     {
@@ -58,8 +58,8 @@
       "url": "https://github.com/antirez/ds4",
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
-      "stars": 24994,
-      "forks": 2457,
+      "stars": 25136,
+      "forks": 2459,
       "periodStars": 202
     },
     {
@@ -68,8 +68,8 @@
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
-      "stars": 52599,
-      "forks": 7635,
+      "stars": 53017,
+      "forks": 7656,
       "periodStars": 613
     },
     {
@@ -78,9 +78,9 @@
       "url": "https://github.com/google-research/harness2",
       "description": "",
       "language": "Python",
-      "stars": 30726,
-      "forks": 3063,
-      "periodStars": 357
+      "stars": 31239,
+      "forks": 3098,
+      "periodStars": 352
     },
     {
       "rank": 9,
@@ -88,9 +88,9 @@
       "url": "https://github.com/SnailSploit/Claude-Red",
       "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
       "language": "Python",
-      "stars": 12826,
-      "forks": 1837,
-      "periodStars": 191
+      "stars": 13123,
+      "forks": 1855,
+      "periodStars": 188
     },
     {
       "rank": 10,
@@ -98,9 +98,9 @@
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars": 11517,
-      "forks": 920,
-      "periodStars": 532
+      "stars": 12004,
+      "forks": 944,
+      "periodStars": 533
     },
     {
       "rank": 11,
@@ -108,9 +108,9 @@
       "url": "https://github.com/immich-app/immich",
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
-      "stars": 122789,
-      "forks": 7975,
-      "periodStars": 684
+      "stars": 123188,
+      "forks": 7995,
+      "periodStars": 682
     },
     {
       "rank": 12,
@@ -118,29 +118,19 @@
       "url": "https://github.com/openhackai/OpenHack",
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
-      "stars": 2658,
-      "forks": 507,
-      "periodStars": 512
+      "stars": 3271,
+      "forks": 570,
+      "periodStars": 511
     },
     {
       "rank": 13,
-      "name": "ZigZagBoi1/V14.00-v14.23-Research",
-      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
-      "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
-      "language": "Assembly",
-      "stars": 894,
-      "forks": 176,
-      "periodStars": 42
-    },
-    {
-      "rank": 14,
       "name": "debpalash/VoiceStudio",
       "url": "https://github.com/debpalash/VoiceStudio",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
-      "stars": 131088,
-      "forks": 14785,
-      "periodStars": 656
+      "stars": 131975,
+      "forks": 14849,
+      "periodStars": 659
     }
   ]
 }

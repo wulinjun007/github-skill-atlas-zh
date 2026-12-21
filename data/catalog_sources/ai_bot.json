@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T17:46:52Z",
+  "fetchedAt": "2026-12-21T07:16:59Z",
   "sourceUrl": "https://ai-bot.cn/",
   "coverage": "只取首页公开的前 40 个工具卡和 38 个分类锚点；按 robots 限制，不抓搜索页或全站详情。",
   "items": [
@@ -121,7 +121,46 @@
       "sourceRank": 9
     },
     {
-      "title": "leapsea AI",
+      "title": "TalentsAI",
+      "descriptionOriginal": "专家级数据标注平台，时薪高达1000元",
+      "descriptionZh": "专家级数据标注平台，时薪高达1000元",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/92423.html",
+      "sourceUrl": "https://ai-bot.cn/sites/92423.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "数据分析",
+      "subcategory": "AI 工具",
+      "sourceRank": 10
+    },
+    {
+      "title": "Xpert",
+      "descriptionOriginal": "AI 大模型专家数据平台",
+      "descriptionZh": "AI 大模型专家数据平台",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/92432.html",
+      "sourceUrl": "https://ai-bot.cn/sites/92432.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "数据分析",
+      "subcategory": "AI 工具",
+      "sourceRank": 11
+    },
+    {
+      "title": "ExpertHub",
+      "descriptionOriginal": "腾讯旗下的大模型共建专家平台",
+      "descriptionZh": "腾讯旗下的大模型共建专家平台",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/92427.html",
+      "sourceUrl": "https://ai-bot.cn/sites/92427.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "模型平台",
+      "subcategory": "AI 工具",
+      "sourceRank": 12
+    },
+    {
+      "title": "leapsea AI4S",
       "descriptionOriginal": "面向科学与研发方向的 AI Agent",
       "descriptionZh": "面向科学与研发方向的 AI Agent",
       "type": "tool",
@@ -131,7 +170,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "编程开发",
       "subcategory": "AI 工具",
-      "sourceRank": 10
+      "sourceRank": 13
     },
     {
       "title": "企鹅微单",
@@ -144,7 +183,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "其他",
       "subcategory": "AI 工具",
-      "sourceRank": 11
+      "sourceRank": 14
     },
     {
       "title": "时踪 Sodalyn",
@@ -156,45 +195,6 @@
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
       "field": "编程开发",
-      "subcategory": "AI 工具",
-      "sourceRank": 12
-    },
-    {
-      "title": "漫画小星",
-      "descriptionOriginal": "AI 漫画生成工具",
-      "descriptionZh": "AI 漫画生成工具",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/92031.html",
-      "sourceUrl": "https://ai-bot.cn/sites/92031.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "其他",
-      "subcategory": "AI 工具",
-      "sourceRank": 13
-    },
-    {
-      "title": "简单多MCW",
-      "descriptionOriginal": "营销物料 AI 创作平台",
-      "descriptionZh": "营销物料 AI 创作平台",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/92005.html",
-      "sourceUrl": "https://ai-bot.cn/sites/92005.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "内容创作",
-      "subcategory": "AI 工具",
-      "sourceRank": 14
-    },
-    {
-      "title": "智作TV",
-      "descriptionOriginal": "讯飞智作推出的画布式 AI 视频创作平台",
-      "descriptionZh": "讯飞智作推出的画布式 AI 视频创作平台",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/91889.html",
-      "sourceUrl": "https://ai-bot.cn/sites/91889.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "设计创意",
       "subcategory": "AI 工具",
       "sourceRank": 15
     },

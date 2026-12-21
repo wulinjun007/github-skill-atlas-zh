@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T17:46:50Z",
+  "fetchedAt": "2026-12-21T07:16:56Z",
   "sourceUrl": "https://www.skill36kr.com/",
   "coverage": "公开任务分类 API：每类按源站默认顺序前 50，去重后 400 条；并非站内全部技能。",
   "items": [
@@ -3566,6 +3566,19 @@
       "sourceRank": 274
     },
     {
+      "title": "op-studio",
+      "descriptionOriginal": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+      "descriptionZh": "",
+      "type": "skill",
+      "url": "https://github.com/ZSeven-W/op-studio",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=op-studio",
+      "sourceCategoryOriginal": "AI Agents",
+      "sourceCategoryZh": "设计与产品",
+      "field": "设计创意",
+      "subcategory": "设计与产品",
+      "sourceRank": 275
+    },
+    {
       "title": "html-anything",
       "descriptionOriginal": "✨ 强大的 HTML 编辑器——您的本地 AI 代理编写 HTML，您发送。🚀 75 技能 × 9 个平台（杂志 · 演示文稿 · 海报 · XHS/推文 · 原型 · 数据报告 · Hyperframes）🛡️ 沙盒预览 · 📤 一键发送到微信/X/知乎/HTML/PNG 🔑 无 API 密钥——Claude Code / Cursor / Codex / Gemini / Copilot / OpenCode / Qwen / Aider。",
       "descriptionZh": "✨ 强大的 HTML 编辑器——您的本地 AI 代理编写 HTML，您发送。🚀 75 技能 × 9 个平台（杂志 · 演示文稿 · 海报 · XHS/推文 · 原型 · 数据报告 · Hyperframes）🛡️ 沙盒预览 · 📤 一键发送到微信/X/知乎/HTML/PNG 🔑 无 API 密钥——Claude Code / Cursor / Codex / Gemini / Copilot / OpenCode / Qwen / Aider。",
@@ -3576,7 +3589,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 275
+      "sourceRank": 276
     },
     {
       "title": "Star-Office-UI",
@@ -3589,7 +3602,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 276
+      "sourceRank": 277
     },
     {
       "title": "google/cloud/google-cloud-waf-sustainability",
@@ -3602,7 +3615,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 277
+      "sourceRank": 278
     },
     {
       "title": "open-codesign",
@@ -3615,7 +3628,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 278
+      "sourceRank": 279
     },
     {
       "title": "cursor-talk-to-figma-mcp",
@@ -3628,7 +3641,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 279
+      "sourceRank": 280
     },
     {
       "title": "open-artifacts",
@@ -3641,7 +3654,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 280
+      "sourceRank": 281
     },
     {
       "title": "linger",
@@ -3654,7 +3667,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 281
+      "sourceRank": 282
     },
     {
       "title": "openai/figma-use",
@@ -3667,7 +3680,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 282
+      "sourceRank": 283
     },
     {
       "title": "worktrunk",
@@ -3680,7 +3693,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 283
+      "sourceRank": 284
     },
     {
       "title": "Kun",
@@ -3693,7 +3706,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 284
+      "sourceRank": 285
     },
     {
       "title": "mini-swe-agent",
@@ -3706,7 +3719,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 285
+      "sourceRank": 286
     },
     {
       "title": "yichen-skills",
@@ -3719,7 +3732,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 286
+      "sourceRank": 287
     },
     {
       "title": "semble",
@@ -3732,7 +3745,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 287
+      "sourceRank": 288
     },
     {
       "title": "mcp-server-cloudflare",
@@ -3745,7 +3758,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 288
+      "sourceRank": 289
     },
     {
       "title": "muratcankoylan/memory-systems",
@@ -3758,7 +3771,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 289
+      "sourceRank": 290
     },
     {
       "title": "openpencil",
@@ -3771,7 +3784,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 290
+      "sourceRank": 291
     },
     {
       "title": "costrict",
@@ -3784,7 +3797,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 291
+      "sourceRank": 292
     },
     {
       "title": "html-video",
@@ -3797,7 +3810,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 292
+      "sourceRank": 293
     },
     {
       "title": "dembrandt",
@@ -3810,7 +3823,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 293
+      "sourceRank": 294
     },
     {
       "title": "osaurus",
@@ -3823,7 +3836,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 294
+      "sourceRank": 295
     },
     {
       "title": "design-extract",
@@ -3836,7 +3849,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 295
+      "sourceRank": 296
     },
     {
       "title": "KiCAD-MCP-Server",
@@ -3849,7 +3862,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 296
+      "sourceRank": 297
     },
     {
       "title": "ArcReel",
@@ -3862,7 +3875,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 297
+      "sourceRank": 298
     },
     {
       "title": "openai/figma-implement-design",
@@ -3875,7 +3888,7 @@
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",
       "subcategory": "设计与产品",
-      "sourceRank": 298
+      "sourceRank": 299
     },
     {
       "title": "ralphy",
@@ -3884,19 +3897,6 @@
       "type": "skill",
       "url": "https://github.com/michaelshimeles/ralphy",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=ralphy",
-      "sourceCategoryOriginal": "AI Agents",
-      "sourceCategoryZh": "设计与产品",
-      "field": "设计创意",
-      "subcategory": "设计与产品",
-      "sourceRank": 299
-    },
-    {
-      "title": "claude-code-local",
-      "descriptionOriginal": "在苹果硅上，完全在本地运行 Claude Code，利用本地 AI。 采用 MLX 原生的 Anthropic API 服务器，支持 Qwen 3.5 122B、Llama 3.3 70B、Gemma 4 31B。 具有私密、离线、无需网络连接的特性。 专为保密协议、法律和医疗工作流程设计。",
-      "descriptionZh": "在苹果硅上，完全在本地运行 Claude Code，利用本地 AI。 采用 MLX 原生的 Anthropic API 服务器，支持 Qwen 3.5 122B、Llama 3.3 70B、Gemma 4 31B。 具有私密、离线、无需网络连接的特性。 专为保密协议、法律和医疗工作流程设计。",
-      "type": "skill",
-      "url": "https://github.com/nicedreamzapp/claude-code-local",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=claude-code-local",
       "sourceCategoryOriginal": "AI Agents",
       "sourceCategoryZh": "设计与产品",
       "field": "设计创意",

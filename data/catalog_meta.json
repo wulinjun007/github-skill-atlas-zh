@@ -1,5 +1,5 @@
 {
-  "lastAttemptAt": "2026-12-20T17:48:26Z",
+  "lastAttemptAt": "2026-12-21T07:17:24Z",
   "errors": {
     "skillsmp": "更新失败：HTTP Error 403: Forbidden",
     "uied": "更新失败：备用网络请求失败：curl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL routines::unexpected eof while readin"
