@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T21:41:05Z",
+  "fetchedAt": "2026-12-22T07:34:54Z",
   "sourceUrl": "https://ai-bot.cn/",
   "coverage": "只取首页公开的前 40 个工具卡和 38 个分类锚点；按 robots 限制，不抓搜索页或全站详情。",
   "items": [
@@ -121,6 +121,32 @@
       "sourceRank": 9
     },
     {
+      "title": "NextAI",
+      "descriptionOriginal": "企业 AI 知识库平台",
+      "descriptionZh": "企业 AI 知识库平台",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/92347.html",
+      "sourceUrl": "https://ai-bot.cn/sites/92347.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "商业运营",
+      "subcategory": "AI 工具",
+      "sourceRank": 10
+    },
+    {
+      "title": "StarCut",
+      "descriptionOriginal": "AI Agent 驱动的智能视频创作工具",
+      "descriptionZh": "AI Agent 驱动的智能视频创作工具",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/92480.html",
+      "sourceUrl": "https://ai-bot.cn/sites/92480.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "设计创意",
+      "subcategory": "AI 工具",
+      "sourceRank": 11
+    },
+    {
       "title": "TalentsAI",
       "descriptionOriginal": "专家级数据标注平台，时薪高达1000元",
       "descriptionZh": "专家级数据标注平台，时薪高达1000元",
@@ -131,7 +157,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "数据分析",
       "subcategory": "AI 工具",
-      "sourceRank": 10
+      "sourceRank": 12
     },
     {
       "title": "Xpert",
@@ -144,7 +170,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "数据分析",
       "subcategory": "AI 工具",
-      "sourceRank": 11
+      "sourceRank": 13
     },
     {
       "title": "ExpertHub",
@@ -157,7 +183,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "模型平台",
       "subcategory": "AI 工具",
-      "sourceRank": 12
+      "sourceRank": 14
     },
     {
       "title": "leapsea AI4S",
@@ -166,32 +192,6 @@
       "type": "tool",
       "url": "https://ai-bot.cn/sites/92341.html",
       "sourceUrl": "https://ai-bot.cn/sites/92341.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "编程开发",
-      "subcategory": "AI 工具",
-      "sourceRank": 13
-    },
-    {
-      "title": "企鹅微单",
-      "descriptionOriginal": "腾讯推出的 AI 技能撮合平台",
-      "descriptionZh": "腾讯推出的 AI 技能撮合平台",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/92354.html",
-      "sourceUrl": "https://ai-bot.cn/sites/92354.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "其他",
-      "subcategory": "AI 工具",
-      "sourceRank": 14
-    },
-    {
-      "title": "时踪 Sodalyn",
-      "descriptionOriginal": "全端 AI 行动助手与本地智能体中枢",
-      "descriptionZh": "全端 AI 行动助手与本地智能体中枢",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/92202.html",
-      "sourceUrl": "https://ai-bot.cn/sites/92202.html",
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
       "field": "编程开发",
