@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T07:34:52Z",
+  "fetchedAt": "2026-12-22T19:55:40Z",
   "sourceUrl": "https://www.skill36kr.com/",
   "coverage": "公开任务分类 API：每类按源站默认顺序前 50，去重后 400 条；并非站内全部技能。",
   "items": [
@@ -2331,6 +2331,19 @@
       "sourceRank": 179
     },
     {
+      "title": "OpenContracts",
+      "descriptionOriginal": "The open-source document backend for legal AI: ingestion, annotation, permissions, citation graph and agents behind GraphQL, REST and MCP. Part of the Open Source Legal stack.",
+      "descriptionZh": "",
+      "type": "skill",
+      "url": "https://github.com/Open-Source-Legal/OpenContracts",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=opencontracts",
+      "sourceCategoryOriginal": "AI Agents",
+      "sourceCategoryZh": "效率与办公",
+      "field": "办公效率",
+      "subcategory": "效率与办公",
+      "sourceRank": 180
+    },
+    {
       "title": "RCLI",
       "descriptionOriginal": "与您的Mac对话，查询文档，无需云服务。 借助设备上的语音AI + RAG功能。",
       "descriptionZh": "与您的Mac对话，查询文档，无需云服务。 借助设备上的语音AI + RAG功能。",
@@ -2341,7 +2354,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 180
+      "sourceRank": 181
     },
     {
       "title": "sourcey",
@@ -2354,7 +2367,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 181
+      "sourceRank": 182
     },
     {
       "title": "llmwiki",
@@ -2367,7 +2380,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 182
+      "sourceRank": 183
     },
     {
       "title": "gawkbot",
@@ -2380,7 +2393,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 183
+      "sourceRank": 184
     },
     {
       "title": "keeper.sh",
@@ -2393,7 +2406,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 184
+      "sourceRank": 185
     },
     {
       "title": "coreyhaines31/sales-enablement",
@@ -2406,7 +2419,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 185
+      "sourceRank": 186
     },
     {
       "title": "officedex",
@@ -2419,7 +2432,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 186
+      "sourceRank": 187
     },
     {
       "title": "claude-code-config",
@@ -2432,7 +2445,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 187
+      "sourceRank": 188
     },
     {
       "title": "RoundTable02/tutor-skills",
@@ -2445,7 +2458,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 188
+      "sourceRank": 189
     },
     {
       "title": "mcp-google-sheets",
@@ -2458,7 +2471,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 189
+      "sourceRank": 190
     },
     {
       "title": "annas-mcp",
@@ -2471,7 +2484,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 190
+      "sourceRank": 191
     },
     {
       "title": "harness-anything",
@@ -2484,7 +2497,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 191
+      "sourceRank": 192
     },
     {
       "title": "loom",
@@ -2497,7 +2510,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 192
+      "sourceRank": 193
     },
     {
       "title": "cupertino",
@@ -2510,7 +2523,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 193
+      "sourceRank": 194
     },
     {
       "title": "UnrealClaude",
@@ -2523,7 +2536,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 194
+      "sourceRank": 195
     },
     {
       "title": "pdf-reader-mcp",
@@ -2536,7 +2549,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 195
+      "sourceRank": 196
     },
     {
       "title": "nextcrm-app",
@@ -2549,7 +2562,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 196
+      "sourceRank": 197
     },
     {
       "title": "openclaw-docs",
@@ -2562,7 +2575,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 197
+      "sourceRank": 198
     },
     {
       "title": "tutor-skills",
@@ -2575,7 +2588,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 198
+      "sourceRank": 199
     },
     {
       "title": "docformat-gui",
@@ -2585,19 +2598,6 @@
       "url": "https://github.com/KaguraNanaga/docformat-gui",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=docformat-gui",
       "sourceCategoryOriginal": "Documentation",
-      "sourceCategoryZh": "效率与办公",
-      "field": "办公效率",
-      "subcategory": "效率与办公",
-      "sourceRank": 199
-    },
-    {
-      "title": "revdiff",
-      "descriptionOriginal": "用于审查差异、文件和文档，并带有内嵌注释的工具。",
-      "descriptionZh": "用于审查差异、文件和文档，并带有内嵌注释的工具。",
-      "type": "skill",
-      "url": "https://github.com/umputun/revdiff",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=revdiff",
-      "sourceCategoryOriginal": "AI Agents",
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",

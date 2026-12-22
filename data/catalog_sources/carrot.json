@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T07:34:54Z",
+  "fetchedAt": "2026-12-22T19:55:42Z",
   "sourceUrl": "https://github.com/xx025/carrot",
   "coverage": {
     "scope": "GitHub 仓库 main 分支 README 表格的 12 个原生分组",
@@ -7,7 +7,7 @@
     "collected": 465,
     "maxItems": 500,
     "categoryCount": 12,
-    "fetchedAt": "2026-12-22T15:34:54+08:00",
+    "fetchedAt": "2026-12-23T03:55:42+08:00",
     "note": "README 是人工维护清单；站点价格、可用性和免费标记均未逐一验证。",
     "failures": []
   },
