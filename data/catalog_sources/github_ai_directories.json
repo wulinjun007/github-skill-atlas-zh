@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T07:17:05Z",
+  "fetchedAt": "2026-12-23T19:37:16Z",
   "sourceUrl": "https://github.com/search?q=topic%3Aai-tools-directory&type=repositories&s=stars&o=desc",
   "coverage": {
     "scope": "GitHub repository search: topic:ai-tools-directory，按总 Star 数降序取前 40；不是 Trending 热榜或质量排名",
@@ -150,12 +150,12 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
-      "title": "man0l/ai-directories",
-      "descriptionOriginal": "Submit your AI tool or AI Agent in AI directories",
+      "title": "ArshdeepGrover/ai-tools-manager",
+      "descriptionOriginal": "A curated collection of powerful AI tools, maintained by the community. This project welcomes contributions from developers worldwide to help build the most comprehensive AI tools directory.",
       "descriptionZh": "",
       "type": "GitHub项目",
-      "url": "https://github.com/man0l/ai-directories",
-      "sourceUrl": "https://github.com/man0l/ai-directories",
+      "url": "https://github.com/ArshdeepGrover/ai-tools-manager",
+      "sourceUrl": "https://github.com/ArshdeepGrover/ai-tools-manager",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
@@ -164,12 +164,12 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
-      "title": "ArshdeepGrover/ai-tools-manager",
-      "descriptionOriginal": "A curated collection of powerful AI tools, maintained by the community. This project welcomes contributions from developers worldwide to help build the most comprehensive AI tools directory.",
+      "title": "man0l/ai-directories",
+      "descriptionOriginal": "Submit your AI tool or AI Agent in AI directories",
       "descriptionZh": "",
       "type": "GitHub项目",
-      "url": "https://github.com/ArshdeepGrover/ai-tools-manager",
-      "sourceUrl": "https://github.com/ArshdeepGrover/ai-tools-manager",
+      "url": "https://github.com/man0l/ai-directories",
+      "sourceUrl": "https://github.com/man0l/ai-directories",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T07:16:43Z",
+  "fetchedAt": "2026-12-23T19:37:06Z",
   "sourceUrl": "https://ai-bot.cn/",
   "coverage": "只取首页公开的前 40 个工具卡和 38 个分类锚点；按 robots 限制，不抓搜索页或全站详情。",
   "items": [
@@ -121,6 +121,19 @@
       "sourceRank": 9
     },
     {
+      "title": "马良写作",
+      "descriptionOriginal": "专注长篇小说的 AI Agent 写作与工作流平台",
+      "descriptionZh": "专注长篇小说的 AI Agent 写作与工作流平台",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/92547.html",
+      "sourceUrl": "https://ai-bot.cn/sites/92547.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 10
+    },
+    {
       "title": "网文小说工坊",
       "descriptionOriginal": "AI 长篇小说创作工作台",
       "descriptionZh": "AI 长篇小说创作工作台",
@@ -131,7 +144,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 10
+      "sourceRank": 11
     },
     {
       "title": "NextAI",
@@ -144,7 +157,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "商业运营",
       "subcategory": "AI 工具",
-      "sourceRank": 11
+      "sourceRank": 12
     },
     {
       "title": "StarCut",
@@ -157,7 +170,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "设计创意",
       "subcategory": "AI 工具",
-      "sourceRank": 12
+      "sourceRank": 13
     },
     {
       "title": "TalentsAI",
@@ -170,7 +183,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "数据分析",
       "subcategory": "AI 工具",
-      "sourceRank": 13
+      "sourceRank": 14
     },
     {
       "title": "Xpert",
@@ -182,19 +195,6 @@
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
       "field": "数据分析",
-      "subcategory": "AI 工具",
-      "sourceRank": 14
-    },
-    {
-      "title": "ExpertHub",
-      "descriptionOriginal": "腾讯旗下的大模型共建专家平台",
-      "descriptionZh": "腾讯旗下的大模型共建专家平台",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/92427.html",
-      "sourceUrl": "https://ai-bot.cn/sites/92427.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "模型平台",
       "subcategory": "AI 工具",
       "sourceRank": 15
     },
@@ -394,32 +394,6 @@
       "sourceRank": 30
     },
     {
-      "title": "标达人",
-      "descriptionOriginal": "AI标书智写工具，快速生成投标方案",
-      "descriptionZh": "AI标书智写工具，快速生成投标方案",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/86433.html",
-      "sourceUrl": "https://ai-bot.cn/sites/86433.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "其他",
-      "subcategory": "AI 工具",
-      "sourceRank": 31
-    },
-    {
-      "title": "文优小助",
-      "descriptionOriginal": "AI 学术写作辅助工具",
-      "descriptionZh": "AI 学术写作辅助工具",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/85184.html",
-      "sourceUrl": "https://ai-bot.cn/sites/85184.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "内容创作",
-      "subcategory": "AI 工具",
-      "sourceRank": 32
-    },
-    {
       "title": "新华妙笔",
       "descriptionOriginal": "新华社推出的AI公文写作平台",
       "descriptionZh": "新华社推出的AI公文写作平台",
@@ -430,7 +404,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 33
+      "sourceRank": 31
     },
     {
       "title": "丹青妙笔",
@@ -443,7 +417,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 34
+      "sourceRank": 32
     },
     {
       "title": "FeelFish",
@@ -456,7 +430,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 35
+      "sourceRank": 33
     },
     {
       "title": "Loomi",
@@ -469,7 +443,20 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 36
+      "sourceRank": 34
+    },
+    {
+      "title": "文优小助",
+      "descriptionOriginal": "AI 学术写作辅助工具",
+      "descriptionZh": "AI 学术写作辅助工具",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/85184.html",
+      "sourceUrl": "https://ai-bot.cn/sites/85184.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 35
     },
     {
       "title": "落笔AI写作",
@@ -481,6 +468,19 @@
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 36
+    },
+    {
+      "title": "标达人",
+      "descriptionOriginal": "AI标书智写工具，快速生成投标方案",
+      "descriptionZh": "AI标书智写工具，快速生成投标方案",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/86433.html",
+      "sourceUrl": "https://ai-bot.cn/sites/86433.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "其他",
       "subcategory": "AI 工具",
       "sourceRank": 37
     },
@@ -498,25 +498,25 @@
       "sourceRank": 38
     },
     {
-      "title": "超级小说家",
-      "descriptionOriginal": "专为网文作家和短剧编剧打造的AI创作助手",
-      "descriptionZh": "专为网文作家和短剧编剧打造的AI创作助手",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/72610.html",
-      "sourceUrl": "https://ai-bot.cn/sites/72610.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "内容创作",
-      "subcategory": "AI 工具",
-      "sourceRank": 39
-    },
-    {
       "title": "Midjourney",
       "descriptionOriginal": "AI图像和插画生成工具",
       "descriptionZh": "AI图像和插画生成工具",
       "type": "tool",
       "url": "https://ai-bot.cn/sites/56.html",
       "sourceUrl": "https://ai-bot.cn/sites/56.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "设计创意",
+      "subcategory": "AI 工具",
+      "sourceRank": 39
+    },
+    {
+      "title": "Stable Diffusion",
+      "descriptionOriginal": "StabilityAI推出的文本到图像生成AI",
+      "descriptionZh": "StabilityAI推出的文本到图像生成AI",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/123.html",
+      "sourceUrl": "https://ai-bot.cn/sites/123.html",
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
       "field": "设计创意",

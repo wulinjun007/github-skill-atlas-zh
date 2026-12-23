@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T07:16:43Z",
+  "fetchedAt": "2026-12-23T19:37:07Z",
   "sourceUrl": "https://www.skill36kr.com/",
   "coverage": "公开任务分类 API：每类按源站默认顺序前 50，去重后 400 条；并非站内全部技能。",
   "items": [
@@ -95,6 +95,19 @@
       "sourceRank": 7
     },
     {
+      "title": "claude-certified-architect",
+      "descriptionOriginal": "Free practice tests for the 5 Claude certification exams: 260 explained questions, timed exams, study guide in 18 languages. Practice at claude-guides.com/practice",
+      "descriptionZh": "",
+      "type": "skill",
+      "url": "https://github.com/paullarionov/claude-certified-architect",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=claude-certified-architect",
+      "sourceCategoryOriginal": "Testing",
+      "sourceCategoryZh": "开发与工程",
+      "field": "编程开发",
+      "subcategory": "开发与工程",
+      "sourceRank": 8
+    },
+    {
       "title": "hapi",
       "descriptionOriginal": "适用于 Claude Code / Codex / Gemini / OpenCode 的应用程序，随时随地进行代码编写。",
       "descriptionZh": "适用于 Claude Code / Codex / Gemini / OpenCode 的应用程序，随时随地进行代码编写。",
@@ -105,7 +118,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 8
+      "sourceRank": 9
     },
     {
       "title": "all-api-hub",
@@ -118,7 +131,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 9
+      "sourceRank": 10
     },
     {
       "title": "godogen",
@@ -131,7 +144,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 10
+      "sourceRank": 11
     },
     {
       "title": "desktop-cc-gui",
@@ -144,7 +157,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 11
+      "sourceRank": 12
     },
     {
       "title": "obra/receiving-code-review",
@@ -157,7 +170,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 12
+      "sourceRank": 13
     },
     {
       "title": "petdex",
@@ -170,7 +183,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 13
+      "sourceRank": 14
     },
     {
       "title": "Rapid-MLX",
@@ -183,7 +196,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 14
+      "sourceRank": 15
     },
     {
       "title": "vibeproxy",
@@ -196,7 +209,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 15
+      "sourceRank": 16
     },
     {
       "title": "claudecode.nvim",
@@ -209,7 +222,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 16
+      "sourceRank": 17
     },
     {
       "title": "EchoBird",
@@ -222,7 +235,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 17
+      "sourceRank": 18
     },
     {
       "title": "CCPlugins",
@@ -235,7 +248,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 18
+      "sourceRank": 19
     },
     {
       "title": "foryourhealth111-pixel/Vibe-Skills",
@@ -248,7 +261,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 19
+      "sourceRank": 20
     },
     {
       "title": "MTPLX",
@@ -261,7 +274,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 20
+      "sourceRank": 21
     },
     {
       "title": "antonbabenko/terraform-skill",
@@ -274,7 +287,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 21
+      "sourceRank": 22
     },
     {
       "title": "openwolf",
@@ -287,7 +300,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 22
+      "sourceRank": 23
     },
     {
       "title": "onedark.nvim",
@@ -300,7 +313,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 23
+      "sourceRank": 24
     },
     {
       "title": "obra/requesting-code-review",
@@ -313,7 +326,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 24
+      "sourceRank": 25
     },
     {
       "title": "google-gemini/gemini-api-dev",
@@ -326,7 +339,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 25
+      "sourceRank": 26
     },
     {
       "title": "garrytan/codex",
@@ -339,7 +352,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 26
+      "sourceRank": 27
     },
     {
       "title": "obsidian-ai-orange-book",
@@ -352,7 +365,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 27
+      "sourceRank": 28
     },
     {
       "title": "oh-my-mermaid",
@@ -365,7 +378,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 28
+      "sourceRank": 29
     },
     {
       "title": "ghostty-blackhole",
@@ -378,7 +391,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 29
+      "sourceRank": 30
     },
     {
       "title": "claude-code-viewer",
@@ -391,7 +404,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 30
+      "sourceRank": 31
     },
     {
       "title": "opencode-claude-auth",
@@ -404,7 +417,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 31
+      "sourceRank": 32
     },
     {
       "title": "claude-powerline",
@@ -417,7 +430,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 32
+      "sourceRank": 33
     },
     {
       "title": "alumnium",
@@ -430,7 +443,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 33
+      "sourceRank": 34
     },
     {
       "title": "codex_auto_register",
@@ -443,7 +456,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 34
+      "sourceRank": 35
     },
     {
       "title": "cc-use-exp",
@@ -456,7 +469,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 35
+      "sourceRank": 36
     },
     {
       "title": "CliRelay",
@@ -469,7 +482,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 36
+      "sourceRank": 37
     },
     {
       "title": "antigravity-claude-proxy",
@@ -482,7 +495,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 37
+      "sourceRank": 38
     },
     {
       "title": "proxy",
@@ -495,7 +508,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 38
+      "sourceRank": 39
     },
     {
       "title": "engram",
@@ -508,7 +521,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 39
+      "sourceRank": 40
     },
     {
       "title": "my-claude-code-mods",
@@ -521,7 +534,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 40
+      "sourceRank": 41
     },
     {
       "title": "oc-go-cc",
@@ -534,7 +547,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 41
+      "sourceRank": 42
     },
     {
       "title": "pier",
@@ -547,7 +560,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 42
+      "sourceRank": 43
     },
     {
       "title": "claude-task-viewer",
@@ -560,7 +573,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 43
+      "sourceRank": 44
     },
     {
       "title": "claude-code-zh-cn",
@@ -573,7 +586,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 44
+      "sourceRank": 45
     },
     {
       "title": "claude-conversation-extractor",
@@ -586,7 +599,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 45
+      "sourceRank": 46
     },
     {
       "title": "codemap",
@@ -599,7 +612,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 46
+      "sourceRank": 47
     },
     {
       "title": "setup-gateway",
@@ -612,7 +625,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 47
+      "sourceRank": 48
     },
     {
       "title": "flutter-ai-rules",
@@ -625,7 +638,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 48
+      "sourceRank": 49
     },
     {
       "title": "rulebook-ai",
@@ -634,19 +647,6 @@
       "type": "skill",
       "url": "https://github.com/botingw/rulebook-ai",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=rulebook-ai",
-      "sourceCategoryOriginal": "CLI Tools",
-      "sourceCategoryZh": "开发与工程",
-      "field": "编程开发",
-      "subcategory": "开发与工程",
-      "sourceRank": 49
-    },
-    {
-      "title": "CodexPotter",
-      "descriptionOriginal": "更好的目标",
-      "descriptionZh": "更好的目标",
-      "type": "skill",
-      "url": "https://github.com/breezewish/CodexPotter",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=codexpotter",
       "sourceCategoryOriginal": "CLI Tools",
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
@@ -2721,6 +2721,19 @@
       "sourceRank": 209
     },
     {
+      "title": "minimind",
+      "descriptionOriginal": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "descriptionZh": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "type": "skill",
+      "url": "https://github.com/jingyaogong/minimind",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=minimind",
+      "sourceCategoryOriginal": "AI Agents",
+      "sourceCategoryZh": "自动化与集成",
+      "field": "其他",
+      "subcategory": "自动化与集成",
+      "sourceRank": 210
+    },
+    {
       "title": "Front-End-Checklist",
       "descriptionOriginal": "🗂 现代网络开发的关键检查清单，适用于人类和人工智能代理",
       "descriptionZh": "🗂 现代网络开发的关键检查清单，适用于人类和人工智能代理",
@@ -2731,7 +2744,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 210
+      "sourceRank": 211
     },
     {
       "title": "ponytail",
@@ -2744,7 +2757,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 211
+      "sourceRank": 212
     },
     {
       "title": "learn-claude-code",
@@ -2757,7 +2770,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 212
+      "sourceRank": 213
     },
     {
       "title": "rtk",
@@ -2770,7 +2783,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 213
+      "sourceRank": 214
     },
     {
       "title": "Scrapling",
@@ -2783,7 +2796,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 214
+      "sourceRank": 215
     },
     {
       "title": "claude-code-best-practice",
@@ -2796,7 +2809,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 215
+      "sourceRank": 216
     },
     {
       "title": "oh-my-openagent",
@@ -2809,7 +2822,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 216
+      "sourceRank": 217
     },
     {
       "title": "t3code",
@@ -2822,7 +2835,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 217
+      "sourceRank": 218
     },
     {
       "title": "santifer/career-ops",
@@ -2835,7 +2848,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 218
+      "sourceRank": 219
     },
     {
       "title": "Understand-Anything",
@@ -2848,7 +2861,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 219
+      "sourceRank": 220
     },
     {
       "title": "Panniantong/Agent-Reach",
@@ -2861,7 +2874,20 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 220
+      "sourceRank": 221
+    },
+    {
+      "title": "OpenMAIC",
+      "descriptionOriginal": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+      "descriptionZh": "",
+      "type": "skill",
+      "url": "https://github.com/THU-MAIC/OpenMAIC",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=openmaic",
+      "sourceCategoryOriginal": "AI Agents",
+      "sourceCategoryZh": "自动化与集成",
+      "field": "其他",
+      "subcategory": "自动化与集成",
+      "sourceRank": 222
     },
     {
       "title": "cherry-studio",
@@ -2874,7 +2900,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 221
+      "sourceRank": 223
     },
     {
       "title": "CowAgent",
@@ -2887,7 +2913,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 222
+      "sourceRank": 224
     },
     {
       "title": "nanobot",
@@ -2900,7 +2926,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 223
+      "sourceRank": 225
     },
     {
       "title": "siyuan",
@@ -2913,7 +2939,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 224
+      "sourceRank": 226
     },
     {
       "title": "agentic-awesome-skills",
@@ -2926,7 +2952,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 225
+      "sourceRank": 227
     },
     {
       "title": "chatgpt-on-wechat",
@@ -2939,7 +2965,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 226
+      "sourceRank": 228
     },
     {
       "title": "antigravity-awesome-skills",
@@ -2952,7 +2978,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 227
+      "sourceRank": 229
     },
     {
       "title": "reactive-resume",
@@ -2965,7 +2991,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 228
+      "sourceRank": 230
     },
     {
       "title": "playwright-mcp",
@@ -2978,7 +3004,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 229
+      "sourceRank": 231
     },
     {
       "title": "chatbox",
@@ -2991,7 +3017,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 230
+      "sourceRank": 232
     },
     {
       "title": "CodeWhale",
@@ -3004,7 +3030,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 231
+      "sourceRank": 233
     },
     {
       "title": "CLIProxyAPI",
@@ -3017,7 +3043,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 232
+      "sourceRank": 234
     },
     {
       "title": "claude-code-router",
@@ -3030,7 +3056,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 233
+      "sourceRank": 235
     },
     {
       "title": "nuwa-skill",
@@ -3043,7 +3069,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 234
+      "sourceRank": 236
     },
     {
       "title": "UI-TARS-desktop",
@@ -3056,7 +3082,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 235
+      "sourceRank": 237
     },
     {
       "title": "oh-my-claudecode",
@@ -3069,7 +3095,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 236
+      "sourceRank": 238
     },
     {
       "title": "oh-my-opencode",
@@ -3082,7 +3108,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 237
+      "sourceRank": 239
     },
     {
       "title": "next-ai-draw-io",
@@ -3095,7 +3121,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 238
+      "sourceRank": 240
     },
     {
       "title": "CopilotKit",
@@ -3108,7 +3134,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 239
+      "sourceRank": 241
     },
     {
       "title": "atuin",
@@ -3121,7 +3147,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 240
+      "sourceRank": 242
     },
     {
       "title": "Jobs_Applier_AI_Agent_AIHawk",
@@ -3134,7 +3160,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 241
+      "sourceRank": 243
     },
     {
       "title": "Jobs_Applier_AI_Agent",
@@ -3147,7 +3173,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 242
+      "sourceRank": 244
     },
     {
       "title": "invisible_dots",
@@ -3160,7 +3186,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 243
+      "sourceRank": 245
     },
     {
       "title": "invisible_playwright_mcp",
@@ -3173,7 +3199,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 244
+      "sourceRank": 246
     },
     {
       "title": "aihawk_mcp_server",
@@ -3186,7 +3212,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 245
+      "sourceRank": 247
     },
     {
       "title": "claude-plugins-official",
@@ -3199,7 +3225,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 246
+      "sourceRank": 248
     },
     {
       "title": "github-mcp-server",
@@ -3212,7 +3238,7 @@
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
       "subcategory": "自动化与集成",
-      "sourceRank": 247
+      "sourceRank": 249
     },
     {
       "title": "AIHawk",
@@ -3221,32 +3247,6 @@
       "type": "skill",
       "url": "https://github.com/feder-cr/AIHawk",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=aihawk",
-      "sourceCategoryOriginal": "AI Agents",
-      "sourceCategoryZh": "自动化与集成",
-      "field": "其他",
-      "subcategory": "自动化与集成",
-      "sourceRank": 248
-    },
-    {
-      "title": "sub2api",
-      "descriptionOriginal": "Sub2API 是一种开源的代理平台，它将 Claude、OpenAI、Gemini 和 Antigravity 的订阅服务整合到一个统一的接口中。它支持账户共享和成本共享，并具有与原生工具无缝兼容的功能。",
-      "descriptionZh": "Sub2API 是一种开源的代理平台，它将 Claude、OpenAI、Gemini 和 Antigravity 的订阅服务整合到一个统一的接口中。它支持账户共享和成本共享，并具有与原生工具无缝兼容的功能。",
-      "type": "skill",
-      "url": "https://github.com/Wei-Shaw/sub2api",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=sub2api",
-      "sourceCategoryOriginal": "API Integration",
-      "sourceCategoryZh": "自动化与集成",
-      "field": "其他",
-      "subcategory": "自动化与集成",
-      "sourceRank": 249
-    },
-    {
-      "title": "openclaude",
-      "descriptionOriginal": "可以在任何地方使用。可以使用任何材料。",
-      "descriptionZh": "可以在任何地方使用。可以使用任何材料。",
-      "type": "skill",
-      "url": "https://github.com/Gitlawb/openclaude",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=openclaude",
       "sourceCategoryOriginal": "AI Agents",
       "sourceCategoryZh": "自动化与集成",
       "field": "其他",
@@ -4645,6 +4645,19 @@
       "sourceRank": 357
     },
     {
+      "title": "invidious",
+      "descriptionOriginal": "Invidious is an alternative front-end to YouTube",
+      "descriptionZh": "",
+      "type": "skill",
+      "url": "https://github.com/iv-org/invidious",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=invidious",
+      "sourceCategoryOriginal": "IDE Extensions",
+      "sourceCategoryZh": "其他",
+      "field": "其他",
+      "subcategory": "其他",
+      "sourceRank": 358
+    },
+    {
       "title": "garrytan/retro",
       "descriptionOriginal": "项目经理每周回顾，包括按人头统计和运输进度跟踪",
       "descriptionZh": "项目经理每周回顾，包括按人头统计和运输进度跟踪",
@@ -4655,7 +4668,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 358
+      "sourceRank": 359
     },
     {
       "title": "muratcankoylan/evaluation",
@@ -4668,7 +4681,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 359
+      "sourceRank": 360
     },
     {
       "title": "obra/verification-before-completion",
@@ -4681,7 +4694,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 360
+      "sourceRank": 361
     },
     {
       "title": "openai/playwright-interactive",
@@ -4694,7 +4707,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 361
+      "sourceRank": 362
     },
     {
       "title": "phuryn/review-resume",
@@ -4707,7 +4720,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 362
+      "sourceRank": 363
     },
     {
       "title": "greensock/gsap-frameworks",
@@ -4720,7 +4733,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 363
+      "sourceRank": 364
     },
     {
       "title": "coreyhaines31/signup-flow-cro",
@@ -4733,7 +4746,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 364
+      "sourceRank": 365
     },
     {
       "title": "obra/using-git-worktrees",
@@ -4746,7 +4759,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 365
+      "sourceRank": 366
     },
     {
       "title": "garrytan/freeze",
@@ -4759,7 +4772,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 366
+      "sourceRank": 367
     },
     {
       "title": "googleworkspace/gws-events",
@@ -4772,7 +4785,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 367
+      "sourceRank": 368
     },
     {
       "title": "phuryn/privacy-policy",
@@ -4785,7 +4798,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 368
+      "sourceRank": 369
     },
     {
       "title": "greensock/gsap-performance",
@@ -4798,7 +4811,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 369
+      "sourceRank": 370
     },
     {
       "title": "huggingface/hf-cli",
@@ -4811,7 +4824,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 370
+      "sourceRank": 371
     },
     {
       "title": "anthropics/web-artifacts-builder",
@@ -4824,7 +4837,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 371
+      "sourceRank": 372
     },
     {
       "title": "gcli2api",
@@ -4837,7 +4850,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 372
+      "sourceRank": 373
     },
     {
       "title": "cpamp",
@@ -4850,7 +4863,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 373
+      "sourceRank": 374
     },
     {
       "title": "google-gemini/gemini-live-api-dev",
@@ -4863,7 +4876,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 374
+      "sourceRank": 375
     },
     {
       "title": "googleworkspace/gws-keep",
@@ -4876,7 +4889,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 375
+      "sourceRank": 376
     },
     {
       "title": "ibelick/ui-skills",
@@ -4889,7 +4902,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 376
+      "sourceRank": 377
     },
     {
       "title": "AvdLee/swiftui-expert-skill",
@@ -4902,7 +4915,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 377
+      "sourceRank": 378
     },
     {
       "title": "WindsurfAPI",
@@ -4915,7 +4928,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 378
+      "sourceRank": 379
     },
     {
       "title": "czlonkowski/n8n-validation-expert",
@@ -4928,7 +4941,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 379
+      "sourceRank": 380
     },
     {
       "title": "phuryn/grammar-check",
@@ -4941,7 +4954,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 380
+      "sourceRank": 381
     },
     {
       "title": "deanpeters/roadmap-planning",
@@ -4954,7 +4967,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 381
+      "sourceRank": 382
     },
     {
       "title": "microsoft/zustand-store-ts",
@@ -4967,7 +4980,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 382
+      "sourceRank": 383
     },
     {
       "title": "sidekick.nvim",
@@ -4980,7 +4993,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 383
+      "sourceRank": 384
     },
     {
       "title": "CloudAI-X/threejs-skills",
@@ -4993,7 +5006,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 384
+      "sourceRank": 385
     },
     {
       "title": "anthropics/theme-factory",
@@ -5006,7 +5019,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 385
+      "sourceRank": 386
     },
     {
       "title": "dashi-taskboard",
@@ -5019,7 +5032,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 386
+      "sourceRank": 387
     },
     {
       "title": "openrelay",
@@ -5032,7 +5045,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 387
+      "sourceRank": 388
     },
     {
       "title": "expo/use-dom",
@@ -5045,7 +5058,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 388
+      "sourceRank": 389
     },
     {
       "title": "googleworkspace/gws-forms",
@@ -5058,7 +5071,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 389
+      "sourceRank": 390
     },
     {
       "title": "browserbase/search",
@@ -5071,7 +5084,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 390
+      "sourceRank": 391
     },
     {
       "title": "stripe/upgrade-stripe",
@@ -5084,7 +5097,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 391
+      "sourceRank": 392
     },
     {
       "title": "czlonkowski/n8n-node-configuration",
@@ -5097,7 +5110,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 392
+      "sourceRank": 393
     },
     {
       "title": "phuryn/draft-nda",
@@ -5110,7 +5123,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 393
+      "sourceRank": 394
     },
     {
       "title": "greensock/gsap-utils",
@@ -5123,7 +5136,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 394
+      "sourceRank": 395
     },
     {
       "title": "microsoft/react-flow-node-ts",
@@ -5136,7 +5149,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 395
+      "sourceRank": 396
     },
     {
       "title": "truongduy2611/app-store-preflight-skills",
@@ -5149,7 +5162,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 396
+      "sourceRank": 397
     },
     {
       "title": "NeoLabHQ/prompt-engineering",
@@ -5162,7 +5175,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 397
+      "sourceRank": 398
     },
     {
       "title": "proxypal",
@@ -5175,7 +5188,7 @@
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
-      "sourceRank": 398
+      "sourceRank": 399
     },
     {
       "title": "conorluddy/ios-simulator-skill",
@@ -5185,19 +5198,6 @@
       "url": "https://github.com/conorluddy/ios-simulator-skill",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=conorluddy-ios-simulator-skill",
       "sourceCategoryOriginal": "Community Skills",
-      "sourceCategoryZh": "其他",
-      "field": "其他",
-      "subcategory": "其他",
-      "sourceRank": 399
-    },
-    {
-      "title": "expo/upgrading-expo",
-      "descriptionOriginal": "升级 Expo SDK 版本",
-      "descriptionZh": "升级 Expo SDK 版本",
-      "type": "skill",
-      "url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/upgrading-expo",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=expo-upgrading-expo",
-      "sourceCategoryOriginal": "Official Skills by",
       "sourceCategoryZh": "其他",
       "field": "其他",
       "subcategory": "其他",
