@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T19:55:41Z",
+  "fetchedAt": "2026-12-23T07:16:43Z",
   "sourceUrl": "https://ai-bot.cn/",
   "coverage": "只取首页公开的前 40 个工具卡和 38 个分类锚点；按 robots 限制，不抓搜索页或全站详情。",
   "items": [
@@ -121,6 +121,19 @@
       "sourceRank": 9
     },
     {
+      "title": "网文小说工坊",
+      "descriptionOriginal": "AI 长篇小说创作工作台",
+      "descriptionZh": "AI 长篇小说创作工作台",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/92542.html",
+      "sourceUrl": "https://ai-bot.cn/sites/92542.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 10
+    },
+    {
       "title": "NextAI",
       "descriptionOriginal": "企业 AI 知识库平台",
       "descriptionZh": "企业 AI 知识库平台",
@@ -131,7 +144,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "商业运营",
       "subcategory": "AI 工具",
-      "sourceRank": 10
+      "sourceRank": 11
     },
     {
       "title": "StarCut",
@@ -144,7 +157,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "设计创意",
       "subcategory": "AI 工具",
-      "sourceRank": 11
+      "sourceRank": 12
     },
     {
       "title": "TalentsAI",
@@ -157,7 +170,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "数据分析",
       "subcategory": "AI 工具",
-      "sourceRank": 12
+      "sourceRank": 13
     },
     {
       "title": "Xpert",
@@ -170,7 +183,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "数据分析",
       "subcategory": "AI 工具",
-      "sourceRank": 13
+      "sourceRank": 14
     },
     {
       "title": "ExpertHub",
@@ -182,19 +195,6 @@
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
       "field": "模型平台",
-      "subcategory": "AI 工具",
-      "sourceRank": 14
-    },
-    {
-      "title": "leapsea AI4S",
-      "descriptionOriginal": "面向科学与研发方向的 AI Agent",
-      "descriptionZh": "面向科学与研发方向的 AI Agent",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/92341.html",
-      "sourceUrl": "https://ai-bot.cn/sites/92341.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "编程开发",
       "subcategory": "AI 工具",
       "sourceRank": 15
     },
@@ -511,12 +511,12 @@
       "sourceRank": 39
     },
     {
-      "title": "材料星AI",
-      "descriptionOriginal": "专为秘书工作设计的AI写作工具",
-      "descriptionZh": "专为秘书工作设计的AI写作工具",
+      "title": "Midjourney",
+      "descriptionOriginal": "AI图像和插画生成工具",
+      "descriptionZh": "AI图像和插画生成工具",
       "type": "tool",
-      "url": "https://ai-bot.cn/sites/70397.html",
-      "sourceUrl": "https://ai-bot.cn/sites/70397.html",
+      "url": "https://ai-bot.cn/sites/56.html",
+      "sourceUrl": "https://ai-bot.cn/sites/56.html",
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
       "field": "设计创意",
