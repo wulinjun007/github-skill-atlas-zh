@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-24T07:27:32Z",
+  "fetchedAt": "2026-12-24T19:32:19Z",
   "sourceUrl": "https://github.com/search?q=topic%3Aai-tools-directory&type=repositories&s=stars&o=desc",
   "coverage": {
     "scope": "GitHub repository search: topic:ai-tools-directory，按总 Star 数降序取前 40；不是 Trending 热榜或质量排名",
-    "availableOnReadPages": 102,
+    "availableOnReadPages": 103,
     "collected": 40,
     "categoryCount": 1,
     "note": "Star 数可变，项目许可证与实际维护状况需点原仓库核对。"
@@ -332,6 +332,20 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
+      "title": "DashingMZA/developerresources",
+      "descriptionOriginal": "A curated directory of genuinely useful free tools for developers, makers, and small teams — 145 tools across 14 categories.",
+      "descriptionZh": "",
+      "type": "GitHub项目",
+      "url": "https://github.com/DashingMZA/developerresources",
+      "sourceUrl": "https://github.com/DashingMZA/developerresources",
+      "sourceCategoryOriginal": "topic:ai-tools-directory",
+      "sourceCategoryZh": "AI 资源目录项目",
+      "field": "编程开发",
+      "subcategory": "AI 资源目录开源项目",
+      "sourceRank": 24,
+      "classificationBasis": "GitHub topic 标签"
+    },
+    {
       "title": "NileshArnaiya/Bibby-AI---Online-LateX-Writing-AI-Tool-",
       "descriptionOriginal": "Bibby is your LateX Research writing friend, Write research papers faster, do more research output.",
       "descriptionZh": "",
@@ -342,7 +356,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 24,
+      "sourceRank": 25,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -356,7 +370,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 25,
+      "sourceRank": 26,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -370,7 +384,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 26,
+      "sourceRank": 27,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -384,7 +398,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 27,
+      "sourceRank": 28,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -398,7 +412,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 28,
+      "sourceRank": 29,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -412,7 +426,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 29,
+      "sourceRank": 30,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -426,7 +440,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 30,
+      "sourceRank": 31,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -440,7 +454,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 31,
+      "sourceRank": 32,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -454,7 +468,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 32,
+      "sourceRank": 33,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -468,7 +482,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 33,
+      "sourceRank": 34,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -482,7 +496,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 34,
+      "sourceRank": 35,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -496,7 +510,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 35,
+      "sourceRank": 36,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -510,7 +524,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 36,
+      "sourceRank": 37,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -524,7 +538,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 37,
+      "sourceRank": 38,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -538,7 +552,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 38,
+      "sourceRank": 39,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -548,20 +562,6 @@
       "type": "GitHub项目",
       "url": "https://github.com/shibley/aisotools-mcp-server",
       "sourceUrl": "https://github.com/shibley/aisotools-mcp-server",
-      "sourceCategoryOriginal": "topic:ai-tools-directory",
-      "sourceCategoryZh": "AI 资源目录项目",
-      "field": "编程开发",
-      "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 39,
-      "classificationBasis": "GitHub topic 标签"
-    },
-    {
-      "title": "harisahmad59/best-saas-directories",
-      "descriptionOriginal": "Discover the best SaaS directories, launch platforms, and Product Hunt alternatives for SaaS launches. Find top sites to submit, promote, and grow your SaaS product.",
-      "descriptionZh": "",
-      "type": "GitHub项目",
-      "url": "https://github.com/harisahmad59/best-saas-directories",
-      "sourceUrl": "https://github.com/harisahmad59/best-saas-directories",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T07:27:20Z",
+  "fetchedAt": "2026-12-24T19:32:07Z",
   "sourceUrl": "https://www.skill36kr.com/",
   "coverage": "公开任务分类 API：每类按源站默认顺序前 50，去重后 400 条；并非站内全部技能。",
   "items": [
@@ -355,6 +355,19 @@
       "sourceRank": 27
     },
     {
+      "title": "codex-proxy-rs",
+      "descriptionOriginal": "基于 Rust 的低风控、高性能、自托管多账号透明代理网关",
+      "descriptionZh": "基于 Rust 的低风控、高性能、自托管多账号透明代理网关",
+      "type": "skill",
+      "url": "https://github.com/zyycn/codex-proxy-rs",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=codex-proxy-rs",
+      "sourceCategoryOriginal": "CLI Tools",
+      "sourceCategoryZh": "开发与工程",
+      "field": "编程开发",
+      "subcategory": "开发与工程",
+      "sourceRank": 28
+    },
+    {
       "title": "obsidian-ai-orange-book",
       "descriptionOriginal": "Obsidian + Claude Code: Rebuild Your Second Brain with AI · 橙皮书系列 · 用AI重建你的第二大脑",
       "descriptionZh": "Obsidian + Claude Code: Rebuild Your Second Brain with AI · 橙皮书系列 · 用AI重建你的第二大脑",
@@ -365,7 +378,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 28
+      "sourceRank": 29
     },
     {
       "title": "oh-my-mermaid",
@@ -378,7 +391,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 29
+      "sourceRank": 30
     },
     {
       "title": "ghostty-blackhole",
@@ -391,7 +404,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 30
+      "sourceRank": 31
     },
     {
       "title": "claude-code-viewer",
@@ -404,7 +417,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 31
+      "sourceRank": 32
     },
     {
       "title": "opencode-claude-auth",
@@ -417,7 +430,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 32
+      "sourceRank": 33
     },
     {
       "title": "claude-powerline",
@@ -430,7 +443,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 33
+      "sourceRank": 34
     },
     {
       "title": "alumnium",
@@ -443,7 +456,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 34
+      "sourceRank": 35
     },
     {
       "title": "codex_auto_register",
@@ -456,7 +469,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 35
+      "sourceRank": 36
     },
     {
       "title": "cc-use-exp",
@@ -469,7 +482,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 36
+      "sourceRank": 37
     },
     {
       "title": "CliRelay",
@@ -482,7 +495,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 37
+      "sourceRank": 38
     },
     {
       "title": "antigravity-claude-proxy",
@@ -495,7 +508,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 38
+      "sourceRank": 39
     },
     {
       "title": "proxy",
@@ -508,7 +521,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 39
+      "sourceRank": 40
     },
     {
       "title": "engram",
@@ -521,7 +534,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 40
+      "sourceRank": 41
     },
     {
       "title": "my-claude-code-mods",
@@ -534,7 +547,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 41
+      "sourceRank": 42
     },
     {
       "title": "oc-go-cc",
@@ -547,7 +560,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 42
+      "sourceRank": 43
     },
     {
       "title": "pier",
@@ -560,7 +573,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 43
+      "sourceRank": 44
     },
     {
       "title": "claude-task-viewer",
@@ -573,7 +586,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 44
+      "sourceRank": 45
     },
     {
       "title": "claude-code-zh-cn",
@@ -586,7 +599,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 45
+      "sourceRank": 46
     },
     {
       "title": "claude-conversation-extractor",
@@ -599,7 +612,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 46
+      "sourceRank": 47
     },
     {
       "title": "codemap",
@@ -612,7 +625,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 47
+      "sourceRank": 48
     },
     {
       "title": "setup-gateway",
@@ -625,7 +638,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 48
+      "sourceRank": 49
     },
     {
       "title": "flutter-ai-rules",
@@ -634,19 +647,6 @@
       "type": "skill",
       "url": "https://github.com/evanca/flutter-ai-rules",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=flutter-ai-rules",
-      "sourceCategoryOriginal": "CLI Tools",
-      "sourceCategoryZh": "开发与工程",
-      "field": "编程开发",
-      "subcategory": "开发与工程",
-      "sourceRank": 49
-    },
-    {
-      "title": "rulebook-ai",
-      "descriptionOriginal": "将“氛围编码”提升为“氛围工程”：通过一个统一、可管理的模板，获得一致的 GitHub Copilot 自定义指令、Cursor、Roo Code、Cline、Windsurf、Claude Code、Gemini Cli、Codex CLI、kilo code、warp 自定义规则。该功能提供“氛围编码”的记忆库和适用于大型代码库的最佳实践。",
-      "descriptionZh": "将“氛围编码”提升为“氛围工程”：通过一个统一、可管理的模板，获得一致的 GitHub Copilot 自定义指令、Cursor、Roo Code、Cline、Windsurf、Claude Code、Gemini Cli、Codex CLI、kilo code、warp 自定义规则。该功能提供“氛围编码”的记忆库和适用于大型代码库的最佳实践。",
-      "type": "skill",
-      "url": "https://github.com/botingw/rulebook-ai",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=rulebook-ai",
       "sourceCategoryOriginal": "CLI Tools",
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
@@ -2097,6 +2097,19 @@
       "sourceRank": 161
     },
     {
+      "title": "dootask",
+      "descriptionOriginal": "开源团队协作与 AI 员工工作台（看板/甘特图/加密IM/协同文档/脑图流程图/MCP，Docker私有化）| Open-source self-hosted team workspace & AI employees platform (Laravel 13 + Vue 3).",
+      "descriptionZh": "开源团队协作与 AI 员工工作台（看板/甘特图/加密IM/协同文档/脑图流程图/MCP，Docker私有化）| Open-source self-hosted team workspace & AI employees platform (Laravel 13 + Vue 3).",
+      "type": "skill",
+      "url": "https://github.com/kuaifan/dootask",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=dootask",
+      "sourceCategoryOriginal": "AI Agents",
+      "sourceCategoryZh": "效率与办公",
+      "field": "办公效率",
+      "subcategory": "效率与办公",
+      "sourceRank": 162
+    },
+    {
       "title": "deanpeters/skill-authoring-workflow",
       "descriptionOriginal": "作者技能编写的元流程：选择路径 → 验证 → 更新文档 → 打包",
       "descriptionZh": "作者技能编写的元流程：选择路径 → 验证 → 更新文档 → 打包",
@@ -2107,7 +2120,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 162
+      "sourceRank": 163
     },
     {
       "title": "MonkeyAI",
@@ -2120,7 +2133,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 163
+      "sourceRank": 164
     },
     {
       "title": "switch",
@@ -2133,7 +2146,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 164
+      "sourceRank": 165
     },
     {
       "title": "SenseNova-Skills",
@@ -2146,7 +2159,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 165
+      "sourceRank": 166
     },
     {
       "title": "genoffice",
@@ -2159,7 +2172,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 166
+      "sourceRank": 167
     },
     {
       "title": "PPTAgent",
@@ -2172,7 +2185,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 167
+      "sourceRank": 168
     },
     {
       "title": "dashi-ppt-skill",
@@ -2185,7 +2198,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 168
+      "sourceRank": 169
     },
     {
       "title": "MiniMax-AI/pptx-generator",
@@ -2198,7 +2211,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 169
+      "sourceRank": 170
     },
     {
       "title": "openocta",
@@ -2211,7 +2224,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 170
+      "sourceRank": 171
     },
     {
       "title": "obsidian-second-brain",
@@ -2224,7 +2237,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 171
+      "sourceRank": 172
     },
     {
       "title": "BrowserKitten",
@@ -2237,7 +2250,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 172
+      "sourceRank": 173
     },
     {
       "title": "google_workspace_mcp",
@@ -2250,7 +2263,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 173
+      "sourceRank": 174
     },
     {
       "title": "MROffice",
@@ -2263,7 +2276,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 174
+      "sourceRank": 175
     },
     {
       "title": "dashiAI-ppt-skill",
@@ -2276,7 +2289,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 175
+      "sourceRank": 176
     },
     {
       "title": "kordoc",
@@ -2289,7 +2302,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 176
+      "sourceRank": 177
     },
     {
       "title": "document",
@@ -2302,7 +2315,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 177
+      "sourceRank": 178
     },
     {
       "title": "mcollina/skills",
@@ -2315,7 +2328,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 178
+      "sourceRank": 179
     },
     {
       "title": "pg-aiguide",
@@ -2328,7 +2341,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 179
+      "sourceRank": 180
     },
     {
       "title": "OpenContracts",
@@ -2341,7 +2354,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 180
+      "sourceRank": 181
     },
     {
       "title": "RCLI",
@@ -2354,7 +2367,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 181
+      "sourceRank": 182
     },
     {
       "title": "sourcey",
@@ -2367,7 +2380,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 182
+      "sourceRank": 183
     },
     {
       "title": "llmwiki",
@@ -2380,7 +2393,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 183
+      "sourceRank": 184
     },
     {
       "title": "gawkbot",
@@ -2393,7 +2406,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 184
+      "sourceRank": 185
     },
     {
       "title": "keeper.sh",
@@ -2406,7 +2419,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 185
+      "sourceRank": 186
     },
     {
       "title": "coreyhaines31/sales-enablement",
@@ -2419,7 +2432,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 186
+      "sourceRank": 187
     },
     {
       "title": "officedex",
@@ -2432,7 +2445,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 187
+      "sourceRank": 188
     },
     {
       "title": "claude-code-config",
@@ -2445,7 +2458,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 188
+      "sourceRank": 189
     },
     {
       "title": "RoundTable02/tutor-skills",
@@ -2458,7 +2471,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 189
+      "sourceRank": 190
     },
     {
       "title": "mcp-google-sheets",
@@ -2471,7 +2484,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 190
+      "sourceRank": 191
     },
     {
       "title": "annas-mcp",
@@ -2484,7 +2497,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 191
+      "sourceRank": 192
     },
     {
       "title": "harness-anything",
@@ -2497,7 +2510,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 192
+      "sourceRank": 193
     },
     {
       "title": "loom",
@@ -2510,7 +2523,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 193
+      "sourceRank": 194
     },
     {
       "title": "cupertino",
@@ -2523,7 +2536,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 194
+      "sourceRank": 195
     },
     {
       "title": "UnrealClaude",
@@ -2536,7 +2549,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 195
+      "sourceRank": 196
     },
     {
       "title": "pdf-reader-mcp",
@@ -2549,7 +2562,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 196
+      "sourceRank": 197
     },
     {
       "title": "nextcrm-app",
@@ -2562,7 +2575,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 197
+      "sourceRank": 198
     },
     {
       "title": "openclaw-docs",
@@ -2575,7 +2588,7 @@
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",
-      "sourceRank": 198
+      "sourceRank": 199
     },
     {
       "title": "tutor-skills",
@@ -2585,19 +2598,6 @@
       "url": "https://github.com/bevibing/tutor-skills",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=tutor-skills",
       "sourceCategoryOriginal": "AI Agents",
-      "sourceCategoryZh": "效率与办公",
-      "field": "办公效率",
-      "subcategory": "效率与办公",
-      "sourceRank": 199
-    },
-    {
-      "title": "docformat-gui",
-      "descriptionOriginal": "公文格式自动处理工具（可本地运行）",
-      "descriptionZh": "公文格式自动处理工具（可本地运行）",
-      "type": "skill",
-      "url": "https://github.com/KaguraNanaga/docformat-gui",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=docformat-gui",
-      "sourceCategoryOriginal": "Documentation",
       "sourceCategoryZh": "效率与办公",
       "field": "办公效率",
       "subcategory": "效率与办公",

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T07:27:22Z",
+  "fetchedAt": "2026-12-24T19:32:02Z",
   "sourceUrl": "https://ai-bot.cn/",
   "coverage": "只取首页公开的前 40 个工具卡和 38 个分类锚点；按 robots 限制，不抓搜索页或全站详情。",
   "items": [
@@ -121,6 +121,19 @@
       "sourceRank": 9
     },
     {
+      "title": "YouArt",
+      "descriptionOriginal": "面向创作者的多模型AI创作平台",
+      "descriptionZh": "面向创作者的多模型AI创作平台",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/92738.html",
+      "sourceUrl": "https://ai-bot.cn/sites/92738.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 10
+    },
+    {
       "title": "马良写作",
       "descriptionOriginal": "专注长篇小说的 AI Agent 写作与工作流平台",
       "descriptionZh": "专注长篇小说的 AI Agent 写作与工作流平台",
@@ -131,7 +144,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 10
+      "sourceRank": 11
     },
     {
       "title": "网文小说工坊",
@@ -144,7 +157,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 11
+      "sourceRank": 12
     },
     {
       "title": "NextAI",
@@ -157,7 +170,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "商业运营",
       "subcategory": "AI 工具",
-      "sourceRank": 12
+      "sourceRank": 13
     },
     {
       "title": "StarCut",
@@ -170,7 +183,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "设计创意",
       "subcategory": "AI 工具",
-      "sourceRank": 13
+      "sourceRank": 14
     },
     {
       "title": "TalentsAI",
@@ -179,19 +192,6 @@
       "type": "tool",
       "url": "https://ai-bot.cn/sites/92423.html",
       "sourceUrl": "https://ai-bot.cn/sites/92423.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "数据分析",
-      "subcategory": "AI 工具",
-      "sourceRank": 14
-    },
-    {
-      "title": "Xpert",
-      "descriptionOriginal": "AI 大模型专家数据平台",
-      "descriptionZh": "AI 大模型专家数据平台",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/92432.html",
-      "sourceUrl": "https://ai-bot.cn/sites/92432.html",
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
       "field": "数据分析",
