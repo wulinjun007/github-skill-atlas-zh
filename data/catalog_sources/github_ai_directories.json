@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-23T19:37:16Z",
+  "fetchedAt": "2026-12-24T07:27:32Z",
   "sourceUrl": "https://github.com/search?q=topic%3Aai-tools-directory&type=repositories&s=stars&o=desc",
   "coverage": {
     "scope": "GitHub repository search: topic:ai-tools-directory，按总 Star 数降序取前 40；不是 Trending 热榜或质量排名",
-    "availableOnReadPages": 101,
+    "availableOnReadPages": 102,
     "collected": 40,
     "categoryCount": 1,
     "note": "Star 数可变，项目许可证与实际维护状况需点原仓库核对。"
