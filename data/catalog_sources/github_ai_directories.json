@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-24T19:32:19Z",
+  "fetchedAt": "2026-12-25T07:41:12Z",
   "sourceUrl": "https://github.com/search?q=topic%3Aai-tools-directory&type=repositories&s=stars&o=desc",
   "coverage": {
     "scope": "GitHub repository search: topic:ai-tools-directory，按总 Star 数降序取前 40；不是 Trending 热榜或质量排名",
-    "availableOnReadPages": 103,
+    "availableOnReadPages": 102,
     "collected": 40,
     "categoryCount": 1,
     "note": "Star 数可变，项目许可证与实际维护状况需点原仓库核对。"
@@ -262,12 +262,12 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
-      "title": "youraibot/AI-Toolkit",
-      "descriptionOriginal": "Unlock the power of AIGC LLM large models and the latest AI tools. AI-Toolkit offers essential resources for AI applications, graphics, technology learning, and more. Elevate your AI projects with must-have libraries and frameworks. Stay ahead in AI development with this comprehensive toolkit.",
+      "title": "archestack/best-of-ai",
+      "descriptionOriginal": "Open-source AI, ranked: apps, agents, models and the tools around them, each with strengths, weaknesses and a score from real GitHub signals. Re-checked twice a day.",
       "descriptionZh": "",
       "type": "GitHub项目",
-      "url": "https://github.com/youraibot/AI-Toolkit",
-      "sourceUrl": "https://github.com/youraibot/AI-Toolkit",
+      "url": "https://github.com/archestack/best-of-ai",
+      "sourceUrl": "https://github.com/archestack/best-of-ai",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
@@ -276,12 +276,12 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
-      "title": "archestack/best-of-ai",
-      "descriptionOriginal": "Open-source AI, ranked: apps, agents, models and the tools around them, each with strengths, weaknesses and a score from real GitHub signals. Re-checked twice a day.",
+      "title": "youraibot/AI-Toolkit",
+      "descriptionOriginal": "Unlock the power of AIGC LLM large models and the latest AI tools. AI-Toolkit offers essential resources for AI applications, graphics, technology learning, and more. Elevate your AI projects with must-have libraries and frameworks. Stay ahead in AI development with this comprehensive toolkit.",
       "descriptionZh": "",
       "type": "GitHub项目",
-      "url": "https://github.com/archestack/best-of-ai",
-      "sourceUrl": "https://github.com/archestack/best-of-ai",
+      "url": "https://github.com/youraibot/AI-Toolkit",
+      "sourceUrl": "https://github.com/youraibot/AI-Toolkit",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",

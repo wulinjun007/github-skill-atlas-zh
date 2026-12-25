@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T19:32:12Z",
+  "fetchedAt": "2026-12-25T07:41:00Z",
   "sourceUrl": "https://www.aigc.cn/",
   "coverage": {
     "scope": "首页静态可见的 AI 工具卡及原站更多工具分类入口",
@@ -7,7 +7,7 @@
     "collected": 377,
     "maxItems": 500,
     "categoryCount": 17,
-    "fetchedAt": "2026-12-25T03:32:12+08:00",
+    "fetchedAt": "2026-12-25T15:41:00+08:00",
     "note": "部分条目经目录方的外跳/推广域名；保留页面原始 URL 和分类，不推断产品官网。",
     "failures": []
   },
@@ -272,7 +272,7 @@
     },
     {
       "title": "即梦AI视频生成",
-      "descriptionOriginal": "SeeDance2.6全球发布，支持多镜头和运镜",
+      "descriptionOriginal": "SeeDance2.5全球发布，支持多镜头和运镜",
       "type": "AI工具",
       "url": "https://jimeng.jianying.com/ai-tool/home/?utm_medium=aitools&utm_source=aigc&utm_campaign=null&utm_content=hw_jm_aigc",
       "sourceUrl": "https://www.aigc.cn/favorites/ai-video-generator",
@@ -281,7 +281,7 @@
       "field": "内容创作",
       "subcategory": "AIGC视频创作",
       "sourceRank": 2,
-      "descriptionZh": "SeeDance2.6全球发布，支持多镜头和运镜"
+      "descriptionZh": "SeeDance2.5全球发布，支持多镜头和运镜"
     },
     {
       "title": "稿定AI-文生图",
@@ -375,17 +375,17 @@
       "descriptionZh": "AIGC教程涵盖了GPT进阶教程、AI绘画教程(例如Midjourney、Stable Diffusion)、电商设计等多种AI设计培训课。"
     },
     {
-      "title": "千问办公",
-      "descriptionOriginal": "阿里巴巴推出的一款专业级 AI 协同办公平台，由钉钉业务线主导研发。它并非一个简单的对话式 AI 助手，而是一个能够理解、拆解并执行复杂任务的 AI Agent（智能体）系统，旨在实现从“任务”到“交付”的全流程自动化。",
+      "title": "WorkBuddy",
+      "descriptionOriginal": "桌面智能体 办公新范式",
       "type": "AI工具",
-      "url": "https://qwenwork.cn/download?utm_source=hengwei&utm_content=banner02",
+      "url": "https://dis.chatdesks.cn/workbuddy/?channel=aigc",
       "sourceUrl": "https://www.aigc.cn/favorites/desktop-ai-assistant",
       "sourceCategoryOriginal": "AI 智能体平台",
       "sourceCategoryZh": "AI 智能体平台",
       "field": "模型平台",
       "subcategory": "AI 智能体平台",
       "sourceRank": 2,
-      "descriptionZh": "阿里巴巴推出的一款专业级 AI 协同办公平台，由钉钉业务线主导研发。它并非一个简单的对话式 AI 助手，而是一个能够理解、拆解并执行复杂任务的 AI Agent（智能体）系统，旨在实现从“任务”到“交付”的全流程自动化。"
+      "descriptionZh": "桌面智能体 办公新范式"
     },
     {
       "title": "小浣熊AI助手",
@@ -815,17 +815,17 @@
       "descriptionZh": "小白也能看懂的Codex入门课程：这是一门面向新手的入门课程，主要教授如何下载和安装 Codex 桌面版。"
     },
     {
-      "title": "WorkBuddy",
-      "descriptionOriginal": "桌面智能体 办公新范式",
+      "title": "ArkClaw",
+      "descriptionOriginal": "火山引擎推出的7×24在线专属智能伙伴",
       "type": "AI工具",
-      "url": "https://dis.chatdesks.cn/workbuddy/?channel=aigc",
+      "url": "http://dis.chatdesks.cn/chatdesk/hsyqaigc.html",
       "sourceUrl": "https://www.aigc.cn/favorites/desktop-ai-assistant",
       "sourceCategoryOriginal": "AI 智能体平台",
       "sourceCategoryZh": "AI 智能体平台",
       "field": "模型平台",
       "subcategory": "AI 智能体平台",
       "sourceRank": 4,
-      "descriptionZh": "桌面智能体 办公新范式"
+      "descriptionZh": "火山引擎推出的7×24在线专属智能伙伴"
     },
     {
       "title": "Meoo 秒悟",
@@ -918,17 +918,17 @@
       "sourceRank": 5
     },
     {
-      "title": "笔灵AI写作",
-      "descriptionOriginal": "全能型AI写作工具！3分钟生成论文初稿，一键降重降AI，自动生成答辩PPT和自述稿；写小说可拆解爆款、生成大纲、扩写剧情，减少卡文。另有600+专业写作模板，覆盖多行业写作需求，从论文到网文，起稿、扩写、修改都能用。",
+      "title": "小橡皮-AI内容一键变人味",
+      "descriptionOriginal": "一键去AI味，将机器味重的内容改得更有活人感，防止因为 AI 内容被平台打上 AI 标签，以及限流。发布前检测敏感表达与违禁词，减少内容违规和限流风险发布。",
       "type": "AI工具",
-      "url": "https://ibiling.cn/?from=aigc.cn",
+      "url": "https://xiangpiai.cn/workspace?from=aigcxiangpi",
       "sourceUrl": "https://www.aigc.cn/favorites/ai-writing-tools",
       "sourceCategoryOriginal": "AIGC写作平台",
       "sourceCategoryZh": "AIGC写作平台",
       "field": "内容创作",
       "subcategory": "AIGC写作平台",
       "sourceRank": 5,
-      "descriptionZh": "全能型AI写作工具！3分钟生成论文初稿，一键降重降AI，自动生成答辩PPT和自述稿；写小说可拆解爆款、生成大纲、扩写剧情，减少卡文。另有600+专业写作模板，覆盖多行业写作需求，从论文到网文，起稿、扩写、修改都能用。"
+      "descriptionZh": "一键去AI味，将机器味重的内容改得更有活人感，防止因为 AI 内容被平台打上 AI 标签，以及限流。发布前检测敏感表达与违禁词，减少内容违规和限流风险发布。"
     },
     {
       "title": "商汤Seko",
@@ -1035,17 +1035,17 @@
       "descriptionZh": "每天一节免费AIGC视频课！"
     },
     {
-      "title": "ArkClaw",
-      "descriptionOriginal": "火山引擎推出的7×24在线专属智能伙伴",
+      "title": "DuMate",
+      "descriptionOriginal": "国产企业级满血版 OpenClaw（龙虾）AI 智能体框架",
       "type": "AI工具",
-      "url": "http://dis.chatdesks.cn/chatdesk/hsyqaigc.html",
+      "url": "https://dumate.cn/download?track=1063479t&sub_track=02cE&dutoken=3.s%3A%2F%C2%A5%5EYrSKf2Qacn%5E%25",
       "sourceUrl": "https://www.aigc.cn/favorites/desktop-ai-assistant",
       "sourceCategoryOriginal": "AI 智能体平台",
       "sourceCategoryZh": "AI 智能体平台",
       "field": "模型平台",
       "subcategory": "AI 智能体平台",
       "sourceRank": 5,
-      "descriptionZh": "火山引擎推出的7×24在线专属智能伙伴"
+      "descriptionZh": "国产企业级满血版 OpenClaw（龙虾）AI 智能体框架"
     },
     {
       "title": "CodeBuddy",
@@ -1138,17 +1138,17 @@
       "sourceRank": 6
     },
     {
-      "title": "小鱼AI写作",
-      "descriptionOriginal": "满足自媒体人和办公人写作创作的在线智能AI写作平台，可以用AI自动生成高质量原创内容，内容创作覆盖多种类型，满足不同场景、人群的AI创作需求以及提供个性化的自定",
+      "title": "笔灵AI写作",
+      "descriptionOriginal": "全能型AI写作工具！3分钟生成论文初稿，一键降重降AI，自动生成答辩PPT和自述稿；写小说可拆解爆款、生成大纲、扩写剧情，减少卡文。另有600+专业写作模板，覆盖多行业写作需求，从论文到网文，起稿、扩写、修改都能用。",
       "type": "AI工具",
-      "url": "https://www.xiaoyuxiezuo.com/AI_A13d921",
+      "url": "https://ibiling.cn/?from=aigc.cn",
       "sourceUrl": "https://www.aigc.cn/favorites/ai-writing-tools",
       "sourceCategoryOriginal": "AIGC写作平台",
       "sourceCategoryZh": "AIGC写作平台",
       "field": "内容创作",
       "subcategory": "AIGC写作平台",
       "sourceRank": 6,
-      "descriptionZh": "满足自媒体人和办公人写作创作的在线智能AI写作平台，可以用AI自动生成高质量原创内容，内容创作覆盖多种类型，满足不同场景、人群的AI创作需求以及提供个性化的自定"
+      "descriptionZh": "全能型AI写作工具！3分钟生成论文初稿，一键降重降AI，自动生成答辩PPT和自述稿；写小说可拆解爆款、生成大纲、扩写剧情，减少卡文。另有600+专业写作模板，覆盖多行业写作需求，从论文到网文，起稿、扩写、修改都能用。"
     },
     {
       "title": "AniShort-AI影视剧",
@@ -1255,17 +1255,17 @@
       "descriptionZh": "每天一节免费AIGC视频课！"
     },
     {
-      "title": "DuMate",
-      "descriptionOriginal": "国产企业级满血版 OpenClaw（龙虾）AI 智能体框架",
+      "title": "千问办公",
+      "descriptionOriginal": "阿里巴巴推出的一款专业级 AI 协同办公平台，由钉钉业务线主导研发。它并非一个简单的对话式 AI 助手，而是一个能够理解、拆解并执行复杂任务的 AI Agent（智能体）系统，旨在实现从“任务”到“交付”的全流程自动化。",
       "type": "AI工具",
-      "url": "https://dumate.cn/download?track=1063479t&sub_track=02cE&dutoken=3.s%3A%2F%C2%A5%5EYrSKf2Qacn%5E%25",
+      "url": "https://assets.qwenwork.cn/release/latest/qwenworkcn-setup-x64.exe?response-content-disposition=attachment%3Bfilename%3Dqwenworkcn-xingdoukejiDownload118_setup-x64.exe",
       "sourceUrl": "https://www.aigc.cn/favorites/desktop-ai-assistant",
       "sourceCategoryOriginal": "AI 智能体平台",
       "sourceCategoryZh": "AI 智能体平台",
       "field": "模型平台",
       "subcategory": "AI 智能体平台",
       "sourceRank": 6,
-      "descriptionZh": "国产企业级满血版 OpenClaw（龙虾）AI 智能体框架"
+      "descriptionZh": "阿里巴巴推出的一款专业级 AI 协同办公平台，由钉钉业务线主导研发。它并非一个简单的对话式 AI 助手，而是一个能够理解、拆解并执行复杂任务的 AI Agent（智能体）系统，旨在实现从“任务”到“交付”的全流程自动化。"
     },
     {
       "title": "网易智企-Codewave",
@@ -1553,8 +1553,8 @@
       "descriptionZh": "阿里巴巴达摩院医疗AI医学影像早筛平台达医智影，结合阿里云算力，赋能医学影像癌症AI筛检，致力癌症早筛、肿瘤筛查等各类急症和慢病的早期检查，为实现筛查精准性提升，以及平扫CT+AI多癌筛查能力成为可能。"
     },
     {
-      "title": "即梦AI-Seedance2.6",
-      "descriptionOriginal": "SeeDance2.6 最新发布",
+      "title": "即梦AI-Seedance2.5",
+      "descriptionOriginal": "SeeDance2.5 全球发布",
       "type": "AI工具",
       "url": "https://jimeng.jianying.com/ai-tool/home/?utm_medium=aitools&utm_source=aigc&utm_campaign=null&utm_content=hw_jm_aigc",
       "sourceUrl": "https://www.aigc.cn/",
@@ -1563,7 +1563,7 @@
       "field": "其他",
       "subcategory": "AIGC工具推荐",
       "sourceRank": 8,
-      "descriptionZh": "SeeDance2.6 最新发布"
+      "descriptionZh": "SeeDance2.5 全球发布"
     },
     {
       "title": "讯飞星火",
@@ -2421,30 +2421,30 @@
       "descriptionZh": "通过语音识别、图片识别、大语言模型等技术，帮助医生自动生成病历，提升病历书写效率和质量，同时保护患者隐私"
     },
     {
-      "title": "千问办公",
-      "descriptionOriginal": "阿里巴巴推出的一款专业级 AI 协同办公平台",
+      "title": "闪剪AI",
+      "descriptionOriginal": "让视频创作更简单，AI一键成片！",
       "type": "AI工具",
-      "url": "https://qwenwork.cn/download?utm_source=hengwei&utm_content=banner02",
+      "url": "https://app.shanjian.tv/?channel=base_channel&gravity_p=rmdma59HsEMUu0oD&turbo_vid=gravity",
       "sourceUrl": "https://www.aigc.cn/",
       "sourceCategoryOriginal": "AIGC工具推荐",
       "sourceCategoryZh": "AIGC工具推荐",
       "field": "其他",
       "subcategory": "AIGC工具推荐",
       "sourceRank": 12,
-      "descriptionZh": "阿里巴巴推出的一款专业级 AI 协同办公平台"
+      "descriptionZh": "让视频创作更简单，AI一键成片！"
     },
     {
-      "title": "切问学术-AI文献综述",
-      "descriptionOriginal": "学术版codex，0幻觉 5.1亿+真实文献，综述引用篇篇可查！支持Astra6.3图转svg/可编辑PPT！",
+      "title": "切问学术 – 学术Codex",
+      "descriptionOriginal": "复旦自研AI Agent，0幻觉3.6亿真实文献",
       "type": "AI工具",
-      "url": "https://qiewenpaper.com/zh/literature-review?utm_source=aigc.cn",
+      "url": "https://qiewenpaper.com/zh?utm_source=aigc.cn",
       "sourceUrl": "https://www.aigc.cn/favorites/ai-writing-tools",
       "sourceCategoryOriginal": "AIGC写作平台",
       "sourceCategoryZh": "AIGC写作平台",
       "field": "内容创作",
       "subcategory": "AIGC写作平台",
       "sourceRank": 12,
-      "descriptionZh": "学术版codex，0幻觉 5.1亿+真实文献，综述引用篇篇可查！支持Astra6.3图转svg/可编辑PPT！"
+      "descriptionZh": "复旦自研AI Agent，0幻觉3.6亿真实文献"
     },
     {
       "title": "Liblib AI – 视频",
@@ -2554,7 +2554,7 @@
       "title": "讯飞AStudio",
       "descriptionOriginal": "过程透明、权限可控且生态丰富的桌面级生产力工具",
       "type": "AI工具",
-      "url": "https://astudio.cgref.cn/s/1zn5d8pkqm",
+      "url": "https://agent.xfyun.cn/overview/",
       "sourceUrl": "https://www.aigc.cn/favorites/desktop-ai-assistant",
       "sourceCategoryOriginal": "AI 智能体平台",
       "sourceCategoryZh": "AI 智能体平台",
@@ -3045,17 +3045,17 @@
       "descriptionZh": "基于人工智能与数据可视化技术为您提供全面直观的食物营养成分与科学食疗方案。"
     },
     {
-      "title": "闪剪AI",
-      "descriptionOriginal": "让视频创作更简单，AI一键成片！",
+      "title": "UP求职 – 发现职位",
+      "descriptionOriginal": "专业的求职顾问 AI，帮你搞定写简历、找职位、面试全流程，一路陪你拿 Offer",
       "type": "AI工具",
-      "url": "https://app.shanjian.tv/?channel=base_channel&gravity_p=rmdma59HsEMUu0oD&turbo_vid=gravity",
+      "url": "https://upcv.tech/invite/INV1CHOLBT6",
       "sourceUrl": "https://www.aigc.cn/",
       "sourceCategoryOriginal": "AIGC工具推荐",
       "sourceCategoryZh": "AIGC工具推荐",
       "field": "其他",
       "subcategory": "AIGC工具推荐",
       "sourceRank": 15,
-      "descriptionZh": "让视频创作更简单，AI一键成片！"
+      "descriptionZh": "专业的求职顾问 AI，帮你搞定写简历、找职位、面试全流程，一路陪你拿 Offer"
     },
     {
       "title": "Paperpal",
@@ -3630,17 +3630,17 @@
       "descriptionZh": "Gleamer 是一家专注于放射学领域的人工智能公司，其首款临床 AI 应用程序 BoneView 成为全球骨创伤 X 射线解读的标准，高效识别骨折、关节积液、脱位和骨病变等病变"
     },
     {
-      "title": "慧言AI",
-      "descriptionOriginal": "一站式AI解决方案，全能聚合平台",
+      "title": "小鱼AI写作",
+      "descriptionOriginal": "满足自媒体人和办公人写作创作的在线智能AI写作平台，可以用AI自动生成高质量原创内容，内容创作覆盖多种类型，满足不同场景、人群的AI创作需求以及提供个性化的自定",
       "type": "AI工具",
-      "url": "https://l.huiyan-ai.cn/s/AM5JOF",
+      "url": "https://www.xiaoyuxiezuo.com/AI_A13d921",
       "sourceUrl": "https://www.aigc.cn/favorites/ai-writing-tools",
       "sourceCategoryOriginal": "AIGC写作平台",
       "sourceCategoryZh": "AIGC写作平台",
       "field": "内容创作",
       "subcategory": "AIGC写作平台",
       "sourceRank": 18,
-      "descriptionZh": "一站式AI解决方案，全能聚合平台"
+      "descriptionZh": "满足自媒体人和办公人写作创作的在线智能AI写作平台，可以用AI自动生成高质量原创内容，内容创作覆盖多种类型，满足不同场景、人群的AI创作需求以及提供个性化的自定"
     },
     {
       "title": "OiiOii",
@@ -3812,17 +3812,17 @@
       "descriptionZh": "BioticsAI 是一款人工智能驱动的软件，专注于妇产科领域，提供胎儿异常筛查验证、胎儿脆弱部位定位和自动化报告生成等功能。"
     },
     {
-      "title": "摄图AI写作",
-      "descriptionOriginal": "超会言AI提供免费的AI文章写作、论文生成、学术报告撰写，只需输入主题，即可获得高质量的文章，自动化内容创作，为您带来超多的创作灵感。",
+      "title": "慧言AI",
+      "descriptionOriginal": "一站式AI解决方案，全能聚合平台",
       "type": "AI工具",
-      "url": "https://ai.699pic.com/superai/template?from=326",
+      "url": "https://l.huiyan-ai.cn/s/AM5JOF",
       "sourceUrl": "https://www.aigc.cn/favorites/ai-writing-tools",
       "sourceCategoryOriginal": "AIGC写作平台",
       "sourceCategoryZh": "AIGC写作平台",
       "field": "内容创作",
       "subcategory": "AIGC写作平台",
       "sourceRank": 19,
-      "descriptionZh": "超会言AI提供免费的AI文章写作、论文生成、学术报告撰写，只需输入主题，即可获得高质量的文章，自动化内容创作，为您带来超多的创作灵感。"
+      "descriptionZh": "一站式AI解决方案，全能聚合平台"
     },
     {
       "title": "海螺AI视频",
@@ -3994,17 +3994,17 @@
       "descriptionZh": "专为临床医生设计的 AI 医疗记录工具，通过自动化记录医疗笔记，帮助医生节省时间，提高工作效率，让他们能够更专注于与患者的互动和提供优质的医疗服务。"
     },
     {
-      "title": "AI内容管家",
-      "descriptionOriginal": "AI驱动的SEO挖词、写作、发布工具",
+      "title": "摄图AI写作",
+      "descriptionOriginal": "超会言AI提供免费的AI文章写作、论文生成、学术报告撰写，只需输入主题，即可获得高质量的文章，自动化内容创作，为您带来超多的创作灵感。",
       "type": "AI工具",
-      "url": "https://guanjia.seowhy.com/?o3lzkd",
+      "url": "https://ai.699pic.com/superai/template?from=326",
       "sourceUrl": "https://www.aigc.cn/favorites/ai-writing-tools",
       "sourceCategoryOriginal": "AIGC写作平台",
       "sourceCategoryZh": "AIGC写作平台",
       "field": "内容创作",
       "subcategory": "AIGC写作平台",
       "sourceRank": 20,
-      "descriptionZh": "AI驱动的SEO挖词、写作、发布工具"
+      "descriptionZh": "超会言AI提供免费的AI文章写作、论文生成、学术报告撰写，只需输入主题，即可获得高质量的文章，自动化内容创作，为您带来超多的创作灵感。"
     },
     {
       "title": "PixTV",
@@ -4176,17 +4176,17 @@
       "descriptionZh": "技术与医疗专业人工智能健康平台"
     },
     {
-      "title": "橙篇",
-      "descriptionOriginal": "写长文不用愁，我帮你一键成篇",
+      "title": "AI内容管家",
+      "descriptionOriginal": "AI驱动的SEO挖词、写作、发布工具",
       "type": "AI工具",
-      "url": "https://cp.baidu.com/#/",
+      "url": "https://guanjia.seowhy.com/?o3lzkd",
       "sourceUrl": "https://www.aigc.cn/favorites/ai-writing-tools",
       "sourceCategoryOriginal": "AIGC写作平台",
       "sourceCategoryZh": "AIGC写作平台",
       "field": "内容创作",
       "subcategory": "AIGC写作平台",
       "sourceRank": 21,
-      "descriptionZh": "写长文不用愁，我帮你一键成篇"
+      "descriptionZh": "AI驱动的SEO挖词、写作、发布工具"
     },
     {
       "title": "Runway",
@@ -4358,17 +4358,17 @@
       "descriptionZh": "Lunit是一家上市公司，开发有助于征服癌症的医疗AI软件。对于癌症，生存通常取决于它被发现的早期程度，而Lunit的癌症筛查AI帮助医生更早地发现它。"
     },
     {
-      "title": "Postme",
-      "descriptionOriginal": "快速生成高质量外贸营销文案",
+      "title": "橙篇",
+      "descriptionOriginal": "写长文不用愁，我帮你一键成篇",
       "type": "AI工具",
-      "url": "https://www.postme.cn/",
+      "url": "https://cp.baidu.com/#/",
       "sourceUrl": "https://www.aigc.cn/favorites/ai-writing-tools",
       "sourceCategoryOriginal": "AIGC写作平台",
       "sourceCategoryZh": "AIGC写作平台",
       "field": "内容创作",
       "subcategory": "AIGC写作平台",
       "sourceRank": 22,
-      "descriptionZh": "快速生成高质量外贸营销文案"
+      "descriptionZh": "写长文不用愁，我帮你一键成篇"
     },
     {
       "title": "剪映CapCut",
@@ -4540,17 +4540,17 @@
       "descriptionZh": "GLASS有效的问题表述，也称为诊断性单行词，包括相关的人口统计学、相关病史或流行病学危险因素、疾病的持续时间和速度，以及关键体征和症状以及关键数据（实验室、影像学、体格检查数据）。"
     },
     {
-      "title": "有道写作",
-      "descriptionOriginal": "结合有道词典APP,手写英文习作拍照上传,图片转文字,快速批改",
+      "title": "Postme",
+      "descriptionOriginal": "快速生成高质量外贸营销文案",
       "type": "AI工具",
-      "url": "https://write.youdao.com/#/homepage",
+      "url": "https://www.postme.cn/",
       "sourceUrl": "https://www.aigc.cn/favorites/ai-writing-tools",
       "sourceCategoryOriginal": "AIGC写作平台",
       "sourceCategoryZh": "AIGC写作平台",
       "field": "内容创作",
       "subcategory": "AIGC写作平台",
       "sourceRank": 23,
-      "descriptionZh": "结合有道词典APP,手写英文习作拍照上传,图片转文字,快速批改"
+      "descriptionZh": "快速生成高质量外贸营销文案"
     },
     {
       "title": "ZeroCut AI",
@@ -4722,17 +4722,17 @@
       "descriptionZh": "woebot是您的个人心理健康盟友，可帮助您恢复自己的感觉。以临床研究为后盾，由 AI 提供支持。"
     },
     {
-      "title": "百度文库AI助手",
-      "descriptionOriginal": "智能PPT、智能创作、智能编辑、智能总结四大AI能力，全面提升文档生产力",
+      "title": "有道写作",
+      "descriptionOriginal": "结合有道词典APP,手写英文习作拍照上传,图片转文字,快速批改",
       "type": "AI工具",
-      "url": "https://wenku.baidu.com/ndlaunch/browse/chat?fr=dist_wk_aiasis&dist_source=kfpt-WD&utm_account=dist&searchFr=1&third_id=wkds_fac1faa6998fcc22bdd10d2a_400000007",
+      "url": "https://write.youdao.com/#/homepage",
       "sourceUrl": "https://www.aigc.cn/favorites/ai-writing-tools",
       "sourceCategoryOriginal": "AIGC写作平台",
       "sourceCategoryZh": "AIGC写作平台",
       "field": "内容创作",
       "subcategory": "AIGC写作平台",
       "sourceRank": 24,
-      "descriptionZh": "智能PPT、智能创作、智能编辑、智能总结四大AI能力，全面提升文档生产力"
+      "descriptionZh": "结合有道词典APP,手写英文习作拍照上传,图片转文字,快速批改"
     },
     {
       "title": "Haimeta",

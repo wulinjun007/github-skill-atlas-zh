@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T19:32:02Z",
+  "fetchedAt": "2026-12-25T07:40:52Z",
   "sourceUrl": "https://ai-bot.cn/",
   "coverage": "只取首页公开的前 40 个工具卡和 38 个分类锚点；按 robots 限制，不抓搜索页或全站详情。",
   "items": [
@@ -498,12 +498,12 @@
       "sourceRank": 38
     },
     {
-      "title": "Midjourney",
-      "descriptionOriginal": "AI图像和插画生成工具",
-      "descriptionZh": "AI图像和插画生成工具",
+      "title": "Pavo",
+      "descriptionOriginal": "Agnes AI 推出的 AI 图片创作工具",
+      "descriptionZh": "Agnes AI 推出的 AI 图片创作工具",
       "type": "tool",
-      "url": "https://ai-bot.cn/sites/56.html",
-      "sourceUrl": "https://ai-bot.cn/sites/56.html",
+      "url": "https://ai-bot.cn/sites/92676.html",
+      "sourceUrl": "https://ai-bot.cn/sites/92676.html",
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
       "field": "设计创意",
@@ -511,12 +511,12 @@
       "sourceRank": 39
     },
     {
-      "title": "Stable Diffusion",
-      "descriptionOriginal": "StabilityAI推出的文本到图像生成AI",
-      "descriptionZh": "StabilityAI推出的文本到图像生成AI",
+      "title": "Midjourney",
+      "descriptionOriginal": "AI图像和插画生成工具",
+      "descriptionZh": "AI图像和插画生成工具",
       "type": "tool",
-      "url": "https://ai-bot.cn/sites/123.html",
-      "sourceUrl": "https://ai-bot.cn/sites/123.html",
+      "url": "https://ai-bot.cn/sites/56.html",
+      "sourceUrl": "https://ai-bot.cn/sites/56.html",
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
       "field": "设计创意",

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T19:31:54Z",
+  "fetchedAt": "2026-12-25T07:40:41Z",
   "sourceUrl": "https://agent-skills.cc/zh",
   "coverage": "只索引中文首页直接展示的 24 条热门/最新技能及 12 个原站分类入口；目录搜索和 /api/* 受 robots 限制。",
   "items": [
@@ -44,8 +44,8 @@
     },
     {
       "title": "affaan-m/everything-claude-code",
-      "descriptionOriginal": "这是一份Node.js后端开发的黄金指南，收录了RESTful API设计、数据库优化、缓存策略等实战模式。就像有个资深架构师手把手教你写出工业级代码，从此告别低效的后端开发。",
-      "descriptionZh": "这是一份Node.js后端开发的黄金指南，收录了RESTful API设计、数据库优化、缓存策略等实战模式。就像有个资深架构师手把手教你写出工业级代码，从此告别低效的后端开发。",
+      "descriptionOriginal": "ECC（原名 Everything Claude Code）是面向 Claude Code、Codex、OpenCode、Cursor 等 AI 编程代理的工程化工具箱。它提供代理、技能、命令、钩子、规则、记忆和安全扫描，支持规划、测试、审查与持续改进。",
+      "descriptionZh": "ECC（原名 Everything Claude Code）是面向 Claude Code、Codex、OpenCode、Cursor 等 AI 编程代理的工程化工具箱。它提供代理、技能、命令、钩子、规则、记忆和安全扫描，支持规划、测试、审查与持续改进。",
       "type": "skill",
       "url": "https://agent-skills.cc/zh/skills/affaan-m-everything-claude-code",
       "sourceUrl": "https://agent-skills.cc/zh/skills/affaan-m-everything-claude-code",
@@ -96,14 +96,14 @@
     },
     {
       "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "descriptionOriginal": "UI UX Pro Max 是你的设计智囊团。它能瞬间给你57种流行UI风格、95套行业配色方案、56组字体搭配，还有各种图表推荐和UX规范。不管你是做SaaS后台还是电商首页，一句话就能获得专业设计方案。",
-      "descriptionZh": "UI UX Pro Max 是你的设计智囊团。它能瞬间给你57种流行UI风格、95套行业配色方案、56组字体搭配，还有各种图表推荐和UX规范。不管你是做SaaS后台还是电商首页，一句话就能获得专业设计方案。",
+      "descriptionOriginal": "UI UX Pro Max 是一个为多平台和多种框架提供专业 UI/UX 设计智能的 AI 技能。它支持设计系统生成、行业匹配、风格推荐、配色、字体和技术栈指南。",
+      "descriptionZh": "UI UX Pro Max 是一个为多平台和多种框架提供专业 UI/UX 设计智能的 AI 技能。它支持设计系统生成、行业匹配、风格推荐、配色、字体和技术栈指南。",
       "type": "skill",
       "url": "https://agent-skills.cc/zh/skills/nextlevelbuilder-ui-ux-pro-max-skill",
       "sourceUrl": "https://agent-skills.cc/zh/skills/nextlevelbuilder-ui-ux-pro-max-skill",
       "sourceCategoryOriginal": "热门 Skills",
       "sourceCategoryZh": "热门 Skills",
-      "field": "电商跨境",
+      "field": "设计创意",
       "subcategory": "精选技能",
       "sourceRank": 8
     },

@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://github.com/trending?since=weekly",
-  "fetchedAt": "2026-12-24T19:32:38Z",
+  "fetchedAt": "2026-12-25T07:44:19Z",
   "items": [
     {
       "rank": 1,
@@ -8,9 +8,9 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": 12236,
-      "forks": 764,
-      "periodStars": 9219
+      "stars": 12520,
+      "forks": 780,
+      "periodStars": 9476
     },
     {
       "rank": 2,
@@ -18,9 +18,9 @@
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
-      "stars": 12683,
-      "forks": 1329,
-      "periodStars": 1847
+      "stars": 12736,
+      "forks": 1335,
+      "periodStars": 2094
     },
     {
       "rank": 3,
@@ -28,9 +28,9 @@
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars": 14070,
-      "forks": 1048,
-      "periodStars": 3416
+      "stars": 14318,
+      "forks": 1056,
+      "periodStars": 3757
     },
     {
       "rank": 4,
@@ -38,9 +38,9 @@
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 75645,
-      "forks": 7321,
-      "periodStars": 4733
+      "stars": 75755,
+      "forks": 7331,
+      "periodStars": 3798
     },
     {
       "rank": 5,
@@ -48,9 +48,9 @@
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
-      "stars": 9747,
-      "forks": 923,
-      "periodStars": 2748
+      "stars": 10508,
+      "forks": 980,
+      "periodStars": 3416
     },
     {
       "rank": 6,
@@ -58,9 +58,9 @@
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars": 8032,
-      "forks": 793,
-      "periodStars": 2498
+      "stars": 8096,
+      "forks": 800,
+      "periodStars": 2406
     },
     {
       "rank": 7,
@@ -68,9 +68,9 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 13055,
-      "forks": 1517,
-      "periodStars": 3459
+      "stars": 13104,
+      "forks": 1521,
+      "periodStars": 2416
     },
     {
       "rank": 8,
@@ -78,9 +78,9 @@
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
-      "stars": 35980,
-      "forks": 1171,
-      "periodStars": 11651
+      "stars": 36558,
+      "forks": 1186,
+      "periodStars": 11887
     },
     {
       "rank": 9,
@@ -88,9 +88,9 @@
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
-      "stars": 43369,
-      "forks": 6824,
-      "periodStars": 2785
+      "stars": 43558,
+      "forks": 6852,
+      "periodStars": 3183
     },
     {
       "rank": 10,
@@ -98,9 +98,9 @@
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
-      "stars": 54890,
-      "forks": 7846,
-      "periodStars": 2983
+      "stars": 54975,
+      "forks": 7864,
+      "periodStars": 3231
     },
     {
       "rank": 11,
@@ -108,9 +108,9 @@
       "url": "https://github.com/0x4m4/hexstrike-ai",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
-      "stars": 16689,
-      "forks": 3389,
-      "periodStars": 2008
+      "stars": 16766,
+      "forks": 3398,
+      "periodStars": 2115
     },
     {
       "rank": 12,
@@ -118,9 +118,9 @@
       "url": "https://github.com/anomalyco/rune",
       "description": "Rune: Native UI framework",
       "language": "Rust",
-      "stars": 14422,
-      "forks": 658,
-      "periodStars": 3396
+      "stars": 14538,
+      "forks": 669,
+      "periodStars": 3444
     },
     {
       "rank": 13,
@@ -128,9 +128,9 @@
       "url": "https://github.com/commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
-      "stars": 66734,
-      "forks": 11704,
-      "periodStars": 1937
+      "stars": 66779,
+      "forks": 11713,
+      "periodStars": 1845
     },
     {
       "rank": 14,
@@ -138,9 +138,9 @@
       "url": "https://github.com/immich-app/immich",
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
-      "stars": 123862,
-      "forks": 8068,
-      "periodStars": 2189
+      "stars": 123950,
+      "forks": 8078,
+      "periodStars": 2210
     },
     {
       "rank": 15,
@@ -148,9 +148,9 @@
       "url": "https://github.com/NVIDIA/garak",
       "description": "the LLM vulnerability scanner",
       "language": "Python",
-      "stars": 12989,
-      "forks": 1921,
-      "periodStars": 2364
+      "stars": 13073,
+      "forks": 1931,
+      "periodStars": 2487
     }
   ]
 }
