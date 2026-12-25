@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T07:40:52Z",
+  "fetchedAt": "2026-12-25T19:20:16Z",
   "sourceUrl": "https://ai-bot.cn/",
   "coverage": "只取首页公开的前 40 个工具卡和 38 个分类锚点；按 robots 限制，不抓搜索页或全站详情。",
   "items": [
@@ -499,8 +499,8 @@
     },
     {
       "title": "Pavo",
-      "descriptionOriginal": "Agnes AI 推出的 AI 图片创作工具",
-      "descriptionZh": "Agnes AI 推出的 AI 图片创作工具",
+      "descriptionOriginal": "免费 AI 图片创作工具",
+      "descriptionZh": "免费 AI 图片创作工具",
       "type": "tool",
       "url": "https://ai-bot.cn/sites/92676.html",
       "sourceUrl": "https://ai-bot.cn/sites/92676.html",
