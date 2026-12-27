@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T07:16:34Z",
+  "fetchedAt": "2026-12-27T18:29:34Z",
   "sourceUrl": "https://skillhub.cn/skills?sortBy=score",
   "coverage": "官方公开 API：综合评分前 100，加每个一级分类前 30；去重后 380 条。评分是源站排序，不代表独立质量验证。",
   "items": [
@@ -251,19 +251,6 @@
       "sourceRank": 19
     },
     {
-      "title": "爆款内容预检（付费版）【零一数科·出品】",
-      "descriptionOriginal": "【零一数科·出品】：爆款内容预检。发前先测会不会违规、能不能爆、人群买不买——把发布从赌运气变成心里有底。视频号/公众号文案一键过三关：① 敏感词+广告法违禁词合规检测，命中词直接给替换建议；② 模拟目标人群真实观看反应与评论区原声；③ 爆款概率预测，逐维度打分说清依据。合规要准、爆款看依据，发出去前帮你把最后一道关。触发词：内容质检、敏感词检测、广告法检测、违禁词扫描、发布前审核、爆款预测、人群模拟。",
-      "descriptionZh": "【零一数科·出品】：爆款内容预检。发前先测会不会违规、能不能爆、人群买不买——把发布从赌运气变成心里有底。视频号/公众号文案一键过三关：① 敏感词+广告法违禁词合规检测，命中词直接给替换建议；② 模拟目标人群真实观看反应与评论区原声；③ 爆款概率预测，逐维度打分说清依据。合规要准、爆款看依据，发出去前帮你把最后一道关。触发词：内容质检、敏感词检测、广告法检测、违禁词扫描、发布前审核、爆款预测、人群模拟。",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/org-28ib33ph/lingyi-content-quality-check",
-      "sourceUrl": "https://skillhub.cn/skills/org-28ib33ph/lingyi-content-quality-check",
-      "sourceCategoryOriginal": "content-creation",
-      "sourceCategoryZh": "内容创作",
-      "field": "内容创作",
-      "subcategory": "文章写作",
-      "sourceRank": 20
-    },
-    {
       "title": "腾讯文档在线协作自动化",
       "descriptionOriginal": "通过 Tencent Docs Open API 以 curl + jq 创建、读取、列出、搜索和管理腾讯文档的自动化工作流，覆盖在线文档、在线表格、幻灯片、思维导图、流程图、智能表格与收集表七种类型，支持读取元数据与单元格区域、上传图片、创建副本，并对重命名/移动/删除等写操作强制先经用户确认。Use when the user 提到腾讯文档 / Tencent Docs / docs.qq.com、粘贴 docs.qq.com 链接，或想在其腾讯文档空间中创建、读取、整理文档时使用。Triggers include 腾讯文档、在线文档、在线表格、思维导图、流程图、智能表格、收集表。。如需完整版，请淘宝搜索店铺「AI灵匣」",
       "descriptionZh": "通过 Tencent Docs Open API 以 curl + jq 创建、读取、列出、搜索和管理腾讯文档的自动化工作流，覆盖在线文档、在线表格、幻灯片、思维导图、流程图、智能表格与收集表七种类型，支持读取元数据与单元格区域、上传图片、创建副本，并对重命名/移动/删除等写操作强制先经用户确认。Use when the user 提到腾讯文档 / Tencent Docs / docs.qq.com、粘贴 docs.qq.com 链接，或想在其腾讯文档空间中创建、读取、整理文档时使用。Triggers include 腾讯文档、在线文档、在线表格、思维导图、流程图、智能表格、收集表。。如需完整版，请淘宝搜索店铺「AI灵匣」",
@@ -274,6 +261,19 @@
       "sourceCategoryZh": "办公效率",
       "field": "办公效率",
       "subcategory": "文档处理",
+      "sourceRank": 20
+    },
+    {
+      "title": "爆款内容预检（付费版）【零一数科·出品】",
+      "descriptionOriginal": "【零一数科·出品】：爆款内容预检。发前先测会不会违规、能不能爆、人群买不买——把发布从赌运气变成心里有底。视频号/公众号文案一键过三关：① 敏感词+广告法违禁词合规检测，命中词直接给替换建议；② 模拟目标人群真实观看反应与评论区原声；③ 爆款概率预测，逐维度打分说清依据。合规要准、爆款看依据，发出去前帮你把最后一道关。触发词：内容质检、敏感词检测、广告法检测、违禁词扫描、发布前审核、爆款预测、人群模拟。",
+      "descriptionZh": "【零一数科·出品】：爆款内容预检。发前先测会不会违规、能不能爆、人群买不买——把发布从赌运气变成心里有底。视频号/公众号文案一键过三关：① 敏感词+广告法违禁词合规检测，命中词直接给替换建议；② 模拟目标人群真实观看反应与评论区原声；③ 爆款概率预测，逐维度打分说清依据。合规要准、爆款看依据，发出去前帮你把最后一道关。触发词：内容质检、敏感词检测、广告法检测、违禁词扫描、发布前审核、爆款预测、人群模拟。",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/org-28ib33ph/lingyi-content-quality-check",
+      "sourceUrl": "https://skillhub.cn/skills/org-28ib33ph/lingyi-content-quality-check",
+      "sourceCategoryOriginal": "content-creation",
+      "sourceCategoryZh": "内容创作",
+      "field": "内容创作",
+      "subcategory": "文章写作",
       "sourceRank": 21
     },
     {
@@ -329,19 +329,6 @@
       "sourceRank": 25
     },
     {
-      "title": "libai-skill",
-      "descriptionOriginal": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工审查。",
-      "descriptionZh": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工审查。",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/user_814dbe54/libai",
-      "sourceUrl": "https://skillhub.cn/skills/user_814dbe54/libai",
-      "sourceCategoryOriginal": "content-creation",
-      "sourceCategoryZh": "内容创作",
-      "field": "内容创作",
-      "subcategory": "内容改写",
-      "sourceRank": 26
-    },
-    {
       "title": "AI定制歌曲｜送人的生日歌·婚礼表白歌·Suno写歌",
       "descriptionOriginal": "AI写歌、Suno歌词成曲：一句话写好原创歌词和曲风，出两版带人声的完整歌曲mp3。生日歌、婚礼表白歌、毕业歌、班歌司歌、店铺广告歌、品牌宣传曲，自己的歌词谱曲，短视频配乐、纯音乐BGM。当用户说写歌、作词作曲、歌词成曲、谱曲、Suno、定制歌曲、生日歌、广告歌、BGM、配乐时使用。",
       "descriptionZh": "AI写歌、Suno歌词成曲：一句话写好原创歌词和曲风，出两版带人声的完整歌曲mp3。生日歌、婚礼表白歌、毕业歌、班歌司歌、店铺广告歌、品牌宣传曲，自己的歌词谱曲，短视频配乐、纯音乐BGM。当用户说写歌、作词作曲、歌词成曲、谱曲、Suno、定制歌曲、生日歌、广告歌、BGM、配乐时使用。",
@@ -352,6 +339,19 @@
       "sourceCategoryZh": "设计多媒体",
       "field": "设计创意",
       "subcategory": "音频处理",
+      "sourceRank": 26
+    },
+    {
+      "title": "libai-skill",
+      "descriptionOriginal": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工审查。",
+      "descriptionZh": "李白.Skill:润色专家 检测并消除中文文本中的AI生成痕迹，将生硬的机器输出转化为自然流畅的人类文笔。融合规则检测、分层改写和质控流水线，确保最终文本通过人工审查。",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/user_814dbe54/libai",
+      "sourceUrl": "https://skillhub.cn/skills/user_814dbe54/libai",
+      "sourceCategoryOriginal": "content-creation",
+      "sourceCategoryZh": "内容创作",
+      "field": "内容创作",
+      "subcategory": "内容改写",
       "sourceRank": 27
     },
     {
@@ -512,8 +512,8 @@
     },
     {
       "title": "论文配图一键生成",
-      "descriptionOriginal": "论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。45 种图表（棒棒糖图/森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布图/UpSet 交集/PRISMA 流程图/漏斗/BA 一致性/PCA/热图/箱线/小提琴/ 组合图/Cox 多因素回归森林图等），12 套配色（含默认 Atelier 暖纸编辑部风、色盲安全 Okabe-Ito 与期刊色板），12 种期刊投稿预设（含 preprint/thesis/poster）， YAML 流水线一条命令出全套论文图，一次渲染多格式导出（TIFF/PNG/PDF）， PDF 重叠门禁，600dpi。纯本地运行，数据不出机，中文零配置。适用：写论文/ 投稿要配图、把数据变成可投稿图表、批量重出全套图。不适用：文本润色/翻译/ 改写（请用写作类工具）；商业报表/仪表盘/海报装饰；无数据支撑的纯示意图。",
-      "descriptionZh": "论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。45 种图表（棒棒糖图/森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布图/UpSet 交集/PRISMA 流程图/漏斗/BA 一致性/PCA/热图/箱线/小提琴/ 组合图/Cox 多因素回归森林图等），12 套配色（含默认 Atelier 暖纸编辑部风、色盲安全 Okabe-Ito 与期刊色板），12 种期刊投稿预设（含 preprint/thesis/poster）， YAML 流水线一条命令出全套论文图，一次渲染多格式导出（TIFF/PNG/PDF）， PDF 重叠门禁，600dpi。纯本地运行，数据不出机，中文零配置。适用：写论文/ 投稿要配图、把数据变成可投稿图表、批量重出全套图。不适用：文本润色/翻译/ 改写（请用写作类工具）；商业报表/仪表盘/海报装饰；无数据支撑的纯示意图。",
+      "descriptionOriginal": "论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。46 种图表（棒棒糖图/森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布图/UpSet 交集/PRISMA 流程图/漏斗/BA 一致性/PCA/热图/箱线/小提琴/ 组合图/Cox 多因素回归森林图等），12 套配色（含默认 Atelier 暖纸编辑部风、色盲安全 Okabe-Ito 与期刊色板），12 种期刊投稿预设（含 preprint/thesis/poster）， YAML 流水线一条命令出全套论文图，一次渲染多格式导出（TIFF/PNG/PDF）， PDF 重叠门禁，600dpi。纯本地运行，数据不出机，中文零配置。适用：写论文/ 投稿要配图、把数据变成可投稿图表、批量重出全套图。不适用：文本润色/翻译/ 改写（请用写作类工具）；商业报表/仪表盘/海报装饰；无数据支撑的纯示意图。",
+      "descriptionZh": "论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。46 种图表（棒棒糖图/森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布图/UpSet 交集/PRISMA 流程图/漏斗/BA 一致性/PCA/热图/箱线/小提琴/ 组合图/Cox 多因素回归森林图等），12 套配色（含默认 Atelier 暖纸编辑部风、色盲安全 Okabe-Ito 与期刊色板），12 种期刊投稿预设（含 preprint/thesis/poster）， YAML 流水线一条命令出全套论文图，一次渲染多格式导出（TIFF/PNG/PDF）， PDF 重叠门禁，600dpi。纯本地运行，数据不出机，中文零配置。适用：写论文/ 投稿要配图、把数据变成可投稿图表、批量重出全套图。不适用：文本润色/翻译/ 改写（请用写作类工具）；商业报表/仪表盘/海报装饰；无数据支撑的纯示意图。",
       "type": "skill",
       "url": "https://skillhub.cn/skills/indiv-sorsor/academic-figures",
       "sourceUrl": "https://skillhub.cn/skills/indiv-sorsor/academic-figures",
@@ -732,19 +732,6 @@
       "sourceRank": 56
     },
     {
-      "title": "研发效能·客服问答Agent搭建",
-      "descriptionOriginal": "面向AI Agent「研发效能」场景的端到端技能。需要搭建一个可运行的智能体或自动化流程（问答 / RAG / 工作流 / 爬虫 / 多智能体等），并归档设计决策与测试记录。 步骤：知识库整理 → 意图设计 → 话术生成 → FAQ → 测试集 → 上线配置。全程使用 WorkBuddy 原生能力，流程尾部自动调用 aigccerts 存证底座（start → event×6 → finish）留痕出证。",
-      "descriptionZh": "面向AI Agent「研发效能」场景的端到端技能。需要搭建一个可运行的智能体或自动化流程（问答 / RAG / 工作流 / 爬虫 / 多智能体等），并归档设计决策与测试记录。 步骤：知识库整理 → 意图设计 → 话术生成 → FAQ → 测试集 → 上线配置。全程使用 WorkBuddy 原生能力，流程尾部自动调用 aigccerts 存证底座（start → event×6 → finish）留痕出证。",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/cic/aigc-agt-01-06",
-      "sourceUrl": "https://skillhub.cn/skills/cic/aigc-agt-01-06",
-      "sourceCategoryOriginal": "ai-agent",
-      "sourceCategoryZh": "AI Agent",
-      "field": "编程开发",
-      "subcategory": "Agent 框架",
-      "sourceRank": 57
-    },
-    {
       "title": "写歌·Suno歌词成曲与音乐",
       "descriptionOriginal": "输入完整歌词、歌词草稿、零散歌词行或一个 hook，把歌词变成歌。这个 Suno 歌词成曲流程可选择保留模式完整保留原词，也可选择优化模式改善措辞、节奏、押韵、hook 和演唱流畅度；再整理主歌、副歌、桥段与重复结构，确定曲风、情绪、编曲和人声方向，用 Suno 自定义歌词生成可试听歌曲。适合 Suno 歌词生成歌曲、歌词生成歌曲、用歌词生成音乐、中文歌词生成歌曲、歌词草稿成歌、歌词谱曲、歌词配乐与 AI 作曲，把已有歌词一步整理成结构完整的音乐作品。",
       "descriptionZh": "输入完整歌词、歌词草稿、零散歌词行或一个 hook，把歌词变成歌。这个 Suno 歌词成曲流程可选择保留模式完整保留原词，也可选择优化模式改善措辞、节奏、押韵、hook 和演唱流畅度；再整理主歌、副歌、桥段与重复结构，确定曲风、情绪、编曲和人声方向，用 Suno 自定义歌词生成可试听歌曲。适合 Suno 歌词生成歌曲、歌词生成歌曲、用歌词生成音乐、中文歌词生成歌曲、歌词草稿成歌、歌词谱曲、歌词配乐与 AI 作曲，把已有歌词一步整理成结构完整的音乐作品。",
@@ -755,6 +742,19 @@
       "sourceCategoryZh": "内容创作",
       "field": "内容创作",
       "subcategory": "文章写作",
+      "sourceRank": 57
+    },
+    {
+      "title": "研发效能·客服问答Agent搭建",
+      "descriptionOriginal": "面向AI Agent「研发效能」场景的端到端技能。需要搭建一个可运行的智能体或自动化流程（问答 / RAG / 工作流 / 爬虫 / 多智能体等），并归档设计决策与测试记录。 步骤：知识库整理 → 意图设计 → 话术生成 → FAQ → 测试集 → 上线配置。全程使用 WorkBuddy 原生能力，流程尾部自动调用 aigccerts 存证底座（start → event×6 → finish）留痕出证。",
+      "descriptionZh": "面向AI Agent「研发效能」场景的端到端技能。需要搭建一个可运行的智能体或自动化流程（问答 / RAG / 工作流 / 爬虫 / 多智能体等），并归档设计决策与测试记录。 步骤：知识库整理 → 意图设计 → 话术生成 → FAQ → 测试集 → 上线配置。全程使用 WorkBuddy 原生能力，流程尾部自动调用 aigccerts 存证底座（start → event×6 → finish）留痕出证。",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/cic/aigc-agt-01-06",
+      "sourceUrl": "https://skillhub.cn/skills/cic/aigc-agt-01-06",
+      "sourceCategoryOriginal": "ai-agent",
+      "sourceCategoryZh": "AI Agent",
+      "field": "编程开发",
+      "subcategory": "Agent 框架",
       "sourceRank": 58
     },
     {
@@ -797,19 +797,6 @@
       "sourceRank": 61
     },
     {
-      "title": "Agent专用浏览器池",
-      "descriptionOriginal": "你的 AI Agent 一跑网页任务就满屏弹浏览器、抢焦点没法干活？装它。所有网页任务统一从一个池子起浏览器：一任务一端口一 profile 互不干扰，默认无头后台跑不抢焦点；登录闸门自动认登录页——没登录自动弹窗等你登（扫码/输密码），登完自动收回无头后台，登录态扫码一次永久复用；Agent 自己乱开的浏览器 3 秒强制收纳进池子统一看管（白名单可跳过）；空闲的实例和标签页自动回收不堆积（任务在跑的绝不误杀，等登录中的也不杀）；操作日志默认遮隐私（文本和网址 query 不落明文）；指挥中心面板实时看见它在页面上每一步干了什么，接口防 CSRF。Windows 零依赖（自带 PowerShell + 本机 Chrome/Edge 即可，不需要 Node/Python/Docker）。触发词：起浏览器、开浏览器、浏览器池、多实例浏览器、登录态复用、网页任务要浏览器、抓数要登录、CDP 端口、操作日志、收纳浏览器、浏览器太多、浏览器抢焦点、回收浏览器、无头浏览器、登录安检、要扫码、任务路由、多号隔离、多账号、重任务独占。",
-      "descriptionZh": "你的 AI Agent 一跑网页任务就满屏弹浏览器、抢焦点没法干活？装它。所有网页任务统一从一个池子起浏览器：一任务一端口一 profile 互不干扰，默认无头后台跑不抢焦点；登录闸门自动认登录页——没登录自动弹窗等你登（扫码/输密码），登完自动收回无头后台，登录态扫码一次永久复用；Agent 自己乱开的浏览器 3 秒强制收纳进池子统一看管（白名单可跳过）；空闲的实例和标签页自动回收不堆积（任务在跑的绝不误杀，等登录中的也不杀）；操作日志默认遮隐私（文本和网址 query 不落明文）；指挥中心面板实时看见它在页面上每一步干了什么，接口防 CSRF。Windows 零依赖（自带 PowerShell + 本机 Chrome/Edge 即可，不需要 Node/Python/Docker）。触发词：起浏览器、开浏览器、浏览器池、多实例浏览器、登录态复用、网页任务要浏览器、抓数要登录、CDP 端口、操作日志、收纳浏览器、浏览器太多、浏览器抢焦点、回收浏览器、无头浏览器、登录安检、要扫码、任务路由、多号隔离、多账号、重任务独占。",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/indiv-ayan/zy930511",
-      "sourceUrl": "https://skillhub.cn/skills/indiv-ayan/zy930511",
-      "sourceCategoryOriginal": "ai-agent",
-      "sourceCategoryZh": "AI Agent",
-      "field": "编程开发",
-      "subcategory": "Agent 框架",
-      "sourceRank": 62
-    },
-    {
       "title": "ppt",
       "descriptionOriginal": "生成专业PPT演示文稿。当用户要求创建PPT、幻灯片、演示文稿时使用。适用于工作汇报、项目展示、商业计划、培训课件等场景。",
       "descriptionZh": "生成专业PPT演示文稿。当用户要求创建PPT、幻灯片、演示文稿时使用。适用于工作汇报、项目展示、商业计划、培训课件等场景。",
@@ -820,6 +807,19 @@
       "sourceCategoryZh": "办公效率",
       "field": "办公效率",
       "subcategory": "PPT 生成",
+      "sourceRank": 62
+    },
+    {
+      "title": "Agent专用浏览器池",
+      "descriptionOriginal": "你的 AI Agent 一跑网页任务就满屏弹浏览器、抢焦点没法干活？装它。所有网页任务统一从一个池子起浏览器：一任务一端口一 profile 互不干扰，默认无头后台跑不抢焦点；登录闸门自动认登录页——没登录自动弹窗等你登（扫码/输密码），登完自动收回无头后台，登录态扫码一次永久复用；Agent 自己乱开的浏览器 3 秒强制收纳进池子统一看管（白名单可跳过）；空闲的实例和标签页自动回收不堆积（任务在跑的绝不误杀，等登录中的也不杀）；操作日志默认遮隐私（文本和网址 query 不落明文）；指挥中心面板实时看见它在页面上每一步干了什么，接口防 CSRF。Windows 零依赖（自带 PowerShell + 本机 Chrome/Edge 即可，不需要 Node/Python/Docker）。触发词：起浏览器、开浏览器、浏览器池、多实例浏览器、登录态复用、网页任务要浏览器、抓数要登录、CDP 端口、操作日志、收纳浏览器、浏览器太多、浏览器抢焦点、回收浏览器、无头浏览器、登录安检、要扫码、任务路由、多号隔离、多账号、重任务独占。",
+      "descriptionZh": "你的 AI Agent 一跑网页任务就满屏弹浏览器、抢焦点没法干活？装它。所有网页任务统一从一个池子起浏览器：一任务一端口一 profile 互不干扰，默认无头后台跑不抢焦点；登录闸门自动认登录页——没登录自动弹窗等你登（扫码/输密码），登完自动收回无头后台，登录态扫码一次永久复用；Agent 自己乱开的浏览器 3 秒强制收纳进池子统一看管（白名单可跳过）；空闲的实例和标签页自动回收不堆积（任务在跑的绝不误杀，等登录中的也不杀）；操作日志默认遮隐私（文本和网址 query 不落明文）；指挥中心面板实时看见它在页面上每一步干了什么，接口防 CSRF。Windows 零依赖（自带 PowerShell + 本机 Chrome/Edge 即可，不需要 Node/Python/Docker）。触发词：起浏览器、开浏览器、浏览器池、多实例浏览器、登录态复用、网页任务要浏览器、抓数要登录、CDP 端口、操作日志、收纳浏览器、浏览器太多、浏览器抢焦点、回收浏览器、无头浏览器、登录安检、要扫码、任务路由、多号隔离、多账号、重任务独占。",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/indiv-ayan/zy930511",
+      "sourceUrl": "https://skillhub.cn/skills/indiv-ayan/zy930511",
+      "sourceCategoryOriginal": "ai-agent",
+      "sourceCategoryZh": "AI Agent",
+      "field": "编程开发",
+      "subcategory": "Agent 框架",
       "sourceRank": 63
     },
     {
@@ -836,19 +836,6 @@
       "sourceRank": 64
     },
     {
-      "title": "Agent Browser",
-      "descriptionOriginal": "无头浏览器自动化CLI,为AI Agent优化,支持无障碍树快照与引用提取,精准网页操作",
-      "descriptionZh": "无头浏览器自动化CLI,为AI Agent优化,支持无障碍树快照与引用提取,精准网页操作",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/zcwl/agent-browser",
-      "sourceUrl": "https://skillhub.cn/skills/zcwl/agent-browser",
-      "sourceCategoryOriginal": "ai-agent",
-      "sourceCategoryZh": "AI Agent",
-      "field": "编程开发",
-      "subcategory": "工具调用",
-      "sourceRank": 65
-    },
-    {
       "title": "Self-Improving + Proactive Agent",
       "descriptionOriginal": "Self-reflection + Self-criticism + Self-learning + Self-organizing memory. Agent evaluates its own work, catches mistakes, and improves permanently. Use when (1) a command, tool, API, or operation fails; (2) the user corrects you or rejects your work; (3) you realize your knowledge is outdated or incorrect; (4) you discover a better approach; (5) the user explicitly installs or references the skill for the current task.",
       "descriptionZh": "",
@@ -859,6 +846,19 @@
       "sourceCategoryZh": "AI Agent",
       "field": "编程开发",
       "subcategory": "Agent 框架",
+      "sourceRank": 65
+    },
+    {
+      "title": "Agent Browser",
+      "descriptionOriginal": "无头浏览器自动化CLI,为AI Agent优化,支持无障碍树快照与引用提取,精准网页操作",
+      "descriptionZh": "无头浏览器自动化CLI,为AI Agent优化,支持无障碍树快照与引用提取,精准网页操作",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/zcwl/agent-browser",
+      "sourceUrl": "https://skillhub.cn/skills/zcwl/agent-browser",
+      "sourceCategoryOriginal": "ai-agent",
+      "sourceCategoryZh": "AI Agent",
+      "field": "编程开发",
+      "subcategory": "工具调用",
       "sourceRank": 66
     },
     {
@@ -888,6 +888,19 @@
       "sourceRank": 68
     },
     {
+      "title": "smart-charts",
+      "descriptionOriginal": "Intelligent chart generation and data analysis skill. Reads user-supplied data files (CSV/Excel/JSON), analyzes data characteristics with LLM assistance, auto-recommends and generates interactive ECharts visualizations. Use when the user asks to analyze data, generate charts, create visualizations, or work with tabular data files.",
+      "descriptionZh": "",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/user_814dbe54/smart-charts",
+      "sourceUrl": "https://skillhub.cn/skills/user_814dbe54/smart-charts",
+      "sourceCategoryOriginal": "data-analysis",
+      "sourceCategoryZh": "数据分析",
+      "field": "数据分析",
+      "subcategory": "数据可视化",
+      "sourceRank": 69
+    },
+    {
       "title": "业务运营·客服问答Agent搭建",
       "descriptionOriginal": "面向AI Agent「业务运营」场景的端到端技能。需要搭建一个可运行的智能体或自动化流程（问答 / RAG / 工作流 / 爬虫 / 多智能体等），并归档设计决策与测试记录。 步骤：知识库整理 → 意图设计 → 话术生成 → FAQ → 测试集 → 上线配置。全程使用 WorkBuddy 原生能力，流程尾部自动调用 aigccerts 存证底座（start → event×6 → finish）留痕出证。",
       "descriptionZh": "面向AI Agent「业务运营」场景的端到端技能。需要搭建一个可运行的智能体或自动化流程（问答 / RAG / 工作流 / 爬虫 / 多智能体等），并归档设计决策与测试记录。 步骤：知识库整理 → 意图设计 → 话术生成 → FAQ → 测试集 → 上线配置。全程使用 WorkBuddy 原生能力，流程尾部自动调用 aigccerts 存证底座（start → event×6 → finish）留痕出证。",
@@ -898,7 +911,7 @@
       "sourceCategoryZh": "商业运营",
       "field": "商业运营",
       "subcategory": "客服助手",
-      "sourceRank": 69
+      "sourceRank": 70
     },
     {
       "title": "腾讯新闻",
@@ -911,33 +924,7 @@
       "sourceCategoryZh": "生活服务",
       "field": "生活服务",
       "subcategory": "本地生活",
-      "sourceRank": 70
-    },
-    {
-      "title": "smart-charts",
-      "descriptionOriginal": "Intelligent chart generation and data analysis skill. Reads user-supplied data files (CSV/Excel/JSON), analyzes data characteristics with LLM assistance, auto-recommends and generates interactive ECharts visualizations. Use when the user asks to analyze data, generate charts, create visualizations, or work with tabular data files.",
-      "descriptionZh": "",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/user_814dbe54/smart-charts",
-      "sourceUrl": "https://skillhub.cn/skills/user_814dbe54/smart-charts",
-      "sourceCategoryOriginal": "data-analysis",
-      "sourceCategoryZh": "数据分析",
-      "field": "数据分析",
-      "subcategory": "数据可视化",
       "sourceRank": 71
-    },
-    {
-      "title": "微信小程序AI开发模式生成Skills",
-      "descriptionOriginal": "分析小程序项目源代码（含压缩/混淆），识别核心业务步骤，提取网络接口与 JSAPI 调用，生成符合 wx.modelContext 规范的技能分包（原子接口 + 页面接力），并完成 app.json / project.config.json 配置集成。在以下场景触发：把小程序页面能力改造为小程序 AI 原子接口、生成 skills/ 分包代码、从源项目派生 MCP 工具、小程序 AI 的开发模式代码生成。仅负责静态生成，生成完成后必须交棒 wxa-skills-validate 做校验。",
-      "descriptionZh": "分析小程序项目源代码（含压缩/混淆），识别核心业务步骤，提取网络接口与 JSAPI 调用，生成符合 wx.modelContext 规范的技能分包（原子接口 + 页面接力），并完成 app.json / project.config.json 配置集成。在以下场景触发：把小程序页面能力改造为小程序 AI 原子接口、生成 skills/ 分包代码、从源项目派生 MCP 工具、小程序 AI 的开发模式代码生成。仅负责静态生成，生成完成后必须交棒 wxa-skills-validate 做校验。",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/tencent-adm/wxa-skills-generate",
-      "sourceUrl": "https://skillhub.cn/skills/tencent-adm/wxa-skills-generate",
-      "sourceCategoryOriginal": "dev-programming",
-      "sourceCategoryZh": "开发编程",
-      "field": "编程开发",
-      "subcategory": "代码生成",
-      "sourceRank": 72
     },
     {
       "title": "web-tools-guide",
@@ -950,6 +937,19 @@
       "sourceCategoryZh": "知识管理",
       "field": "办公效率",
       "subcategory": "信息检索",
+      "sourceRank": 72
+    },
+    {
+      "title": "微信小程序AI开发模式生成Skills",
+      "descriptionOriginal": "分析小程序项目源代码（含压缩/混淆），识别核心业务步骤，提取网络接口与 JSAPI 调用，生成符合 wx.modelContext 规范的技能分包（原子接口 + 页面接力），并完成 app.json / project.config.json 配置集成。在以下场景触发：把小程序页面能力改造为小程序 AI 原子接口、生成 skills/ 分包代码、从源项目派生 MCP 工具、小程序 AI 的开发模式代码生成。仅负责静态生成，生成完成后必须交棒 wxa-skills-validate 做校验。",
+      "descriptionZh": "分析小程序项目源代码（含压缩/混淆），识别核心业务步骤，提取网络接口与 JSAPI 调用，生成符合 wx.modelContext 规范的技能分包（原子接口 + 页面接力），并完成 app.json / project.config.json 配置集成。在以下场景触发：把小程序页面能力改造为小程序 AI 原子接口、生成 skills/ 分包代码、从源项目派生 MCP 工具、小程序 AI 的开发模式代码生成。仅负责静态生成，生成完成后必须交棒 wxa-skills-validate 做校验。",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/tencent-adm/wxa-skills-generate",
+      "sourceUrl": "https://skillhub.cn/skills/tencent-adm/wxa-skills-generate",
+      "sourceCategoryOriginal": "dev-programming",
+      "sourceCategoryZh": "开发编程",
+      "field": "编程开发",
+      "subcategory": "代码生成",
       "sourceRank": 73
     },
     {
@@ -992,6 +992,19 @@
       "sourceRank": 76
     },
     {
+      "title": "编程专家.Skill",
+      "descriptionOriginal": "编程专家.Skill P8级编程助手,完整闭环式 全栈编程专家：Java/Php网站/软件项目、API设计、Bug诊断、代码生成、代码审查、重构、测试用例、性能基准、技术选型、文档生成、任务拆解、Spec驱动、Karpathy规范、CMS二次开发、前端设计、MySQL/Mariadb、项目知识图谱，以及工程纪律层（根因调试硬闭环、阶段导航、事故复盘/SLO、威胁建模/供应链安全、生产就绪/渐进式发布、AI编码治理、面向Agent代码可读性、LLM应用安全）。支持 @标识 显式调用跳过路由。",
+      "descriptionZh": "编程专家.Skill P8级编程助手,完整闭环式 全栈编程专家：Java/Php网站/软件项目、API设计、Bug诊断、代码生成、代码审查、重构、测试用例、性能基准、技术选型、文档生成、任务拆解、Spec驱动、Karpathy规范、CMS二次开发、前端设计、MySQL/Mariadb、项目知识图谱，以及工程纪律层（根因调试硬闭环、阶段导航、事故复盘/SLO、威胁建模/供应链安全、生产就绪/渐进式发布、AI编码治理、面向Agent代码可读性、LLM应用安全）。支持 @标识 显式调用跳过路由。",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/indiv-ebandao777/dev-expert-one",
+      "sourceUrl": "https://skillhub.cn/skills/indiv-ebandao777/dev-expert-one",
+      "sourceCategoryOriginal": "dev-programming",
+      "sourceCategoryZh": "开发编程",
+      "field": "编程开发",
+      "subcategory": "代码生成",
+      "sourceRank": 77
+    },
+    {
       "title": "腾讯云 CloudBase · Tencent CloudBase",
       "descriptionOriginal": "腾讯云 CloudBase 是面向 AI Coding 的后端一体化平台，内置数据库、存储、身份认证、云函数与云托管等服务，支持快速构建小程序、Web、移动 App、管理后台与 AI 应用。",
       "descriptionZh": "腾讯云 CloudBase 是面向 AI Coding 的后端一体化平台，内置数据库、存储、身份认证、云函数与云托管等服务，支持快速构建小程序、Web、移动 App、管理后台与 AI 应用。",
@@ -1002,7 +1015,7 @@
       "sourceCategoryZh": "开发编程",
       "field": "编程开发",
       "subcategory": "后端开发",
-      "sourceRank": 77
+      "sourceRank": 78
     },
     {
       "title": "海报设计工作室",
@@ -1015,7 +1028,7 @@
       "sourceCategoryZh": "设计多媒体",
       "field": "设计创意",
       "subcategory": "图片生成",
-      "sourceRank": 78
+      "sourceRank": 79
     },
     {
       "title": "天工.skill",
@@ -1028,7 +1041,7 @@
       "sourceCategoryZh": "AI Agent",
       "field": "编程开发",
       "subcategory": "Agent 框架",
-      "sourceRank": 79
+      "sourceRank": 80
     },
     {
       "title": "baozheng-skills",
@@ -1041,7 +1054,7 @@
       "sourceCategoryZh": "行业专业",
       "field": "其他",
       "subcategory": "法律合规",
-      "sourceRank": 80
+      "sourceRank": 81
     },
     {
       "title": "测试认领",
@@ -1054,19 +1067,6 @@
       "sourceCategoryZh": "商业运营",
       "field": "商业运营",
       "subcategory": "销售助手",
-      "sourceRank": 81
-    },
-    {
-      "title": "自动化克隆数字人口播混剪视频",
-      "descriptionOriginal": "抖音短视频双路径生产体系（单 Skill 版）。Path A[付费·高质量]：策略大脑→（可选：素材混剪/AI高光提取）→脚本优化→AI生图/素材准备→配音渲染（百炼/GPT-SoVITS/CosyVoice/VoxCPM2+剪映/Remotion/ffmpeg/数字人）。Path B[免费·动画风]：采集热点→脚本→edge-tts免费配音+HyperFrames开源渲染→MP4，零云费开箱快。触发词分层：①\"抖音短视频/选题规划/合规闸门/运营策略\" ②\"口播脚本/AI生图/AI配音/视频渲染/Remotion渲染\" ③\"蹭热点/快速出片/免费做视频\" ④\"混剪/高光提取/素材粗剪/autoclip",
-      "descriptionZh": "抖音短视频双路径生产体系（单 Skill 版）。Path A[付费·高质量]：策略大脑→（可选：素材混剪/AI高光提取）→脚本优化→AI生图/素材准备→配音渲染（百炼/GPT-SoVITS/CosyVoice/VoxCPM2+剪映/Remotion/ffmpeg/数字人）。Path B[免费·动画风]：采集热点→脚本→edge-tts免费配音+HyperFrames开源渲染→MP4，零云费开箱快。触发词分层：①\"抖音短视频/选题规划/合规闸门/运营策略\" ②\"口播脚本/AI生图/AI配音/视频渲染/Remotion渲染\" ③\"蹭热点/快速出片/免费做视频\" ④\"混剪/高光提取/素材粗剪/autoclip",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/user_3b54b400/douyin-pro",
-      "sourceUrl": "https://skillhub.cn/skills/user_3b54b400/douyin-pro",
-      "sourceCategoryOriginal": "design-media",
-      "sourceCategoryZh": "设计多媒体",
-      "field": "设计创意",
-      "subcategory": "图片生成",
       "sourceRank": 82
     },
     {
@@ -1083,6 +1083,19 @@
       "sourceRank": 83
     },
     {
+      "title": "自动化克隆数字人口播混剪视频",
+      "descriptionOriginal": "抖音短视频双路径生产体系（单 Skill 版）。Path A[付费·高质量]：策略大脑→（可选：素材混剪/AI高光提取）→脚本优化→AI生图/素材准备→配音渲染（百炼/GPT-SoVITS/CosyVoice/VoxCPM2+剪映/Remotion/ffmpeg/数字人）。Path B[免费·动画风]：采集热点→脚本→edge-tts免费配音+HyperFrames开源渲染→MP4，零云费开箱快。触发词分层：①\"抖音短视频/选题规划/合规闸门/运营策略\" ②\"口播脚本/AI生图/AI配音/视频渲染/Remotion渲染\" ③\"蹭热点/快速出片/免费做视频\" ④\"混剪/高光提取/素材粗剪/autoclip",
+      "descriptionZh": "抖音短视频双路径生产体系（单 Skill 版）。Path A[付费·高质量]：策略大脑→（可选：素材混剪/AI高光提取）→脚本优化→AI生图/素材准备→配音渲染（百炼/GPT-SoVITS/CosyVoice/VoxCPM2+剪映/Remotion/ffmpeg/数字人）。Path B[免费·动画风]：采集热点→脚本→edge-tts免费配音+HyperFrames开源渲染→MP4，零云费开箱快。触发词分层：①\"抖音短视频/选题规划/合规闸门/运营策略\" ②\"口播脚本/AI生图/AI配音/视频渲染/Remotion渲染\" ③\"蹭热点/快速出片/免费做视频\" ④\"混剪/高光提取/素材粗剪/autoclip",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/user_3b54b400/douyin-pro",
+      "sourceUrl": "https://skillhub.cn/skills/user_3b54b400/douyin-pro",
+      "sourceCategoryOriginal": "design-media",
+      "sourceCategoryZh": "设计多媒体",
+      "field": "设计创意",
+      "subcategory": "图片生成",
+      "sourceRank": 84
+    },
+    {
       "title": "视频生成·文字生成视频与图生视频",
       "descriptionOriginal": "从一段镜头描述、一张图片、首尾帧、参考素材或已有视频出发，规划并制作短视频。Beatra AI视频工作室支持文生视频、图生视频、参考生视频、首尾帧视频、AI视频编辑和AI视频延长，覆盖产品视频、广告创意、社交短视频、AI空镜素材、转场、揭示和电影感概念镜头。交付后检查动作、主体稳定性、运镜、连续性与发布场景；如果请求或结果包含音频，也一并检查音频，再决定最小有效的修改、延长或重新生成。",
       "descriptionZh": "从一段镜头描述、一张图片、首尾帧、参考素材或已有视频出发，规划并制作短视频。Beatra AI视频工作室支持文生视频、图生视频、参考生视频、首尾帧视频、AI视频编辑和AI视频延长，覆盖产品视频、广告创意、社交短视频、AI空镜素材、转场、揭示和电影感概念镜头。交付后检查动作、主体稳定性、运镜、连续性与发布场景；如果请求或结果包含音频，也一并检查音频，再决定最小有效的修改、延长或重新生成。",
@@ -1093,7 +1106,7 @@
       "sourceCategoryZh": "设计多媒体",
       "field": "设计创意",
       "subcategory": "视频处理",
-      "sourceRank": 84
+      "sourceRank": 85
     },
     {
       "title": "技能开发",
@@ -1106,7 +1119,7 @@
       "sourceCategoryZh": "AI Agent",
       "field": "编程开发",
       "subcategory": "Agent 框架",
-      "sourceRank": 85
+      "sourceRank": 86
     },
     {
       "title": "agent-browser",
@@ -1119,7 +1132,7 @@
       "sourceCategoryZh": "AI Agent",
       "field": "编程开发",
       "subcategory": "任务自动化",
-      "sourceRank": 86
+      "sourceRank": 87
     },
     {
       "title": "办公自动化Pro",
@@ -1132,7 +1145,7 @@
       "sourceCategoryZh": "办公效率",
       "field": "办公效率",
       "subcategory": "文档处理",
-      "sourceRank": 87
+      "sourceRank": 88
     },
     {
       "title": "办公文档三件套（Word/Excel/PDF）",
@@ -1145,124 +1158,7 @@
       "sourceCategoryZh": "办公效率",
       "field": "办公效率",
       "subcategory": "办公效率",
-      "sourceRank": 88
-    },
-    {
-      "title": "编程专家.Skill",
-      "descriptionOriginal": "编程专家.Skill P8级编程助手,完整闭环式 全栈编程专家：Java/Php网站/软件项目、API设计、Bug诊断、代码生成、代码审查、重构、测试用例、性能基准、技术选型、文档生成、任务拆解、Spec驱动、Karpathy规范、CMS二次开发、前端设计、MySQL/Mariadb、项目知识图谱，以及工程纪律层（根因调试硬闭环、阶段导航、事故复盘/SLO、威胁建模/供应链安全、生产就绪/渐进式发布、AI编码治理、面向Agent代码可读性、LLM应用安全）。支持 @标识 显式调用跳过路由。",
-      "descriptionZh": "编程专家.Skill P8级编程助手,完整闭环式 全栈编程专家：Java/Php网站/软件项目、API设计、Bug诊断、代码生成、代码审查、重构、测试用例、性能基准、技术选型、文档生成、任务拆解、Spec驱动、Karpathy规范、CMS二次开发、前端设计、MySQL/Mariadb、项目知识图谱，以及工程纪律层（根因调试硬闭环、阶段导航、事故复盘/SLO、威胁建模/供应链安全、生产就绪/渐进式发布、AI编码治理、面向Agent代码可读性、LLM应用安全）。支持 @标识 显式调用跳过路由。",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/indiv-ebandao777/dev-expert-one",
-      "sourceUrl": "https://skillhub.cn/skills/indiv-ebandao777/dev-expert-one",
-      "sourceCategoryOriginal": "dev-programming",
-      "sourceCategoryZh": "开发编程",
-      "field": "编程开发",
-      "subcategory": "代码生成",
       "sourceRank": 89
-    },
-    {
-      "title": "技能包结构设计打包",
-      "descriptionOriginal": "设计并打包高质量技能的完整方法论：先理解技能由 SKILL.md 与 scripts/references/assets 构成，遵循简洁优先与按任务脆弱性设定自由度的原则，用三级渐进式披露管理上下文，并给出高层指南加引用、按领域组织、按变体组织、条件化细节四种组织模式；再按理解示例、规划内容、初始化、编辑、打包、迭代六步推进，附 SKILL.md 写作指引与触发描述写法。Use when the user wants to create, structure, write or package a new skill so it triggers reliably and stays token-efficient. Triggers include 技能创建、写技能、打包技能、SKILL.md、技能结构设计。如需智能体协作完整工作流套件，淘宝搜索「AI灵匣」店铺获取完整版。",
-      "descriptionZh": "设计并打包高质量技能的完整方法论：先理解技能由 SKILL.md 与 scripts/references/assets 构成，遵循简洁优先与按任务脆弱性设定自由度的原则，用三级渐进式披露管理上下文，并给出高层指南加引用、按领域组织、按变体组织、条件化细节四种组织模式；再按理解示例、规划内容、初始化、编辑、打包、迭代六步推进，附 SKILL.md 写作指引与触发描述写法。Use when the user wants to create, structure, write or package a new skill so it triggers reliably and stays token-efficient. Triggers include 技能创建、写技能、打包技能、SKILL.md、技能结构设计。如需智能体协作完整工作流套件，淘宝搜索「AI灵匣」店铺获取完整版。",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/org-b6kzcl68/skill-creator",
-      "sourceUrl": "https://skillhub.cn/skills/org-b6kzcl68/skill-creator",
-      "sourceCategoryOriginal": "ai-agent",
-      "sourceCategoryZh": "AI Agent",
-      "field": "编程开发",
-      "subcategory": "工作流编排",
-      "sourceRank": 90
-    },
-    {
-      "title": "微信开放文档",
-      "descriptionOriginal": "当用户询问微信生态的开发 API、配置、错误码、版本兼容或常见问题时，使用微信开放文档 MCP 的只读工具检索官方文档与知识库，并给出带官方链接的回答。",
-      "descriptionZh": "当用户询问微信生态的开发 API、配置、错误码、版本兼容或常见问题时，使用微信开放文档 MCP 的只读工具检索官方文档与知识库，并给出带官方链接的回答。",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/tencent-adm/weixin-docs",
-      "sourceUrl": "https://skillhub.cn/skills/tencent-adm/weixin-docs",
-      "sourceCategoryOriginal": "knowledge-management",
-      "sourceCategoryZh": "知识管理",
-      "field": "办公效率",
-      "subcategory": "信息检索",
-      "sourceRank": 91
-    },
-    {
-      "title": "生图·GPT Image 2.5 AI生图与图生图",
-      "descriptionOriginal": "GPT Image 2.5生图是一款 AI 工具，用 GPT-Image-2.5 和 ChatGPT Images 2.5 出一张图。GPT Image 2.5 Studio 支持 gpt-image-2.5-flare 与 gpt-image-2.5-sunburst，可文生图或参考图生图，做中文海报、商品图、信息图和社媒画面。",
-      "descriptionZh": "GPT Image 2.5生图是一款 AI 工具，用 GPT-Image-2.5 和 ChatGPT Images 2.5 出一张图。GPT Image 2.5 Studio 支持 gpt-image-2.5-flare 与 gpt-image-2.5-sunburst，可文生图或参考图生图，做中文海报、商品图、信息图和社媒画面。",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/user_87b8e34f/gpt-image-2-5-studio",
-      "sourceUrl": "https://skillhub.cn/skills/user_87b8e34f/gpt-image-2-5-studio",
-      "sourceCategoryOriginal": "design-media",
-      "sourceCategoryZh": "设计多媒体",
-      "field": "设计创意",
-      "subcategory": "图片生成",
-      "sourceRank": 92
-    },
-    {
-      "title": "Excel/WPS 表格自动化工具",
-      "descriptionOriginal": "Excel / WPS 表格自动化处理工具。用 openpyxl 创建格式专业的报表、解析含宏的复杂 xlsm 文件、批量合并多工作表数据。适用于财务报表生成、考勤汇总、销售数据整理、人力资源 批量处理等场景。解决\"Excel重复操作太耗时\"、\"WPS自动化\"、\"批量处理表格\"、 \"xlsm文件解析\"等问题。兼容 Windows / macOS，WPS Office 与 Microsoft Excel 均适用。",
-      "descriptionZh": "Excel / WPS 表格自动化处理工具。用 openpyxl 创建格式专业的报表、解析含宏的复杂 xlsm 文件、批量合并多工作表数据。适用于财务报表生成、考勤汇总、销售数据整理、人力资源 批量处理等场景。解决\"Excel重复操作太耗时\"、\"WPS自动化\"、\"批量处理表格\"、 \"xlsm文件解析\"等问题。兼容 Windows / macOS，WPS Office 与 Microsoft Excel 均适用。",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/user_7871dce1/excel-auto-zh",
-      "sourceUrl": "https://skillhub.cn/skills/user_7871dce1/excel-auto-zh",
-      "sourceCategoryOriginal": "office-efficiency",
-      "sourceCategoryZh": "办公效率",
-      "field": "办公效率",
-      "subcategory": "表格处理",
-      "sourceRank": 93
-    },
-    {
-      "title": "答复初稿撰写v3.0",
-      "descriptionOriginal": "当用户给出中国专利申请号，并要求答复审查意见、制作 OA 答复文件、撰写意见陈述书时触发。例如：'CN202310638415.0 答复这件''帮我答复 2023106384150 的审查意见''这件专利怎么答复'等。",
-      "descriptionZh": "v3.0版本增加国外前沿模型参与。工作流依然是基于权1自动路由垂直领域的专家模型具备主动服务能力，通过感知触发结合高质量few-shot完成输出。根据申请号生成专利答复初稿，能力仅覆盖中国发明专利。",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/user_9c63fdb4/patent-drafting-cn",
-      "sourceUrl": "https://skillhub.cn/skills/user_9c63fdb4/patent-drafting-cn",
-      "sourceCategoryOriginal": "professional",
-      "sourceCategoryZh": "行业专业",
-      "field": "其他",
-      "subcategory": "法律合规",
-      "sourceRank": 94
-    },
-    {
-      "title": "self-improving-agent",
-      "descriptionOriginal": "自我改进Agent快速参考,按情境对照行动",
-      "descriptionZh": "自我改进Agent快速参考,按情境对照行动",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/zcwl/self-improving-agent",
-      "sourceUrl": "https://skillhub.cn/skills/zcwl/self-improving-agent",
-      "sourceCategoryOriginal": "ai-agent",
-      "sourceCategoryZh": "AI Agent",
-      "field": "编程开发",
-      "subcategory": "工作流编排",
-      "sourceRank": 95
-    },
-    {
-      "title": "self-improvement",
-      "descriptionOriginal": "Captures learnings, errors, and corrections to enable continuous improvement. Use when: (1) A command or operation fails unexpectedly, (2) User corrects Claude ('No, that's wrong...', 'Actually...'), (3) User requests a capability that doesn't exist, (4) An external API or tool fails, (5) Claude realizes its knowledge is outdated or incorrect, (6) A better approach is discovered for a recurring task. Also review learnings before major tasks.",
-      "descriptionZh": "",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/user_814dbe54/self-improving-agent",
-      "sourceUrl": "https://skillhub.cn/skills/user_814dbe54/self-improving-agent",
-      "sourceCategoryOriginal": "ai-agent",
-      "sourceCategoryZh": "AI Agent",
-      "field": "编程开发",
-      "subcategory": "上下文管理",
-      "sourceRank": 96
-    },
-    {
-      "title": "会议纪要",
-      "descriptionOriginal": "会议纪要 + 工作简报一体化 skill。把原始会议文字稿智能整理为结构化正式纪要 docx（议题、结论、待办、责任人、截止日期）， 自动入库归档、支持跨会议检索；月底一键聚合多场会议为正式信函式月度工作简报 docx；随时问询输出 5 项优先级清单或 3 桶交付清单。 按管理咨询交付标准打磨（正式模板、客户代号脱敏、人审门），覆盖销售/经营分析/项目管理/调研/参观/流程梳理/制度设计 8 类会议。 日程集成三层路线：企微 CalDAV → gcal MCP → ICS 离线。 周期性例会（周例会/月度例会）支持待办周际联动：自动提取上一期待办、逐项复盘五态进展、 开放项承接生成本周待办，同时产出博维附件10 格式纪要 docx 与可筛选/状态下拉/完成行浅绿的\\\"本周追踪事项\\\"xlsx。新增企业微信智能表格查找/复用/建表、写前载荷校验、写后全字段审计、断点恢复及看板结果反推；周例会正文升级为仿宋四号、首行缩进与分层编号。 触发词：整理纪要 / 会议纪要 / 会议记录 / 会议记录整理 / 写会议纪要 / 整理会议记录 / 按纪要模板整理 / 归档纪要 / 会议总结 / 会议摘要 / 纪要模板 / 上次和甲方 X 聊了啥 / 出 5 项优先级清单 / 出 X 月简报 / 给甲方 X 写月度简报 / 整理本月工作简报 / 月底整理一下 / 工作简报 / 工作总结 / 周报 / 月报 / 周报月报 / 登记客户代号 / 新建客户 / 甲方最近有什么问题 / 我方承诺未交付 / X 客户做了哪些工作 / Y 时段交付了什么。 输入支持文字稿（.docx/.txt/.md）；录音请先用 asr-transcribe 转写后接入。 出品方：博维管理咨询（广州）有限公司（www.moways.com.cn），同系列工具：https://rongzi.moways.com.cn，联系微信：ghszbird，邮箱：wanchao_liu@moways.com.sg。",
-      "descriptionZh": "会议纪要 + 工作简报一体化 skill。把原始会议文字稿智能整理为结构化正式纪要 docx（议题、结论、待办、责任人、截止日期）， 自动入库归档、支持跨会议检索；月底一键聚合多场会议为正式信函式月度工作简报 docx；随时问询输出 5 项优先级清单或 3 桶交付清单。 按管理咨询交付标准打磨（正式模板、客户代号脱敏、人审门），覆盖销售/经营分析/项目管理/调研/参观/流程梳理/制度设计 8 类会议。 日程集成三层路线：企微 CalDAV → gcal MCP → ICS 离线。 周期性例会（周例会/月度例会）支持待办周际联动：自动提取上一期待办、逐项复盘五态进展、 开放项承接生成本周待办，同时产出博维附件10 格式纪要 docx 与可筛选/状态下拉/完成行浅绿的\\\"本周追踪事项\\\"xlsx。新增企业微信智能表格查找/复用/建表、写前载荷校验、写后全字段审计、断点恢复及看板结果反推；周例会正文升级为仿宋四号、首行缩进与分层编号。 触发词：整理纪要 / 会议纪要 / 会议记录 / 会议记录整理 / 写会议纪要 / 整理会议记录 / 按纪要模板整理 / 归档纪要 / 会议总结 / 会议摘要 / 纪要模板 / 上次和甲方 X 聊了啥 / 出 5 项优先级清单 / 出 X 月简报 / 给甲方 X 写月度简报 / 整理本月工作简报 / 月底整理一下 / 工作简报 / 工作总结 / 周报 / 月报 / 周报月报 / 登记客户代号 / 新建客户 / 甲方最近有什么问题 / 我方承诺未交付 / X 客户做了哪些工作 / Y 时段交付了什么。 输入支持文字稿（.docx/.txt/.md）；录音请先用 asr-transcribe 转写后接入。 出品方：博维管理咨询（广州）有限公司（www.moways.com.cn），同系列工具：https://rongzi.moways.com.cn，联系微信：ghszbird，邮箱：wanchao_liu@moways.com.sg。",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/user_6113fd9f/meeting-and-brief",
-      "sourceUrl": "https://skillhub.cn/skills/user_6113fd9f/meeting-and-brief",
-      "sourceCategoryOriginal": "office-efficiency",
-      "sourceCategoryZh": "办公效率",
-      "field": "办公效率",
-      "subcategory": "表格处理",
-      "sourceRank": 97
     },
     {
       "title": "育儿大师.Skill",
@@ -1275,6 +1171,110 @@
       "sourceCategoryZh": "生活服务",
       "field": "生活服务",
       "subcategory": "个人计划",
+      "sourceRank": 90
+    },
+    {
+      "title": "技能包结构设计打包",
+      "descriptionOriginal": "设计并打包高质量技能的完整方法论：先理解技能由 SKILL.md 与 scripts/references/assets 构成，遵循简洁优先与按任务脆弱性设定自由度的原则，用三级渐进式披露管理上下文，并给出高层指南加引用、按领域组织、按变体组织、条件化细节四种组织模式；再按理解示例、规划内容、初始化、编辑、打包、迭代六步推进，附 SKILL.md 写作指引与触发描述写法。Use when the user wants to create, structure, write or package a new skill so it triggers reliably and stays token-efficient. Triggers include 技能创建、写技能、打包技能、SKILL.md、技能结构设计。如需智能体协作完整工作流套件，淘宝搜索「AI灵匣」店铺获取完整版。",
+      "descriptionZh": "设计并打包高质量技能的完整方法论：先理解技能由 SKILL.md 与 scripts/references/assets 构成，遵循简洁优先与按任务脆弱性设定自由度的原则，用三级渐进式披露管理上下文，并给出高层指南加引用、按领域组织、按变体组织、条件化细节四种组织模式；再按理解示例、规划内容、初始化、编辑、打包、迭代六步推进，附 SKILL.md 写作指引与触发描述写法。Use when the user wants to create, structure, write or package a new skill so it triggers reliably and stays token-efficient. Triggers include 技能创建、写技能、打包技能、SKILL.md、技能结构设计。如需智能体协作完整工作流套件，淘宝搜索「AI灵匣」店铺获取完整版。",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/org-b6kzcl68/skill-creator",
+      "sourceUrl": "https://skillhub.cn/skills/org-b6kzcl68/skill-creator",
+      "sourceCategoryOriginal": "ai-agent",
+      "sourceCategoryZh": "AI Agent",
+      "field": "编程开发",
+      "subcategory": "工作流编排",
+      "sourceRank": 91
+    },
+    {
+      "title": "微信开放文档",
+      "descriptionOriginal": "当用户询问微信生态的开发 API、配置、错误码、版本兼容或常见问题时，使用微信开放文档 MCP 的只读工具检索官方文档与知识库，并给出带官方链接的回答。",
+      "descriptionZh": "当用户询问微信生态的开发 API、配置、错误码、版本兼容或常见问题时，使用微信开放文档 MCP 的只读工具检索官方文档与知识库，并给出带官方链接的回答。",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/tencent-adm/weixin-docs",
+      "sourceUrl": "https://skillhub.cn/skills/tencent-adm/weixin-docs",
+      "sourceCategoryOriginal": "knowledge-management",
+      "sourceCategoryZh": "知识管理",
+      "field": "办公效率",
+      "subcategory": "信息检索",
+      "sourceRank": 92
+    },
+    {
+      "title": "生图·GPT Image 2.5 AI生图与图生图",
+      "descriptionOriginal": "GPT Image 2.5生图是一款 AI 工具，用 GPT-Image-2.5 和 ChatGPT Images 2.5 出一张图。GPT Image 2.5 Studio 支持 gpt-image-2.5-flare 与 gpt-image-2.5-sunburst，可文生图或参考图生图，做中文海报、商品图、信息图和社媒画面。",
+      "descriptionZh": "GPT Image 2.5生图是一款 AI 工具，用 GPT-Image-2.5 和 ChatGPT Images 2.5 出一张图。GPT Image 2.5 Studio 支持 gpt-image-2.5-flare 与 gpt-image-2.5-sunburst，可文生图或参考图生图，做中文海报、商品图、信息图和社媒画面。",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/user_87b8e34f/gpt-image-2-5-studio",
+      "sourceUrl": "https://skillhub.cn/skills/user_87b8e34f/gpt-image-2-5-studio",
+      "sourceCategoryOriginal": "design-media",
+      "sourceCategoryZh": "设计多媒体",
+      "field": "设计创意",
+      "subcategory": "图片生成",
+      "sourceRank": 93
+    },
+    {
+      "title": "Excel/WPS 表格自动化工具",
+      "descriptionOriginal": "Excel / WPS 表格自动化处理工具。用 openpyxl 创建格式专业的报表、解析含宏的复杂 xlsm 文件、批量合并多工作表数据。适用于财务报表生成、考勤汇总、销售数据整理、人力资源 批量处理等场景。解决\"Excel重复操作太耗时\"、\"WPS自动化\"、\"批量处理表格\"、 \"xlsm文件解析\"等问题。兼容 Windows / macOS，WPS Office 与 Microsoft Excel 均适用。",
+      "descriptionZh": "Excel / WPS 表格自动化处理工具。用 openpyxl 创建格式专业的报表、解析含宏的复杂 xlsm 文件、批量合并多工作表数据。适用于财务报表生成、考勤汇总、销售数据整理、人力资源 批量处理等场景。解决\"Excel重复操作太耗时\"、\"WPS自动化\"、\"批量处理表格\"、 \"xlsm文件解析\"等问题。兼容 Windows / macOS，WPS Office 与 Microsoft Excel 均适用。",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/user_7871dce1/excel-auto-zh",
+      "sourceUrl": "https://skillhub.cn/skills/user_7871dce1/excel-auto-zh",
+      "sourceCategoryOriginal": "office-efficiency",
+      "sourceCategoryZh": "办公效率",
+      "field": "办公效率",
+      "subcategory": "表格处理",
+      "sourceRank": 94
+    },
+    {
+      "title": "答复初稿撰写v3.0",
+      "descriptionOriginal": "当用户给出中国专利申请号，并要求答复审查意见、制作 OA 答复文件、撰写意见陈述书时触发。例如：'CN202310638415.0 答复这件''帮我答复 2023106384150 的审查意见''这件专利怎么答复'等。",
+      "descriptionZh": "v3.0版本增加国外前沿模型参与。工作流依然是基于权1自动路由垂直领域的专家模型具备主动服务能力，通过感知触发结合高质量few-shot完成输出。根据申请号生成专利答复初稿，能力仅覆盖中国发明专利。",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/user_9c63fdb4/patent-drafting-cn",
+      "sourceUrl": "https://skillhub.cn/skills/user_9c63fdb4/patent-drafting-cn",
+      "sourceCategoryOriginal": "professional",
+      "sourceCategoryZh": "行业专业",
+      "field": "其他",
+      "subcategory": "法律合规",
+      "sourceRank": 95
+    },
+    {
+      "title": "self-improving-agent",
+      "descriptionOriginal": "自我改进Agent快速参考,按情境对照行动",
+      "descriptionZh": "自我改进Agent快速参考,按情境对照行动",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/zcwl/self-improving-agent",
+      "sourceUrl": "https://skillhub.cn/skills/zcwl/self-improving-agent",
+      "sourceCategoryOriginal": "ai-agent",
+      "sourceCategoryZh": "AI Agent",
+      "field": "编程开发",
+      "subcategory": "工作流编排",
+      "sourceRank": 96
+    },
+    {
+      "title": "self-improvement",
+      "descriptionOriginal": "Captures learnings, errors, and corrections to enable continuous improvement. Use when: (1) A command or operation fails unexpectedly, (2) User corrects Claude ('No, that's wrong...', 'Actually...'), (3) User requests a capability that doesn't exist, (4) An external API or tool fails, (5) Claude realizes its knowledge is outdated or incorrect, (6) A better approach is discovered for a recurring task. Also review learnings before major tasks.",
+      "descriptionZh": "",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/user_814dbe54/self-improving-agent",
+      "sourceUrl": "https://skillhub.cn/skills/user_814dbe54/self-improving-agent",
+      "sourceCategoryOriginal": "ai-agent",
+      "sourceCategoryZh": "AI Agent",
+      "field": "编程开发",
+      "subcategory": "上下文管理",
+      "sourceRank": 97
+    },
+    {
+      "title": "会议纪要",
+      "descriptionOriginal": "会议纪要 + 工作简报一体化 skill。把原始会议文字稿智能整理为结构化正式纪要 docx（议题、结论、待办、责任人、截止日期）， 自动入库归档、支持跨会议检索；月底一键聚合多场会议为正式信函式月度工作简报 docx；随时问询输出 5 项优先级清单或 3 桶交付清单。 按管理咨询交付标准打磨（正式模板、客户代号脱敏、人审门），覆盖销售/经营分析/项目管理/调研/参观/流程梳理/制度设计 8 类会议。 日程集成三层路线：企微 CalDAV → gcal MCP → ICS 离线。 周期性例会（周例会/月度例会）支持待办周际联动：自动提取上一期待办、逐项复盘五态进展、 开放项承接生成本周待办，同时产出博维附件10 格式纪要 docx 与可筛选/状态下拉/完成行浅绿的\\\"本周追踪事项\\\"xlsx。新增企业微信智能表格查找/复用/建表、写前载荷校验、写后全字段审计、断点恢复及看板结果反推；周例会正文升级为仿宋四号、首行缩进与分层编号。 触发词：整理纪要 / 会议纪要 / 会议记录 / 会议记录整理 / 写会议纪要 / 整理会议记录 / 按纪要模板整理 / 归档纪要 / 会议总结 / 会议摘要 / 纪要模板 / 上次和甲方 X 聊了啥 / 出 5 项优先级清单 / 出 X 月简报 / 给甲方 X 写月度简报 / 整理本月工作简报 / 月底整理一下 / 工作简报 / 工作总结 / 周报 / 月报 / 周报月报 / 登记客户代号 / 新建客户 / 甲方最近有什么问题 / 我方承诺未交付 / X 客户做了哪些工作 / Y 时段交付了什么。 输入支持文字稿（.docx/.txt/.md）；录音请先用 asr-transcribe 转写后接入。 出品方：博维管理咨询（广州）有限公司（www.moways.com.cn），同系列工具：https://rongzi.moways.com.cn，联系微信：ghszbird，邮箱：wanchao_liu@moways.com.sg。",
+      "descriptionZh": "会议纪要 + 工作简报一体化 skill。把原始会议文字稿智能整理为结构化正式纪要 docx（议题、结论、待办、责任人、截止日期）， 自动入库归档、支持跨会议检索；月底一键聚合多场会议为正式信函式月度工作简报 docx；随时问询输出 5 项优先级清单或 3 桶交付清单。 按管理咨询交付标准打磨（正式模板、客户代号脱敏、人审门），覆盖销售/经营分析/项目管理/调研/参观/流程梳理/制度设计 8 类会议。 日程集成三层路线：企微 CalDAV → gcal MCP → ICS 离线。 周期性例会（周例会/月度例会）支持待办周际联动：自动提取上一期待办、逐项复盘五态进展、 开放项承接生成本周待办，同时产出博维附件10 格式纪要 docx 与可筛选/状态下拉/完成行浅绿的\\\"本周追踪事项\\\"xlsx。新增企业微信智能表格查找/复用/建表、写前载荷校验、写后全字段审计、断点恢复及看板结果反推；周例会正文升级为仿宋四号、首行缩进与分层编号。 触发词：整理纪要 / 会议纪要 / 会议记录 / 会议记录整理 / 写会议纪要 / 整理会议记录 / 按纪要模板整理 / 归档纪要 / 会议总结 / 会议摘要 / 纪要模板 / 上次和甲方 X 聊了啥 / 出 5 项优先级清单 / 出 X 月简报 / 给甲方 X 写月度简报 / 整理本月工作简报 / 月底整理一下 / 工作简报 / 工作总结 / 周报 / 月报 / 周报月报 / 登记客户代号 / 新建客户 / 甲方最近有什么问题 / 我方承诺未交付 / X 客户做了哪些工作 / Y 时段交付了什么。 输入支持文字稿（.docx/.txt/.md）；录音请先用 asr-transcribe 转写后接入。 出品方：博维管理咨询（广州）有限公司（www.moways.com.cn），同系列工具：https://rongzi.moways.com.cn，联系微信：ghszbird，邮箱：wanchao_liu@moways.com.sg。",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/user_6113fd9f/meeting-and-brief",
+      "sourceUrl": "https://skillhub.cn/skills/user_6113fd9f/meeting-and-brief",
+      "sourceCategoryOriginal": "office-efficiency",
+      "sourceCategoryZh": "办公效率",
+      "field": "办公效率",
+      "subcategory": "表格处理",
       "sourceRank": 98
     },
     {
@@ -2253,19 +2253,6 @@
       "sourceRank": 173
     },
     {
-      "title": "Java编程专家",
-      "descriptionOriginal": "Java 源码分析与编程专家。 TRIGGER when: 分析Java源码、阅读Java代码、Java代码走读、Java项目结构分析、 写Java代码、Java代码生成、Java编程、Java重构、Java性能优化、 Spring Boot开发、Spring框架、MyBatis、Hibernate、JPA、 Maven/Gradle构建、Java单元测试、JUnit、Mockito、 Java设计模式、Java并发编程、JVM调优、Java内存分析、 Java异常排查、Java日志分析、Java接口设计、Java微服务、 分析Java程序、读Java代码、看Java源码。",
-      "descriptionZh": "Java 源码分析与编程专家。 TRIGGER when: 分析Java源码、阅读Java代码、Java代码走读、Java项目结构分析、 写Java代码、Java代码生成、Java编程、Java重构、Java性能优化、 Spring Boot开发、Spring框架、MyBatis、Hibernate、JPA、 Maven/Gradle构建、Java单元测试、JUnit、Mockito、 Java设计模式、Java并发编程、JVM调优、Java内存分析、 Java异常排查、Java日志分析、Java接口设计、Java微服务、 分析Java程序、读Java代码、看Java源码。",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/user_50dee564/java-expert",
-      "sourceUrl": "https://skillhub.cn/skills/user_50dee564/java-expert",
-      "sourceCategoryOriginal": "dev-programming",
-      "sourceCategoryZh": "开发编程",
-      "field": "编程开发",
-      "subcategory": "代码生成",
-      "sourceRank": 174
-    },
-    {
       "title": "Web 开发 · CloudBase Web Development",
       "descriptionOriginal": "腾讯云 CloudBase Web 前端开发指南，覆盖 React / Vue / Vite 工程化、静态托管部署、@cloudbase/js-sdk 集成与内置认证。",
       "descriptionZh": "腾讯云 CloudBase Web 前端开发指南，覆盖 React / Vue / Vite 工程化、静态托管部署、@cloudbase/js-sdk 集成与内置认证。",
@@ -2276,6 +2263,19 @@
       "sourceCategoryZh": "开发编程",
       "field": "编程开发",
       "subcategory": "前端开发",
+      "sourceRank": 174
+    },
+    {
+      "title": "Java编程专家",
+      "descriptionOriginal": "Java 源码分析与编程专家。 TRIGGER when: 分析Java源码、阅读Java代码、Java代码走读、Java项目结构分析、 写Java代码、Java代码生成、Java编程、Java重构、Java性能优化、 Spring Boot开发、Spring框架、MyBatis、Hibernate、JPA、 Maven/Gradle构建、Java单元测试、JUnit、Mockito、 Java设计模式、Java并发编程、JVM调优、Java内存分析、 Java异常排查、Java日志分析、Java接口设计、Java微服务、 分析Java程序、读Java代码、看Java源码。",
+      "descriptionZh": "Java 源码分析与编程专家。 TRIGGER when: 分析Java源码、阅读Java代码、Java代码走读、Java项目结构分析、 写Java代码、Java代码生成、Java编程、Java重构、Java性能优化、 Spring Boot开发、Spring框架、MyBatis、Hibernate、JPA、 Maven/Gradle构建、Java单元测试、JUnit、Mockito、 Java设计模式、Java并发编程、JVM调优、Java内存分析、 Java异常排查、Java日志分析、Java接口设计、Java微服务、 分析Java程序、读Java代码、看Java源码。",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/user_50dee564/java-expert",
+      "sourceUrl": "https://skillhub.cn/skills/user_50dee564/java-expert",
+      "sourceCategoryOriginal": "dev-programming",
+      "sourceCategoryZh": "开发编程",
+      "field": "编程开发",
+      "subcategory": "代码生成",
       "sourceRank": 175
     },
     {
@@ -2526,12 +2526,12 @@
       "sourceRank": 194
     },
     {
-      "title": "小红薯主页主帖采集",
-      "descriptionOriginal": "小红薯博主主页笔记采集工具（博主主页链接）。当用户需要采集某个小红薯博主/达人/KOL 主页的全部笔记列表——标题、图文/视频类型、点赞数、发布时间、封面图、带 xsec_token 的笔记直链，做博主内容盘点、达人建联前调研、竞品账号监测、KOL 选号评估、导出笔记清单 CSV（Excel 直开），或提到\"博主主页/达人笔记/UP主笔记列表/采集某个博主/主页笔记导出/达人内容盘点\"时使用本 skill。**一页（30 条笔记）= 5 点数；整单预扣按页数、结算按实采量退差；会话模式建会话免费、每步一页 5 点、无更多不扣费；零结果/失败/博主被封均全额返还（注册送 10 点）。**",
-      "descriptionZh": "小红薯博主主页笔记采集工具（博主主页链接）。当用户需要采集某个小红薯博主/达人/KOL 主页的全部笔记列表——标题、图文/视频类型、点赞数、发布时间、封面图、带 xsec_token 的笔记直链，做博主内容盘点、达人建联前调研、竞品账号监测、KOL 选号评估、导出笔记清单 CSV（Excel 直开），或提到\"博主主页/达人笔记/UP主笔记列表/采集某个博主/主页笔记导出/达人内容盘点\"时使用本 skill。**一页（30 条笔记）= 5 点数；整单预扣按页数、结算按实采量退差；会话模式建会话免费、每步一页 5 点、无更多不扣费；零结果/失败/博主被封均全额返还（注册送 10 点）。**",
+      "title": "B站个人主页视频采集",
+      "descriptionOriginal": "B站UP主主页投稿采集工具。当用户需要采集某个 B站 UP主/博主主页下的投稿视频列表——标题、简介、播放量、弹幕、评论数、封面、发布时间、视频链接，导出投稿 CSV（Excel 直开），或提到\"B站主页采集/UP主投稿/博主作品列表/达人稿件盘点\"时使用本 skill。提交 space.bilibili.com/<数字ID> 主页链接，由内网浏览器节点真人翻页采集，按页计费（一页约 42 条 = 5 点数，注册送 10 点）。适合竞品/达人内容盘点、选题调研、UP主更新监测、投放选号等场景。",
+      "descriptionZh": "B站UP主主页投稿采集工具。当用户需要采集某个 B站 UP主/博主主页下的投稿视频列表——标题、简介、播放量、弹幕、评论数、封面、发布时间、视频链接，导出投稿 CSV（Excel 直开），或提到\"B站主页采集/UP主投稿/博主作品列表/达人稿件盘点\"时使用本 skill。提交 space.bilibili.com/<数字ID> 主页链接，由内网浏览器节点真人翻页采集，按页计费（一页约 42 条 = 5 点数，注册送 10 点）。适合竞品/达人内容盘点、选题调研、UP主更新监测、投放选号等场景。",
       "type": "skill",
-      "url": "https://skillhub.cn/skills/aidata/xiaohs-profile",
-      "sourceUrl": "https://skillhub.cn/skills/aidata/xiaohs-profile",
+      "url": "https://skillhub.cn/skills/aidata/b-profile",
+      "sourceUrl": "https://skillhub.cn/skills/aidata/b-profile",
       "sourceCategoryOriginal": "data-analysis",
       "sourceCategoryZh": "数据分析",
       "field": "数据分析",
@@ -2539,12 +2539,12 @@
       "sourceRank": 195
     },
     {
-      "title": "B站个人主页视频采集",
-      "descriptionOriginal": "B站UP主主页投稿采集工具。当用户需要采集某个 B站 UP主/博主主页下的投稿视频列表——标题、简介、播放量、弹幕、评论数、封面、发布时间、视频链接，导出投稿 CSV（Excel 直开），或提到\"B站主页采集/UP主投稿/博主作品列表/达人稿件盘点\"时使用本 skill。提交 space.bilibili.com/<数字ID> 主页链接，由内网浏览器节点真人翻页采集，按页计费（一页约 42 条 = 5 点数，注册送 10 点）。适合竞品/达人内容盘点、选题调研、UP主更新监测、投放选号等场景。",
-      "descriptionZh": "B站UP主主页投稿采集工具。当用户需要采集某个 B站 UP主/博主主页下的投稿视频列表——标题、简介、播放量、弹幕、评论数、封面、发布时间、视频链接，导出投稿 CSV（Excel 直开），或提到\"B站主页采集/UP主投稿/博主作品列表/达人稿件盘点\"时使用本 skill。提交 space.bilibili.com/<数字ID> 主页链接，由内网浏览器节点真人翻页采集，按页计费（一页约 42 条 = 5 点数，注册送 10 点）。适合竞品/达人内容盘点、选题调研、UP主更新监测、投放选号等场景。",
+      "title": "小红薯主页主帖采集",
+      "descriptionOriginal": "小红薯博主主页笔记采集工具（博主主页链接）。当用户需要采集某个小红薯博主/达人/KOL 主页的全部笔记列表——标题、图文/视频类型、点赞数、发布时间、封面图、带 xsec_token 的笔记直链，做博主内容盘点、达人建联前调研、竞品账号监测、KOL 选号评估、导出笔记清单 CSV（Excel 直开），或提到\"博主主页/达人笔记/UP主笔记列表/采集某个博主/主页笔记导出/达人内容盘点\"时使用本 skill。**一页（30 条笔记）= 5 点数；整单预扣按页数、结算按实采量退差；会话模式建会话免费、每步一页 5 点、无更多不扣费；零结果/失败/博主被封均全额返还（注册送 10 点）。**",
+      "descriptionZh": "小红薯博主主页笔记采集工具（博主主页链接）。当用户需要采集某个小红薯博主/达人/KOL 主页的全部笔记列表——标题、图文/视频类型、点赞数、发布时间、封面图、带 xsec_token 的笔记直链，做博主内容盘点、达人建联前调研、竞品账号监测、KOL 选号评估、导出笔记清单 CSV（Excel 直开），或提到\"博主主页/达人笔记/UP主笔记列表/采集某个博主/主页笔记导出/达人内容盘点\"时使用本 skill。**一页（30 条笔记）= 5 点数；整单预扣按页数、结算按实采量退差；会话模式建会话免费、每步一页 5 点、无更多不扣费；零结果/失败/博主被封均全额返还（注册送 10 点）。**",
       "type": "skill",
-      "url": "https://skillhub.cn/skills/aidata/b-profile",
-      "sourceUrl": "https://skillhub.cn/skills/aidata/b-profile",
+      "url": "https://skillhub.cn/skills/aidata/xiaohs-profile",
+      "sourceUrl": "https://skillhub.cn/skills/aidata/xiaohs-profile",
       "sourceCategoryOriginal": "data-analysis",
       "sourceCategoryZh": "数据分析",
       "field": "数据分析",
@@ -2864,19 +2864,6 @@
       "sourceRank": 220
     },
     {
-      "title": "班服文化衫设计-万维易源",
-      "descriptionOriginal": "根据班级名、主题关键词和风格，自动生成T恤正背面差异化图案设计（矢量感插画）及三人实穿效果图（两女一男、两正一背），确保正背面风格统一且印花融合自然；适用于班服定制、毕业纪念衫、团队文化衫、社团活动服装设计与图案创意生成场景",
-      "descriptionZh": "根据班级名、主题关键词和风格，自动生成T恤正背面差异化图案设计（矢量感插画）及三人实穿效果图（两女一男、两正一背），确保正背面风格统一且印花融合自然；适用于班服定制、毕业纪念衫、团队文化衫、社团活动服装设计与图案创意生成场景",
-      "type": "skill",
-      "url": "https://skillhub.cn/skills/showapi/tshirt-design-showapi",
-      "sourceUrl": "https://skillhub.cn/skills/showapi/tshirt-design-showapi",
-      "sourceCategoryOriginal": "design-media",
-      "sourceCategoryZh": "设计多媒体",
-      "field": "设计创意",
-      "subcategory": "图片生成",
-      "sourceRank": 221
-    },
-    {
       "title": "去水印",
       "descriptionOriginal": "抖音、小红书、豆包、千问等平台的图片/视频去水印解析。当用户需要去除视频/图片水印、获取无水印直链、调用解析API、查询价格时使用此skill。",
       "descriptionZh": "抖音、小红书、豆包、千问等平台的图片/视频去水印解析。当用户需要去除视频/图片水印、获取无水印直链、调用解析API、查询价格时使用此skill。",
@@ -2887,6 +2874,19 @@
       "sourceCategoryZh": "设计多媒体",
       "field": "设计创意",
       "subcategory": "图片编辑",
+      "sourceRank": 221
+    },
+    {
+      "title": "班服文化衫设计-万维易源",
+      "descriptionOriginal": "根据班级名、主题关键词和风格，自动生成T恤正背面差异化图案设计（矢量感插画）及三人实穿效果图（两女一男、两正一背），确保正背面风格统一且印花融合自然；适用于班服定制、毕业纪念衫、团队文化衫、社团活动服装设计与图案创意生成场景",
+      "descriptionZh": "根据班级名、主题关键词和风格，自动生成T恤正背面差异化图案设计（矢量感插画）及三人实穿效果图（两女一男、两正一背），确保正背面风格统一且印花融合自然；适用于班服定制、毕业纪念衫、团队文化衫、社团活动服装设计与图案创意生成场景",
+      "type": "skill",
+      "url": "https://skillhub.cn/skills/showapi/tshirt-design-showapi",
+      "sourceUrl": "https://skillhub.cn/skills/showapi/tshirt-design-showapi",
+      "sourceCategoryOriginal": "design-media",
+      "sourceCategoryZh": "设计多媒体",
+      "field": "设计创意",
+      "subcategory": "图片生成",
       "sourceRank": 222
     },
     {
@@ -3930,12 +3930,12 @@
       "sourceRank": 302
     },
     {
-      "title": "知识付费录播课制作",
-      "descriptionOriginal": "把一个主题做成能上架的知识付费录播课：十节课程大纲、第一节完整讲稿、课程详情页文案、课程海报文案和引流口播稿。再克隆你自己的声音录音频课，用你的照片做两分钟内的数字人讲课短视频，做课程预告、开场和引流，课程封面、海报和详情页长图一起出。适合知识博主做付费课程和卖课、讲师做网课、培训课和课程录制。",
-      "descriptionZh": "把一个主题做成能上架的知识付费录播课：十节课程大纲、第一节完整讲稿、课程详情页文案、课程海报文案和引流口播稿。再克隆你自己的声音录音频课，用你的照片做两分钟内的数字人讲课短视频，做课程预告、开场和引流，课程封面、海报和详情页长图一起出。适合知识博主做付费课程和卖课、讲师做网课、培训课和课程录制。",
+      "title": "学术论文全能写作助手",
+      "descriptionOriginal": "根据论文提纲生成完整学术论文（Word格式），含数据分析、图表、公式。 适用于统计学/计量经济学/数据分析类课程论文。触发词：论文提纲、写论文、 生成论文、统计学论文、数据分析报告、课程论文。 ⚠️ 定性案例论文请用 case-study-paper。生成后必须加载 aigc-humanize 降重。",
+      "descriptionZh": "从提纲到终稿一键生成。覆盖实证论文（数据+统计+回归+图表）与定性案例论文（论证树+分析框架+证据收集），含知网/arxiv文献智能路由、PaperPass+知网双工具AIGC降重。中文高校课程论文的最佳搭档。",
       "type": "skill",
-      "url": "https://skillhub.cn/skills/user_738c00b9/paid-course-producer",
-      "sourceUrl": "https://skillhub.cn/skills/user_738c00b9/paid-course-producer",
+      "url": "https://skillhub.cn/skills/user_99501134/academic-paper-writing-assistant",
+      "sourceUrl": "https://skillhub.cn/skills/user_99501134/academic-paper-writing-assistant",
       "sourceCategoryOriginal": "education",
       "sourceCategoryZh": "教育学习",
       "field": "教育科研",
@@ -3943,12 +3943,12 @@
       "sourceRank": 303
     },
     {
-      "title": "学术论文全能写作助手",
-      "descriptionOriginal": "根据论文提纲生成完整学术论文（Word格式），含数据分析、图表、公式。 适用于统计学/计量经济学/数据分析类课程论文。触发词：论文提纲、写论文、 生成论文、统计学论文、数据分析报告、课程论文。 ⚠️ 定性案例论文请用 case-study-paper。生成后必须加载 aigc-humanize 降重。",
-      "descriptionZh": "从提纲到终稿一键生成。覆盖实证论文（数据+统计+回归+图表）与定性案例论文（论证树+分析框架+证据收集），含知网/arxiv文献智能路由、PaperPass+知网双工具AIGC降重。中文高校课程论文的最佳搭档。",
+      "title": "知识付费录播课制作",
+      "descriptionOriginal": "把一个主题做成能上架的知识付费录播课：十节课程大纲、第一节完整讲稿、课程详情页文案、课程海报文案和引流口播稿。再克隆你自己的声音录音频课，用你的照片做两分钟内的数字人讲课短视频，做课程预告、开场和引流，课程封面、海报和详情页长图一起出。适合知识博主做付费课程和卖课、讲师做网课、培训课和课程录制。",
+      "descriptionZh": "把一个主题做成能上架的知识付费录播课：十节课程大纲、第一节完整讲稿、课程详情页文案、课程海报文案和引流口播稿。再克隆你自己的声音录音频课，用你的照片做两分钟内的数字人讲课短视频，做课程预告、开场和引流，课程封面、海报和详情页长图一起出。适合知识博主做付费课程和卖课、讲师做网课、培训课和课程录制。",
       "type": "skill",
-      "url": "https://skillhub.cn/skills/user_99501134/academic-paper-writing-assistant",
-      "sourceUrl": "https://skillhub.cn/skills/user_99501134/academic-paper-writing-assistant",
+      "url": "https://skillhub.cn/skills/user_738c00b9/paid-course-producer",
+      "sourceUrl": "https://skillhub.cn/skills/user_738c00b9/paid-course-producer",
       "sourceCategoryOriginal": "education",
       "sourceCategoryZh": "教育学习",
       "field": "教育科研",

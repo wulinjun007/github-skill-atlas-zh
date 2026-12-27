@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-27T07:16:40Z",
+  "fetchedAt": "2026-12-27T18:29:41Z",
   "sourceUrl": "https://github.com/best-of-ai/best-of-ai",
   "coverage": {
     "scope": "上游 CC0 内容库 tools / models / skills 三类各均衡取最多 60 条；不是全库或质量排名",
-    "availableOnReadPages": 3160,
+    "availableOnReadPages": 3224,
     "collected": 180,
     "byType": {
       "tools": 60,
       "models": 60,
       "skills": 60
     },
-    "archiveBytes": 14417711,
-    "fetchedAt": "2026-12-27T07:16:40Z",
+    "archiveBytes": 14685327,
+    "fetchedAt": "2026-12-27T18:29:41Z",
     "license": "https://github.com/best-of-ai/best-of-ai/blob/main/LICENSE",
     "note": "仅复用源仓库标明为 CC0 的内容字段；价格、模型能力、许可证等随时可能变化，未在本站独立核验。英文简介保留原文，中文简介需翻译后才显示。"
   },
@@ -87,12 +87,12 @@
       "sourceRank": 5
     },
     {
-      "title": "Anomaly AI",
-      "descriptionOriginal": "Anomaly AI is a data analysis workspace for large spreadsheets and business datasets. Non-technical users ask questions in plain English and get charts, trend analysis, and anomaly detection, backed by SQL or Python.",
+      "title": "Altertable",
+      "descriptionOriginal": "Altertable is an API-first lakehouse that stores and queries business data, product events and OpenTelemetry logs in one place. Agents and people reach it through SQL, an HTTP API or MCP, and always-on agents can investigate changes before you ask.",
       "descriptionZh": "",
       "type": "AI工具",
-      "url": "https://www.findanomaly.ai",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/tools/anomaly-ai.md",
+      "url": "https://altertable.ai",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/tools/altertable.md",
       "sourceCategoryOriginal": "Data",
       "sourceCategoryZh": "数据工具",
       "field": "数据分析",
@@ -269,12 +269,12 @@
       "sourceRank": 18
     },
     {
-      "title": "Magi2 AI",
-      "descriptionOriginal": "Magi2 AI is a web front end for MAGI-2, the 480B video model Sand.ai released on November 24, 2026. It turns a prompt, a first frame or up to 20 references into one continuous clip of up to 30 seconds at 1080p and 25 fps, with dialogue, foley and music generated alongside the picture.",
+      "title": "Kling 4.5",
+      "descriptionOriginal": "Kling 4.5 AI Video Generator, at kling-45.com, is an independent web studio for text-to-video and image-to-video. It runs Kling 4.5 Preview, Kling 4.0 and HappyWan 45s through third-party API providers. The site says it is not affiliated with Kuaishou Technology, which makes Kling.",
       "descriptionZh": "",
       "type": "AI工具",
-      "url": "https://magi2ai.io",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/tools/magi2-ai.md",
+      "url": "https://kling-45.com/",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/tools/kling-45.md",
       "sourceCategoryOriginal": "Video Generator",
       "sourceCategoryZh": "视频生成",
       "field": "内容创作",
@@ -367,12 +367,12 @@
       "sourceRank": 25
     },
     {
-      "title": "Cleanlab",
-      "descriptionOriginal": "Cleanlab is a data-centric AI platform that detects label errors, outliers, and data quality problems in training datasets. It helps teams curate better data, and offers tools to improve the reliability of language model responses.",
+      "title": "Anomaly AI",
+      "descriptionOriginal": "Anomaly AI is a data analysis workspace for large spreadsheets and business datasets. Non-technical users ask questions in plain English and get charts, trend analysis, and anomaly detection, backed by SQL or Python.",
       "descriptionZh": "",
       "type": "AI工具",
-      "url": "https://cleanlab.ai",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/tools/cleanlab.md",
+      "url": "https://www.findanomaly.ai",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/tools/anomaly-ai.md",
       "sourceCategoryOriginal": "Data",
       "sourceCategoryZh": "数据工具",
       "field": "数据分析",
@@ -409,12 +409,12 @@
       "sourceRank": 28
     },
     {
-      "title": "Esko",
-      "descriptionOriginal": "Esko provides software for packaging design and prepress, including ArtiosCAD for structural design and dielines and ArtPro+ for prepress. AI-assisted automation checks artwork against brand and print specifications.",
+      "title": "21st",
+      "descriptionOriginal": "21st collects more than 12,000 React components, templates and themes plus screens of real websites. You save what you like with a reason, and your coding agent reads that Taste before it designs.",
       "descriptionZh": "",
       "type": "AI工具",
-      "url": "https://www.esko.com",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/tools/esko.md",
+      "url": "https://21st.dev",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/tools/21st.md",
       "sourceCategoryOriginal": "Graphic Design",
       "sourceCategoryZh": "平面设计",
       "field": "设计创意",
@@ -549,12 +549,12 @@
       "sourceRank": 38
     },
     {
-      "title": "Animoto",
-      "descriptionOriginal": "Animoto is a cloud-based video maker that turns photos, clips, and music into marketing and social videos. It offers templates, drag and drop editing, and automation so businesses can make videos without editing skills.",
+      "title": "Magi2 AI",
+      "descriptionOriginal": "Magi2 AI is a web front end for MAGI-2, the 480B video model Sand.ai released on November 24, 2026. It turns a prompt, a first frame or up to 20 references into one continuous clip of up to 30 seconds at 1080p and 25 fps, with dialogue, foley and music generated alongside the picture.",
       "descriptionZh": "",
       "type": "AI工具",
-      "url": "https://animoto.com",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/tools/animoto.md",
+      "url": "https://magi2ai.io",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/tools/magi2-ai.md",
       "sourceCategoryOriginal": "Video Generator",
       "sourceCategoryZh": "视频生成",
       "field": "内容创作",
@@ -647,12 +647,12 @@
       "sourceRank": 45
     },
     {
-      "title": "Databricks",
-      "descriptionOriginal": "Databricks is a data and AI platform built on a lakehouse architecture. It combines data engineering, SQL analytics, machine learning, and governance, and offers tools for building AI agents on company data.",
+      "title": "Cleanlab",
+      "descriptionOriginal": "Cleanlab is a data-centric AI platform that detects label errors, outliers, and data quality problems in training datasets. It helps teams curate better data, and offers tools to improve the reliability of language model responses.",
       "descriptionZh": "",
       "type": "AI工具",
-      "url": "https://databricks.com",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/tools/databricks.md",
+      "url": "https://cleanlab.ai",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/tools/cleanlab.md",
       "sourceCategoryOriginal": "Data",
       "sourceCategoryZh": "数据工具",
       "field": "数据分析",
@@ -689,12 +689,12 @@
       "sourceRank": 48
     },
     {
-      "title": "InVision",
-      "descriptionOriginal": "InVision was a digital product design platform for interactive prototypes, design systems, and collaboration, including the Freehand whiteboard. The company shut down its products at the end of 2024.",
+      "title": "Esko",
+      "descriptionOriginal": "Esko provides software for packaging design and prepress, including ArtiosCAD for structural design and dielines and ArtPro+ for prepress. AI-assisted automation checks artwork against brand and print specifications.",
       "descriptionZh": "",
       "type": "AI工具",
-      "url": "https://invisionapp.com",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/tools/invision-ai.md",
+      "url": "https://www.esko.com",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/tools/esko.md",
       "sourceCategoryOriginal": "Graphic Design",
       "sourceCategoryZh": "平面设计",
       "field": "设计创意",
@@ -829,12 +829,12 @@
       "sourceRank": 58
     },
     {
-      "title": "Biteable",
-      "descriptionOriginal": "Biteable is an online video maker for business teams. It offers templates, scene-based editing, stock footage, and AI tools that suggest scenes from a script and resize videos for different platforms.",
+      "title": "Seedance AI",
+      "descriptionOriginal": "Seedance AI, at seedance.film, is an independent website for AI video and image generation. It lists Seedance 2.5, 2.0 and 2.0 Fast, Kling 4.0, Wan 3.0 and MiniMax H3 for video, plus image models such as Nano Banana and Seedream 5.0. The site says it is not affiliated with ByteDance.",
       "descriptionZh": "",
       "type": "AI工具",
-      "url": "https://biteable.com",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/tools/biteable-ai.md",
+      "url": "https://seedance.film/",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/tools/seedance-film.md",
       "sourceCategoryOriginal": "Video Generator",
       "sourceCategoryZh": "视频生成",
       "field": "内容创作",
@@ -997,12 +997,12 @@
       "sourceRank": 10
     },
     {
-      "title": "Scribe v3",
-      "descriptionOriginal": "ElevenLabs' speech-to-text model covering 102 languages",
+      "title": "Voxtral Small Transcribe 3.1",
+      "descriptionOriginal": "Mistral's flagship offline transcription model with speaker labels across 54 languages",
       "descriptionZh": "",
       "type": "模型",
-      "url": "https://elevenlabs.io/blog/scribe-v3",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/models/scribe-v3.md",
+      "url": "https://docs.mistral.ai/models/model-cards/voxtral-small-transcribe-3-1",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/models/voxtral-small-transcribe-3-1.md",
       "sourceCategoryOriginal": "Audio",
       "sourceCategoryZh": "音频模型",
       "field": "模型平台",
@@ -1123,12 +1123,12 @@
       "sourceRank": 19
     },
     {
-      "title": "Stable Audio 3.0",
-      "descriptionOriginal": "Stability AIs music and audio model trained on licensed data",
+      "title": "Scribe v3",
+      "descriptionOriginal": "ElevenLabs' speech-to-text model covering 102 languages",
       "descriptionZh": "",
       "type": "模型",
-      "url": "https://stability.ai/",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/models/stable-audio-3-0.md",
+      "url": "https://elevenlabs.io/blog/scribe-v3",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/models/scribe-v3.md",
       "sourceCategoryOriginal": "Audio",
       "sourceCategoryZh": "音频模型",
       "field": "模型平台",
@@ -1249,6 +1249,20 @@
       "sourceRank": 28
     },
     {
+      "title": "Stable Audio 3.0",
+      "descriptionOriginal": "Stability AIs music and audio model trained on licensed data",
+      "descriptionZh": "",
+      "type": "模型",
+      "url": "https://stability.ai/",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/models/stable-audio-3-0.md",
+      "sourceCategoryOriginal": "Audio",
+      "sourceCategoryZh": "音频模型",
+      "field": "模型平台",
+      "subcategory": "音频模型",
+      "classificationBasis": "原站分类映射",
+      "sourceRank": 29
+    },
+    {
       "title": "CosyVoice",
       "descriptionOriginal": "Alibaba's open-weight zero-shot voice-cloning and text-to-speech model",
       "descriptionZh": "",
@@ -1260,7 +1274,7 @@
       "field": "模型平台",
       "subcategory": "音频生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 29
+      "sourceRank": 30
     },
     {
       "title": "SantaCoder",
@@ -1274,7 +1288,7 @@
       "field": "模型平台",
       "subcategory": "代码模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 30
+      "sourceRank": 31
     },
     {
       "title": "BGE-M3",
@@ -1288,7 +1302,7 @@
       "field": "模型平台",
       "subcategory": "向量模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 31
+      "sourceRank": 32
     },
     {
       "title": "DeepFloyd IF",
@@ -1302,7 +1316,7 @@
       "field": "模型平台",
       "subcategory": "图像生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 32
+      "sourceRank": 33
     },
     {
       "title": "Claude Instant",
@@ -1316,7 +1330,7 @@
       "field": "模型平台",
       "subcategory": "语言模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 33
+      "sourceRank": 34
     },
     {
       "title": "Gemini 1.0 Pro",
@@ -1330,7 +1344,7 @@
       "field": "模型平台",
       "subcategory": "多模态模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 34
+      "sourceRank": 35
     },
     {
       "title": "Hunyuan-A13B",
@@ -1344,7 +1358,7 @@
       "field": "模型平台",
       "subcategory": "推理模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 35
+      "sourceRank": 36
     },
     {
       "title": "Act-One",
@@ -1358,7 +1372,7 @@
       "field": "模型平台",
       "subcategory": "视频生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 36
+      "sourceRank": 37
     },
     {
       "title": "Kimi-Audio",
@@ -1372,7 +1386,7 @@
       "field": "模型平台",
       "subcategory": "音频生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 37
+      "sourceRank": 38
     },
     {
       "title": "Yi-Coder",
@@ -1386,7 +1400,7 @@
       "field": "模型平台",
       "subcategory": "代码模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 38
+      "sourceRank": 39
     },
     {
       "title": "CLIP (LAION variant)",
@@ -1400,7 +1414,7 @@
       "field": "模型平台",
       "subcategory": "向量模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 39
+      "sourceRank": 40
     },
     {
       "title": "Firefly Vector",
@@ -1414,7 +1428,7 @@
       "field": "模型平台",
       "subcategory": "图像生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 40
+      "sourceRank": 41
     },
     {
       "title": "Command Light",
@@ -1428,7 +1442,7 @@
       "field": "模型平台",
       "subcategory": "语言模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 41
+      "sourceRank": 42
     },
     {
       "title": "HyperCLOVA X Vision",
@@ -1442,7 +1456,7 @@
       "field": "模型平台",
       "subcategory": "多模态模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 42
+      "sourceRank": 43
     },
     {
       "title": "Llemma 7B",
@@ -1456,7 +1470,7 @@
       "field": "模型平台",
       "subcategory": "推理模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 43
+      "sourceRank": 44
     },
     {
       "title": "CogVideoX",
@@ -1470,7 +1484,7 @@
       "field": "模型平台",
       "subcategory": "视频生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 44
+      "sourceRank": 45
     },
     {
       "title": "MAI-Voice-2.1",
@@ -1484,7 +1498,7 @@
       "field": "模型平台",
       "subcategory": "音频生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 45
+      "sourceRank": 46
     },
     {
       "title": "CodeGen2",
@@ -1498,7 +1512,7 @@
       "field": "模型平台",
       "subcategory": "代码模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 46
+      "sourceRank": 47
     },
     {
       "title": "Hunyuan DiT",
@@ -1512,7 +1526,7 @@
       "field": "模型平台",
       "subcategory": "图像生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 47
+      "sourceRank": 48
     },
     {
       "title": "Kimi-VL",
@@ -1526,7 +1540,7 @@
       "field": "模型平台",
       "subcategory": "多模态模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 48
+      "sourceRank": 49
     },
     {
       "title": "Step-2",
@@ -1540,7 +1554,7 @@
       "field": "模型平台",
       "subcategory": "推理模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 49
+      "sourceRank": 50
     },
     {
       "title": "Doubao-Seedance-1.0-pro-fast",
@@ -1554,7 +1568,7 @@
       "field": "模型平台",
       "subcategory": "视频生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 50
+      "sourceRank": 51
     },
     {
       "title": "MusicLM",
@@ -1568,7 +1582,7 @@
       "field": "模型平台",
       "subcategory": "音频生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 51
+      "sourceRank": 52
     },
     {
       "title": "Gemini 3.5 Flash Cyber",
@@ -1582,7 +1596,7 @@
       "field": "模型平台",
       "subcategory": "代码模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 52
+      "sourceRank": 53
     },
     {
       "title": "jina-embeddings-v3",
@@ -1596,7 +1610,7 @@
       "field": "模型平台",
       "subcategory": "向量模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 53
+      "sourceRank": 54
     },
     {
       "title": "Kolors",
@@ -1610,7 +1624,7 @@
       "field": "模型平台",
       "subcategory": "图像生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 54
+      "sourceRank": 55
     },
     {
       "title": "Falcon Mamba 7B",
@@ -1624,7 +1638,7 @@
       "field": "模型平台",
       "subcategory": "语言模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 55
+      "sourceRank": 56
     },
     {
       "title": "Doubao-Seed 1.6",
@@ -1638,7 +1652,7 @@
       "field": "模型平台",
       "subcategory": "推理模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 56
+      "sourceRank": 57
     },
     {
       "title": "NaturalSpeech 3",
@@ -1652,7 +1666,7 @@
       "field": "模型平台",
       "subcategory": "音频生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 57
+      "sourceRank": 58
     },
     {
       "title": "Gemini 3.8 Flash Cyber",
@@ -1666,7 +1680,7 @@
       "field": "模型平台",
       "subcategory": "代码模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 58
+      "sourceRank": 59
     },
     {
       "title": "Mistral Embed",
@@ -1679,20 +1693,6 @@
       "sourceCategoryZh": "向量模型",
       "field": "模型平台",
       "subcategory": "向量模型",
-      "classificationBasis": "原站分类映射",
-      "sourceRank": 59
-    },
-    {
-      "title": "Leonardo Diffusion XL",
-      "descriptionOriginal": "Leonardo's earlier fine-tuned Stable Diffusion XL base model",
-      "descriptionZh": "",
-      "type": "模型",
-      "url": "https://leonardo.ai/models/",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/models/leonardo-diffusion-xl.md",
-      "sourceCategoryOriginal": "Image Generation",
-      "sourceCategoryZh": "图像生成模型",
-      "field": "模型平台",
-      "subcategory": "图像生成模型",
       "classificationBasis": "原站分类映射",
       "sourceRank": 60
     },
@@ -1753,12 +1753,12 @@
       "sourceRank": 4
     },
     {
-      "title": "baocut",
-      "descriptionOriginal": "An AI video agent built around an editable video rather than a one-shot MP4. Tell it what you want and it transcribes, subtitles, translates, dubs, cuts and animates, and everything lands in a timeline you keep editing. Available for macOS and Windows.",
+      "title": "banana3-25d-parallax",
+      "descriptionOriginal": "It splits the picture into 3 to 6 transparent RGBA layers, realigns them to the original, and pastes the original pixels back onto the foreground so the subject keeps its detail. An SSIM and pixel-error report with a difference heat map flags layers to redo. Six camera presets are built in, from a looping figure-8 sway to a dolly zoom. It is written for Google Antigravity, and the README comes in Chinese, English and Japanese.",
       "descriptionZh": "",
       "type": "技能",
-      "url": "https://github.com/JimLiu/baocut",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/jimliu-baocut.md",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/maobao-ai-banana3-25d-parallax.md",
       "sourceCategoryOriginal": "Design & Creative",
       "sourceCategoryZh": "设计与创意",
       "field": "设计创意",
@@ -1795,12 +1795,12 @@
       "sourceRank": 7
     },
     {
-      "title": "ctf-skills",
-      "descriptionOriginal": "The skills cover web exploitation, binary pwn, crypto, reverse engineering, forensics and OSINT. Each skill lists only the tools its category needs, and an install script can pre-install them before a competition or add them on demand. For authorized CTF and educational use.",
+      "title": "unslop-godot",
+      "descriptionOriginal": "The agent reads Godot's errors directly, so you stop pasting logs into chat. A scanner checks scripts, scenes and project settings offline, and the agent can run the game at different frame rates to catch bugs such as movement tied to the frame rate. Fixes are tried in a copy of your project. It needs Node.js 20 or newer, plus Godot installed to run the game.",
       "descriptionZh": "",
       "type": "技能",
-      "url": "https://github.com/ljagiello/ctf-skills",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/ljagiello-ctf-skills.md",
+      "url": "https://github.com/DeadInternetStudios/unslop-godot",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/deadinternetstudios-unslop-godot.md",
       "sourceCategoryOriginal": "Testing & Debugging",
       "sourceCategoryZh": "测试与调试",
       "field": "安全运维",
@@ -1823,12 +1823,12 @@
       "sourceRank": 9
     },
     {
-      "title": "agent-skills",
-      "descriptionOriginal": "Install apify-ultimate-scraper and the agent handles Actor selection, input shaping, run management and result formatting. A separate apify-actor-commands pack adds slash commands such as /create-actor. It works in Claude Code, Cursor, Windsurf, Codex and Gemini CLI.",
+      "title": "research-sources",
+      "descriptionOriginal": "The rsrc tool covers sites that web search handles poorly. Most need no API key, but X search, Reddit search, Instagram, TikTok and RedNote need your own signed-in session. A login wall, a CAPTCHA or the wrong post comes back as an error, never as a result. The skill tells the agent which command answers which question. Install the tool with uv, then add the skill with npx skills.",
       "descriptionZh": "",
       "type": "技能",
-      "url": "https://github.com/apify/agent-skills",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/apify-agent-skills.md",
+      "url": "https://github.com/SamuelZ12/research-sources",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/samuelz12-research-sources.md",
       "sourceCategoryOriginal": "Browser & Agent Automation",
       "sourceCategoryZh": "浏览器与智能体自动化",
       "field": "编程开发",
@@ -1879,12 +1879,12 @@
       "sourceRank": 13
     },
     {
-      "title": "baoyu-design",
-      "descriptionOriginal": "This repo brings claude.ai's artifact types to local agents: editable slide decks, design canvases, design systems and data dashboards. It runs in Cursor, Codex, DeepSeek Harness and others.",
+      "title": "claude-motion-design",
+      "descriptionOriginal": "Every frame is computed from time, rendered one at a time, blended for motion blur and cut to the music. Each sound effect lands on its measured peak. The example launch video was made in five iterations, and its source is in examples/howseen-launch.",
       "descriptionZh": "",
       "type": "技能",
-      "url": "https://github.com/JimLiu/baoyu-design",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/jimliu-baoyu-design.md",
+      "url": "https://github.com/howseen-ai/claude-motion-design",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/howseen-ai-claude-motion-design.md",
       "sourceCategoryOriginal": "Design & Creative",
       "sourceCategoryZh": "设计与创意",
       "field": "设计创意",
@@ -1921,12 +1921,12 @@
       "sourceRank": 16
     },
     {
-      "title": "SkillEvaluator",
-      "descriptionOriginal": "SkillEvaluator checks skills and plugins for quality, security, overlap and compatibility. It can also run a task with and without a skill and compare the results. A CI template adds the same checks to a repository so problems show up before a merge. It is part of the NVIDIA Verified Skills pipeline.",
+      "title": "ctf-skills",
+      "descriptionOriginal": "The skills cover web exploitation, binary pwn, crypto, reverse engineering, forensics and OSINT. Each skill lists only the tools its category needs, and an install script can pre-install them before a competition or add them on demand. For authorized CTF and educational use.",
       "descriptionZh": "",
       "type": "技能",
-      "url": "https://github.com/NVIDIA/SkillEvaluator",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/nvidia-skillevaluator.md",
+      "url": "https://github.com/ljagiello/ctf-skills",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/ljagiello-ctf-skills.md",
       "sourceCategoryOriginal": "Testing & Debugging",
       "sourceCategoryZh": "测试与调试",
       "field": "安全运维",
@@ -1949,12 +1949,12 @@
       "sourceRank": 18
     },
     {
-      "title": "lcu",
-      "descriptionOriginal": "LCU exposes Codex's computer-use runtime to any harness without requiring Codex authentication. The official ChatGPT desktop app must still be installed locally, since it supplies the runtime and instructions, while LCU handles setup and integration.",
+      "title": "agent-skills",
+      "descriptionOriginal": "Install apify-ultimate-scraper and the agent handles Actor selection, input shaping, run management and result formatting. A separate apify-actor-commands pack adds slash commands such as /create-actor. It works in Claude Code, Cursor, Windsurf, Codex and Gemini CLI.",
       "descriptionZh": "",
       "type": "技能",
-      "url": "https://github.com/amontlabs/lcu",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/amontlabs-lcu.md",
+      "url": "https://github.com/apify/agent-skills",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/apify-agent-skills.md",
       "sourceCategoryOriginal": "Browser & Agent Automation",
       "sourceCategoryZh": "浏览器与智能体自动化",
       "field": "编程开发",
@@ -2005,12 +2005,12 @@
       "sourceRank": 22
     },
     {
-      "title": "claude-motion-design",
-      "descriptionOriginal": "Every frame is computed from time, rendered one at a time, blended for motion blur and cut to the music. Each sound effect lands on its measured peak. The example launch video was made in five iterations, and its source is in examples/howseen-launch.",
+      "title": "icon-design",
+      "descriptionOriginal": "It can audit a folder of SVGs, fix a toolbar icon that sits off centre, or draw a fresh set from a one-word-per-icon prompt, for example 16 px at a 1.25 px stroke and 24 px at 1.5 px. Before handing anything back it checks the result beside text at UI sizes, on light and dark backgrounds.",
       "descriptionZh": "",
       "type": "技能",
-      "url": "https://github.com/howseen-ai/claude-motion-design",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/howseen-ai-claude-motion-design.md",
+      "url": "https://github.com/Jaksenc/icon-design",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/jaksenc-icon-design.md",
       "sourceCategoryOriginal": "Design & Creative",
       "sourceCategoryZh": "设计与创意",
       "field": "设计创意",
@@ -2047,6 +2047,20 @@
       "sourceRank": 25
     },
     {
+      "title": "SkillEvaluator",
+      "descriptionOriginal": "SkillEvaluator checks skills and plugins for quality, security, overlap and compatibility. It can also run a task with and without a skill and compare the results. A CI template adds the same checks to a repository so problems show up before a merge. It is part of the NVIDIA Verified Skills pipeline.",
+      "descriptionZh": "",
+      "type": "技能",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/nvidia-skillevaluator.md",
+      "sourceCategoryOriginal": "Testing & Debugging",
+      "sourceCategoryZh": "测试与调试",
+      "field": "安全运维",
+      "subcategory": "测试与调试",
+      "classificationBasis": "原站分类映射",
+      "sourceRank": 26
+    },
+    {
       "title": "claude-code-my-workflow",
       "descriptionOriginal": "A fork-ready foundation for AI-assisted academic work. Describe what you want, such as lecture slides, a paper, an analysis or a replication package, and Claude plans, runs specialized agents, fixes issues and verifies quality. It was extracted from a production PhD course.",
       "descriptionZh": "",
@@ -2058,21 +2072,21 @@
       "field": "办公效率",
       "subcategory": "工作流与效率",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 26
+      "sourceRank": 27
     },
     {
-      "title": "playwright-skill",
-      "descriptionOriginal": "The agent writes real Playwright automation for tasks from a simple page test to a multi-step flow. Claude decides when to use it and loads only what the task needs. It is a standard Agent Skill with a Claude Code plugin wrapper.",
+      "title": "lcu",
+      "descriptionOriginal": "LCU exposes Codex's computer-use runtime to any harness without requiring Codex authentication. The official ChatGPT desktop app must still be installed locally, since it supplies the runtime and instructions, while LCU handles setup and integration.",
       "descriptionZh": "",
       "type": "技能",
-      "url": "https://github.com/lackeyjb/playwright-skill",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/lackeyjb-playwright-skill.md",
+      "url": "https://github.com/amontlabs/lcu",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/amontlabs-lcu.md",
       "sourceCategoryOriginal": "Browser & Agent Automation",
       "sourceCategoryZh": "浏览器与智能体自动化",
       "field": "编程开发",
       "subcategory": "浏览器与智能体自动化",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 27
+      "sourceRank": 28
     },
     {
       "title": "eCommerce-Skills",
@@ -2086,7 +2100,7 @@
       "field": "商业运营",
       "subcategory": "商业与财务",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 28
+      "sourceRank": 29
     },
     {
       "title": "qualitylayer",
@@ -2100,7 +2114,7 @@
       "field": "编程开发",
       "subcategory": "代码审查与质量",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 29
+      "sourceRank": 30
     },
     {
       "title": "claude-blog",
@@ -2114,21 +2128,21 @@
       "field": "内容创作",
       "subcategory": "沟通与写作",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 30
+      "sourceRank": 31
     },
     {
-      "title": "claude-remotion-skill",
-      "descriptionOriginal": "Everything runs in code with Remotion (React and TypeScript), with no timeline software. The skill extracts and inspects frames to verify a render before delivery. It lists 10 rules, such as staggered timing, grain and captions.",
+      "title": "inkworks-skill",
+      "descriptionOriginal": "Ask for a page on how a car engine works and the agent builds light grey parts with ink outlines, numbered drafting balloons and a machine running slowly enough to follow. Everything is three.js code, with parts built from primitives and no model files or generated video. One driver angle controls all motion, so pausing, stepping and slow motion stay exact.",
       "descriptionZh": "",
       "type": "技能",
-      "url": "https://github.com/haidrrrry/claude-remotion-skill",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/haidrrrry-claude-remotion-skill.md",
+      "url": "https://github.com/Moh4696/inkworks-skill",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/moh4696-inkworks-skill.md",
       "sourceCategoryOriginal": "Design & Creative",
       "sourceCategoryZh": "设计与创意",
       "field": "设计创意",
       "subcategory": "设计与创意",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 31
+      "sourceRank": 32
     },
     {
       "title": "claude-code-skill-factory",
@@ -2142,7 +2156,7 @@
       "field": "编程开发",
       "subcategory": "开发与工程",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 32
+      "sourceRank": 33
     },
     {
       "title": "codex-ppt-skill",
@@ -2156,7 +2170,7 @@
       "field": "办公效率",
       "subcategory": "文档自动化",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 33
+      "sourceRank": 34
     },
     {
       "title": "ClaudeSkills",
@@ -2170,21 +2184,21 @@
       "field": "办公效率",
       "subcategory": "工作流与效率",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 34
+      "sourceRank": 35
     },
     {
-      "title": "anysearch-skill",
-      "descriptionOriginal": "AnySearch gives an agent real-time web search, domain-specific search, batched parallel queries and full-page content extraction through a single skill. It needs an API key, and the README describes a signup the agent can complete using only an email address.",
+      "title": "playwright-skill",
+      "descriptionOriginal": "The agent writes real Playwright automation for tasks from a simple page test to a multi-step flow. Claude decides when to use it and loads only what the task needs. It is a standard Agent Skill with a Claude Code plugin wrapper.",
       "descriptionZh": "",
       "type": "技能",
-      "url": "https://github.com/anysearch-ai/anysearch-skill",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/anysearch-ai-anysearch-skill.md",
+      "url": "https://github.com/lackeyjb/playwright-skill",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/lackeyjb-playwright-skill.md",
       "sourceCategoryOriginal": "Browser & Agent Automation",
       "sourceCategoryZh": "浏览器与智能体自动化",
       "field": "编程开发",
       "subcategory": "浏览器与智能体自动化",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 35
+      "sourceRank": 36
     },
     {
       "title": "goose-skills",
@@ -2198,7 +2212,7 @@
       "field": "商业运营",
       "subcategory": "商业与财务",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 36
+      "sourceRank": 37
     },
     {
       "title": "skill-scanner",
@@ -2212,7 +2226,7 @@
       "field": "编程开发",
       "subcategory": "代码审查与质量",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 37
+      "sourceRank": 38
     },
     {
       "title": "claude-scientific-writer",
@@ -2226,7 +2240,7 @@
       "field": "内容创作",
       "subcategory": "沟通与写作",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 38
+      "sourceRank": 39
     },
     {
       "title": "line-art-animation",
@@ -2240,7 +2254,7 @@
       "field": "设计创意",
       "subcategory": "设计与创意",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 39
+      "sourceRank": 40
     },
     {
       "title": "claude-skills",
@@ -2254,7 +2268,7 @@
       "field": "编程开发",
       "subcategory": "开发与工程",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 40
+      "sourceRank": 41
     },
     {
       "title": "dashi-ppt-skill",
@@ -2268,7 +2282,7 @@
       "field": "办公效率",
       "subcategory": "文档自动化",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 41
+      "sourceRank": 42
     },
     {
       "title": "makerskills",
@@ -2282,21 +2296,21 @@
       "field": "办公效率",
       "subcategory": "工作流与效率",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 42
+      "sourceRank": 43
     },
     {
-      "title": "dev-browser",
-      "descriptionOriginal": "dev-browser keeps a browser open between calls, so an agent can navigate once, inspect the page, act and check the result without starting over. Pages are named tabs that keep state. Scripts use the Puppeteer page API, and snapshots use the accessibility tree to give stable element references. It can launch an isolated Chrome profile or attach to one you already have open.",
+      "title": "anysearch-skill",
+      "descriptionOriginal": "AnySearch gives an agent real-time web search, domain-specific search, batched parallel queries and full-page content extraction through a single skill. It needs an API key, and the README describes a signup the agent can complete using only an email address.",
       "descriptionZh": "",
       "type": "技能",
-      "url": "https://github.com/SawyerHood/dev-browser",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/sawyerhood-dev-browser.md",
+      "url": "https://github.com/anysearch-ai/anysearch-skill",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/anysearch-ai-anysearch-skill.md",
       "sourceCategoryOriginal": "Browser & Agent Automation",
       "sourceCategoryZh": "浏览器与智能体自动化",
       "field": "编程开发",
       "subcategory": "浏览器与智能体自动化",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 43
+      "sourceRank": 44
     },
     {
       "title": "opc-skills",
@@ -2310,7 +2324,7 @@
       "field": "商业运营",
       "subcategory": "商业与财务",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 44
+      "sourceRank": 45
     },
     {
       "title": "stop-that-shit",
@@ -2324,7 +2338,7 @@
       "field": "编程开发",
       "subcategory": "代码审查与质量",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 45
+      "sourceRank": 46
     },
     {
       "title": "linkedin-agent-skill",
@@ -2338,21 +2352,21 @@
       "field": "内容创作",
       "subcategory": "沟通与写作",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 46
+      "sourceRank": 47
     },
     {
-      "title": "superdesign-skill",
-      "descriptionOriginal": "Example prompts are /superdesign help me redesign this settings page, set up a design system from my codebase, and create an 8-slide presentation. It works in Claude Code, Cursor, Codex and 70+ others.",
+      "title": "make-the-film",
+      "descriptionOriginal": "The agent writes its own renderer in code and synthesizes the audio, with no video framework and no templates. The skill only governs the working loop: find what happens, test the biggest doubt, build a workprint with sound, inspect the cut, then verify the exported file. Subject, look, pacing and sound stay up to the maker. Its author found that starter code copied itself into every film that saw it, so the skill leaves it out.",
       "descriptionZh": "",
       "type": "技能",
-      "url": "https://github.com/superdesigndev/superdesign-skill",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/superdesigndev-superdesign-skill.md",
+      "url": "https://github.com/JamesDimachkie/make-the-film",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/jamesdimachkie-make-the-film.md",
       "sourceCategoryOriginal": "Design & Creative",
       "sourceCategoryZh": "设计与创意",
       "field": "设计创意",
       "subcategory": "设计与创意",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 47
+      "sourceRank": 48
     },
     {
       "title": "FDEOps",
@@ -2366,7 +2380,7 @@
       "field": "编程开发",
       "subcategory": "开发与工程",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 48
+      "sourceRank": 49
     },
     {
       "title": "Kami",
@@ -2380,7 +2394,7 @@
       "field": "办公效率",
       "subcategory": "文档自动化",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 49
+      "sourceRank": 50
     },
     {
       "title": "mex",
@@ -2394,35 +2408,35 @@
       "field": "办公效率",
       "subcategory": "工作流与效率",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 50
+      "sourceRank": 51
     },
     {
-      "title": "skills",
-      "descriptionOriginal": "BrowserAct lets agents drive a real browser, extract web data and run account-based workflows. It uses stealth fingerprints, TLS rotation and residential proxies, and can hand off to a human when the agent gets stuck. You can run it fully in the cloud or control a local browser from your own agent workflow. Parallel tasks and separate accounts stay isolated.",
+      "title": "dev-browser",
+      "descriptionOriginal": "dev-browser keeps a browser open between calls, so an agent can navigate once, inspect the page, act and check the result without starting over. Pages are named tabs that keep state. Scripts use the Puppeteer page API, and snapshots use the accessibility tree to give stable element references. It can launch an isolated Chrome profile or attach to one you already have open.",
       "descriptionZh": "",
       "type": "技能",
-      "url": "https://github.com/browser-act/skills",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/browser-act-skills.md",
+      "url": "https://github.com/SawyerHood/dev-browser",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/sawyerhood-dev-browser.md",
       "sourceCategoryOriginal": "Browser & Agent Automation",
       "sourceCategoryZh": "浏览器与智能体自动化",
       "field": "编程开发",
       "subcategory": "浏览器与智能体自动化",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 51
+      "sourceRank": 52
     },
     {
-      "title": "startup-skill",
-      "descriptionOriginal": "It covers market research, competitive battle cards, positioning, financial projections and a 30-day action plan. If the idea shouldn't survive, it says so. Commands include /startup:startup-design, /startup:startup-competitors, /startup:startup-positioning and /startup:startup-pitch.",
+      "title": "openaeo",
+      "descriptionOriginal": "The skill builds 20 to 30 buyer questions, runs them through Claude and prepares a paste pack for ChatGPT, Gemini, Perplexity, Google AI Mode and Copilot. It scores mentions, citations and recommendations, checks what the answers say about your prices and features, and compares the pages AI cites with yours. The result is a ranked fix list with drafts for pages and emails. It uses free tools and needs no API keys.",
       "descriptionZh": "",
       "type": "技能",
-      "url": "https://github.com/ferdinandobons/startup-skill",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/ferdinandobons-startup-skill.md",
+      "url": "https://github.com/wespreadjam/openaeo",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/wespreadjam-openaeo.md",
       "sourceCategoryOriginal": "Business & Finance",
       "sourceCategoryZh": "商业与财务",
       "field": "商业运营",
       "subcategory": "商业与财务",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 52
+      "sourceRank": 53
     },
     {
       "title": "web-quality-skills",
@@ -2436,7 +2450,7 @@
       "field": "编程开发",
       "subcategory": "代码审查与质量",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 53
+      "sourceRank": 54
     },
     {
       "title": "md2wechat-skill",
@@ -2450,21 +2464,21 @@
       "field": "内容创作",
       "subcategory": "沟通与写作",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 54
+      "sourceRank": 55
     },
     {
-      "title": "unslop-ui",
-      "descriptionOriginal": "Agents tend to decorate what they build: a small uppercase label over every heading, a numbered prefix before each feature, a subtitle that repeats the title, a green LIVE dot wired to nothing. unslop-ui removes those patterns and reports what it cut and what it left for you to decide. You can also ask it to fix gradients, accent bars, spacing and motion, or to show a plan before it touches any file.",
+      "title": "nb3-pixel-craft",
+      "descriptionOriginal": "Describe what you imagine and the agent makes walking and idle characters, pets, places in morning, sunset and night, props and paper-doll outfits. It makes one small test first and goes on only after you have looked at it. Painted pictures need a route to Nano Banana 3: the agent's own image tool, a key, or a web page where you save the images by hand. The pictures are CC0 and the code is MIT.",
       "descriptionZh": "",
       "type": "技能",
-      "url": "https://github.com/felipebasurto/unslop-ui",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/felipebasurto-unslop-ui.md",
+      "url": "https://github.com/cayden970207/nb3-pixel-craft",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/cayden970207-nb3-pixel-craft.md",
       "sourceCategoryOriginal": "Design & Creative",
       "sourceCategoryZh": "设计与创意",
       "field": "设计创意",
       "subcategory": "设计与创意",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 55
+      "sourceRank": 56
     },
     {
       "title": "golive-skill",
@@ -2478,7 +2492,7 @@
       "field": "编程开发",
       "subcategory": "开发与工程",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 56
+      "sourceRank": 57
     },
     {
       "title": "ppt-master",
@@ -2492,7 +2506,7 @@
       "field": "办公效率",
       "subcategory": "文档自动化",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 57
+      "sourceRank": 58
     },
     {
       "title": "open-steps",
@@ -2506,33 +2520,19 @@
       "field": "办公效率",
       "subcategory": "工作流与效率",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 58
+      "sourceRank": 59
     },
     {
-      "title": "terminal-browser",
-      "descriptionOriginal": "A real browser rendered inside your terminal, so an agent or a person can browse without leaving it. It needs a terminal with kitty graphics support, and Windows works only through WSL. Commands include terminal-browser open to load a URL.",
+      "title": "skills",
+      "descriptionOriginal": "BrowserAct lets agents drive a real browser, extract web data and run account-based workflows. It uses stealth fingerprints, TLS rotation and residential proxies, and can hand off to a human when the agent gets stuck. You can run it fully in the cloud or control a local browser from your own agent workflow. Parallel tasks and separate accounts stay isolated.",
       "descriptionZh": "",
       "type": "技能",
-      "url": "https://github.com/zenbu-labs/terminal-browser",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/zenbu-labs-terminal-browser.md",
+      "url": "https://github.com/browser-act/skills",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/browser-act-skills.md",
       "sourceCategoryOriginal": "Browser & Agent Automation",
       "sourceCategoryZh": "浏览器与智能体自动化",
       "field": "编程开发",
       "subcategory": "浏览器与智能体自动化",
-      "classificationBasis": "原站分类映射",
-      "sourceRank": 59
-    },
-    {
-      "title": "aaron-marketing-skills",
-      "descriptionOriginal": "An AI marketing staff you install rather than prompt: 120 skills as one plugin, as portable skills on 70+ hosts, or as an eight-bot staff on Grok Bot and Hermes Bot Mode. Skills are plain Markdown, with small Bash and Python-stdlib runtimes for hooks, validation, scoring and CI, and no pip install.",
-      "descriptionZh": "",
-      "type": "技能",
-      "url": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/skills/aaron-he-zhu-aaron-marketing-skills.md",
-      "sourceCategoryOriginal": "Business & Finance",
-      "sourceCategoryZh": "商业与财务",
-      "field": "商业运营",
-      "subcategory": "商业与财务",
       "classificationBasis": "原站分类映射",
       "sourceRank": 60
     }
