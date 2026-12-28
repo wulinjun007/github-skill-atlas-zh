@@ -1,46 +1,46 @@
 {
   "sourceUrl": "https://github.com/trending?since=weekly",
-  "fetchedAt": "2026-12-28T08:09:48Z",
+  "fetchedAt": "2026-12-28T23:24:48Z",
   "items": [
     {
       "rank": 1,
-      "name": "google/GNM",
-      "url": "https://github.com/google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "language": "Python",
-      "stars": 10811,
-      "forks": 998,
-      "periodStars": 6797
-    },
-    {
-      "rank": 2,
-      "name": "openhackai/OpenHack",
-      "url": "https://github.com/openhackai/OpenHack",
-      "description": "The #1 Open Source Pentest Harness",
-      "language": "TypeScript",
-      "stars": 6330,
-      "forks": 952,
-      "periodStars": 3707
-    },
-    {
-      "rank": 3,
-      "name": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "language": "TypeScript",
-      "stars": 14752,
-      "forks": 933,
-      "periodStars": 8024
-    },
-    {
-      "rank": 4,
       "name": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 21790,
-      "forks": 2896,
+      "stars": 22612,
+      "forks": 2959,
       "periodStars": 4365
+    },
+    {
+      "rank": 2,
+      "name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": 11028,
+      "forks": 1019,
+      "periodStars": 6797
+    },
+    {
+      "rank": 3,
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 14668,
+      "forks": 1374,
+      "periodStars": 7331
+    },
+    {
+      "rank": 4,
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 15174,
+      "forks": 958,
+      "periodStars": 8024
     },
     {
       "rank": 5,
@@ -48,19 +48,19 @@
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
-      "stars": 13003,
-      "forks": 1361,
+      "stars": 13047,
+      "forks": 1368,
       "periodStars": 2004
     },
     {
       "rank": 6,
-      "name": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars": 14207,
-      "forks": 1326,
-      "periodStars": 7331
+      "name": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars": 6471,
+      "forks": 966,
+      "periodStars": 3707
     },
     {
       "rank": 7,
@@ -68,29 +68,29 @@
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars": 15011,
-      "forks": 1103,
+      "stars": 15154,
+      "forks": 1106,
       "periodStars": 3474
     },
     {
       "rank": 8,
-      "name": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "stars": 55554,
-      "forks": 7957,
-      "periodStars": 2930
-    },
-    {
-      "rank": 9,
       "name": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
-      "stars": 44417,
-      "forks": 6961,
+      "stars": 44601,
+      "forks": 6979,
       "periodStars": 3217
+    },
+    {
+      "rank": 9,
+      "name": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 102958,
+      "forks": 14935,
+      "periodStars": 2940
     },
     {
       "rank": 10,
@@ -98,59 +98,79 @@
       "url": "https://github.com/mlflow/mlflow",
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
-      "stars": 30676,
-      "forks": 6872,
+      "stars": 30759,
+      "forks": 6874,
       "periodStars": 1320
     },
     {
       "rank": 11,
-      "name": "hacksider/Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": 102768,
-      "forks": 14926,
-      "periodStars": 2940
+      "stars": 10656,
+      "forks": 922,
+      "periodStars": 1780
     },
     {
       "rank": 12,
-      "name": "NVIDIA/garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "description": "the LLM vulnerability scanner",
-      "language": "Python",
-      "stars": 13541,
-      "forks": 1974,
-      "periodStars": 2921
-    },
-    {
-      "rank": 13,
-      "name": "immich-app/immich",
-      "url": "https://github.com/immich-app/immich",
-      "description": "High performance self-hosted photo and video management solution.",
-      "language": "TypeScript",
-      "stars": 124550,
-      "forks": 8123,
-      "periodStars": 1863
-    },
-    {
-      "rank": 14,
-      "name": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "language": "Rust",
-      "stars": 40657,
-      "forks": 1316,
-      "periodStars": 11111
-    },
-    {
-      "rank": 15,
       "name": "Jakubantalik/transitions.dev",
       "url": "https://github.com/Jakubantalik/transitions.dev",
       "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
       "language": "HTML",
-      "stars": 8439,
-      "forks": 397,
+      "stars": 8572,
+      "forks": 399,
       "periodStars": 1326
+    },
+    {
+      "rank": 13,
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 174769,
+      "forks": 18103,
+      "periodStars": 7935
+    },
+    {
+      "rank": 14,
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 55731,
+      "forks": 7976,
+      "periodStars": 2930
+    },
+    {
+      "rank": 15,
+      "name": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": 13635,
+      "forks": 1984,
+      "periodStars": 2921
+    },
+    {
+      "rank": 16,
+      "name": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "language": "C",
+      "stars": 4378,
+      "forks": 394,
+      "periodStars": 1523
+    },
+    {
+      "rank": 17,
+      "name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "stars": 41747,
+      "forks": 1351,
+      "periodStars": 11111
     }
   ]
 }

@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-28T08:08:33Z",
+  "fetchedAt": "2026-12-28T23:23:58Z",
   "sourceUrl": "https://github.com/best-of-ai/best-of-ai",
   "coverage": {
     "scope": "上游 CC0 内容库 tools / models / skills 三类各均衡取最多 60 条；不是全库或质量排名",
-    "availableOnReadPages": 3224,
+    "availableOnReadPages": 3227,
     "collected": 180,
     "byType": {
       "tools": 60,
       "models": 60,
       "skills": 60
     },
-    "archiveBytes": 14685327,
-    "fetchedAt": "2026-12-28T08:08:33Z",
+    "archiveBytes": 14976477,
+    "fetchedAt": "2026-12-28T23:23:58Z",
     "license": "https://github.com/best-of-ai/best-of-ai/blob/main/LICENSE",
     "note": "仅复用源仓库标明为 CC0 的内容字段；价格、模型能力、许可证等随时可能变化，未在本站独立核验。英文简介保留原文，中文简介需翻译后才显示。"
   },
@@ -815,12 +815,12 @@
       "sourceRank": 57
     },
     {
-      "title": "Clideo",
-      "descriptionOriginal": "Clideo is a suite of browser-based video tools including an editor, compressor, converter, merger, and subtitle maker. Its auto subtitle feature transcribes video in many languages, with nothing to download.",
+      "title": "Aisma",
+      "descriptionOriginal": "Aisma is an AI video editor for footage you already shot. You upload a clip, write the change in one sentence, and get the same shot back with that change in it.",
       "descriptionZh": "",
       "type": "AI工具",
-      "url": "https://clideo.com",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/tools/clideo-ai.md",
+      "url": "https://aisma.ai/replace-person-in-video",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/tools/aisma.md",
       "sourceCategoryOriginal": "Video Editor",
       "sourceCategoryZh": "视频剪辑",
       "field": "内容创作",
