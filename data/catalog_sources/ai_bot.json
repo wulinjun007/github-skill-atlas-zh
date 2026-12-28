@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T18:29:29Z",
+  "fetchedAt": "2026-12-28T08:08:13Z",
   "sourceUrl": "https://ai-bot.cn/",
   "coverage": "只取首页公开的前 40 个工具卡和 38 个分类锚点；按 robots 限制，不抓搜索页或全站详情。",
   "items": [
@@ -121,6 +121,19 @@
       "sourceRank": 9
     },
     {
+      "title": "Aura",
+      "descriptionOriginal": "泳衣、内衣、睡衣AI换装",
+      "descriptionZh": "泳衣、内衣、睡衣AI换装",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/92817.html",
+      "sourceUrl": "https://ai-bot.cn/sites/92817.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "其他",
+      "subcategory": "AI 工具",
+      "sourceRank": 10
+    },
+    {
       "title": "YouArt",
       "descriptionOriginal": "面向创作者的多模型AI创作平台",
       "descriptionZh": "面向创作者的多模型AI创作平台",
@@ -131,7 +144,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 10
+      "sourceRank": 11
     },
     {
       "title": "马良写作",
@@ -144,7 +157,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 11
+      "sourceRank": 12
     },
     {
       "title": "网文小说工坊",
@@ -157,7 +170,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 12
+      "sourceRank": 13
     },
     {
       "title": "NextAI",
@@ -170,7 +183,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "商业运营",
       "subcategory": "AI 工具",
-      "sourceRank": 13
+      "sourceRank": 14
     },
     {
       "title": "StarCut",
@@ -182,19 +195,6 @@
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
       "field": "设计创意",
-      "subcategory": "AI 工具",
-      "sourceRank": 14
-    },
-    {
-      "title": "TalentsAI",
-      "descriptionOriginal": "专家级数据标注平台，时薪高达1000元",
-      "descriptionZh": "专家级数据标注平台，时薪高达1000元",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/92423.html",
-      "sourceUrl": "https://ai-bot.cn/sites/92423.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "数据分析",
       "subcategory": "AI 工具",
       "sourceRank": 15
     },
