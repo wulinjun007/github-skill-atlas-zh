@@ -1,8 +1,7 @@
 {
-  "lastAttemptAt": "2026-12-28T23:24:45Z",
+  "lastAttemptAt": "2026-12-29T08:22:52Z",
   "errors": {
     "skillsmp": "更新失败：HTTP Error 403: Forbidden",
-    "carrot": "更新失败：HTTP Error 503: Backend.max_conn reached",
     "uied": "更新失败：备用网络请求失败：curl: (56) OpenSSL SSL_read: OpenSSL/3.5.5: error:0A000126:SSL routines::unexpected eof while readin"
   }
 }

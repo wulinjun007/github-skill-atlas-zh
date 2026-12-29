@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T23:23:34Z",
+  "fetchedAt": "2026-12-29T08:21:17Z",
   "sourceUrl": "https://ai-bot.cn/",
   "coverage": "只取首页公开的前 40 个工具卡和 38 个分类锚点；按 robots 限制，不抓搜索页或全站详情。",
   "items": [
@@ -121,6 +121,19 @@
       "sourceRank": 9
     },
     {
+      "title": "智审标",
+      "descriptionOriginal": "AI 标书工具审查与投标工具",
+      "descriptionZh": "AI 标书工具审查与投标工具",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/92905.html",
+      "sourceUrl": "https://ai-bot.cn/sites/92905.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "其他",
+      "subcategory": "AI 工具",
+      "sourceRank": 10
+    },
+    {
       "title": "Aura",
       "descriptionOriginal": "泳衣、内衣、睡衣AI换装",
       "descriptionZh": "泳衣、内衣、睡衣AI换装",
@@ -131,7 +144,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "其他",
       "subcategory": "AI 工具",
-      "sourceRank": 10
+      "sourceRank": 11
     },
     {
       "title": "YouArt",
@@ -144,7 +157,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 11
+      "sourceRank": 12
     },
     {
       "title": "马良写作",
@@ -157,7 +170,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 12
+      "sourceRank": 13
     },
     {
       "title": "网文小说工坊",
@@ -170,7 +183,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 13
+      "sourceRank": 14
     },
     {
       "title": "NextAI",
@@ -182,19 +195,6 @@
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
       "field": "商业运营",
-      "subcategory": "AI 工具",
-      "sourceRank": 14
-    },
-    {
-      "title": "StarCut",
-      "descriptionOriginal": "AI Agent 驱动的智能视频创作工具",
-      "descriptionZh": "AI Agent 驱动的智能视频创作工具",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/92480.html",
-      "sourceUrl": "https://ai-bot.cn/sites/92480.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "设计创意",
       "subcategory": "AI 工具",
       "sourceRank": 15
     },
@@ -485,19 +485,6 @@
       "sourceRank": 37
     },
     {
-      "title": "创飞写作",
-      "descriptionOriginal": "新一代智能AIGC写作调度平台",
-      "descriptionZh": "新一代智能AIGC写作调度平台",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/74592.html",
-      "sourceUrl": "https://ai-bot.cn/sites/74592.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "内容创作",
-      "subcategory": "AI 工具",
-      "sourceRank": 38
-    },
-    {
       "title": "Pavo",
       "descriptionOriginal": "免费 AI 图片创作工具",
       "descriptionZh": "免费 AI 图片创作工具",
@@ -508,7 +495,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "设计创意",
       "subcategory": "AI 工具",
-      "sourceRank": 39
+      "sourceRank": 38
     },
     {
       "title": "Midjourney",
@@ -517,6 +504,19 @@
       "type": "tool",
       "url": "https://ai-bot.cn/sites/56.html",
       "sourceUrl": "https://ai-bot.cn/sites/56.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "设计创意",
+      "subcategory": "AI 工具",
+      "sourceRank": 39
+    },
+    {
+      "title": "Stable Diffusion",
+      "descriptionOriginal": "StabilityAI推出的文本到图像生成AI",
+      "descriptionZh": "StabilityAI推出的文本到图像生成AI",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/123.html",
+      "sourceUrl": "https://ai-bot.cn/sites/123.html",
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
       "field": "设计创意",

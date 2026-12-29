@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T23:23:48Z",
+  "fetchedAt": "2026-12-29T08:21:27Z",
   "sourceUrl": "https://www.aigc.cn/",
   "coverage": {
     "scope": "首页静态可见的 AI 工具卡及原站更多工具分类入口",
@@ -7,7 +7,7 @@
     "collected": 377,
     "maxItems": 500,
     "categoryCount": 17,
-    "fetchedAt": "2026-12-29T07:23:48+08:00",
+    "fetchedAt": "2026-12-29T16:21:27+08:00",
     "note": "部分条目经目录方的外跳/推广域名；保留页面原始 URL 和分类，不推断产品官网。",
     "failures": []
   },
@@ -375,17 +375,17 @@
       "descriptionZh": "AIGC教程涵盖了GPT进阶教程、AI绘画教程(例如Midjourney、Stable Diffusion)、电商设计等多种AI设计培训课。"
     },
     {
-      "title": "千问办公",
-      "descriptionOriginal": "阿里巴巴推出的一款专业级 AI 协同办公平台，由钉钉业务线主导研发。它并非一个简单的对话式 AI 助手，而是一个能够理解、拆解并执行复杂任务的 AI Agent（智能体）系统，旨在实现从“任务”到“交付”的全流程自动化。",
+      "title": "Loomy AI工作搭子",
+      "descriptionOriginal": "聚焦“低门槛、高安全、强适配、主动协作”四个核心方向，帮助用户把复杂、重复、跨工具的工作流程真正落到执行层。",
       "type": "AI工具",
-      "url": "https://qwenwork.cn/download?utm_source=hengwei&utm_content=banner02",
+      "url": "https://loomy.cgref.cn/s/jgem0jgnmy",
       "sourceUrl": "https://www.aigc.cn/favorites/desktop-ai-assistant",
       "sourceCategoryOriginal": "AI 智能体平台",
       "sourceCategoryZh": "AI 智能体平台",
       "field": "模型平台",
       "subcategory": "AI 智能体平台",
       "sourceRank": 2,
-      "descriptionZh": "阿里巴巴推出的一款专业级 AI 协同办公平台，由钉钉业务线主导研发。它并非一个简单的对话式 AI 助手，而是一个能够理解、拆解并执行复杂任务的 AI Agent（智能体）系统，旨在实现从“任务”到“交付”的全流程自动化。"
+      "descriptionZh": "聚焦“低门槛、高安全、强适配、主动协作”四个核心方向，帮助用户把复杂、重复、跨工具的工作流程真正落到执行层。"
     },
     {
       "title": "小浣熊AI助手",
@@ -595,17 +595,17 @@
       "descriptionZh": "【限时免费】讯飞AI大学堂的Prompt工程师认证是科大讯飞基于其在大模型领域的技术积累与产业实践，打造的一套体系化、实战化的专业认证体系。"
     },
     {
-      "title": "Loomy AI工作搭子",
-      "descriptionOriginal": "聚焦“低门槛、高安全、强适配、主动协作”四个核心方向，帮助用户把复杂、重复、跨工具的工作流程真正落到执行层。",
+      "title": "WorkBuddy",
+      "descriptionOriginal": "桌面智能体 办公新范式",
       "type": "AI工具",
-      "url": "https://loomy.cgref.cn/s/jgem0jgnmy",
+      "url": "https://dis.chatdesks.cn/workbuddy/?channel=aigc",
       "sourceUrl": "https://www.aigc.cn/favorites/desktop-ai-assistant",
       "sourceCategoryOriginal": "AI 智能体平台",
       "sourceCategoryZh": "AI 智能体平台",
       "field": "模型平台",
       "subcategory": "AI 智能体平台",
       "sourceRank": 3,
-      "descriptionZh": "聚焦“低门槛、高安全、强适配、主动协作”四个核心方向，帮助用户把复杂、重复、跨工具的工作流程真正落到执行层。"
+      "descriptionZh": "桌面智能体 办公新范式"
     },
     {
       "title": "码上飞-AI生成小程序",
@@ -815,17 +815,17 @@
       "descriptionZh": "小白也能看懂的Codex入门课程：这是一门面向新手的入门课程，主要教授如何下载和安装 Codex 桌面版。"
     },
     {
-      "title": "WorkBuddy",
-      "descriptionOriginal": "桌面智能体 办公新范式",
+      "title": "千问办公",
+      "descriptionOriginal": "阿里巴巴推出的一款专业级 AI 协同办公平台，由钉钉业务线主导研发。它并非一个简单的对话式 AI 助手，而是一个能够理解、拆解并执行复杂任务的 AI Agent（智能体）系统，旨在实现从“任务”到“交付”的全流程自动化。",
       "type": "AI工具",
-      "url": "https://dis.chatdesks.cn/workbuddy/?channel=aigc",
+      "url": "https://qwenwork.cn/download?utm_source=hengwei&utm_content=banner02",
       "sourceUrl": "https://www.aigc.cn/favorites/desktop-ai-assistant",
       "sourceCategoryOriginal": "AI 智能体平台",
       "sourceCategoryZh": "AI 智能体平台",
       "field": "模型平台",
       "subcategory": "AI 智能体平台",
       "sourceRank": 4,
-      "descriptionZh": "桌面智能体 办公新范式"
+      "descriptionZh": "阿里巴巴推出的一款专业级 AI 协同办公平台，由钉钉业务线主导研发。它并非一个简单的对话式 AI 助手，而是一个能够理解、拆解并执行复杂任务的 AI Agent（智能体）系统，旨在实现从“任务”到“交付”的全流程自动化。"
     },
     {
       "title": "Meoo 秒悟",
