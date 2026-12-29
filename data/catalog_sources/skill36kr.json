@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T08:21:20Z",
+  "fetchedAt": "2026-12-29T20:47:42Z",
   "sourceUrl": "https://www.skill36kr.com/",
   "coverage": "公开任务分类 API：每类按源站默认顺序前 50，去重后 400 条；并非站内全部技能。",
   "items": [
@@ -1057,6 +1057,19 @@
       "sourceRank": 81
     },
     {
+      "title": "supoclip",
+      "descriptionOriginal": "Self-hosted OpusClip alternative: AI video clipper that turns long videos into captioned Shorts, Reels and TikToks. Docker, API, MCP server.",
+      "descriptionZh": "",
+      "type": "skill",
+      "url": "https://github.com/FujiwaraChoki/supoclip",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=supoclip",
+      "sourceCategoryOriginal": "MCP Servers",
+      "sourceCategoryZh": "内容与创意",
+      "field": "设计创意",
+      "subcategory": "内容与创意",
+      "sourceRank": 82
+    },
+    {
       "title": "guizang-social-card-skill",
       "descriptionOriginal": "🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对",
       "descriptionZh": "🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对",
@@ -1067,7 +1080,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 82
+      "sourceRank": 83
     },
     {
       "title": "claude-scholar",
@@ -1080,7 +1093,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 83
+      "sourceRank": 84
     },
     {
       "title": "awesome-openclaw-usecases-zh",
@@ -1093,7 +1106,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 84
+      "sourceRank": 85
     },
     {
       "title": "microfeed",
@@ -1106,7 +1119,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 85
+      "sourceRank": 86
     },
     {
       "title": "remotion-dev/remotion",
@@ -1119,7 +1132,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 86
+      "sourceRank": 87
     },
     {
       "title": "open-skydive",
@@ -1132,7 +1145,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 87
+      "sourceRank": 88
     },
     {
       "title": "Generative-Media-Skills",
@@ -1145,7 +1158,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 88
+      "sourceRank": 89
     },
     {
       "title": "oh-story-claudecode",
@@ -1158,7 +1171,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 89
+      "sourceRank": 90
     },
     {
       "title": "arscontexta",
@@ -1171,7 +1184,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 90
+      "sourceRank": 91
     },
     {
       "title": "youtube-automation-agent",
@@ -1184,7 +1197,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 91
+      "sourceRank": 92
     },
     {
       "title": "manju-laoli-skill",
@@ -1197,7 +1210,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 92
+      "sourceRank": 93
     },
     {
       "title": "lean-ctx",
@@ -1210,7 +1223,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 93
+      "sourceRank": 94
     },
     {
       "title": "codex-ppt-skill",
@@ -1223,7 +1236,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 94
+      "sourceRank": 95
     },
     {
       "title": "agent-video-toolkit",
@@ -1236,7 +1249,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 95
+      "sourceRank": 96
     },
     {
       "title": "chinese-novelist-skill",
@@ -1249,7 +1262,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 96
+      "sourceRank": 97
     },
     {
       "title": "xiaohongshu-cli",
@@ -1262,7 +1275,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 97
+      "sourceRank": 98
     },
     {
       "title": "LinguaGacha",
@@ -1275,7 +1288,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 98
+      "sourceRank": 99
     },
     {
       "title": "Agnentic-Voice-AI-SDK",
@@ -1284,19 +1297,6 @@
       "type": "skill",
       "url": "https://github.com/ahmedeltaher/Agnentic-Voice-AI-SDK",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=agnentic-voice-ai-sdk",
-      "sourceCategoryOriginal": "AI Agents",
-      "sourceCategoryZh": "内容与创意",
-      "field": "设计创意",
-      "subcategory": "内容与创意",
-      "sourceRank": 99
-    },
-    {
-      "title": "Android-MVVM-Architecture-Android-Voice-AI-SDK",
-      "descriptionOriginal": "语音 AI SDK 是一套可重用的 Android 库，可以使任何应用程序在几分钟内获得完整的基于语音的 AI 对话流程。 语音助手 + Android 语音 AI + SDK + MVVM + Kotlin",
-      "descriptionZh": "语音 AI SDK 是一套可重用的 Android 库，可以使任何应用程序在几分钟内获得完整的基于语音的 AI 对话流程。 语音助手 + Android 语音 AI + SDK + MVVM + Kotlin",
-      "type": "skill",
-      "url": "https://github.com/ahmedeltaher/Android-MVVM-Architecture-Android-Voice-AI-SDK",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=android-mvvm-architecture-android-voice-ai-sdk",
       "sourceCategoryOriginal": "AI Agents",
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",

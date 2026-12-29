@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T08:21:27Z",
+  "fetchedAt": "2026-12-29T20:47:49Z",
   "sourceUrl": "https://www.aigc.cn/",
   "coverage": {
     "scope": "首页静态可见的 AI 工具卡及原站更多工具分类入口",
@@ -7,7 +7,7 @@
     "collected": 377,
     "maxItems": 500,
     "categoryCount": 17,
-    "fetchedAt": "2026-12-29T16:21:27+08:00",
+    "fetchedAt": "2026-12-30T04:47:49+08:00",
     "note": "部分条目经目录方的外跳/推广域名；保留页面原始 URL 和分类，不推断产品官网。",
     "failures": []
   },
@@ -3253,17 +3253,17 @@
       "descriptionZh": "超能文献是由深圳数野科技推出的基于人工智能 (AI) 技术打造的医学文献搜索引擎，它融合了先进的大语言模型算法、再结合传统的 NLP 技术，能够像真人一样理解你的搜索意图，并从海量文献中精准定位你需要的文章。"
     },
     {
-      "title": "Medpeer 自然科学基金",
-      "descriptionOriginal": "75万 +获批项目数据，智能析热点，一键生成高质量申请书。",
+      "title": "国自然申报全能助手",
+      "descriptionOriginal": "MedPeer国自然申报辅助平台，81万课题项目+708万研究成果数据+AI辅助，从查项目、定选题、生成申请书，到本子预评审、再到申报/执行/结题阶段排查学术风险，一站式搞定申报全流程，提升课题中标率！",
       "type": "AI工具",
-      "url": "https://product.medpeer.cn/product/index/productDetails?page=fund&P_S_C=aigc",
+      "url": "https://product.medpeer.cn/product/index/productDetails?page=fund",
       "sourceUrl": "https://www.aigc.cn/favorites/ai-writing-tools",
       "sourceCategoryOriginal": "AIGC写作平台",
       "sourceCategoryZh": "AIGC写作平台",
       "field": "内容创作",
       "subcategory": "AIGC写作平台",
       "sourceRank": 16,
-      "descriptionZh": "75万 +获批项目数据，智能析热点，一键生成高质量申请书。"
+      "descriptionZh": "MedPeer国自然申报辅助平台，81万课题项目+708万研究成果数据+AI辅助，从查项目、定选题、生成申请书，到本子预评审、再到申报/执行/结题阶段排查学术风险，一站式搞定申报全流程，提升课题中标率！"
     },
     {
       "title": "WorkRally",
