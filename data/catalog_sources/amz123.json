@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T07:56:44Z",
+  "fetchedAt": "2026-12-30T20:16:00Z",
   "sourceUrl": "https://www.amz123.com/ai",
   "coverage": {
     "scope": "AI 工具箱首页的 16 个可见页内大类",
@@ -7,7 +7,7 @@
     "collected": 500,
     "maxItems": 500,
     "categoryCount": 16,
-    "fetchedAt": "2026-12-30T15:56:44+08:00",
+    "fetchedAt": "2026-12-31T04:16:00+08:00",
     "note": "原站分类为 JavaScript 页内标签，没有独立分类 URL；均衡取各类前排条目，上限 500。",
     "failures": []
   },

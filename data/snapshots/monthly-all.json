@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://github.com/trending?since=monthly",
-  "fetchedAt": "2026-12-30T07:56:49Z",
+  "fetchedAt": "2026-12-30T20:16:10Z",
   "items": [
     {
       "rank": 1,
@@ -8,49 +8,49 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 30956,
-      "forks": 5444,
+      "stars": 31868,
+      "forks": 5596,
       "periodStars": 22629
     },
     {
       "rank": 2,
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 16304,
+      "forks": 1048,
+      "periodStars": 14602
+    },
+    {
+      "rank": 3,
       "name": "google-gemini/demolab",
       "url": "https://github.com/google-gemini/demolab",
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
-      "stars": 11961,
-      "forks": 742,
+      "stars": 12076,
+      "forks": 749,
       "periodStars": 9343
     },
     {
-      "rank": 3,
+      "rank": 4,
       "name": "jesdga95/basalt",
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 11078,
-      "forks": 1934,
+      "stars": 11199,
+      "forks": 1964,
       "periodStars": 8607
     },
     {
-      "rank": 4,
+      "rank": 5,
       "name": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 58719,
-      "forks": 21089,
+      "stars": 59559,
+      "forks": 21430,
       "periodStars": 32580
-    },
-    {
-      "rank": 5,
-      "name": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars": 224224,
-      "forks": 14662,
-      "periodStars": 78849
     },
     {
       "rank": 6,
@@ -58,149 +58,149 @@
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 27980,
-      "forks": 2633,
+      "stars": 28093,
+      "forks": 2645,
       "periodStars": 8715
     },
     {
       "rank": 7,
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 225679,
+      "forks": 14742,
+      "periodStars": 78849
+    },
+    {
+      "rank": 8,
       "name": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 13607,
-      "forks": 1581,
+      "stars": 13649,
+      "forks": 1582,
       "periodStars": 5229
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "VoltAgent/awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
-      "stars": 149029,
-      "forks": 15777,
+      "stars": 149300,
+      "forks": 15800,
       "periodStars": 19330
     },
     {
-      "rank": 9,
-      "name": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "language": "Python",
-      "stars": 8696,
-      "forks": 847,
-      "periodStars": 3807
-    },
-    {
       "rank": 10,
-      "name": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "stars": 45263,
-      "forks": 2978,
-      "periodStars": 10840
-    },
-    {
-      "rank": 11,
-      "name": "p-e-w/heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "stars": 50422,
-      "forks": 11614,
-      "periodStars": 6697
-    },
-    {
-      "rank": 12,
-      "name": "ccch1mneyyy/dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "language": "Dart",
-      "stars": 85210,
-      "forks": 3525,
-      "periodStars": 52290
-    },
-    {
-      "rank": 13,
-      "name": "MengTo/Skills",
-      "url": "https://github.com/MengTo/Skills",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "language": "HTML",
-      "stars": 14662,
-      "forks": 1490,
-      "periodStars": 6050
-    },
-    {
-      "rank": 14,
       "name": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 24190,
-      "forks": 3116,
+      "stars": 24510,
+      "forks": 3159,
       "periodStars": 8209
     },
     {
+      "rank": 11,
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 14649,
+      "forks": 1180,
+      "periodStars": 6077
+    },
+    {
+      "rank": 12,
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 15998,
+      "forks": 1487,
+      "periodStars": 11066
+    },
+    {
+      "rank": 13,
+      "name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 8768,
+      "forks": 858,
+      "periodStars": 3807
+    },
+    {
+      "rank": 14,
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 45327,
+      "forks": 2978,
+      "periodStars": 10840
+    },
+    {
       "rank": 15,
+      "name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "stars": 85937,
+      "forks": 3548,
+      "periodStars": 52290
+    },
+    {
+      "rank": 16,
       "name": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 28574,
-      "forks": 1846,
+      "stars": 28773,
+      "forks": 1854,
       "periodStars": 12884
     },
     {
-      "rank": 16,
+      "rank": 17,
+      "name": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "stars": 14720,
+      "forks": 1496,
+      "periodStars": 6050
+    },
+    {
+      "rank": 18,
       "name": "wondelai/skills",
       "url": "https://github.com/wondelai/skills",
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
-      "stars": 4697,
-      "forks": 433,
+      "stars": 4785,
+      "forks": 437,
       "periodStars": 1782
     },
     {
-      "rank": 17,
-      "name": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "stars": 76987,
-      "forks": 7403,
-      "periodStars": 7580
-    },
-    {
-      "rank": 18,
-      "name": "EL4CTEO/blender-skills",
-      "url": "https://github.com/EL4CTEO/blender-skills",
-      "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
-      "language": "Python",
-      "stars": 8387,
-      "forks": 710,
-      "periodStars": 5077
-    },
-    {
       "rank": 19,
-      "name": "Wan-Video/Wan2.2",
-      "url": "https://github.com/Wan-Video/Wan2.2",
-      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
-      "language": "Python",
-      "stars": 21524,
-      "forks": 3091,
-      "periodStars": 2449
-    },
-    {
-      "rank": 20,
       "name": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 31219,
-      "forks": 3313,
+      "stars": 32434,
+      "forks": 3428,
       "periodStars": 9082
+    },
+    {
+      "rank": 20,
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 77090,
+      "forks": 7406,
+      "periodStars": 7580
     },
     {
       "rank": 21,
@@ -208,29 +208,29 @@
       "url": "https://github.com/unslothai/unsloth",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 85799,
-      "forks": 8059,
+      "stars": 85954,
+      "forks": 8071,
       "periodStars": 5468
     },
     {
       "rank": 22,
-      "name": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "name": "Wan-Video/Wan2.2",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
-      "stars": 88866,
-      "forks": 7900,
-      "periodStars": 11848
+      "stars": 21620,
+      "forks": 3102,
+      "periodStars": 2449
     },
     {
       "rank": 23,
-      "name": "0x0funky/agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
-      "stars": 13845,
-      "forks": 1121,
-      "periodStars": 6077
+      "stars": 56012,
+      "forks": 8039,
+      "periodStars": 5532
     }
   ]
 }
