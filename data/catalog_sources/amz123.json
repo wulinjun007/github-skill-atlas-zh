@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-29T20:48:11Z",
+  "fetchedAt": "2026-12-30T07:56:44Z",
   "sourceUrl": "https://www.amz123.com/ai",
   "coverage": {
     "scope": "AI 工具箱首页的 16 个可见页内大类",
-    "availableOnReadPages": 1223,
+    "availableOnReadPages": 1224,
     "collected": 500,
     "maxItems": 500,
     "categoryCount": 16,
-    "fetchedAt": "2026-12-30T04:48:11+08:00",
+    "fetchedAt": "2026-12-30T15:56:44+08:00",
     "note": "原站分类为 JavaScript 页内标签，没有独立分类 URL；均衡取各类前排条目，上限 500。",
     "failures": []
   },
@@ -3757,17 +3757,17 @@
       "descriptionZh": "登录即用的免费中文MJ生图工具"
     },
     {
-      "title": "WeShop唯象",
-      "descriptionOriginal": "国内首款AI商拍工具，全球注册用户超百万",
+      "title": "无问AI智能获客",
+      "descriptionOriginal": "注册免费体验WS/LINE聚合AI客服营销",
       "type": "AI工具",
-      "url": "https://www.weshop.com/?inviter=amz123",
+      "url": "https://wuwenai.ai/?utm=amz123&utm_source=amz123&utm_medium=referral&utm_campaign=directory_signup",
       "sourceUrl": "https://www.amz123.com/ai",
       "sourceCategoryOriginal": "跨境AI",
       "sourceCategoryZh": "跨境AI",
       "field": "电商跨境",
       "subcategory": "跨境AI",
       "sourceRank": 19,
-      "descriptionZh": "国内首款AI商拍工具，全球注册用户超百万"
+      "descriptionZh": "注册免费体验WS/LINE聚合AI客服营销"
     },
     {
       "title": "灵图AI",
@@ -3952,17 +3952,17 @@
       "descriptionZh": "专业AI绘画工具，Midjourny网页版，Stable Diffusion网页版"
     },
     {
-      "title": "睿观AI查侵权",
-      "descriptionOriginal": "查侵权，用睿观！专利·商标·版权·政策都能查！",
+      "title": "WeShop唯象",
+      "descriptionOriginal": "国内首款AI商拍工具，全球注册用户超百万",
       "type": "AI工具",
-      "url": "https://eric-bot.com/?code=qdamzai",
+      "url": "https://www.weshop.com/?inviter=amz123",
       "sourceUrl": "https://www.amz123.com/ai",
       "sourceCategoryOriginal": "跨境AI",
       "sourceCategoryZh": "跨境AI",
       "field": "电商跨境",
       "subcategory": "跨境AI",
       "sourceRank": 20,
-      "descriptionZh": "查侵权，用睿观！专利·商标·版权·政策都能查！"
+      "descriptionZh": "国内首款AI商拍工具，全球注册用户超百万"
     },
     {
       "title": "绘蛙AI",
@@ -4147,17 +4147,17 @@
       "descriptionZh": "集成全球顶尖生图引擎，免费一键发布小红书"
     },
     {
-      "title": "甩手图省事",
-      "descriptionOriginal": "免费AI电商作图神器，全品类套图一键生成",
+      "title": "睿观AI查侵权",
+      "descriptionOriginal": "查侵权，用睿观！专利·商标·版权·政策都能查！",
       "type": "AI工具",
-      "url": "https://image.shuaishou.com/#/?inviteCode=quvtf2",
+      "url": "https://eric-bot.com/?code=qdamzai",
       "sourceUrl": "https://www.amz123.com/ai",
       "sourceCategoryOriginal": "跨境AI",
       "sourceCategoryZh": "跨境AI",
       "field": "电商跨境",
       "subcategory": "跨境AI",
       "sourceRank": 21,
-      "descriptionZh": "免费AI电商作图神器，全品类套图一键生成"
+      "descriptionZh": "查侵权，用睿观！专利·商标·版权·政策都能查！"
     },
     {
       "title": "匠紫AI设计",
@@ -4342,17 +4342,17 @@
       "descriptionZh": "AI艺术共享平台！海量SD开源模型"
     },
     {
-      "title": "莱诺鸟 AI",
-      "descriptionOriginal": "莱诺鸟是一款面向美妆行业的 AI 设计与开品平台",
+      "title": "甩手图省事",
+      "descriptionOriginal": "免费AI电商作图神器，全品类套图一键生成",
       "type": "AI工具",
-      "url": "https://www.lainuoniao.com/?utm_source=amz123&utm_medium=referral&utm_campaign=tool_directory&utm_content=cross-border",
+      "url": "https://image.shuaishou.com/#/?inviteCode=quvtf2",
       "sourceUrl": "https://www.amz123.com/ai",
       "sourceCategoryOriginal": "跨境AI",
       "sourceCategoryZh": "跨境AI",
       "field": "电商跨境",
       "subcategory": "跨境AI",
       "sourceRank": 22,
-      "descriptionZh": "莱诺鸟是一款面向美妆行业的 AI 设计与开品平台"
+      "descriptionZh": "免费AI电商作图神器，全品类套图一键生成"
     },
     {
       "title": "草图AI画图",
@@ -4537,17 +4537,17 @@
       "descriptionZh": "效果惊人！内置5种模型的AI图像生成器"
     },
     {
-      "title": "SkildArt",
-      "descriptionOriginal": "一站式 AI 设计平台，为电商而生",
+      "title": "莱诺鸟 AI",
+      "descriptionOriginal": "莱诺鸟是一款面向美妆行业的 AI 设计与开品平台",
       "type": "AI工具",
-      "url": "https://skildart.cn?channel=1hrrfFpEarIW",
+      "url": "https://www.lainuoniao.com/?utm_source=amz123&utm_medium=referral&utm_campaign=tool_directory&utm_content=cross-border",
       "sourceUrl": "https://www.amz123.com/ai",
       "sourceCategoryOriginal": "跨境AI",
       "sourceCategoryZh": "跨境AI",
       "field": "电商跨境",
       "subcategory": "跨境AI",
       "sourceRank": 23,
-      "descriptionZh": "一站式 AI 设计平台，为电商而生"
+      "descriptionZh": "莱诺鸟是一款面向美妆行业的 AI 设计与开品平台"
     },
     {
       "title": "Stockimg AI",
@@ -4732,17 +4732,17 @@
       "descriptionZh": "下载开源的SD模型"
     },
     {
-      "title": "AI原生增长工作台",
-      "descriptionOriginal": "Concat Pro是集SEO，KOL，广告生成，数据归因于一体的AI增长引擎",
+      "title": "SkildArt",
+      "descriptionOriginal": "一站式 AI 设计平台，为电商而生",
       "type": "AI工具",
-      "url": "https://concat.pro/s/9rTWtf",
+      "url": "https://skildart.cn?channel=1hrrfFpEarIW",
       "sourceUrl": "https://www.amz123.com/ai",
       "sourceCategoryOriginal": "跨境AI",
       "sourceCategoryZh": "跨境AI",
       "field": "电商跨境",
       "subcategory": "跨境AI",
       "sourceRank": 24,
-      "descriptionZh": "Concat Pro是集SEO，KOL，广告生成，数据归因于一体的AI增长引擎"
+      "descriptionZh": "一站式 AI 设计平台，为电商而生"
     },
     {
       "title": "Canva AI",
@@ -4901,17 +4901,17 @@
       "descriptionZh": "DeviantArt推出的AI插画生成工具"
     },
     {
-      "title": "Newface.AI",
-      "descriptionOriginal": "可以帮电商卖家一键复刻爆款带货视频",
+      "title": "AI原生增长工作台",
+      "descriptionOriginal": "Concat Pro是集SEO，KOL，广告生成，数据归因于一体的AI增长引擎",
       "type": "AI工具",
-      "url": "https://newface.ai/zh-CN/?login_modal=required&referral_token=1c2b9e46-3d19-42c5-aaae-482aa68e18dc",
+      "url": "https://concat.pro/s/9rTWtf",
       "sourceUrl": "https://www.amz123.com/ai",
       "sourceCategoryOriginal": "跨境AI",
       "sourceCategoryZh": "跨境AI",
       "field": "电商跨境",
       "subcategory": "跨境AI",
       "sourceRank": 25,
-      "descriptionZh": "可以帮电商卖家一键复刻爆款带货视频"
+      "descriptionZh": "Concat Pro是集SEO，KOL，广告生成，数据归因于一体的AI增长引擎"
     },
     {
       "title": "WeShop唯象",
@@ -5070,17 +5070,17 @@
       "descriptionZh": "基于StableDiffusion的在线插画生成"
     },
     {
-      "title": "智猫AI",
-      "descriptionOriginal": "一款基于搜索引擎优化的文案创作及营销神器",
+      "title": "Newface.AI",
+      "descriptionOriginal": "可以帮电商卖家一键复刻爆款带货视频",
       "type": "AI工具",
-      "url": "https://www.zhimaoai.cn/",
+      "url": "https://newface.ai/zh-CN/?login_modal=required&referral_token=1c2b9e46-3d19-42c5-aaae-482aa68e18dc",
       "sourceUrl": "https://www.amz123.com/ai",
       "sourceCategoryOriginal": "跨境AI",
       "sourceCategoryZh": "跨境AI",
       "field": "电商跨境",
       "subcategory": "跨境AI",
       "sourceRank": 26,
-      "descriptionZh": "一款基于搜索引擎优化的文案创作及营销神器"
+      "descriptionZh": "可以帮电商卖家一键复刻爆款带货视频"
     },
     {
       "title": "PicWish",
@@ -5239,17 +5239,17 @@
       "descriptionZh": "创建令人惊叹的插画和艺术"
     },
     {
-      "title": "ZMO.AI",
-      "descriptionOriginal": "AI产品图背景生成，替代拍摄",
+      "title": "智猫AI",
+      "descriptionOriginal": "一款基于搜索引擎优化的文案创作及营销神器",
       "type": "AI工具",
-      "url": "https://imgcreator.zmo.ai/background-changer/?ref=amz123",
+      "url": "https://www.zhimaoai.cn/",
       "sourceUrl": "https://www.amz123.com/ai",
       "sourceCategoryOriginal": "跨境AI",
       "sourceCategoryZh": "跨境AI",
       "field": "电商跨境",
       "subcategory": "跨境AI",
       "sourceRank": 27,
-      "descriptionZh": "AI产品图背景生成，替代拍摄"
+      "descriptionZh": "一款基于搜索引擎优化的文案创作及营销神器"
     },
     {
       "title": "WaifuLabs",
@@ -5408,17 +5408,17 @@
       "descriptionZh": "AISEO Art 的AI算法按照分类进行过细致的训练"
     },
     {
-      "title": "跨境Ai",
-      "descriptionOriginal": "撰写优质listing、精准翻译各国语言、全面的竞品数据分析、生成处理高清图片等",
+      "title": "ZMO.AI",
+      "descriptionOriginal": "AI产品图背景生成，替代拍摄",
       "type": "AI工具",
-      "url": "https://kuajingai.com/#/",
+      "url": "https://imgcreator.zmo.ai/background-changer/?ref=amz123",
       "sourceUrl": "https://www.amz123.com/ai",
       "sourceCategoryOriginal": "跨境AI",
       "sourceCategoryZh": "跨境AI",
       "field": "电商跨境",
       "subcategory": "跨境AI",
       "sourceRank": 28,
-      "descriptionZh": "撰写优质listing、精准翻译各国语言、全面的竞品数据分析、生成处理高清图片等"
+      "descriptionZh": "AI产品图背景生成，替代拍摄"
     },
     {
       "title": "Change Style AI",
@@ -5577,17 +5577,17 @@
       "descriptionZh": "国内知名设计社区站酷推出的人工智能插画生成工具"
     },
     {
-      "title": "Kua.ai",
-      "descriptionOriginal": "跨境电商AI免费工具，基于gpt-4来搭建，应用场景主要是跨境领域，不管是亚马逊还是独立站。",
+      "title": "跨境Ai",
+      "descriptionOriginal": "撰写优质listing、精准翻译各国语言、全面的竞品数据分析、生成处理高清图片等",
       "type": "AI工具",
-      "url": "https://www.kua.ai/app",
+      "url": "https://kuajingai.com/#/",
       "sourceUrl": "https://www.amz123.com/ai",
       "sourceCategoryOriginal": "跨境AI",
       "sourceCategoryZh": "跨境AI",
       "field": "电商跨境",
       "subcategory": "跨境AI",
       "sourceRank": 29,
-      "descriptionZh": "跨境电商AI免费工具，基于gpt-4来搭建，应用场景主要是跨境领域，不管是亚马逊还是独立站。"
+      "descriptionZh": "撰写优质listing、精准翻译各国语言、全面的竞品数据分析、生成处理高清图片等"
     },
     {
       "title": "Palette",
@@ -5746,17 +5746,17 @@
       "descriptionZh": "一站式AI gpt加midjourney绘画"
     },
     {
-      "title": "ChatGPT for Shop",
-      "descriptionOriginal": "使用 ChatGPT 在亚马逊上获取购买分析和消费者洞察",
+      "title": "Kua.ai",
+      "descriptionOriginal": "跨境电商AI免费工具，基于gpt-4来搭建，应用场景主要是跨境领域，不管是亚马逊还是独立站。",
       "type": "AI工具",
-      "url": "https://chatgpt4shop.com/",
+      "url": "https://www.kua.ai/app",
       "sourceUrl": "https://www.amz123.com/ai",
       "sourceCategoryOriginal": "跨境AI",
       "sourceCategoryZh": "跨境AI",
       "field": "电商跨境",
       "subcategory": "跨境AI",
       "sourceRank": 30,
-      "descriptionZh": "使用 ChatGPT 在亚马逊上获取购买分析和消费者洞察"
+      "descriptionZh": "跨境电商AI免费工具，基于gpt-4来搭建，应用场景主要是跨境领域，不管是亚马逊还是独立站。"
     },
     {
       "title": "MagicStudio",
@@ -5913,6 +5913,19 @@
       "subcategory": "绘画AI",
       "sourceRank": 31,
       "descriptionZh": "免费使用，AI绘画，AI思维导图，AI聊天，AI绘画提示词"
+    },
+    {
+      "title": "ChatGPT for Shop",
+      "descriptionOriginal": "使用 ChatGPT 在亚马逊上获取购买分析和消费者洞察",
+      "type": "AI工具",
+      "url": "https://chatgpt4shop.com/",
+      "sourceUrl": "https://www.amz123.com/ai",
+      "sourceCategoryOriginal": "跨境AI",
+      "sourceCategoryZh": "跨境AI",
+      "field": "电商跨境",
+      "subcategory": "跨境AI",
+      "sourceRank": 31,
+      "descriptionZh": "使用 ChatGPT 在亚马逊上获取购买分析和消费者洞察"
     },
     {
       "title": "CG Faces",
@@ -6498,19 +6511,6 @@
       "subcategory": "绘画AI",
       "sourceRank": 35,
       "descriptionZh": "Meta 推出的免费AI绘画工具"
-    },
-    {
-      "title": "Artssy",
-      "descriptionOriginal": "AI图像生成",
-      "type": "AI工具",
-      "url": "https://www.artssy.co",
-      "sourceUrl": "https://www.amz123.com/ai",
-      "sourceCategoryOriginal": "图像AI",
-      "sourceCategoryZh": "图像AI",
-      "field": "设计创意",
-      "subcategory": "图像AI",
-      "sourceRank": 35,
-      "descriptionZh": "AI图像生成"
     }
   ],
   "categories": [

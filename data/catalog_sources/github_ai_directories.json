@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T20:48:00Z",
+  "fetchedAt": "2026-12-30T07:56:07Z",
   "sourceUrl": "https://github.com/search?q=topic%3Aai-tools-directory&type=repositories&s=stars&o=desc",
   "coverage": {
     "scope": "GitHub repository search: topic:ai-tools-directory，按总 Star 数降序取前 40；不是 Trending 热榜或质量排名",
@@ -179,7 +179,7 @@
     },
     {
       "title": "ToolkitlyAI/awesome-ai-tools",
-      "descriptionOriginal": "A curated, ever-growing collection of AI tools for productivity, creativity, and innovation. Browse by category, discover what fits your workflow, and contribute your own finds via pull request. Explore more at Toolkitly.com.",
+      "descriptionOriginal": "A curated, ever-growing collection of AI tools for productivity, creativity, and innovation. Browse by category, discover what fits your workflow. Explore more at Toolkitly.com.",
       "descriptionZh": "",
       "type": "GitHub项目",
       "url": "https://github.com/ToolkitlyAI/awesome-ai-tools",
