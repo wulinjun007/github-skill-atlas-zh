@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://github.com/trending?since=daily",
-  "fetchedAt": "2026-12-30T20:16:07Z",
+  "fetchedAt": "2026-12-31T07:59:10Z",
   "items": [
     {
       "rank": 1,
@@ -8,9 +8,9 @@
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 32434,
-      "forks": 3428,
-      "periodStars": 2631
+      "stars": 33370,
+      "forks": 3546,
+      "periodStars": 2574
     },
     {
       "rank": 2,
@@ -18,9 +18,9 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": 14649,
-      "forks": 1180,
-      "periodStars": 2252
+      "stars": 15229,
+      "forks": 1223,
+      "periodStars": 2326
     },
     {
       "rank": 3,
@@ -28,9 +28,9 @@
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 362205,
-      "forks": 30630,
-      "periodStars": 1703
+      "stars": 362836,
+      "forks": 30679,
+      "periodStars": 1689
     },
     {
       "rank": 4,
@@ -38,9 +38,9 @@
       "url": "https://github.com/OpenBMB/VoxCPM",
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
-      "stars": 46591,
-      "forks": 5277,
-      "periodStars": 487
+      "stars": 46968,
+      "forks": 5305,
+      "periodStars": 495
     },
     {
       "rank": 5,
@@ -48,9 +48,9 @@
       "url": "https://github.com/pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
-      "stars": 133858,
-      "forks": 8193,
-      "periodStars": 1077
+      "stars": 134313,
+      "forks": 8217,
+      "periodStars": 1065
     },
     {
       "rank": 6,
@@ -58,9 +58,9 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 31868,
-      "forks": 5596,
-      "periodStars": 2028
+      "stars": 32519,
+      "forks": 5716,
+      "periodStars": 2052
     },
     {
       "rank": 7,
@@ -68,9 +68,9 @@
       "url": "https://github.com/infiniflow/ragflow",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
-      "stars": 97148,
-      "forks": 11911,
-      "periodStars": 626
+      "stars": 97382,
+      "forks": 11930,
+      "periodStars": 635
     },
     {
       "rank": 8,
@@ -78,9 +78,9 @@
       "url": "https://github.com/thisnick/agent-wechat",
       "description": "Paused. Updates: thisnick.me/updates",
       "language": "HTML",
-      "stars": 5764,
-      "forks": 2328,
-      "periodStars": 978
+      "stars": 5820,
+      "forks": 2351,
+      "periodStars": 1024
     },
     {
       "rank": 9,
@@ -88,9 +88,9 @@
       "url": "https://github.com/coreyhaines31/marketingskills",
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
-      "stars": 69828,
-      "forks": 10474,
-      "periodStars": 409
+      "stars": 70184,
+      "forks": 10505,
+      "periodStars": 313
     },
     {
       "rank": 10,
@@ -98,9 +98,9 @@
       "url": "https://github.com/opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars": 89575,
-      "forks": 7218,
-      "periodStars": 487
+      "stars": 90065,
+      "forks": 7244,
+      "periodStars": 403
     },
     {
       "rank": 11,
@@ -108,9 +108,9 @@
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 226217,
-      "forks": 11792,
-      "periodStars": 504
+      "stars": 226725,
+      "forks": 11823,
+      "periodStars": 515
     },
     {
       "rank": 12,
@@ -118,9 +118,9 @@
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 346027,
-      "forks": 30659,
-      "periodStars": 584
+      "stars": 346331,
+      "forks": 30679,
+      "periodStars": 541
     },
     {
       "rank": 13,
@@ -128,9 +128,9 @@
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
-      "stars": 5664,
-      "forks": 442,
-      "periodStars": 1217
+      "stars": 6509,
+      "forks": 486,
+      "periodStars": 1170
     },
     {
       "rank": 14,
@@ -138,9 +138,9 @@
       "url": "https://github.com/yushui2022/Moltskin-Browser",
       "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
       "language": "Python",
-      "stars": 2736,
-      "forks": 421,
-      "periodStars": 600
+      "stars": 2992,
+      "forks": 442,
+      "periodStars": 520
     },
     {
       "rank": 15,
@@ -148,9 +148,9 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 278113,
-      "forks": 63926,
-      "periodStars": 779
+      "stars": 278406,
+      "forks": 63982,
+      "periodStars": 776
     },
     {
       "rank": 16,
@@ -158,9 +158,9 @@
       "url": "https://github.com/togg53192-cmd/jailbreaks",
       "description": "LIST OF ALL MY JAILBREAKS",
       "language": "",
-      "stars": 32798,
-      "forks": 6793,
-      "periodStars": 1158
+      "stars": 33384,
+      "forks": 6871,
+      "periodStars": 1164
     }
   ]
 }
