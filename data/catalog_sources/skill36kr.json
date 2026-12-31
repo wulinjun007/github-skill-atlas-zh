@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T07:57:52Z",
+  "fetchedAt": "2026-12-31T20:33:22Z",
   "sourceUrl": "https://www.skill36kr.com/",
   "coverage": "公开任务分类 API：每类按源站默认顺序前 50，去重后 400 条；并非站内全部技能。",
   "items": [
@@ -355,6 +355,19 @@
       "sourceRank": 27
     },
     {
+      "title": "pdd",
+      "descriptionOriginal": "Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output.",
+      "descriptionZh": "",
+      "type": "skill",
+      "url": "https://github.com/promptdriven/pdd",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=pdd",
+      "sourceCategoryOriginal": "CLI Tools",
+      "sourceCategoryZh": "开发与工程",
+      "field": "编程开发",
+      "subcategory": "开发与工程",
+      "sourceRank": 28
+    },
+    {
       "title": "codex-proxy-rs",
       "descriptionOriginal": "基于 Rust 的低风控、高性能、自托管多账号透明代理网关",
       "descriptionZh": "基于 Rust 的低风控、高性能、自托管多账号透明代理网关",
@@ -365,7 +378,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 28
+      "sourceRank": 29
     },
     {
       "title": "obsidian-ai-orange-book",
@@ -378,7 +391,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 29
+      "sourceRank": 30
     },
     {
       "title": "oh-my-mermaid",
@@ -391,7 +404,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 30
+      "sourceRank": 31
     },
     {
       "title": "ghostty-blackhole",
@@ -404,7 +417,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 31
+      "sourceRank": 32
     },
     {
       "title": "claude-code-viewer",
@@ -417,7 +430,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 32
+      "sourceRank": 33
     },
     {
       "title": "opencode-claude-auth",
@@ -430,7 +443,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 33
+      "sourceRank": 34
     },
     {
       "title": "claude-powerline",
@@ -443,7 +456,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 34
+      "sourceRank": 35
     },
     {
       "title": "alumnium",
@@ -456,7 +469,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 35
+      "sourceRank": 36
     },
     {
       "title": "codex_auto_register",
@@ -469,7 +482,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 36
+      "sourceRank": 37
     },
     {
       "title": "cc-use-exp",
@@ -482,7 +495,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 37
+      "sourceRank": 38
     },
     {
       "title": "CliRelay",
@@ -495,7 +508,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 38
+      "sourceRank": 39
     },
     {
       "title": "antigravity-claude-proxy",
@@ -508,7 +521,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 39
+      "sourceRank": 40
     },
     {
       "title": "proxy",
@@ -521,7 +534,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 40
+      "sourceRank": 41
     },
     {
       "title": "engram",
@@ -534,7 +547,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 41
+      "sourceRank": 42
     },
     {
       "title": "my-claude-code-mods",
@@ -547,7 +560,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 42
+      "sourceRank": 43
     },
     {
       "title": "oc-go-cc",
@@ -560,7 +573,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 43
+      "sourceRank": 44
     },
     {
       "title": "pier",
@@ -573,7 +586,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 44
+      "sourceRank": 45
     },
     {
       "title": "claude-task-viewer",
@@ -586,7 +599,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 45
+      "sourceRank": 46
     },
     {
       "title": "claude-code-zh-cn",
@@ -599,7 +612,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 46
+      "sourceRank": 47
     },
     {
       "title": "claude-conversation-extractor",
@@ -612,7 +625,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 47
+      "sourceRank": 48
     },
     {
       "title": "codemap",
@@ -625,7 +638,7 @@
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
       "subcategory": "开发与工程",
-      "sourceRank": 48
+      "sourceRank": 49
     },
     {
       "title": "setup-gateway",
@@ -634,19 +647,6 @@
       "type": "skill",
       "url": "https://github.com/Sinholms/setup-gateway",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=setup-gateway",
-      "sourceCategoryOriginal": "CLI Tools",
-      "sourceCategoryZh": "开发与工程",
-      "field": "编程开发",
-      "subcategory": "开发与工程",
-      "sourceRank": 49
-    },
-    {
-      "title": "flutter-ai-rules",
-      "descriptionOriginal": "Flutter AI Skills and Rules for Claude, Codex, Cursor, and Other AI-Powered IDEs",
-      "descriptionZh": "",
-      "type": "skill",
-      "url": "https://github.com/evanca/flutter-ai-rules",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=flutter-ai-rules",
       "sourceCategoryOriginal": "CLI Tools",
       "sourceCategoryZh": "开发与工程",
       "field": "编程开发",
@@ -1005,6 +1005,19 @@
       "sourceRank": 77
     },
     {
+      "title": "remove-ai-watermarks",
+      "descriptionOriginal": "Remove visible and invisible AI watermarks from images, video, audio, text, and SVG, and strip AI provenance metadata. CLI, Python library, MCP server, and agent skill for SynthID, C2PA, and more. By Victor Kuznetsov.",
+      "descriptionZh": "",
+      "type": "skill",
+      "url": "https://github.com/wiltodelta/remove-ai-watermarks",
+      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=remove-ai-watermarks",
+      "sourceCategoryOriginal": "AI Agents",
+      "sourceCategoryZh": "内容与创意",
+      "field": "设计创意",
+      "subcategory": "内容与创意",
+      "sourceRank": 78
+    },
+    {
       "title": "aigcpanel",
       "descriptionOriginal": "AIGCPanel 是一个简单易用的一站式AI数字人系统，支持视频合成、声音合成、声音克隆，简化本地模型管理、一键导入和使用AI模型。",
       "descriptionZh": "AIGCPanel 是一个简单易用的一站式AI数字人系统，支持视频合成、声音合成、声音克隆，简化本地模型管理、一键导入和使用AI模型。",
@@ -1015,7 +1028,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 78
+      "sourceRank": 79
     },
     {
       "title": "cheating-daddy",
@@ -1028,7 +1041,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 79
+      "sourceRank": 80
     },
     {
       "title": "LobsterAI",
@@ -1041,7 +1054,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 80
+      "sourceRank": 81
     },
     {
       "title": "AI-Coding-Guide-Zh",
@@ -1054,7 +1067,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 81
+      "sourceRank": 82
     },
     {
       "title": "supoclip",
@@ -1067,7 +1080,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 82
+      "sourceRank": 83
     },
     {
       "title": "guizang-social-card-skill",
@@ -1080,7 +1093,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 83
+      "sourceRank": 84
     },
     {
       "title": "claude-scholar",
@@ -1093,7 +1106,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 84
+      "sourceRank": 85
     },
     {
       "title": "awesome-openclaw-usecases-zh",
@@ -1106,7 +1119,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 85
+      "sourceRank": 86
     },
     {
       "title": "microfeed",
@@ -1119,7 +1132,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 86
+      "sourceRank": 87
     },
     {
       "title": "remotion-dev/remotion",
@@ -1132,7 +1145,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 87
+      "sourceRank": 88
     },
     {
       "title": "open-skydive",
@@ -1145,7 +1158,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 88
+      "sourceRank": 89
     },
     {
       "title": "Generative-Media-Skills",
@@ -1158,7 +1171,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 89
+      "sourceRank": 90
     },
     {
       "title": "oh-story-claudecode",
@@ -1171,7 +1184,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 90
+      "sourceRank": 91
     },
     {
       "title": "arscontexta",
@@ -1184,7 +1197,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 91
+      "sourceRank": 92
     },
     {
       "title": "youtube-automation-agent",
@@ -1197,7 +1210,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 92
+      "sourceRank": 93
     },
     {
       "title": "manju-laoli-skill",
@@ -1210,7 +1223,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 93
+      "sourceRank": 94
     },
     {
       "title": "lean-ctx",
@@ -1223,7 +1236,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 94
+      "sourceRank": 95
     },
     {
       "title": "codex-ppt-skill",
@@ -1236,7 +1249,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 95
+      "sourceRank": 96
     },
     {
       "title": "agent-video-toolkit",
@@ -1249,7 +1262,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 96
+      "sourceRank": 97
     },
     {
       "title": "chinese-novelist-skill",
@@ -1262,7 +1275,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 97
+      "sourceRank": 98
     },
     {
       "title": "xiaohongshu-cli",
@@ -1275,7 +1288,7 @@
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",
       "subcategory": "内容与创意",
-      "sourceRank": 98
+      "sourceRank": 99
     },
     {
       "title": "LinguaGacha",
@@ -1284,19 +1297,6 @@
       "type": "skill",
       "url": "https://github.com/neavo/LinguaGacha",
       "sourceUrl": "https://www.skill36kr.com/detail.html?slug=linguagacha",
-      "sourceCategoryOriginal": "AI Agents",
-      "sourceCategoryZh": "内容与创意",
-      "field": "设计创意",
-      "subcategory": "内容与创意",
-      "sourceRank": 99
-    },
-    {
-      "title": "Agnentic-Voice-AI-SDK",
-      "descriptionOriginal": "Voice AI SDK is a reusable Android library that gives any app a full voice-driven AI conversation pipeline in minutes. Voice Assistant + Android Voide AI + SDK + MVVM + Kotlin",
-      "descriptionZh": "",
-      "type": "skill",
-      "url": "https://github.com/ahmedeltaher/Agnentic-Voice-AI-SDK",
-      "sourceUrl": "https://www.skill36kr.com/detail.html?slug=agnentic-voice-ai-sdk",
       "sourceCategoryOriginal": "AI Agents",
       "sourceCategoryZh": "内容与创意",
       "field": "设计创意",

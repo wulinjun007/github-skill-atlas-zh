@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-31T07:58:10Z",
+  "fetchedAt": "2026-12-31T20:33:34Z",
   "sourceUrl": "https://github.com/search?q=topic%3Aai-tools-directory&type=repositories&s=stars&o=desc",
   "coverage": {
     "scope": "GitHub repository search: topic:ai-tools-directory，按总 Star 数降序取前 40；不是 Trending 热榜或质量排名",
-    "availableOnReadPages": 103,
+    "availableOnReadPages": 102,
     "collected": 40,
     "categoryCount": 1,
     "note": "Star 数可变，项目许可证与实际维护状况需点原仓库核对。"
@@ -402,20 +402,6 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
-      "title": "stimQQ/awesome-ai-image-tools",
-      "descriptionOriginal": "A curated list of 300+ AI-powered image tools for creators, designers, and developers.",
-      "descriptionZh": "",
-      "type": "GitHub项目",
-      "url": "https://github.com/stimQQ/awesome-ai-image-tools",
-      "sourceUrl": "https://github.com/stimQQ/awesome-ai-image-tools",
-      "sourceCategoryOriginal": "topic:ai-tools-directory",
-      "sourceCategoryZh": "AI 资源目录项目",
-      "field": "编程开发",
-      "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 29,
-      "classificationBasis": "GitHub topic 标签"
-    },
-    {
       "title": "thebesttoolsAI/awesome-ai-tools-curated",
       "descriptionOriginal": "A curated list of 70+ professional AI tools across 8 categories - Quality over Quantity",
       "descriptionZh": "",
@@ -426,7 +412,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 30,
+      "sourceRank": 29,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -440,7 +426,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 31,
+      "sourceRank": 30,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -454,7 +440,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 32,
+      "sourceRank": 31,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -468,7 +454,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 33,
+      "sourceRank": 32,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -478,6 +464,20 @@
       "type": "GitHub项目",
       "url": "https://github.com/firekinger/ai-nav-site",
       "sourceUrl": "https://github.com/firekinger/ai-nav-site",
+      "sourceCategoryOriginal": "topic:ai-tools-directory",
+      "sourceCategoryZh": "AI 资源目录项目",
+      "field": "编程开发",
+      "subcategory": "AI 资源目录开源项目",
+      "sourceRank": 33,
+      "classificationBasis": "GitHub topic 标签"
+    },
+    {
+      "title": "LichAmnesia/awesome-ai-tools-dataset",
+      "descriptionOriginal": "This repository contains a collection of over 3,000 well-structured AI tools, which serves as the data source for the AI tools directory at https://aidevelopify.org/. Explore a comprehensive database of AI tools, categorized and curated for developers, researchers, and enthusiasts. Feel free to browse, utilize, and contribute!",
+      "descriptionZh": "",
+      "type": "GitHub项目",
+      "url": "https://github.com/LichAmnesia/awesome-ai-tools-dataset",
+      "sourceUrl": "https://github.com/LichAmnesia/awesome-ai-tools-dataset",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
@@ -500,20 +500,6 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
-      "title": "LichAmnesia/awesome-ai-tools-dataset",
-      "descriptionOriginal": "This repository contains a collection of over 3,000 well-structured AI tools, which serves as the data source for the AI tools directory at https://aidevelopify.org/. Explore a comprehensive database of AI tools, categorized and curated for developers, researchers, and enthusiasts. Feel free to browse, utilize, and contribute!",
-      "descriptionZh": "",
-      "type": "GitHub项目",
-      "url": "https://github.com/LichAmnesia/awesome-ai-tools-dataset",
-      "sourceUrl": "https://github.com/LichAmnesia/awesome-ai-tools-dataset",
-      "sourceCategoryOriginal": "topic:ai-tools-directory",
-      "sourceCategoryZh": "AI 资源目录项目",
-      "field": "编程开发",
-      "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 36,
-      "classificationBasis": "GitHub topic 标签"
-    },
-    {
       "title": "Saeed-gondle/toolify-free-ai-tools-and-utilities",
       "descriptionOriginal": "312+ free online tools — AI writer, image editor, PDF converter, JSON formatter & more. No signup, no credit card. Visit toolify.studio",
       "descriptionZh": "",
@@ -524,7 +510,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 37,
+      "sourceRank": 36,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -538,7 +524,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 38,
+      "sourceRank": 37,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -552,7 +538,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 39,
+      "sourceRank": 38,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -562,6 +548,20 @@
       "type": "GitHub项目",
       "url": "https://github.com/shibley/aisotools-mcp-server",
       "sourceUrl": "https://github.com/shibley/aisotools-mcp-server",
+      "sourceCategoryOriginal": "topic:ai-tools-directory",
+      "sourceCategoryZh": "AI 资源目录项目",
+      "field": "编程开发",
+      "subcategory": "AI 资源目录开源项目",
+      "sourceRank": 39,
+      "classificationBasis": "GitHub topic 标签"
+    },
+    {
+      "title": "harisahmad59/best-saas-directories",
+      "descriptionOriginal": "Discover the best SaaS directories, launch platforms, and Product Hunt alternatives for SaaS launches. Find top sites to submit, promote, and grow your SaaS product.",
+      "descriptionZh": "",
+      "type": "GitHub项目",
+      "url": "https://github.com/harisahmad59/best-saas-directories",
+      "sourceUrl": "https://github.com/harisahmad59/best-saas-directories",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
