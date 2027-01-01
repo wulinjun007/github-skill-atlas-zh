@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T20:33:34Z",
+  "fetchedAt": "2027-01-01T08:21:38Z",
   "sourceUrl": "https://github.com/search?q=topic%3Aai-tools-directory&type=repositories&s=stars&o=desc",
   "coverage": {
     "scope": "GitHub repository search: topic:ai-tools-directory，按总 Star 数降序取前 40；不是 Trending 热榜或质量排名",
@@ -458,12 +458,12 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
-      "title": "firekinger/ai-nav-site",
-      "descriptionOriginal": "AI Navigation Directory Explore The Best AI Websites & Tools",
+      "title": "videosdk-community/ai-app-directory",
+      "descriptionOriginal": "A comprehensive AI Tool Directory for discovering the best, new, and free AI applications across various industries and tasks. Explore AI tools for writing, marketing, audio, video, and more.",
       "descriptionZh": "",
       "type": "GitHub项目",
-      "url": "https://github.com/firekinger/ai-nav-site",
-      "sourceUrl": "https://github.com/firekinger/ai-nav-site",
+      "url": "https://github.com/videosdk-community/ai-app-directory",
+      "sourceUrl": "https://github.com/videosdk-community/ai-app-directory",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
@@ -472,12 +472,12 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
-      "title": "LichAmnesia/awesome-ai-tools-dataset",
-      "descriptionOriginal": "This repository contains a collection of over 3,000 well-structured AI tools, which serves as the data source for the AI tools directory at https://aidevelopify.org/. Explore a comprehensive database of AI tools, categorized and curated for developers, researchers, and enthusiasts. Feel free to browse, utilize, and contribute!",
+      "title": "firekinger/ai-nav-site",
+      "descriptionOriginal": "AI Navigation Directory Explore The Best AI Websites & Tools",
       "descriptionZh": "",
       "type": "GitHub项目",
-      "url": "https://github.com/LichAmnesia/awesome-ai-tools-dataset",
-      "sourceUrl": "https://github.com/LichAmnesia/awesome-ai-tools-dataset",
+      "url": "https://github.com/firekinger/ai-nav-site",
+      "sourceUrl": "https://github.com/firekinger/ai-nav-site",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
@@ -500,6 +500,20 @@
       "classificationBasis": "GitHub topic 标签"
     },
     {
+      "title": "LichAmnesia/awesome-ai-tools-dataset",
+      "descriptionOriginal": "This repository contains a collection of over 3,000 well-structured AI tools, which serves as the data source for the AI tools directory at https://aidevelopify.org/. Explore a comprehensive database of AI tools, categorized and curated for developers, researchers, and enthusiasts. Feel free to browse, utilize, and contribute!",
+      "descriptionZh": "",
+      "type": "GitHub项目",
+      "url": "https://github.com/LichAmnesia/awesome-ai-tools-dataset",
+      "sourceUrl": "https://github.com/LichAmnesia/awesome-ai-tools-dataset",
+      "sourceCategoryOriginal": "topic:ai-tools-directory",
+      "sourceCategoryZh": "AI 资源目录项目",
+      "field": "编程开发",
+      "subcategory": "AI 资源目录开源项目",
+      "sourceRank": 36,
+      "classificationBasis": "GitHub topic 标签"
+    },
+    {
       "title": "Saeed-gondle/toolify-free-ai-tools-and-utilities",
       "descriptionOriginal": "312+ free online tools — AI writer, image editor, PDF converter, JSON formatter & more. No signup, no credit card. Visit toolify.studio",
       "descriptionZh": "",
@@ -510,7 +524,7 @@
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",
       "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 36,
+      "sourceRank": 37,
       "classificationBasis": "GitHub topic 标签"
     },
     {
@@ -520,20 +534,6 @@
       "type": "GitHub项目",
       "url": "https://github.com/shoaibdigitallogix/awesome-saas-directories",
       "sourceUrl": "https://github.com/shoaibdigitallogix/awesome-saas-directories",
-      "sourceCategoryOriginal": "topic:ai-tools-directory",
-      "sourceCategoryZh": "AI 资源目录项目",
-      "field": "编程开发",
-      "subcategory": "AI 资源目录开源项目",
-      "sourceRank": 37,
-      "classificationBasis": "GitHub topic 标签"
-    },
-    {
-      "title": "videosdk-community/ai-app-directory",
-      "descriptionOriginal": "A comprehensive AI Tool Directory for discovering the best, new, and free AI applications across various industries and tasks. Explore AI tools for writing, marketing, audio, video, and more.",
-      "descriptionZh": "",
-      "type": "GitHub项目",
-      "url": "https://github.com/videosdk-community/ai-app-directory",
-      "sourceUrl": "https://github.com/videosdk-community/ai-app-directory",
       "sourceCategoryOriginal": "topic:ai-tools-directory",
       "sourceCategoryZh": "AI 资源目录项目",
       "field": "编程开发",

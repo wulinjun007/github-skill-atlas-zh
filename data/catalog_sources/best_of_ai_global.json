@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-31T20:33:36Z",
+  "fetchedAt": "2027-01-01T08:21:39Z",
   "sourceUrl": "https://github.com/best-of-ai/best-of-ai",
   "coverage": {
     "scope": "上游 CC0 内容库 tools / models / skills 三类各均衡取最多 60 条；不是全库或质量排名",
-    "availableOnReadPages": 3227,
+    "availableOnReadPages": 3319,
     "collected": 180,
     "byType": {
       "tools": 60,
       "models": 60,
       "skills": 60
     },
-    "archiveBytes": 14976477,
-    "fetchedAt": "2026-12-31T20:33:36Z",
+    "archiveBytes": 15528100,
+    "fetchedAt": "2027-01-01T08:21:39Z",
     "license": "https://github.com/best-of-ai/best-of-ai/blob/main/LICENSE",
     "note": "仅复用源仓库标明为 CC0 的内容字段；价格、模型能力、许可证等随时可能变化，未在本站独立核验。英文简介保留原文，中文简介需翻译后才显示。"
   },
@@ -997,12 +997,12 @@
       "sourceRank": 10
     },
     {
-      "title": "Voxtral Small Transcribe 3.1",
-      "descriptionOriginal": "Mistral's flagship offline transcription model with speaker labels across 54 languages",
+      "title": "Parakeet TDT",
+      "descriptionOriginal": "NVIDIA's open 0.6B speech recognition model that topped the Hugging Face Open ASR leaderboard",
       "descriptionZh": "",
       "type": "模型",
-      "url": "https://docs.mistral.ai/models/model-cards/voxtral-small-transcribe-3-1",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/models/voxtral-small-transcribe-3-1.md",
+      "url": "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/models/parakeet-tdt.md",
       "sourceCategoryOriginal": "Audio",
       "sourceCategoryZh": "音频模型",
       "field": "模型平台",
@@ -1123,12 +1123,12 @@
       "sourceRank": 19
     },
     {
-      "title": "Scribe v3",
-      "descriptionOriginal": "ElevenLabs' speech-to-text model covering 102 languages",
+      "title": "Voxtral Small Transcribe 3.1",
+      "descriptionOriginal": "Mistral's flagship offline transcription model with speaker labels across 54 languages",
       "descriptionZh": "",
       "type": "模型",
-      "url": "https://elevenlabs.io/blog/scribe-v3",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/models/scribe-v3.md",
+      "url": "https://docs.mistral.ai/models/model-cards/voxtral-small-transcribe-3-1",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/models/voxtral-small-transcribe-3-1.md",
       "sourceCategoryOriginal": "Audio",
       "sourceCategoryZh": "音频模型",
       "field": "模型平台",
@@ -1249,12 +1249,12 @@
       "sourceRank": 28
     },
     {
-      "title": "Stable Audio 3.0",
-      "descriptionOriginal": "Stability AIs music and audio model trained on licensed data",
+      "title": "Scribe v3",
+      "descriptionOriginal": "ElevenLabs' speech-to-text model covering 102 languages",
       "descriptionZh": "",
       "type": "模型",
-      "url": "https://stability.ai/",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/models/stable-audio-3-0.md",
+      "url": "https://elevenlabs.io/blog/scribe-v3",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/models/scribe-v3.md",
       "sourceCategoryOriginal": "Audio",
       "sourceCategoryZh": "音频模型",
       "field": "模型平台",
@@ -1375,6 +1375,20 @@
       "sourceRank": 37
     },
     {
+      "title": "Stable Audio 3.0",
+      "descriptionOriginal": "Stability AIs music and audio model trained on licensed data",
+      "descriptionZh": "",
+      "type": "模型",
+      "url": "https://stability.ai/",
+      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/models/stable-audio-3-0.md",
+      "sourceCategoryOriginal": "Audio",
+      "sourceCategoryZh": "音频模型",
+      "field": "模型平台",
+      "subcategory": "音频模型",
+      "classificationBasis": "原站分类映射",
+      "sourceRank": 38
+    },
+    {
       "title": "Kimi-Audio",
       "descriptionOriginal": "Moonshot AI's open-weight audio foundation model for understanding and generating speech",
       "descriptionZh": "",
@@ -1386,7 +1400,7 @@
       "field": "模型平台",
       "subcategory": "音频生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 38
+      "sourceRank": 39
     },
     {
       "title": "Yi-Coder",
@@ -1400,7 +1414,7 @@
       "field": "模型平台",
       "subcategory": "代码模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 39
+      "sourceRank": 40
     },
     {
       "title": "CLIP (LAION variant)",
@@ -1414,7 +1428,7 @@
       "field": "模型平台",
       "subcategory": "向量模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 40
+      "sourceRank": 41
     },
     {
       "title": "Firefly Vector",
@@ -1428,7 +1442,7 @@
       "field": "模型平台",
       "subcategory": "图像生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 41
+      "sourceRank": 42
     },
     {
       "title": "Command Light",
@@ -1442,7 +1456,7 @@
       "field": "模型平台",
       "subcategory": "语言模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 42
+      "sourceRank": 43
     },
     {
       "title": "HyperCLOVA X Vision",
@@ -1456,7 +1470,7 @@
       "field": "模型平台",
       "subcategory": "多模态模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 43
+      "sourceRank": 44
     },
     {
       "title": "Llemma 7B",
@@ -1470,7 +1484,7 @@
       "field": "模型平台",
       "subcategory": "推理模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 44
+      "sourceRank": 45
     },
     {
       "title": "CogVideoX",
@@ -1484,7 +1498,7 @@
       "field": "模型平台",
       "subcategory": "视频生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 45
+      "sourceRank": 46
     },
     {
       "title": "MAI-Voice-2.1",
@@ -1498,7 +1512,7 @@
       "field": "模型平台",
       "subcategory": "音频生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 46
+      "sourceRank": 47
     },
     {
       "title": "CodeGen2",
@@ -1512,7 +1526,7 @@
       "field": "模型平台",
       "subcategory": "代码模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 47
+      "sourceRank": 48
     },
     {
       "title": "Hunyuan DiT",
@@ -1526,7 +1540,7 @@
       "field": "模型平台",
       "subcategory": "图像生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 48
+      "sourceRank": 49
     },
     {
       "title": "Kimi-VL",
@@ -1540,7 +1554,7 @@
       "field": "模型平台",
       "subcategory": "多模态模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 49
+      "sourceRank": 50
     },
     {
       "title": "Step-2",
@@ -1554,7 +1568,7 @@
       "field": "模型平台",
       "subcategory": "推理模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 50
+      "sourceRank": 51
     },
     {
       "title": "Doubao-Seedance-1.0-pro-fast",
@@ -1568,7 +1582,7 @@
       "field": "模型平台",
       "subcategory": "视频生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 51
+      "sourceRank": 52
     },
     {
       "title": "MusicLM",
@@ -1582,7 +1596,7 @@
       "field": "模型平台",
       "subcategory": "音频生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 52
+      "sourceRank": 53
     },
     {
       "title": "Gemini 3.5 Flash Cyber",
@@ -1596,7 +1610,7 @@
       "field": "模型平台",
       "subcategory": "代码模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 53
+      "sourceRank": 54
     },
     {
       "title": "jina-embeddings-v3",
@@ -1610,7 +1624,7 @@
       "field": "模型平台",
       "subcategory": "向量模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 54
+      "sourceRank": 55
     },
     {
       "title": "Kolors",
@@ -1624,7 +1638,7 @@
       "field": "模型平台",
       "subcategory": "图像生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 55
+      "sourceRank": 56
     },
     {
       "title": "Falcon Mamba 7B",
@@ -1638,7 +1652,7 @@
       "field": "模型平台",
       "subcategory": "语言模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 56
+      "sourceRank": 57
     },
     {
       "title": "Doubao-Seed 1.6",
@@ -1652,7 +1666,7 @@
       "field": "模型平台",
       "subcategory": "推理模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 57
+      "sourceRank": 58
     },
     {
       "title": "NaturalSpeech 3",
@@ -1666,7 +1680,7 @@
       "field": "模型平台",
       "subcategory": "音频生成模型",
       "classificationBasis": "原站分类映射",
-      "sourceRank": 58
+      "sourceRank": 59
     },
     {
       "title": "Gemini 3.8 Flash Cyber",
@@ -1679,20 +1693,6 @@
       "sourceCategoryZh": "代码模型",
       "field": "模型平台",
       "subcategory": "代码模型",
-      "classificationBasis": "原站分类映射",
-      "sourceRank": 59
-    },
-    {
-      "title": "Mistral Embed",
-      "descriptionOriginal": "Mistral's text embedding model for retrieval and clustering",
-      "descriptionZh": "",
-      "type": "模型",
-      "url": "https://mistral.ai/news/embeddings/",
-      "sourceUrl": "https://github.com/best-of-ai/best-of-ai/blob/main/content/models/mistral-embed.md",
-      "sourceCategoryOriginal": "Embedding",
-      "sourceCategoryZh": "向量模型",
-      "field": "模型平台",
-      "subcategory": "向量模型",
       "classificationBasis": "原站分类映射",
       "sourceRank": 60
     },

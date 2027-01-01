@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://github.com/trending?since=daily",
-  "fetchedAt": "2026-12-31T20:33:37Z",
+  "fetchedAt": "2027-01-01T08:22:50Z",
   "items": [
     {
       "rank": 1,
@@ -8,9 +8,9 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": 15843,
-      "forks": 1286,
-      "periodStars": 1251
+      "stars": 16246,
+      "forks": 1318,
+      "periodStars": 1260
     },
     {
       "rank": 2,
@@ -18,9 +18,9 @@
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 363487,
-      "forks": 30736,
-      "periodStars": 1482
+      "stars": 363895,
+      "forks": 30781,
+      "periodStars": 1489
     },
     {
       "rank": 3,
@@ -28,9 +28,9 @@
       "url": "https://github.com/KeygraphHQ/shannon",
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
-      "stars": 55935,
-      "forks": 6605,
-      "periodStars": 178
+      "stars": 56129,
+      "forks": 6625,
+      "periodStars": 207
     },
     {
       "rank": 4,
@@ -38,9 +38,9 @@
       "url": "https://github.com/opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars": 90471,
-      "forks": 7267,
-      "periodStars": 971
+      "stars": 90790,
+      "forks": 7288,
+      "periodStars": 968
     },
     {
       "rank": 5,
@@ -48,9 +48,9 @@
       "url": "https://github.com/soxoj/maigret",
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
-      "stars": 42841,
-      "forks": 3571,
-      "periodStars": 134
+      "stars": 43164,
+      "forks": 3591,
+      "periodStars": 152
     },
     {
       "rank": 6,
@@ -58,9 +58,9 @@
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 227247,
-      "forks": 11846,
-      "periodStars": 1192
+      "stars": 227626,
+      "forks": 11876,
+      "periodStars": 1189
     },
     {
       "rank": 7,
@@ -68,9 +68,9 @@
       "url": "https://github.com/shinyobjectz/raea",
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
-      "stars": 9396,
-      "forks": 681,
-      "periodStars": 430
+      "stars": 9907,
+      "forks": 706,
+      "periodStars": 318
     },
     {
       "rank": 8,
@@ -78,9 +78,9 @@
       "url": "https://github.com/hatchet-dev/hatchet",
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "language": "Go",
-      "stars": 8708,
-      "forks": 594,
-      "periodStars": 22
+      "stars": 8856,
+      "forks": 603,
+      "periodStars": 35
     },
     {
       "rank": 9,
@@ -88,9 +88,9 @@
       "url": "https://github.com/bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
-      "stars": 88199,
-      "forks": 12640,
-      "periodStars": 403
+      "stars": 88435,
+      "forks": 12670,
+      "periodStars": 376
     },
     {
       "rank": 10,
@@ -98,9 +98,9 @@
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
-      "stars": 7604,
-      "forks": 545,
-      "periodStars": 1777
+      "stars": 8167,
+      "forks": 572,
+      "periodStars": 1774
     },
     {
       "rank": 11,
@@ -108,9 +108,9 @@
       "url": "https://github.com/OpenBMB/MiniCPM-o",
       "description": "See, listen, and speak while thinking and acting.",
       "language": "Python",
-      "stars": 27992,
-      "forks": 2202,
-      "periodStars": 208
+      "stars": 28155,
+      "forks": 2215,
+      "periodStars": 213
     }
   ]
 }
