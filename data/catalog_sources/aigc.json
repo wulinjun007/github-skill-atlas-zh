@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T07:45:49Z",
+  "fetchedAt": "2027-01-02T18:57:42Z",
   "sourceUrl": "https://www.aigc.cn/",
   "coverage": {
     "scope": "首页静态可见的 AI 工具卡及原站更多工具分类入口",
@@ -7,7 +7,7 @@
     "collected": 377,
     "maxItems": 500,
     "categoryCount": 17,
-    "fetchedAt": "2027-01-02T15:45:49+08:00",
+    "fetchedAt": "2027-01-03T02:57:42+08:00",
     "note": "部分条目经目录方的外跳/推广域名；保留页面原始 URL 和分类，不推断产品官网。",
     "failures": []
   },
@@ -1384,17 +1384,17 @@
       "descriptionZh": "Agnes AI 推出的一款多模态视觉创作引擎，专注于为创作者提供高质量的图像与视频生成服务。"
     },
     {
-      "title": "图星人AI生图",
-      "descriptionOriginal": "领先的“AI生成+免费专业图库”混视觉平台",
+      "title": "Pavo AI图片生成",
+      "descriptionOriginal": "免费使用 Agnes Image 2.5 Flash",
       "type": "AI工具",
-      "url": "https://www.tuxingren.com/?utm_source=360c&utm_term=26835",
+      "url": "https://pavo.cgref.cn/s/1zn541mkqm",
       "sourceUrl": "https://www.aigc.cn/favorites/image-generation",
       "sourceCategoryOriginal": "AIGC图像生成",
       "sourceCategoryZh": "AIGC图像生成",
       "field": "设计创意",
       "subcategory": "AIGC图像生成",
       "sourceRank": 7,
-      "descriptionZh": "领先的“AI生成+免费专业图库”混视觉平台"
+      "descriptionZh": "免费使用 Agnes Image 2.5 Flash"
     },
     {
       "title": "讯飞智文",
@@ -1604,17 +1604,17 @@
       "descriptionZh": "AI智能视频剪辑工具，企业应用级的数字产品，并打造了APP和网页两种产品形态。"
     },
     {
-      "title": "妙呀AI",
-      "descriptionOriginal": "专注于潮玩IP设计的AI创作平台。它旨在通过AI技术，帮助用户快速生成具有潮玩风格的IP形象和相关视觉内容。",
+      "title": "图星人AI生图",
+      "descriptionOriginal": "领先的“AI生成+免费专业图库”混视觉平台",
       "type": "AI工具",
-      "url": "https://www.miaoyaai.cn/create?sqm=miaoya.cpa.aigc.pc",
+      "url": "https://www.tuxingren.com/?utm_source=360c&utm_term=26835",
       "sourceUrl": "https://www.aigc.cn/favorites/image-generation",
       "sourceCategoryOriginal": "AIGC图像生成",
       "sourceCategoryZh": "AIGC图像生成",
       "field": "设计创意",
       "subcategory": "AIGC图像生成",
       "sourceRank": 8,
-      "descriptionZh": "专注于潮玩IP设计的AI创作平台。它旨在通过AI技术，帮助用户快速生成具有潮玩风格的IP形象和相关视觉内容。"
+      "descriptionZh": "领先的“AI生成+免费专业图库”混视觉平台"
     },
     {
       "title": "伽马PPT",
@@ -1824,17 +1824,17 @@
       "descriptionZh": "AIGC视频创作工具，支持图片生成、视频生成、数字人生成等"
     },
     {
-      "title": "阿贝AI绘画",
-      "descriptionOriginal": "用AI创作绘本，让孩子的创意有更多表现形式，让天马行空的想法更快实现；家长也可以把想讲的话在10分钟之内创作出一个绘本故事，讲给孩子听，让亲子间的互动更加紧密，更为和谐。",
+      "title": "妙呀AI",
+      "descriptionOriginal": "专注于潮玩IP设计的AI创作平台。它旨在通过AI技术，帮助用户快速生成具有潮玩风格的IP形象和相关视觉内容。",
       "type": "AI工具",
-      "url": "https://abeiai.com/?r=251",
+      "url": "https://www.miaoyaai.cn/create?sqm=miaoya.cpa.aigc.pc",
       "sourceUrl": "https://www.aigc.cn/favorites/image-generation",
       "sourceCategoryOriginal": "AIGC图像生成",
       "sourceCategoryZh": "AIGC图像生成",
       "field": "设计创意",
       "subcategory": "AIGC图像生成",
       "sourceRank": 9,
-      "descriptionZh": "用AI创作绘本，让孩子的创意有更多表现形式，让天马行空的想法更快实现；家长也可以把想讲的话在10分钟之内创作出一个绘本故事，讲给孩子听，让亲子间的互动更加紧密，更为和谐。"
+      "descriptionZh": "专注于潮玩IP设计的AI创作平台。它旨在通过AI技术，帮助用户快速生成具有潮玩风格的IP形象和相关视觉内容。"
     },
     {
       "title": "咔片PPT",
@@ -2044,17 +2044,17 @@
       "descriptionZh": "领先AI创作平台，可生成最长50分钟的视频。人物一致性强，支持最新的Nano Banana。"
     },
     {
-      "title": "堆友Agent-AI生图",
-      "descriptionOriginal": "阿里专家设计师skill助力AI设计，让你拥有24小时待命的AI设计部，覆盖品牌IP、平面海报、电商营销、文旅融媒体、运营汇报、社交娱乐等多个需求场景。",
+      "title": "阿贝AI绘画",
+      "descriptionOriginal": "用AI创作绘本，让孩子的创意有更多表现形式，让天马行空的想法更快实现；家长也可以把想讲的话在10分钟之内创作出一个绘本故事，讲给孩子听，让亲子间的互动更加紧密，更为和谐。",
       "type": "AI工具",
-      "url": "https://d.design/",
+      "url": "https://abeiai.com/?r=251",
       "sourceUrl": "https://www.aigc.cn/favorites/image-generation",
       "sourceCategoryOriginal": "AIGC图像生成",
       "sourceCategoryZh": "AIGC图像生成",
       "field": "设计创意",
       "subcategory": "AIGC图像生成",
       "sourceRank": 10,
-      "descriptionZh": "阿里专家设计师skill助力AI设计，让你拥有24小时待命的AI设计部，覆盖品牌IP、平面海报、电商营销、文旅融媒体、运营汇报、社交娱乐等多个需求场景。"
+      "descriptionZh": "用AI创作绘本，让孩子的创意有更多表现形式，让天马行空的想法更快实现；家长也可以把想讲的话在10分钟之内创作出一个绘本故事，讲给孩子听，让亲子间的互动更加紧密，更为和谐。"
     },
     {
       "title": "办公小浣熊",
@@ -2252,17 +2252,17 @@
       "descriptionZh": "小云雀Seedance2.5 正式上线"
     },
     {
-      "title": "摄图AI画图",
-      "descriptionOriginal": "全方位AI图像工具服务，涵盖 AI 海报设计、文生图创作、局部重绘优化、AI 图像消除、支持智能抠图一键去除背景、图像变清晰修复模糊画质、无损放大提升图片分辨率，更能实现黑白照片转彩色等高效处理。用摄图网AI工具，轻松搞定图像创作。",
+      "title": "堆友Agent-AI生图",
+      "descriptionOriginal": "阿里专家设计师skill助力AI设计，让你拥有24小时待命的AI设计部，覆盖品牌IP、平面海报、电商营销、文旅融媒体、运营汇报、社交娱乐等多个需求场景。",
       "type": "AI工具",
-      "url": "https://ai.699pic.com/front/ai/assistant?from=326",
+      "url": "https://d.design/",
       "sourceUrl": "https://www.aigc.cn/favorites/image-generation",
       "sourceCategoryOriginal": "AIGC图像生成",
       "sourceCategoryZh": "AIGC图像生成",
       "field": "设计创意",
       "subcategory": "AIGC图像生成",
       "sourceRank": 11,
-      "descriptionZh": "全方位AI图像工具服务，涵盖 AI 海报设计、文生图创作、局部重绘优化、AI 图像消除、支持智能抠图一键去除背景、图像变清晰修复模糊画质、无损放大提升图片分辨率，更能实现黑白照片转彩色等高效处理。用摄图网AI工具，轻松搞定图像创作。"
+      "descriptionZh": "阿里专家设计师skill助力AI设计，让你拥有24小时待命的AI设计部，覆盖品牌IP、平面海报、电商营销、文旅融媒体、运营汇报、社交娱乐等多个需求场景。"
     },
     {
       "title": "笔格AIPPT – Agent模式",
@@ -2460,17 +2460,17 @@
       "descriptionZh": "一键使用顶尖视频生成模型"
     },
     {
-      "title": "椒图AI",
-      "descriptionOriginal": "面向中文用户的对话式（\"一句话\"）AI 修图 / 图片与视频创作工具",
+      "title": "摄图AI画图",
+      "descriptionOriginal": "全方位AI图像工具服务，涵盖 AI 海报设计、文生图创作、局部重绘优化、AI 图像消除、支持智能抠图一键去除背景、图像变清晰修复模糊画质、无损放大提升图片分辨率，更能实现黑白照片转彩色等高效处理。用摄图网AI工具，轻松搞定图像创作。",
       "type": "AI工具",
-      "url": "https://www.jiaotuai.cn/?ref=aigc",
+      "url": "https://ai.699pic.com/front/ai/assistant?from=326",
       "sourceUrl": "https://www.aigc.cn/favorites/image-generation",
       "sourceCategoryOriginal": "AIGC图像生成",
       "sourceCategoryZh": "AIGC图像生成",
       "field": "设计创意",
       "subcategory": "AIGC图像生成",
       "sourceRank": 12,
-      "descriptionZh": "面向中文用户的对话式（\"一句话\"）AI 修图 / 图片与视频创作工具"
+      "descriptionZh": "全方位AI图像工具服务，涵盖 AI 海报设计、文生图创作、局部重绘优化、AI 图像消除、支持智能抠图一键去除背景、图像变清晰修复模糊画质、无损放大提升图片分辨率，更能实现黑白照片转彩色等高效处理。用摄图网AI工具，轻松搞定图像创作。"
     },
     {
       "title": "Pi-智能演示文档",
@@ -2668,17 +2668,17 @@
       "descriptionZh": "一站式AI短剧制作、AI漫剧创作与AI视频制作平台"
     },
     {
-      "title": "LiblibAI·哩布哩布AI",
-      "descriptionOriginal": "一键使用顶尖图片生成模型",
+      "title": "椒图AI",
+      "descriptionOriginal": "面向中文用户的对话式（\"一句话\"）AI 修图 / 图片与视频创作工具",
       "type": "AI工具",
-      "url": "https://www.liblib.art/",
+      "url": "https://www.jiaotuai.cn/?ref=aigc",
       "sourceUrl": "https://www.aigc.cn/favorites/image-generation",
       "sourceCategoryOriginal": "AIGC图像生成",
       "sourceCategoryZh": "AIGC图像生成",
       "field": "设计创意",
       "subcategory": "AIGC图像生成",
       "sourceRank": 13,
-      "descriptionZh": "一键使用顶尖图片生成模型"
+      "descriptionZh": "面向中文用户的对话式（\"一句话\"）AI 修图 / 图片与视频创作工具"
     },
     {
       "title": "觅知网AI+PPT模板",
@@ -2876,17 +2876,17 @@
       "descriptionZh": "一站式AI视频创作，1200+免费3D数字人。"
     },
     {
-      "title": "Openflow",
-      "descriptionOriginal": "OpenFlow是一个多功能的AI平台，它通过提供行业特定的工作流优化、内容创作支持、社区管理和变现途径，为个体用户提供了一个全面的解决方案。",
+      "title": "LiblibAI·哩布哩布AI",
+      "descriptionOriginal": "一键使用顶尖图片生成模型",
       "type": "AI工具",
-      "url": "https://www.openflowai.net/midjourney?puid=6442",
+      "url": "https://www.liblib.art/",
       "sourceUrl": "https://www.aigc.cn/favorites/image-generation",
       "sourceCategoryOriginal": "AIGC图像生成",
       "sourceCategoryZh": "AIGC图像生成",
       "field": "设计创意",
       "subcategory": "AIGC图像生成",
       "sourceRank": 14,
-      "descriptionZh": "OpenFlow是一个多功能的AI平台，它通过提供行业特定的工作流优化、内容创作支持、社区管理和变现途径，为个体用户提供了一个全面的解决方案。"
+      "descriptionZh": "一键使用顶尖图片生成模型"
     },
     {
       "title": "笔灵AI生成答辩PPT",
@@ -3084,17 +3084,17 @@
       "descriptionZh": "语音合成、人脸建模、唇形预测、图形处理等，为用户提供的一个音视频生产平台。它旨在通过AI技术解决用户在音视频制作中遇到的主播难找、成本高、生产效率低等问题，使内容创作更加灵活、高效和便捷。"
     },
     {
-      "title": "千问创作平台",
-      "descriptionOriginal": "深度融合了阿里云基础设施，旨在为个人创作者、开发者及企业提供安全、高效、低门槛的智能化服务，推动数字内容创作行业的智能化升级。",
+      "title": "Openflow",
+      "descriptionOriginal": "OpenFlow是一个多功能的AI平台，它通过提供行业特定的工作流优化、内容创作支持、社区管理和变现途径，为个体用户提供了一个全面的解决方案。",
       "type": "AI工具",
-      "url": "https://create.qianwen.com/",
+      "url": "https://www.openflowai.net/midjourney?puid=6442",
       "sourceUrl": "https://www.aigc.cn/favorites/image-generation",
       "sourceCategoryOriginal": "AIGC图像生成",
       "sourceCategoryZh": "AIGC图像生成",
       "field": "设计创意",
       "subcategory": "AIGC图像生成",
       "sourceRank": 15,
-      "descriptionZh": "深度融合了阿里云基础设施，旨在为个人创作者、开发者及企业提供安全、高效、低门槛的智能化服务，推动数字内容创作行业的智能化升级。"
+      "descriptionZh": "OpenFlow是一个多功能的AI平台，它通过提供行业特定的工作流优化、内容创作支持、社区管理和变现途径，为个体用户提供了一个全面的解决方案。"
     },
     {
       "title": "PPTFake答辩PPT生成器",
@@ -3279,17 +3279,17 @@
       "descriptionZh": "为漫剧、影视及动画制作提供从剧本解析、分镜生成、内容生产到资产管理与团队协作的全链路一体化生产系统。"
     },
     {
-      "title": "包图 · AI生图",
-      "descriptionOriginal": "包图AI文生图是一个高效的AI图像生成工具，它通过理解用户的文字描述来创造出相应的视觉内容，极大地提高了设计和创意工作的效率。",
+      "title": "千问创作平台",
+      "descriptionOriginal": "深度融合了阿里云基础设施，旨在为个人创作者、开发者及企业提供安全、高效、低门槛的智能化服务，推动数字内容创作行业的智能化升级。",
       "type": "AI工具",
-      "url": "https://ibaotu.com/?m=AigcTi&spm=aigcai",
+      "url": "https://create.qianwen.com/",
       "sourceUrl": "https://www.aigc.cn/favorites/image-generation",
       "sourceCategoryOriginal": "AIGC图像生成",
       "sourceCategoryZh": "AIGC图像生成",
       "field": "设计创意",
       "subcategory": "AIGC图像生成",
       "sourceRank": 16,
-      "descriptionZh": "包图AI文生图是一个高效的AI图像生成工具，它通过理解用户的文字描述来创造出相应的视觉内容，极大地提高了设计和创意工作的效率。"
+      "descriptionZh": "深度融合了阿里云基础设施，旨在为个人创作者、开发者及企业提供安全、高效、低门槛的智能化服务，推动数字内容创作行业的智能化升级。"
     },
     {
       "title": "爱设计PPT",
@@ -3474,17 +3474,17 @@
       "descriptionZh": "以“万镜生辉·一刻成片”为核心理念，旨在通过智能技术重构影视创作流程，帮助创作者和企业实现从创意到成片的高效量产。"
     },
     {
-      "title": "Holopix AI",
-      "descriptionOriginal": "为个人开发者、游戏美术工作者等用户群体提供了高效、便捷的素材创作解决方案。",
+      "title": "包图 · AI生图",
+      "descriptionOriginal": "包图AI文生图是一个高效的AI图像生成工具，它通过理解用户的文字描述来创造出相应的视觉内容，极大地提高了设计和创意工作的效率。",
       "type": "AI工具",
-      "url": "https://holopix.cn?source=47ed9cb940a3d267c4a4c9ac55a283d4",
+      "url": "https://ibaotu.com/?m=AigcTi&spm=aigcai",
       "sourceUrl": "https://www.aigc.cn/favorites/image-generation",
       "sourceCategoryOriginal": "AIGC图像生成",
       "sourceCategoryZh": "AIGC图像生成",
       "field": "设计创意",
       "subcategory": "AIGC图像生成",
       "sourceRank": 17,
-      "descriptionZh": "为个人开发者、游戏美术工作者等用户群体提供了高效、便捷的素材创作解决方案。"
+      "descriptionZh": "包图AI文生图是一个高效的AI图像生成工具，它通过理解用户的文字描述来创造出相应的视觉内容，极大地提高了设计和创意工作的效率。"
     },
     {
       "title": "歌者PPT",
@@ -3656,17 +3656,17 @@
       "descriptionZh": "专注于动画与视频创作的专业 AI Agent 工具"
     },
     {
-      "title": "吐司AI绘画",
-      "descriptionOriginal": "吐司AI，免费在线生图的 AI 模型分享社区",
+      "title": "Holopix AI",
+      "descriptionOriginal": "为个人开发者、游戏美术工作者等用户群体提供了高效、便捷的素材创作解决方案。",
       "type": "AI工具",
-      "url": "https://tusi.cn/?utm_source=aigccn&source_id=aigccn",
+      "url": "https://holopix.cn?source=47ed9cb940a3d267c4a4c9ac55a283d4",
       "sourceUrl": "https://www.aigc.cn/favorites/image-generation",
       "sourceCategoryOriginal": "AIGC图像生成",
       "sourceCategoryZh": "AIGC图像生成",
       "field": "设计创意",
       "subcategory": "AIGC图像生成",
       "sourceRank": 18,
-      "descriptionZh": "吐司AI，免费在线生图的 AI 模型分享社区"
+      "descriptionZh": "为个人开发者、游戏美术工作者等用户群体提供了高效、便捷的素材创作解决方案。"
     },
     {
       "title": "二狗 AI PPT",
@@ -3838,17 +3838,17 @@
       "descriptionZh": "多功能的AI助手，通过提供视频创作、音乐创作、图像识别和文本写作等功能，帮助用户提升工作和学习的效率。它的智能化和高效率的特点，使其成为提升生产力的有力工具。"
     },
     {
-      "title": "触手AI绘画",
-      "descriptionOriginal": "触手AI绘画通过提供多样化的AI辅助创作功能，为插画、漫画、设计等领域的专业人士提供了一个强大的数字创作平台。",
+      "title": "吐司AI绘画",
+      "descriptionOriginal": "吐司AI，免费在线生图的 AI 模型分享社区",
       "type": "AI工具",
-      "url": "https://acgnai.art/login?inviteCode=221141&channel=channel_invite",
+      "url": "https://tusi.cn/?utm_source=aigccn&source_id=aigccn",
       "sourceUrl": "https://www.aigc.cn/favorites/image-generation",
       "sourceCategoryOriginal": "AIGC图像生成",
       "sourceCategoryZh": "AIGC图像生成",
       "field": "设计创意",
       "subcategory": "AIGC图像生成",
       "sourceRank": 19,
-      "descriptionZh": "触手AI绘画通过提供多样化的AI辅助创作功能，为插画、漫画、设计等领域的专业人士提供了一个强大的数字创作平台。"
+      "descriptionZh": "吐司AI，免费在线生图的 AI 模型分享社区"
     },
     {
       "title": "迅捷AIPPT",
@@ -4020,17 +4020,17 @@
       "descriptionZh": "一站式AI短剧、漫剧、创意视频、TVC创作平台，汇聚全球顶尖模型，官方原生接口，拒绝掺水，让创作更安心。"
     },
     {
-      "title": "RunningHub",
-      "descriptionOriginal": "预装 “最新最全” 的 ComfyUI 节点，每日更新，无需担心 “报红”（节点缺失或错误），用户评价 “节点齐全，工作流运行顺畅”",
+      "title": "触手AI绘画",
+      "descriptionOriginal": "触手AI绘画通过提供多样化的AI辅助创作功能，为插画、漫画、设计等领域的专业人士提供了一个强大的数字创作平台。",
       "type": "AI工具",
-      "url": "https://www.runninghub.cn/",
+      "url": "https://acgnai.art/login?inviteCode=221141&channel=channel_invite",
       "sourceUrl": "https://www.aigc.cn/favorites/image-generation",
       "sourceCategoryOriginal": "AIGC图像生成",
       "sourceCategoryZh": "AIGC图像生成",
       "field": "设计创意",
       "subcategory": "AIGC图像生成",
       "sourceRank": 20,
-      "descriptionZh": "预装 “最新最全” 的 ComfyUI 节点，每日更新，无需担心 “报红”（节点缺失或错误），用户评价 “节点齐全，工作流运行顺畅”"
+      "descriptionZh": "触手AI绘画通过提供多样化的AI辅助创作功能，为插画、漫画、设计等领域的专业人士提供了一个强大的数字创作平台。"
     },
     {
       "title": "扣子 Coze",
@@ -4202,17 +4202,17 @@
       "descriptionZh": "Runway 拥有 30 多种 AI Magic Tools、实时视频编辑、协作等功能，是您的下一代内容创作套件。就在您的浏览器中。"
     },
     {
-      "title": "莓图AI",
-      "descriptionOriginal": "一款在线AI修图工具，中文指令一键修图。支持电商设计、虚拟试衣、照片修复、背景处理、无痕改字、高清放大。",
+      "title": "RunningHub",
+      "descriptionOriginal": "预装 “最新最全” 的 ComfyUI 节点，每日更新，无需担心 “报红”（节点缺失或错误），用户评价 “节点齐全，工作流运行顺畅”",
       "type": "AI工具",
-      "url": "https://ai.iiit.cn/",
+      "url": "https://www.runninghub.cn/",
       "sourceUrl": "https://www.aigc.cn/favorites/image-generation",
       "sourceCategoryOriginal": "AIGC图像生成",
       "sourceCategoryZh": "AIGC图像生成",
       "field": "设计创意",
       "subcategory": "AIGC图像生成",
       "sourceRank": 21,
-      "descriptionZh": "一款在线AI修图工具，中文指令一键修图。支持电商设计、虚拟试衣、照片修复、背景处理、无痕改字、高清放大。"
+      "descriptionZh": "预装 “最新最全” 的 ComfyUI 节点，每日更新，无需担心 “报红”（节点缺失或错误），用户评价 “节点齐全，工作流运行顺畅”"
     },
     {
       "title": "PPT百科",
@@ -4384,17 +4384,17 @@
       "descriptionZh": "接入DeepSeek,AI文案创作,AI音乐创作,AI切片,短视频创作，就用剪映！"
     },
     {
-      "title": "海艺AI-SeaArt AI",
-      "descriptionOriginal": "海艺SeaArt-AI免费易用的海艺AI绘画工具，一个高效易用的AIGC绘图工具：SeaArt让你无需专业技能，短时间内成为艺术家。借助强大的渲染引擎和个性化混合推荐系统，高质量创作触手可得。",
+      "title": "莓图AI",
+      "descriptionOriginal": "一款在线AI修图工具，中文指令一键修图。支持电商设计、虚拟试衣、照片修复、背景处理、无痕改字、高清放大。",
       "type": "AI工具",
-      "url": "https://www.haiyi.art/",
+      "url": "https://ai.iiit.cn/",
       "sourceUrl": "https://www.aigc.cn/favorites/image-generation",
       "sourceCategoryOriginal": "AIGC图像生成",
       "sourceCategoryZh": "AIGC图像生成",
       "field": "设计创意",
       "subcategory": "AIGC图像生成",
       "sourceRank": 22,
-      "descriptionZh": "海艺SeaArt-AI免费易用的海艺AI绘画工具，一个高效易用的AIGC绘图工具：SeaArt让你无需专业技能，短时间内成为艺术家。借助强大的渲染引擎和个性化混合推荐系统，高质量创作触手可得。"
+      "descriptionZh": "一款在线AI修图工具，中文指令一键修图。支持电商设计、虚拟试衣、照片修复、背景处理、无痕改字、高清放大。"
     },
     {
       "title": "美图LivePPT",
@@ -4566,17 +4566,17 @@
       "descriptionZh": "基于Computer-Use内核的一站式的AI视频创作工具平台"
     },
     {
-      "title": "Canva可画AI生图",
-      "descriptionOriginal": "输入包含主题、主体、颜色等内容的详细描述，AI 就能依据文字提示生成对应的图片或插画，如输入 “一个穿着汉服在樱花树下跳舞的少女”，就能得到相关画面。",
+      "title": "海艺AI-SeaArt AI",
+      "descriptionOriginal": "海艺SeaArt-AI免费易用的海艺AI绘画工具，一个高效易用的AIGC绘图工具：SeaArt让你无需专业技能，短时间内成为艺术家。借助强大的渲染引擎和个性化混合推荐系统，高质量创作触手可得。",
       "type": "AI工具",
-      "url": "https://www.canva.cn/image-generator/",
+      "url": "https://www.haiyi.art/",
       "sourceUrl": "https://www.aigc.cn/favorites/image-generation",
       "sourceCategoryOriginal": "AIGC图像生成",
       "sourceCategoryZh": "AIGC图像生成",
       "field": "设计创意",
       "subcategory": "AIGC图像生成",
       "sourceRank": 23,
-      "descriptionZh": "输入包含主题、主体、颜色等内容的详细描述，AI 就能依据文字提示生成对应的图片或插画，如输入 “一个穿着汉服在樱花树下跳舞的少女”，就能得到相关画面。"
+      "descriptionZh": "海艺SeaArt-AI免费易用的海艺AI绘画工具，一个高效易用的AIGC绘图工具：SeaArt让你无需专业技能，短时间内成为艺术家。借助强大的渲染引擎和个性化混合推荐系统，高质量创作触手可得。"
     },
     {
       "title": "塔猫ChatPPT",
@@ -4748,17 +4748,17 @@
       "descriptionZh": "一站式AI视频/图像创作平台"
     },
     {
-      "title": "Niji·Journey",
-      "descriptionOriginal": "Niji・journey是一个创新的AI图像生成工具，它利用Discord平台提供了一个交互式的图像创作环境。用户可以通过简单的指令和按钮操作来生成和调整图像，非常适合需要快速创作视觉内容的用户。",
+      "title": "Canva可画AI生图",
+      "descriptionOriginal": "输入包含主题、主体、颜色等内容的详细描述，AI 就能依据文字提示生成对应的图片或插画，如输入 “一个穿着汉服在樱花树下跳舞的少女”，就能得到相关画面。",
       "type": "AI工具",
-      "url": "https://nijijourney.com/zh/",
+      "url": "https://www.canva.cn/image-generator/",
       "sourceUrl": "https://www.aigc.cn/favorites/image-generation",
       "sourceCategoryOriginal": "AIGC图像生成",
       "sourceCategoryZh": "AIGC图像生成",
       "field": "设计创意",
       "subcategory": "AIGC图像生成",
       "sourceRank": 24,
-      "descriptionZh": "Niji・journey是一个创新的AI图像生成工具，它利用Discord平台提供了一个交互式的图像创作环境。用户可以通过简单的指令和按钮操作来生成和调整图像，非常适合需要快速创作视觉内容的用户。"
+      "descriptionZh": "输入包含主题、主体、颜色等内容的详细描述，AI 就能依据文字提示生成对应的图片或插画，如输入 “一个穿着汉服在樱花树下跳舞的少女”，就能得到相关画面。"
     },
     {
       "title": "MotionGo官网",

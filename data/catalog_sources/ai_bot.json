@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T07:45:42Z",
+  "fetchedAt": "2027-01-02T18:57:40Z",
   "sourceUrl": "https://ai-bot.cn/",
   "coverage": "只取首页公开的前 40 个工具卡和 38 个分类锚点；按 robots 限制，不抓搜索页或全站详情。",
   "items": [
@@ -121,6 +121,19 @@
       "sourceRank": 9
     },
     {
+      "title": "Catgo",
+      "descriptionOriginal": "AI 营销创作社区",
+      "descriptionZh": "AI 营销创作社区",
+      "type": "tool",
+      "url": "https://ai-bot.cn/sites/93208.html",
+      "sourceUrl": "https://ai-bot.cn/sites/93208.html",
+      "sourceCategoryOriginal": "首页展示",
+      "sourceCategoryZh": "首页展示",
+      "field": "内容创作",
+      "subcategory": "AI 工具",
+      "sourceRank": 10
+    },
+    {
       "title": "智审标",
       "descriptionOriginal": "AI 标书工具审查与投标工具",
       "descriptionZh": "AI 标书工具审查与投标工具",
@@ -131,7 +144,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "其他",
       "subcategory": "AI 工具",
-      "sourceRank": 10
+      "sourceRank": 11
     },
     {
       "title": "Aura",
@@ -144,7 +157,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "其他",
       "subcategory": "AI 工具",
-      "sourceRank": 11
+      "sourceRank": 12
     },
     {
       "title": "YouArt",
@@ -157,7 +170,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 12
+      "sourceRank": 13
     },
     {
       "title": "马良写作",
@@ -170,7 +183,7 @@
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
       "subcategory": "AI 工具",
-      "sourceRank": 13
+      "sourceRank": 14
     },
     {
       "title": "网文小说工坊",
@@ -182,19 +195,6 @@
       "sourceCategoryOriginal": "首页展示",
       "sourceCategoryZh": "首页展示",
       "field": "内容创作",
-      "subcategory": "AI 工具",
-      "sourceRank": 14
-    },
-    {
-      "title": "NextAI",
-      "descriptionOriginal": "企业 AI 知识库平台",
-      "descriptionZh": "企业 AI 知识库平台",
-      "type": "tool",
-      "url": "https://ai-bot.cn/sites/92347.html",
-      "sourceUrl": "https://ai-bot.cn/sites/92347.html",
-      "sourceCategoryOriginal": "首页展示",
-      "sourceCategoryZh": "首页展示",
-      "field": "商业运营",
       "subcategory": "AI 工具",
       "sourceRank": 15
     },

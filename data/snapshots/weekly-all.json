@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://github.com/trending?since=weekly",
-  "fetchedAt": "2027-01-02T07:46:09Z",
+  "fetchedAt": "2027-01-02T18:58:20Z",
   "items": [
     {
       "rank": 1,
@@ -8,8 +8,8 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
       "language": "Python",
-      "stars": 16853,
-      "forks": 1362,
+      "stars": 17151,
+      "forks": 1381,
       "periodStars": 9273
     },
     {
@@ -18,8 +18,8 @@
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 25357,
-      "forks": 3245,
+      "stars": 25509,
+      "forks": 3264,
       "periodStars": 7767
     },
     {
@@ -28,119 +28,109 @@
       "url": "https://github.com/opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars": 91104,
-      "forks": 7314,
+      "stars": 91232,
+      "forks": 7319,
       "periodStars": 5320
     },
     {
       "rank": 4,
-      "name": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars": 18606,
-      "forks": 1706,
-      "periodStars": 7012
-    },
-    {
-      "rank": 5,
       "name": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 34531,
-      "forks": 6106,
+      "stars": 35138,
+      "forks": 6214,
       "periodStars": 9949
     },
     {
+      "rank": 5,
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 19058,
+      "forks": 1739,
+      "periodStars": 7012
+    },
+    {
       "rank": 6,
-      "name": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "language": "Python",
-      "stars": 132357,
-      "forks": 11884,
-      "periodStars": 8655
-    },
-    {
-      "rank": 7,
-      "name": "anhao/ai-pose-gallery-zh",
-      "url": "https://github.com/anhao/ai-pose-gallery-zh",
-      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
-      "language": "TypeScript",
-      "stars": 14062,
-      "forks": 3510,
-      "periodStars": 2851
-    },
-    {
-      "rank": 8,
-      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "language": "Python",
-      "stars": 178150,
-      "forks": 18386,
-      "periodStars": 6816
-    },
-    {
-      "rank": 9,
       "name": "shinyobjectz/raea",
       "url": "https://github.com/shinyobjectz/raea",
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
-      "stars": 10418,
-      "forks": 737,
+      "stars": 10981,
+      "forks": 765,
       "periodStars": 3557
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars": 132596,
+      "forks": 11914,
+      "periodStars": 8655
+    },
+    {
+      "rank": 8,
+      "name": "anhao/ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "language": "TypeScript",
+      "stars": 14206,
+      "forks": 3529,
+      "periodStars": 2851
+    },
+    {
+      "rank": 9,
       "name": "sergebulaev/linkedin-skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
-      "stars": 10007,
-      "forks": 1249,
+      "stars": 10094,
+      "forks": 1253,
       "periodStars": 3072
     },
     {
-      "rank": 11,
+      "rank": 10,
       "name": "OpenBMB/VoxCPM",
       "url": "https://github.com/OpenBMB/VoxCPM",
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
-      "stars": 47320,
-      "forks": 5341,
+      "stars": 47408,
+      "forks": 5348,
       "periodStars": 2621
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "bytedance/deer-flow",
       "url": "https://github.com/bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
-      "stars": 88678,
-      "forks": 12716,
+      "stars": 88781,
+      "forks": 12736,
       "periodStars": 1784
     },
     {
-      "rank": 13,
-      "name": "Gamer92000/echo-dot-assist",
-      "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "language": "C",
-      "stars": 4976,
-      "forks": 442,
-      "periodStars": 1356
-    },
-    {
-      "rank": 14,
+      "rank": 12,
       "name": "NVIDIA/warp",
       "url": "https://github.com/NVIDIA/warp",
       "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "language": "Python",
-      "stars": 9110,
-      "forks": 903,
+      "stars": 9148,
+      "forks": 906,
       "periodStars": 1550
+    },
+    {
+      "rank": 13,
+      "name": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "stars": 44381,
+      "forks": 3672,
+      "periodStars": 1849
     }
   ]
 }
